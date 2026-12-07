@@ -1,0 +1,57 @@
+{
+ "n_records_checked": 300,
+ "n_field_mismatches": 0,
+ "mismatches": [],
+ "contralateral_flag_vs_hemisphere_mismatches": [],
+ "truth_rule_mismatches": [],
+ "geodesic_check": {
+  "HG_5": {
+   "n": 2552,
+   "ratio_median": 0.9794927248713656,
+   "ratio_p5": 0.953201509242689,
+   "ratio_p95": 0.9990449633332464,
+   "sentinel_iff_other_hemisphere": true,
+   "ref_zero_iff_patch": true
+  },
+  "HG_15": {
+   "n": 2518,
+   "ratio_median": 0.9837444417801988,
+   "ratio_p5": 0.9529850297546394,
+   "ratio_p95": 1.003338181438191,
+   "sentinel_iff_other_hemisphere": true,
+   "ref_zero_iff_patch": true
+  },
+  "STG_5": {
+   "n": 2550,
+   "ratio_median": 0.9833276971801741,
+   "ratio_p5": 0.9591161400315894,
+   "ratio_p95": 0.9987832871054099,
+   "sentinel_iff_other_hemisphere": true,
+   "ref_zero_iff_patch": true
+  },
+  "STG_15": {
+   "n": 2521,
+   "ratio_median": 0.9807862379227347,
+   "ratio_p5": 0.9550163933198436,
+   "ratio_p95": 0.9991724096777616,
+   "sentinel_iff_other_hemisphere": true,
+   "ref_zero_iff_patch": true
+  },
+  "IFG_5": {
+   "n": 2539,
+   "ratio_median": 0.9811530183535025,
+   "ratio_p5": 0.9552347694581668,
+   "ratio_p95": 1.000364501721622,
+   "sentinel_iff_other_hemisphere": true,
+   "ref_zero_iff_patch": true
+  },
+  "IFG_15": {
+   "n": 2491,
+   "ratio_median": 0.9802817800045592,
+   "ratio_p5": 0.947564056706689,
+   "ratio_p95": 0.9980378842436246,
+   "sentinel_iff_other_hemisphere": true,
+   "ref_zero_iff_patch": true
+  }
+ }
+}

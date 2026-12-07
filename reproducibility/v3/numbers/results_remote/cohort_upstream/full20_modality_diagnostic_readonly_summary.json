@@ -1,0 +1,2287 @@
+{
+  "status": "PROPOSAL_DIAGNOSTIC_ONLY_NOT_ADOPTED",
+  "no_primary_eligibility_change": true,
+  "no_RSA_or_model_scores_read": true,
+  "acquired_runs": 77,
+  "subjects": 20,
+  "counts_by_mode": {
+    "shared": 8,
+    "EEG_only": 8,
+    "MEG_only": 20
+  },
+  "run_rows": [
+    {
+      "subject": "E1",
+      "run": "run1",
+      "mode": "shared",
+      "retained_epochs": 127,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E1",
+      "run": "run1",
+      "mode": "EEG_only",
+      "retained_epochs": 127,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E1",
+      "run": "run1",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E1",
+      "run": "run2",
+      "mode": "shared",
+      "retained_epochs": 126,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E1",
+      "run": "run2",
+      "mode": "EEG_only",
+      "retained_epochs": 126,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E1",
+      "run": "run2",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E2",
+      "run": "run1",
+      "mode": "shared",
+      "retained_epochs": 5,
+      "complete_conditions": 5,
+      "complete64": false
+    },
+    {
+      "subject": "E2",
+      "run": "run1",
+      "mode": "EEG_only",
+      "retained_epochs": 5,
+      "complete_conditions": 5,
+      "complete64": false
+    },
+    {
+      "subject": "E2",
+      "run": "run1",
+      "mode": "MEG_only",
+      "retained_epochs": 127,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E2",
+      "run": "run2",
+      "mode": "shared",
+      "retained_epochs": 1,
+      "complete_conditions": 1,
+      "complete64": false
+    },
+    {
+      "subject": "E2",
+      "run": "run2",
+      "mode": "EEG_only",
+      "retained_epochs": 1,
+      "complete_conditions": 1,
+      "complete64": false
+    },
+    {
+      "subject": "E2",
+      "run": "run2",
+      "mode": "MEG_only",
+      "retained_epochs": 127,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E2",
+      "run": "run3",
+      "mode": "shared",
+      "retained_epochs": 0,
+      "complete_conditions": 0,
+      "complete64": false
+    },
+    {
+      "subject": "E2",
+      "run": "run3",
+      "mode": "EEG_only",
+      "retained_epochs": 0,
+      "complete_conditions": 0,
+      "complete64": false
+    },
+    {
+      "subject": "E2",
+      "run": "run3",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E2",
+      "run": "run4",
+      "mode": "shared",
+      "retained_epochs": 0,
+      "complete_conditions": 0,
+      "complete64": false
+    },
+    {
+      "subject": "E2",
+      "run": "run4",
+      "mode": "EEG_only",
+      "retained_epochs": 0,
+      "complete_conditions": 0,
+      "complete64": false
+    },
+    {
+      "subject": "E2",
+      "run": "run4",
+      "mode": "MEG_only",
+      "retained_epochs": 127,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E3",
+      "run": "run1",
+      "mode": "shared",
+      "retained_epochs": 22,
+      "complete_conditions": 21,
+      "complete64": false
+    },
+    {
+      "subject": "E3",
+      "run": "run1",
+      "mode": "EEG_only",
+      "retained_epochs": 22,
+      "complete_conditions": 21,
+      "complete64": false
+    },
+    {
+      "subject": "E3",
+      "run": "run1",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E3",
+      "run": "run2",
+      "mode": "shared",
+      "retained_epochs": 16,
+      "complete_conditions": 15,
+      "complete64": false
+    },
+    {
+      "subject": "E3",
+      "run": "run2",
+      "mode": "EEG_only",
+      "retained_epochs": 16,
+      "complete_conditions": 15,
+      "complete64": false
+    },
+    {
+      "subject": "E3",
+      "run": "run2",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E3",
+      "run": "run3",
+      "mode": "shared",
+      "retained_epochs": 26,
+      "complete_conditions": 24,
+      "complete64": false
+    },
+    {
+      "subject": "E3",
+      "run": "run3",
+      "mode": "EEG_only",
+      "retained_epochs": 26,
+      "complete_conditions": 24,
+      "complete64": false
+    },
+    {
+      "subject": "E3",
+      "run": "run3",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E3",
+      "run": "run4",
+      "mode": "shared",
+      "retained_epochs": 39,
+      "complete_conditions": 36,
+      "complete64": false
+    },
+    {
+      "subject": "E3",
+      "run": "run4",
+      "mode": "EEG_only",
+      "retained_epochs": 39,
+      "complete_conditions": 36,
+      "complete64": false
+    },
+    {
+      "subject": "E3",
+      "run": "run4",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E4",
+      "run": "run1",
+      "mode": "shared",
+      "retained_epochs": 0,
+      "complete_conditions": 0,
+      "complete64": false
+    },
+    {
+      "subject": "E4",
+      "run": "run1",
+      "mode": "EEG_only",
+      "retained_epochs": 0,
+      "complete_conditions": 0,
+      "complete64": false
+    },
+    {
+      "subject": "E4",
+      "run": "run1",
+      "mode": "MEG_only",
+      "retained_epochs": 127,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E4",
+      "run": "run2",
+      "mode": "shared",
+      "retained_epochs": 13,
+      "complete_conditions": 12,
+      "complete64": false
+    },
+    {
+      "subject": "E4",
+      "run": "run2",
+      "mode": "EEG_only",
+      "retained_epochs": 13,
+      "complete_conditions": 12,
+      "complete64": false
+    },
+    {
+      "subject": "E4",
+      "run": "run2",
+      "mode": "MEG_only",
+      "retained_epochs": 125,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E4",
+      "run": "run3",
+      "mode": "shared",
+      "retained_epochs": 32,
+      "complete_conditions": 31,
+      "complete64": false
+    },
+    {
+      "subject": "E4",
+      "run": "run3",
+      "mode": "EEG_only",
+      "retained_epochs": 32,
+      "complete_conditions": 31,
+      "complete64": false
+    },
+    {
+      "subject": "E4",
+      "run": "run3",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E4",
+      "run": "run4",
+      "mode": "shared",
+      "retained_epochs": 12,
+      "complete_conditions": 11,
+      "complete64": false
+    },
+    {
+      "subject": "E4",
+      "run": "run4",
+      "mode": "EEG_only",
+      "retained_epochs": 12,
+      "complete_conditions": 11,
+      "complete64": false
+    },
+    {
+      "subject": "E4",
+      "run": "run4",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E5",
+      "run": "run1",
+      "mode": "shared",
+      "retained_epochs": 78,
+      "complete_conditions": 56,
+      "complete64": false
+    },
+    {
+      "subject": "E5",
+      "run": "run1",
+      "mode": "EEG_only",
+      "retained_epochs": 78,
+      "complete_conditions": 56,
+      "complete64": false
+    },
+    {
+      "subject": "E5",
+      "run": "run1",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E5",
+      "run": "run2",
+      "mode": "shared",
+      "retained_epochs": 13,
+      "complete_conditions": 12,
+      "complete64": false
+    },
+    {
+      "subject": "E5",
+      "run": "run2",
+      "mode": "EEG_only",
+      "retained_epochs": 13,
+      "complete_conditions": 12,
+      "complete64": false
+    },
+    {
+      "subject": "E5",
+      "run": "run2",
+      "mode": "MEG_only",
+      "retained_epochs": 127,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E5",
+      "run": "run3",
+      "mode": "shared",
+      "retained_epochs": 87,
+      "complete_conditions": 57,
+      "complete64": false
+    },
+    {
+      "subject": "E5",
+      "run": "run3",
+      "mode": "EEG_only",
+      "retained_epochs": 87,
+      "complete_conditions": 57,
+      "complete64": false
+    },
+    {
+      "subject": "E5",
+      "run": "run3",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E5",
+      "run": "run4",
+      "mode": "shared",
+      "retained_epochs": 25,
+      "complete_conditions": 23,
+      "complete64": false
+    },
+    {
+      "subject": "E5",
+      "run": "run4",
+      "mode": "EEG_only",
+      "retained_epochs": 25,
+      "complete_conditions": 23,
+      "complete64": false
+    },
+    {
+      "subject": "E5",
+      "run": "run4",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E6",
+      "run": "run1",
+      "mode": "shared",
+      "retained_epochs": 120,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E6",
+      "run": "run1",
+      "mode": "EEG_only",
+      "retained_epochs": 121,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E6",
+      "run": "run1",
+      "mode": "MEG_only",
+      "retained_epochs": 126,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E6",
+      "run": "run2",
+      "mode": "shared",
+      "retained_epochs": 110,
+      "complete_conditions": 62,
+      "complete64": false
+    },
+    {
+      "subject": "E6",
+      "run": "run2",
+      "mode": "EEG_only",
+      "retained_epochs": 111,
+      "complete_conditions": 62,
+      "complete64": false
+    },
+    {
+      "subject": "E6",
+      "run": "run2",
+      "mode": "MEG_only",
+      "retained_epochs": 125,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E6",
+      "run": "run3",
+      "mode": "shared",
+      "retained_epochs": 120,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E6",
+      "run": "run3",
+      "mode": "EEG_only",
+      "retained_epochs": 121,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E6",
+      "run": "run3",
+      "mode": "MEG_only",
+      "retained_epochs": 127,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E6",
+      "run": "run4",
+      "mode": "shared",
+      "retained_epochs": 107,
+      "complete_conditions": 62,
+      "complete64": false
+    },
+    {
+      "subject": "E6",
+      "run": "run4",
+      "mode": "EEG_only",
+      "retained_epochs": 108,
+      "complete_conditions": 62,
+      "complete64": false
+    },
+    {
+      "subject": "E6",
+      "run": "run4",
+      "mode": "MEG_only",
+      "retained_epochs": 124,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E7",
+      "run": "run1",
+      "mode": "shared",
+      "retained_epochs": 123,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E7",
+      "run": "run1",
+      "mode": "EEG_only",
+      "retained_epochs": 124,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E7",
+      "run": "run1",
+      "mode": "MEG_only",
+      "retained_epochs": 125,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E7",
+      "run": "run2",
+      "mode": "shared",
+      "retained_epochs": 117,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E7",
+      "run": "run2",
+      "mode": "EEG_only",
+      "retained_epochs": 122,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E7",
+      "run": "run2",
+      "mode": "MEG_only",
+      "retained_epochs": 122,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E7",
+      "run": "run3",
+      "mode": "shared",
+      "retained_epochs": 110,
+      "complete_conditions": 63,
+      "complete64": false
+    },
+    {
+      "subject": "E7",
+      "run": "run3",
+      "mode": "EEG_only",
+      "retained_epochs": 114,
+      "complete_conditions": 63,
+      "complete64": false
+    },
+    {
+      "subject": "E7",
+      "run": "run3",
+      "mode": "MEG_only",
+      "retained_epochs": 122,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E7",
+      "run": "run4",
+      "mode": "shared",
+      "retained_epochs": 117,
+      "complete_conditions": 61,
+      "complete64": false
+    },
+    {
+      "subject": "E7",
+      "run": "run4",
+      "mode": "EEG_only",
+      "retained_epochs": 121,
+      "complete_conditions": 62,
+      "complete64": false
+    },
+    {
+      "subject": "E7",
+      "run": "run4",
+      "mode": "MEG_only",
+      "retained_epochs": 122,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E8",
+      "run": "run1",
+      "mode": "shared",
+      "retained_epochs": 0,
+      "complete_conditions": 0,
+      "complete64": false
+    },
+    {
+      "subject": "E8",
+      "run": "run1",
+      "mode": "EEG_only",
+      "retained_epochs": 0,
+      "complete_conditions": 0,
+      "complete64": false
+    },
+    {
+      "subject": "E8",
+      "run": "run1",
+      "mode": "MEG_only",
+      "retained_epochs": 125,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E8",
+      "run": "run2",
+      "mode": "shared",
+      "retained_epochs": 0,
+      "complete_conditions": 0,
+      "complete64": false
+    },
+    {
+      "subject": "E8",
+      "run": "run2",
+      "mode": "EEG_only",
+      "retained_epochs": 0,
+      "complete_conditions": 0,
+      "complete64": false
+    },
+    {
+      "subject": "E8",
+      "run": "run2",
+      "mode": "MEG_only",
+      "retained_epochs": 123,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E8",
+      "run": "run3",
+      "mode": "shared",
+      "retained_epochs": 0,
+      "complete_conditions": 0,
+      "complete64": false
+    },
+    {
+      "subject": "E8",
+      "run": "run3",
+      "mode": "EEG_only",
+      "retained_epochs": 0,
+      "complete_conditions": 0,
+      "complete64": false
+    },
+    {
+      "subject": "E8",
+      "run": "run3",
+      "mode": "MEG_only",
+      "retained_epochs": 121,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E9",
+      "run": "run1",
+      "mode": "shared",
+      "retained_epochs": 122,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E9",
+      "run": "run1",
+      "mode": "EEG_only",
+      "retained_epochs": 122,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E9",
+      "run": "run1",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E9",
+      "run": "run2",
+      "mode": "shared",
+      "retained_epochs": 124,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E9",
+      "run": "run2",
+      "mode": "EEG_only",
+      "retained_epochs": 124,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E9",
+      "run": "run2",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E9",
+      "run": "run3",
+      "mode": "shared",
+      "retained_epochs": 125,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E9",
+      "run": "run3",
+      "mode": "EEG_only",
+      "retained_epochs": 125,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E9",
+      "run": "run3",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E9",
+      "run": "run4",
+      "mode": "shared",
+      "retained_epochs": 124,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E9",
+      "run": "run4",
+      "mode": "EEG_only",
+      "retained_epochs": 124,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E9",
+      "run": "run4",
+      "mode": "MEG_only",
+      "retained_epochs": 127,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E10",
+      "run": "run1",
+      "mode": "shared",
+      "retained_epochs": 125,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E10",
+      "run": "run1",
+      "mode": "EEG_only",
+      "retained_epochs": 125,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E10",
+      "run": "run1",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E10",
+      "run": "run2",
+      "mode": "shared",
+      "retained_epochs": 126,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E10",
+      "run": "run2",
+      "mode": "EEG_only",
+      "retained_epochs": 126,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E10",
+      "run": "run2",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E10",
+      "run": "run3",
+      "mode": "shared",
+      "retained_epochs": 121,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E10",
+      "run": "run3",
+      "mode": "EEG_only",
+      "retained_epochs": 121,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E10",
+      "run": "run3",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E10",
+      "run": "run4",
+      "mode": "shared",
+      "retained_epochs": 111,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E10",
+      "run": "run4",
+      "mode": "EEG_only",
+      "retained_epochs": 111,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E10",
+      "run": "run4",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E11",
+      "run": "run1",
+      "mode": "shared",
+      "retained_epochs": 125,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E11",
+      "run": "run1",
+      "mode": "EEG_only",
+      "retained_epochs": 125,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E11",
+      "run": "run1",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E11",
+      "run": "run2",
+      "mode": "shared",
+      "retained_epochs": 109,
+      "complete_conditions": 63,
+      "complete64": false
+    },
+    {
+      "subject": "E11",
+      "run": "run2",
+      "mode": "EEG_only",
+      "retained_epochs": 110,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E11",
+      "run": "run2",
+      "mode": "MEG_only",
+      "retained_epochs": 127,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E11",
+      "run": "run3",
+      "mode": "shared",
+      "retained_epochs": 127,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E11",
+      "run": "run3",
+      "mode": "EEG_only",
+      "retained_epochs": 127,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E11",
+      "run": "run3",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E11",
+      "run": "run4",
+      "mode": "shared",
+      "retained_epochs": 125,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E11",
+      "run": "run4",
+      "mode": "EEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E11",
+      "run": "run4",
+      "mode": "MEG_only",
+      "retained_epochs": 125,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E12",
+      "run": "run1",
+      "mode": "shared",
+      "retained_epochs": 62,
+      "complete_conditions": 62,
+      "complete64": false
+    },
+    {
+      "subject": "E12",
+      "run": "run1",
+      "mode": "EEG_only",
+      "retained_epochs": 62,
+      "complete_conditions": 62,
+      "complete64": false
+    },
+    {
+      "subject": "E12",
+      "run": "run1",
+      "mode": "MEG_only",
+      "retained_epochs": 64,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E12",
+      "run": "run2",
+      "mode": "shared",
+      "retained_epochs": 113,
+      "complete_conditions": 62,
+      "complete64": false
+    },
+    {
+      "subject": "E12",
+      "run": "run2",
+      "mode": "EEG_only",
+      "retained_epochs": 114,
+      "complete_conditions": 62,
+      "complete64": false
+    },
+    {
+      "subject": "E12",
+      "run": "run2",
+      "mode": "MEG_only",
+      "retained_epochs": 127,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E12",
+      "run": "run3",
+      "mode": "shared",
+      "retained_epochs": 109,
+      "complete_conditions": 62,
+      "complete64": false
+    },
+    {
+      "subject": "E12",
+      "run": "run3",
+      "mode": "EEG_only",
+      "retained_epochs": 110,
+      "complete_conditions": 62,
+      "complete64": false
+    },
+    {
+      "subject": "E12",
+      "run": "run3",
+      "mode": "MEG_only",
+      "retained_epochs": 127,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E12",
+      "run": "run4",
+      "mode": "shared",
+      "retained_epochs": 117,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E12",
+      "run": "run4",
+      "mode": "EEG_only",
+      "retained_epochs": 119,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E12",
+      "run": "run4",
+      "mode": "MEG_only",
+      "retained_epochs": 126,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E13",
+      "run": "run1",
+      "mode": "shared",
+      "retained_epochs": 125,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E13",
+      "run": "run1",
+      "mode": "EEG_only",
+      "retained_epochs": 126,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E13",
+      "run": "run1",
+      "mode": "MEG_only",
+      "retained_epochs": 127,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E13",
+      "run": "run2",
+      "mode": "shared",
+      "retained_epochs": 126,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E13",
+      "run": "run2",
+      "mode": "EEG_only",
+      "retained_epochs": 126,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E13",
+      "run": "run2",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E13",
+      "run": "run3",
+      "mode": "shared",
+      "retained_epochs": 123,
+      "complete_conditions": 63,
+      "complete64": false
+    },
+    {
+      "subject": "E13",
+      "run": "run3",
+      "mode": "EEG_only",
+      "retained_epochs": 124,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E13",
+      "run": "run3",
+      "mode": "MEG_only",
+      "retained_epochs": 127,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E13",
+      "run": "run4",
+      "mode": "shared",
+      "retained_epochs": 122,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E13",
+      "run": "run4",
+      "mode": "EEG_only",
+      "retained_epochs": 122,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E13",
+      "run": "run4",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E14",
+      "run": "run1",
+      "mode": "shared",
+      "retained_epochs": 6,
+      "complete_conditions": 6,
+      "complete64": false
+    },
+    {
+      "subject": "E14",
+      "run": "run1",
+      "mode": "EEG_only",
+      "retained_epochs": 6,
+      "complete_conditions": 6,
+      "complete64": false
+    },
+    {
+      "subject": "E14",
+      "run": "run1",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E14",
+      "run": "run2",
+      "mode": "shared",
+      "retained_epochs": 2,
+      "complete_conditions": 2,
+      "complete64": false
+    },
+    {
+      "subject": "E14",
+      "run": "run2",
+      "mode": "EEG_only",
+      "retained_epochs": 2,
+      "complete_conditions": 2,
+      "complete64": false
+    },
+    {
+      "subject": "E14",
+      "run": "run2",
+      "mode": "MEG_only",
+      "retained_epochs": 127,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E14",
+      "run": "run3",
+      "mode": "shared",
+      "retained_epochs": 5,
+      "complete_conditions": 5,
+      "complete64": false
+    },
+    {
+      "subject": "E14",
+      "run": "run3",
+      "mode": "EEG_only",
+      "retained_epochs": 5,
+      "complete_conditions": 5,
+      "complete64": false
+    },
+    {
+      "subject": "E14",
+      "run": "run3",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E14",
+      "run": "run4",
+      "mode": "shared",
+      "retained_epochs": 8,
+      "complete_conditions": 7,
+      "complete64": false
+    },
+    {
+      "subject": "E14",
+      "run": "run4",
+      "mode": "EEG_only",
+      "retained_epochs": 8,
+      "complete_conditions": 7,
+      "complete64": false
+    },
+    {
+      "subject": "E14",
+      "run": "run4",
+      "mode": "MEG_only",
+      "retained_epochs": 127,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E15",
+      "run": "run1",
+      "mode": "shared",
+      "retained_epochs": 0,
+      "complete_conditions": 0,
+      "complete64": false
+    },
+    {
+      "subject": "E15",
+      "run": "run1",
+      "mode": "EEG_only",
+      "retained_epochs": 0,
+      "complete_conditions": 0,
+      "complete64": false
+    },
+    {
+      "subject": "E15",
+      "run": "run1",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E15",
+      "run": "run2",
+      "mode": "shared",
+      "retained_epochs": 0,
+      "complete_conditions": 0,
+      "complete64": false
+    },
+    {
+      "subject": "E15",
+      "run": "run2",
+      "mode": "EEG_only",
+      "retained_epochs": 0,
+      "complete_conditions": 0,
+      "complete64": false
+    },
+    {
+      "subject": "E15",
+      "run": "run2",
+      "mode": "MEG_only",
+      "retained_epochs": 127,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E15",
+      "run": "run3",
+      "mode": "shared",
+      "retained_epochs": 0,
+      "complete_conditions": 0,
+      "complete64": false
+    },
+    {
+      "subject": "E15",
+      "run": "run3",
+      "mode": "EEG_only",
+      "retained_epochs": 0,
+      "complete_conditions": 0,
+      "complete64": false
+    },
+    {
+      "subject": "E15",
+      "run": "run3",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E15",
+      "run": "run4",
+      "mode": "shared",
+      "retained_epochs": 0,
+      "complete_conditions": 0,
+      "complete64": false
+    },
+    {
+      "subject": "E15",
+      "run": "run4",
+      "mode": "EEG_only",
+      "retained_epochs": 0,
+      "complete_conditions": 0,
+      "complete64": false
+    },
+    {
+      "subject": "E15",
+      "run": "run4",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E16",
+      "run": "run1",
+      "mode": "shared",
+      "retained_epochs": 0,
+      "complete_conditions": 0,
+      "complete64": false
+    },
+    {
+      "subject": "E16",
+      "run": "run1",
+      "mode": "EEG_only",
+      "retained_epochs": 0,
+      "complete_conditions": 0,
+      "complete64": false
+    },
+    {
+      "subject": "E16",
+      "run": "run1",
+      "mode": "MEG_only",
+      "retained_epochs": 127,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E16",
+      "run": "run2",
+      "mode": "shared",
+      "retained_epochs": 0,
+      "complete_conditions": 0,
+      "complete64": false
+    },
+    {
+      "subject": "E16",
+      "run": "run2",
+      "mode": "EEG_only",
+      "retained_epochs": 0,
+      "complete_conditions": 0,
+      "complete64": false
+    },
+    {
+      "subject": "E16",
+      "run": "run2",
+      "mode": "MEG_only",
+      "retained_epochs": 125,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E16",
+      "run": "run3",
+      "mode": "shared",
+      "retained_epochs": 0,
+      "complete_conditions": 0,
+      "complete64": false
+    },
+    {
+      "subject": "E16",
+      "run": "run3",
+      "mode": "EEG_only",
+      "retained_epochs": 0,
+      "complete_conditions": 0,
+      "complete64": false
+    },
+    {
+      "subject": "E16",
+      "run": "run3",
+      "mode": "MEG_only",
+      "retained_epochs": 127,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E16",
+      "run": "run4",
+      "mode": "shared",
+      "retained_epochs": 2,
+      "complete_conditions": 2,
+      "complete64": false
+    },
+    {
+      "subject": "E16",
+      "run": "run4",
+      "mode": "EEG_only",
+      "retained_epochs": 2,
+      "complete_conditions": 2,
+      "complete64": false
+    },
+    {
+      "subject": "E16",
+      "run": "run4",
+      "mode": "MEG_only",
+      "retained_epochs": 127,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E17",
+      "run": "run1",
+      "mode": "shared",
+      "retained_epochs": 5,
+      "complete_conditions": 5,
+      "complete64": false
+    },
+    {
+      "subject": "E17",
+      "run": "run1",
+      "mode": "EEG_only",
+      "retained_epochs": 5,
+      "complete_conditions": 5,
+      "complete64": false
+    },
+    {
+      "subject": "E17",
+      "run": "run1",
+      "mode": "MEG_only",
+      "retained_epochs": 125,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E17",
+      "run": "run2",
+      "mode": "shared",
+      "retained_epochs": 4,
+      "complete_conditions": 4,
+      "complete64": false
+    },
+    {
+      "subject": "E17",
+      "run": "run2",
+      "mode": "EEG_only",
+      "retained_epochs": 4,
+      "complete_conditions": 4,
+      "complete64": false
+    },
+    {
+      "subject": "E17",
+      "run": "run2",
+      "mode": "MEG_only",
+      "retained_epochs": 127,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E17",
+      "run": "run3",
+      "mode": "shared",
+      "retained_epochs": 5,
+      "complete_conditions": 5,
+      "complete64": false
+    },
+    {
+      "subject": "E17",
+      "run": "run3",
+      "mode": "EEG_only",
+      "retained_epochs": 5,
+      "complete_conditions": 5,
+      "complete64": false
+    },
+    {
+      "subject": "E17",
+      "run": "run3",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E17",
+      "run": "run4",
+      "mode": "shared",
+      "retained_epochs": 3,
+      "complete_conditions": 3,
+      "complete64": false
+    },
+    {
+      "subject": "E17",
+      "run": "run4",
+      "mode": "EEG_only",
+      "retained_epochs": 3,
+      "complete_conditions": 3,
+      "complete64": false
+    },
+    {
+      "subject": "E17",
+      "run": "run4",
+      "mode": "MEG_only",
+      "retained_epochs": 118,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E18",
+      "run": "run1",
+      "mode": "shared",
+      "retained_epochs": 116,
+      "complete_conditions": 63,
+      "complete64": false
+    },
+    {
+      "subject": "E18",
+      "run": "run1",
+      "mode": "EEG_only",
+      "retained_epochs": 116,
+      "complete_conditions": 63,
+      "complete64": false
+    },
+    {
+      "subject": "E18",
+      "run": "run1",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E18",
+      "run": "run2",
+      "mode": "shared",
+      "retained_epochs": 122,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E18",
+      "run": "run2",
+      "mode": "EEG_only",
+      "retained_epochs": 122,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E18",
+      "run": "run2",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E18",
+      "run": "run3",
+      "mode": "shared",
+      "retained_epochs": 122,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E18",
+      "run": "run3",
+      "mode": "EEG_only",
+      "retained_epochs": 122,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E18",
+      "run": "run3",
+      "mode": "MEG_only",
+      "retained_epochs": 127,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E18",
+      "run": "run4",
+      "mode": "shared",
+      "retained_epochs": 118,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E18",
+      "run": "run4",
+      "mode": "EEG_only",
+      "retained_epochs": 118,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E18",
+      "run": "run4",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E19",
+      "run": "run1",
+      "mode": "shared",
+      "retained_epochs": 73,
+      "complete_conditions": 52,
+      "complete64": false
+    },
+    {
+      "subject": "E19",
+      "run": "run1",
+      "mode": "EEG_only",
+      "retained_epochs": 73,
+      "complete_conditions": 52,
+      "complete64": false
+    },
+    {
+      "subject": "E19",
+      "run": "run1",
+      "mode": "MEG_only",
+      "retained_epochs": 127,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E19",
+      "run": "run2",
+      "mode": "shared",
+      "retained_epochs": 84,
+      "complete_conditions": 54,
+      "complete64": false
+    },
+    {
+      "subject": "E19",
+      "run": "run2",
+      "mode": "EEG_only",
+      "retained_epochs": 84,
+      "complete_conditions": 54,
+      "complete64": false
+    },
+    {
+      "subject": "E19",
+      "run": "run2",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E19",
+      "run": "run3",
+      "mode": "shared",
+      "retained_epochs": 40,
+      "complete_conditions": 38,
+      "complete64": false
+    },
+    {
+      "subject": "E19",
+      "run": "run3",
+      "mode": "EEG_only",
+      "retained_epochs": 40,
+      "complete_conditions": 38,
+      "complete64": false
+    },
+    {
+      "subject": "E19",
+      "run": "run3",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E19",
+      "run": "run4",
+      "mode": "shared",
+      "retained_epochs": 85,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E19",
+      "run": "run4",
+      "mode": "EEG_only",
+      "retained_epochs": 85,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E19",
+      "run": "run4",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E20",
+      "run": "run1",
+      "mode": "shared",
+      "retained_epochs": 2,
+      "complete_conditions": 2,
+      "complete64": false
+    },
+    {
+      "subject": "E20",
+      "run": "run1",
+      "mode": "EEG_only",
+      "retained_epochs": 2,
+      "complete_conditions": 2,
+      "complete64": false
+    },
+    {
+      "subject": "E20",
+      "run": "run1",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E20",
+      "run": "run2",
+      "mode": "shared",
+      "retained_epochs": 3,
+      "complete_conditions": 3,
+      "complete64": false
+    },
+    {
+      "subject": "E20",
+      "run": "run2",
+      "mode": "EEG_only",
+      "retained_epochs": 3,
+      "complete_conditions": 3,
+      "complete64": false
+    },
+    {
+      "subject": "E20",
+      "run": "run2",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E20",
+      "run": "run3",
+      "mode": "shared",
+      "retained_epochs": 3,
+      "complete_conditions": 3,
+      "complete64": false
+    },
+    {
+      "subject": "E20",
+      "run": "run3",
+      "mode": "EEG_only",
+      "retained_epochs": 3,
+      "complete_conditions": 3,
+      "complete64": false
+    },
+    {
+      "subject": "E20",
+      "run": "run3",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    },
+    {
+      "subject": "E20",
+      "run": "run4",
+      "mode": "shared",
+      "retained_epochs": 5,
+      "complete_conditions": 5,
+      "complete64": false
+    },
+    {
+      "subject": "E20",
+      "run": "run4",
+      "mode": "EEG_only",
+      "retained_epochs": 5,
+      "complete_conditions": 5,
+      "complete64": false
+    },
+    {
+      "subject": "E20",
+      "run": "run4",
+      "mode": "MEG_only",
+      "retained_epochs": 128,
+      "complete_conditions": 64,
+      "complete64": true
+    }
+  ],
+  "participant_rows": [
+    {
+      "subject": "E1",
+      "mode": "shared",
+      "complete_acquired_run_folds": 2,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E1",
+      "mode": "EEG_only",
+      "complete_acquired_run_folds": 2,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E1",
+      "mode": "MEG_only",
+      "complete_acquired_run_folds": 2,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E2",
+      "mode": "shared",
+      "complete_acquired_run_folds": 0,
+      "candidate_sensor_eligible": false,
+      "adopted": false
+    },
+    {
+      "subject": "E2",
+      "mode": "EEG_only",
+      "complete_acquired_run_folds": 0,
+      "candidate_sensor_eligible": false,
+      "adopted": false
+    },
+    {
+      "subject": "E2",
+      "mode": "MEG_only",
+      "complete_acquired_run_folds": 4,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E3",
+      "mode": "shared",
+      "complete_acquired_run_folds": 0,
+      "candidate_sensor_eligible": false,
+      "adopted": false
+    },
+    {
+      "subject": "E3",
+      "mode": "EEG_only",
+      "complete_acquired_run_folds": 0,
+      "candidate_sensor_eligible": false,
+      "adopted": false
+    },
+    {
+      "subject": "E3",
+      "mode": "MEG_only",
+      "complete_acquired_run_folds": 4,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E4",
+      "mode": "shared",
+      "complete_acquired_run_folds": 0,
+      "candidate_sensor_eligible": false,
+      "adopted": false
+    },
+    {
+      "subject": "E4",
+      "mode": "EEG_only",
+      "complete_acquired_run_folds": 0,
+      "candidate_sensor_eligible": false,
+      "adopted": false
+    },
+    {
+      "subject": "E4",
+      "mode": "MEG_only",
+      "complete_acquired_run_folds": 4,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E5",
+      "mode": "shared",
+      "complete_acquired_run_folds": 0,
+      "candidate_sensor_eligible": false,
+      "adopted": false
+    },
+    {
+      "subject": "E5",
+      "mode": "EEG_only",
+      "complete_acquired_run_folds": 0,
+      "candidate_sensor_eligible": false,
+      "adopted": false
+    },
+    {
+      "subject": "E5",
+      "mode": "MEG_only",
+      "complete_acquired_run_folds": 4,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E6",
+      "mode": "shared",
+      "complete_acquired_run_folds": 2,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E6",
+      "mode": "EEG_only",
+      "complete_acquired_run_folds": 2,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E6",
+      "mode": "MEG_only",
+      "complete_acquired_run_folds": 4,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E7",
+      "mode": "shared",
+      "complete_acquired_run_folds": 2,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E7",
+      "mode": "EEG_only",
+      "complete_acquired_run_folds": 2,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E7",
+      "mode": "MEG_only",
+      "complete_acquired_run_folds": 4,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E8",
+      "mode": "shared",
+      "complete_acquired_run_folds": 0,
+      "candidate_sensor_eligible": false,
+      "adopted": false
+    },
+    {
+      "subject": "E8",
+      "mode": "EEG_only",
+      "complete_acquired_run_folds": 0,
+      "candidate_sensor_eligible": false,
+      "adopted": false
+    },
+    {
+      "subject": "E8",
+      "mode": "MEG_only",
+      "complete_acquired_run_folds": 3,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E9",
+      "mode": "shared",
+      "complete_acquired_run_folds": 4,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E9",
+      "mode": "EEG_only",
+      "complete_acquired_run_folds": 4,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E9",
+      "mode": "MEG_only",
+      "complete_acquired_run_folds": 4,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E10",
+      "mode": "shared",
+      "complete_acquired_run_folds": 4,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E10",
+      "mode": "EEG_only",
+      "complete_acquired_run_folds": 4,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E10",
+      "mode": "MEG_only",
+      "complete_acquired_run_folds": 4,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E11",
+      "mode": "shared",
+      "complete_acquired_run_folds": 3,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E11",
+      "mode": "EEG_only",
+      "complete_acquired_run_folds": 4,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E11",
+      "mode": "MEG_only",
+      "complete_acquired_run_folds": 4,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E12",
+      "mode": "shared",
+      "complete_acquired_run_folds": 1,
+      "candidate_sensor_eligible": false,
+      "adopted": false
+    },
+    {
+      "subject": "E12",
+      "mode": "EEG_only",
+      "complete_acquired_run_folds": 1,
+      "candidate_sensor_eligible": false,
+      "adopted": false
+    },
+    {
+      "subject": "E12",
+      "mode": "MEG_only",
+      "complete_acquired_run_folds": 4,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E13",
+      "mode": "shared",
+      "complete_acquired_run_folds": 3,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E13",
+      "mode": "EEG_only",
+      "complete_acquired_run_folds": 4,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E13",
+      "mode": "MEG_only",
+      "complete_acquired_run_folds": 4,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E14",
+      "mode": "shared",
+      "complete_acquired_run_folds": 0,
+      "candidate_sensor_eligible": false,
+      "adopted": false
+    },
+    {
+      "subject": "E14",
+      "mode": "EEG_only",
+      "complete_acquired_run_folds": 0,
+      "candidate_sensor_eligible": false,
+      "adopted": false
+    },
+    {
+      "subject": "E14",
+      "mode": "MEG_only",
+      "complete_acquired_run_folds": 4,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E15",
+      "mode": "shared",
+      "complete_acquired_run_folds": 0,
+      "candidate_sensor_eligible": false,
+      "adopted": false
+    },
+    {
+      "subject": "E15",
+      "mode": "EEG_only",
+      "complete_acquired_run_folds": 0,
+      "candidate_sensor_eligible": false,
+      "adopted": false
+    },
+    {
+      "subject": "E15",
+      "mode": "MEG_only",
+      "complete_acquired_run_folds": 4,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E16",
+      "mode": "shared",
+      "complete_acquired_run_folds": 0,
+      "candidate_sensor_eligible": false,
+      "adopted": false
+    },
+    {
+      "subject": "E16",
+      "mode": "EEG_only",
+      "complete_acquired_run_folds": 0,
+      "candidate_sensor_eligible": false,
+      "adopted": false
+    },
+    {
+      "subject": "E16",
+      "mode": "MEG_only",
+      "complete_acquired_run_folds": 4,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E17",
+      "mode": "shared",
+      "complete_acquired_run_folds": 0,
+      "candidate_sensor_eligible": false,
+      "adopted": false
+    },
+    {
+      "subject": "E17",
+      "mode": "EEG_only",
+      "complete_acquired_run_folds": 0,
+      "candidate_sensor_eligible": false,
+      "adopted": false
+    },
+    {
+      "subject": "E17",
+      "mode": "MEG_only",
+      "complete_acquired_run_folds": 4,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E18",
+      "mode": "shared",
+      "complete_acquired_run_folds": 3,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E18",
+      "mode": "EEG_only",
+      "complete_acquired_run_folds": 3,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E18",
+      "mode": "MEG_only",
+      "complete_acquired_run_folds": 4,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E19",
+      "mode": "shared",
+      "complete_acquired_run_folds": 1,
+      "candidate_sensor_eligible": false,
+      "adopted": false
+    },
+    {
+      "subject": "E19",
+      "mode": "EEG_only",
+      "complete_acquired_run_folds": 1,
+      "candidate_sensor_eligible": false,
+      "adopted": false
+    },
+    {
+      "subject": "E19",
+      "mode": "MEG_only",
+      "complete_acquired_run_folds": 4,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    },
+    {
+      "subject": "E20",
+      "mode": "shared",
+      "complete_acquired_run_folds": 0,
+      "candidate_sensor_eligible": false,
+      "adopted": false
+    },
+    {
+      "subject": "E20",
+      "mode": "EEG_only",
+      "complete_acquired_run_folds": 0,
+      "candidate_sensor_eligible": false,
+      "adopted": false
+    },
+    {
+      "subject": "E20",
+      "mode": "MEG_only",
+      "complete_acquired_run_folds": 4,
+      "candidate_sensor_eligible": true,
+      "adopted": false
+    }
+  ],
+  "reused24_output_sha256": "3a6465966fa983d82d031a51e52cc684746daad4c7502385b4851ebea5a7ef9b",
+  "execution_manifest_sha256": "396767dc210d4d32644ef9251dd45dcee14c8caf6d2fccc78bfadd6923f7054b",
+  "interpretation": "Original fixed neural thresholds; modality-specific counts are proposed rules, not authorized source eligibility. Source additionally requires per-run target noise20s and approved individual anatomy."
+}

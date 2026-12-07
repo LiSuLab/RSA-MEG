@@ -1,0 +1,3885 @@
+{
+ "description": "Derived numbers for the v3 Supplementary figure legends S1-S7 and Supplementary Table S-lev (W-E2, update 10). Sums, counts, min/max and copies over v3 result files and caption facts. Token form: {{num:manuscript/supp/derived/supp_derived.json:values/<key>/value|<fmt>}}.",
+ "conventions": {
+  "true_detection": "n_only_true + n_true_plus_false (spec 3.5)",
+  "slev_cells": "4 codes x 6 patches per level, EEG, MNE, 20 mm, maxstat"
+ },
+ "n_values": 22,
+ "values": {
+  "slev_E1_n": {
+   "value": 600,
+   "op": "sum",
+   "formula": "realisations per method at level E1: sum of n_realisations over the 24 EEG cells (4 codes x 6 patches, MNE, 20 mm, maxstat); equal for U1 and M1 (checked)",
+   "sources": [
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_uniform_HG_15_E1|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_uniform_HG_5_E1|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_uniform_IFG_15_E1|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_uniform_IFG_5_E1|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_uniform_STG_15_E1|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_uniform_STG_5_E1|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_heterogeneous_HG_15_E1|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_heterogeneous_HG_5_E1|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_heterogeneous_IFG_15_E1|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_heterogeneous_IFG_5_E1|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_heterogeneous_STG_15_E1|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_heterogeneous_STG_5_E1|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_mixed_HG_15_E1|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_mixed_HG_5_E1|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_mixed_IFG_15_E1|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_mixed_IFG_5_E1|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_mixed_STG_15_E1|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_mixed_STG_5_E1|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_pure_pattern_HG_15_E1|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_pure_pattern_HG_5_E1|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_pure_pattern_IFG_15_E1|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_pure_pattern_IFG_5_E1|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_pure_pattern_STG_15_E1|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_pure_pattern_STG_5_E1|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    }
+   ]
+  },
+  "slev_E2_n": {
+   "value": 600,
+   "op": "sum",
+   "formula": "realisations per method at level E2: sum of n_realisations over the 24 EEG cells (4 codes x 6 patches, MNE, 20 mm, maxstat); equal for U1 and M1 (checked)",
+   "sources": [
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_uniform_HG_15_E2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_uniform_HG_5_E2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_uniform_IFG_15_E2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_uniform_IFG_5_E2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_uniform_STG_15_E2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_uniform_STG_5_E2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_heterogeneous_HG_15_E2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_heterogeneous_HG_5_E2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_heterogeneous_IFG_15_E2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_heterogeneous_IFG_5_E2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_heterogeneous_STG_15_E2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_heterogeneous_STG_5_E2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_mixed_HG_15_E2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_mixed_HG_5_E2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_mixed_IFG_15_E2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_mixed_IFG_5_E2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_mixed_STG_15_E2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_mixed_STG_5_E2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_pure_pattern_HG_15_E2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_pure_pattern_HG_5_E2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_pure_pattern_IFG_15_E2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_pure_pattern_IFG_5_E2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_pure_pattern_STG_15_E2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_pure_pattern_STG_5_E2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    }
+   ]
+  },
+  "slev_E3_n": {
+   "value": 600,
+   "op": "sum",
+   "formula": "realisations per method at level E3: sum of n_realisations over the 24 EEG cells (4 codes x 6 patches, MNE, 20 mm, maxstat); equal for U1 and M1 (checked)",
+   "sources": [
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_uniform_HG_15_E3|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_uniform_HG_5_E3|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_uniform_IFG_15_E3|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_uniform_IFG_5_E3|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_uniform_STG_15_E3|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_uniform_STG_5_E3|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_heterogeneous_HG_15_E3|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_heterogeneous_HG_5_E3|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_heterogeneous_IFG_15_E3|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_heterogeneous_IFG_5_E3|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_heterogeneous_STG_15_E3|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_heterogeneous_STG_5_E3|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_mixed_HG_15_E3|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_mixed_HG_5_E3|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_mixed_IFG_15_E3|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_mixed_IFG_5_E3|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_mixed_STG_15_E3|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_mixed_STG_5_E3|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_pure_pattern_HG_15_E3|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_pure_pattern_HG_5_E3|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_pure_pattern_IFG_15_E3|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_pure_pattern_IFG_5_E3|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_pure_pattern_STG_15_E3|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_pure_pattern_STG_5_E3|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    }
+   ]
+  },
+  "slev_S2_n": {
+   "value": 600,
+   "op": "sum",
+   "formula": "realisations per method at level S2: sum of n_realisations over the 24 EEG cells (4 codes x 6 patches, MNE, 20 mm, maxstat); equal for U1 and M1 (checked)",
+   "sources": [
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_uniform_HG_15_S2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_uniform_HG_5_S2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_uniform_IFG_15_S2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_uniform_IFG_5_S2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_uniform_STG_15_S2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_uniform_STG_5_S2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_heterogeneous_HG_15_S2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_heterogeneous_HG_5_S2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_heterogeneous_IFG_15_S2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_heterogeneous_IFG_5_S2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_heterogeneous_STG_15_S2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_heterogeneous_STG_5_S2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_mixed_HG_15_S2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_mixed_HG_5_S2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_mixed_IFG_15_S2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_mixed_IFG_5_S2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_mixed_STG_15_S2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_mixed_STG_5_S2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_pure_pattern_HG_15_S2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_pure_pattern_HG_5_S2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_pure_pattern_IFG_15_S2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_pure_pattern_IFG_5_S2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_pure_pattern_STG_15_S2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    },
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_pure_pattern_STG_5_S2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    }
+   ]
+  },
+  "slev_n_cells": {
+   "value": 24,
+   "op": "count",
+   "formula": "EEG cells pooled per method and level: 4 codes x 6 patches (keys checked to exist)",
+   "sources": [
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells"
+     ]
+    }
+   ]
+  },
+  "slev_n_per_cell": {
+   "value": 25,
+   "op": "copy",
+   "formula": "copied leaf; a JSON key on its path contains '|', which the token syntax cannot address",
+   "sources": [
+    {
+     "file": "results_remote/sim/cell_summary_eeg.json",
+     "json_path": [
+      "cells",
+      "eeg_uniform_HG_15_E2|MNE|U1|20|maxstat",
+      "n_realisations"
+     ]
+    }
+   ]
+  },
+  "s3_n_per_point": {
+   "value": 100,
+   "op": "copy",
+   "formula": "copied leaf; a JSON key on its path contains '|', which the token syntax cannot address",
+   "sources": [
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U1",
+      "points",
+      "0",
+      "n"
+     ]
+    }
+   ]
+  },
+  "s3_n_ple_min": {
+   "value": 2,
+   "op": "min",
+   "formula": "fewest detected realisations with an ipsilateral peak behind a point",
+   "sources": [
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U1",
+      "points",
+      "0",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U1",
+      "points",
+      "1",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U1",
+      "points",
+      "2",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U1",
+      "points",
+      "3",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U1",
+      "points",
+      "4",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U1",
+      "points",
+      "5",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U2",
+      "points",
+      "0",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U2",
+      "points",
+      "1",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U2",
+      "points",
+      "2",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U2",
+      "points",
+      "3",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U2",
+      "points",
+      "4",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U2",
+      "points",
+      "5",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U3",
+      "points",
+      "0",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U3",
+      "points",
+      "1",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U3",
+      "points",
+      "2",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U3",
+      "points",
+      "3",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U3",
+      "points",
+      "4",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U3",
+      "points",
+      "5",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M1",
+      "points",
+      "0",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M1",
+      "points",
+      "1",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M1",
+      "points",
+      "2",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M1",
+      "points",
+      "3",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M1",
+      "points",
+      "4",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M1",
+      "points",
+      "5",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2",
+      "points",
+      "0",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2",
+      "points",
+      "1",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2",
+      "points",
+      "2",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2",
+      "points",
+      "3",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2",
+      "points",
+      "4",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2",
+      "points",
+      "5",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2d",
+      "points",
+      "0",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2d",
+      "points",
+      "1",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2d",
+      "points",
+      "2",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2d",
+      "points",
+      "3",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2d",
+      "points",
+      "4",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2d",
+      "points",
+      "5",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2e",
+      "points",
+      "0",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2e",
+      "points",
+      "1",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2e",
+      "points",
+      "2",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2e",
+      "points",
+      "3",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2e",
+      "points",
+      "4",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2e",
+      "points",
+      "5",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U1",
+      "points",
+      "0",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U1",
+      "points",
+      "1",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U1",
+      "points",
+      "2",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U1",
+      "points",
+      "3",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U1",
+      "points",
+      "4",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U1",
+      "points",
+      "5",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U2",
+      "points",
+      "0",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U2",
+      "points",
+      "1",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U2",
+      "points",
+      "2",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U2",
+      "points",
+      "3",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U2",
+      "points",
+      "4",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U2",
+      "points",
+      "5",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U3",
+      "points",
+      "0",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U3",
+      "points",
+      "1",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U3",
+      "points",
+      "2",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U3",
+      "points",
+      "3",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U3",
+      "points",
+      "4",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U3",
+      "points",
+      "5",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M1",
+      "points",
+      "0",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M1",
+      "points",
+      "1",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M1",
+      "points",
+      "2",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M1",
+      "points",
+      "3",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M1",
+      "points",
+      "4",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M1",
+      "points",
+      "5",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2",
+      "points",
+      "0",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2",
+      "points",
+      "1",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2",
+      "points",
+      "2",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2",
+      "points",
+      "3",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2",
+      "points",
+      "4",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2",
+      "points",
+      "5",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2d",
+      "points",
+      "0",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2d",
+      "points",
+      "1",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2d",
+      "points",
+      "2",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2d",
+      "points",
+      "3",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2d",
+      "points",
+      "4",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2d",
+      "points",
+      "5",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2e",
+      "points",
+      "0",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2e",
+      "points",
+      "1",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2e",
+      "points",
+      "2",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2e",
+      "points",
+      "3",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2e",
+      "points",
+      "4",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2e",
+      "points",
+      "5",
+      "n_ple_ipsi"
+     ]
+    }
+   ]
+  },
+  "s3_n_ple_max": {
+   "value": 86,
+   "op": "max",
+   "formula": "most detected realisations with an ipsilateral peak behind a point",
+   "sources": [
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U1",
+      "points",
+      "0",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U1",
+      "points",
+      "1",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U1",
+      "points",
+      "2",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U1",
+      "points",
+      "3",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U1",
+      "points",
+      "4",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U1",
+      "points",
+      "5",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U2",
+      "points",
+      "0",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U2",
+      "points",
+      "1",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U2",
+      "points",
+      "2",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U2",
+      "points",
+      "3",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U2",
+      "points",
+      "4",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U2",
+      "points",
+      "5",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U3",
+      "points",
+      "0",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U3",
+      "points",
+      "1",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U3",
+      "points",
+      "2",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U3",
+      "points",
+      "3",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U3",
+      "points",
+      "4",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "U3",
+      "points",
+      "5",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M1",
+      "points",
+      "0",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M1",
+      "points",
+      "1",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M1",
+      "points",
+      "2",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M1",
+      "points",
+      "3",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M1",
+      "points",
+      "4",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M1",
+      "points",
+      "5",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2",
+      "points",
+      "0",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2",
+      "points",
+      "1",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2",
+      "points",
+      "2",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2",
+      "points",
+      "3",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2",
+      "points",
+      "4",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2",
+      "points",
+      "5",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2d",
+      "points",
+      "0",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2d",
+      "points",
+      "1",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2d",
+      "points",
+      "2",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2d",
+      "points",
+      "3",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2d",
+      "points",
+      "4",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2d",
+      "points",
+      "5",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2e",
+      "points",
+      "0",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2e",
+      "points",
+      "1",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2e",
+      "points",
+      "2",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2e",
+      "points",
+      "3",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2e",
+      "points",
+      "4",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "meg",
+      "M2e",
+      "points",
+      "5",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U1",
+      "points",
+      "0",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U1",
+      "points",
+      "1",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U1",
+      "points",
+      "2",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U1",
+      "points",
+      "3",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U1",
+      "points",
+      "4",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U1",
+      "points",
+      "5",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U2",
+      "points",
+      "0",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U2",
+      "points",
+      "1",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U2",
+      "points",
+      "2",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U2",
+      "points",
+      "3",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U2",
+      "points",
+      "4",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U2",
+      "points",
+      "5",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U3",
+      "points",
+      "0",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U3",
+      "points",
+      "1",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U3",
+      "points",
+      "2",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U3",
+      "points",
+      "3",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U3",
+      "points",
+      "4",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "U3",
+      "points",
+      "5",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M1",
+      "points",
+      "0",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M1",
+      "points",
+      "1",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M1",
+      "points",
+      "2",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M1",
+      "points",
+      "3",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M1",
+      "points",
+      "4",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M1",
+      "points",
+      "5",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2",
+      "points",
+      "0",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2",
+      "points",
+      "1",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2",
+      "points",
+      "2",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2",
+      "points",
+      "3",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2",
+      "points",
+      "4",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2",
+      "points",
+      "5",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2d",
+      "points",
+      "0",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2d",
+      "points",
+      "1",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2d",
+      "points",
+      "2",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2d",
+      "points",
+      "3",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2d",
+      "points",
+      "4",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2d",
+      "points",
+      "5",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2e",
+      "points",
+      "0",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2e",
+      "points",
+      "1",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2e",
+      "points",
+      "2",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2e",
+      "points",
+      "3",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2e",
+      "points",
+      "4",
+      "n_ple_ipsi"
+     ]
+    },
+    {
+     "file": "figures/out/FigS3.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S3",
+      "per_modality",
+      "eeg",
+      "M2e",
+      "points",
+      "5",
+      "n_ple_ipsi"
+     ]
+    }
+   ]
+  },
+  "s4_dspm_n": {
+   "value": 150,
+   "op": "copy",
+   "formula": "copied leaf; a JSON key on its path contains '|', which the token syntax cannot address",
+   "sources": [
+    {
+     "file": "figures/out/FigS4.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S4",
+      "counts",
+      "dSPM",
+      "meg",
+      "uniform",
+      "U1",
+      "n_realisations"
+     ]
+    }
+   ]
+  },
+  "s4_two_n": {
+   "value": 25,
+   "op": "copy",
+   "formula": "copied leaf; a JSON key on its path contains '|', which the token syntax cannot address",
+   "sources": [
+    {
+     "file": "figures/out/FigS4.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S4",
+      "counts",
+      "two_source",
+      "meg",
+      "U1",
+      "n_realisations"
+     ]
+    }
+   ]
+  },
+  "s4_mis_n": {
+   "value": 25,
+   "op": "copy",
+   "formula": "copied leaf; a JSON key on its path contains '|', which the token syntax cannot address",
+   "sources": [
+    {
+     "file": "figures/out/FigS4.caption_facts.json",
+     "json_path": [
+      "panels",
+      "S4",
+      "counts",
+      "misspec",
+      "meg",
+      "U2",
+      "n_realisations"
+     ]
+    }
+   ]
+  },
+  "s5_n_settings": {
+   "value": 45,
+   "op": "count",
+   "formula": "crossnobis Q2 settings per facet (covariance x radius x normalisation); equal in all four facets (checked)",
+   "sources": [
+    {
+     "file": "results_remote/sim/q2_pareto_meg.json",
+     "json_path": [
+      "fronts",
+      "HG|crossnobis",
+      "settings"
+     ]
+    }
+   ]
+  },
+  "s5_meg_stg_no_det": {
+   "value": 1,
+   "op": "count",
+   "formula": "MEG STG crossnobis Q2 settings with n_detected = 0 (not drawn)",
+   "sources": [
+    {
+     "file": "results_remote/sim/q2_pareto_meg.json",
+     "json_path": [
+      "fronts",
+      "STG|crossnobis",
+      "settings"
+     ]
+    }
+   ]
+  },
+  "s7_cn_l04_c2_nodes": {
+   "value": 760,
+   "op": "copy",
+   "formula": "copied leaf; the JSON key contains '/', which the token syntax cannot address",
+   "sources": [
+    {
+     "file": "results_remote/real/group/group_theory_c4.json",
+     "json_path": [
+      "crossnobis/C_L04/window_[50, 250]",
+      "clusters",
+      "1",
+      "n_nodes"
+     ]
+    }
+   ]
+  },
+  "s7_cn_l04_c2_p": {
+   "value": 0.04296875,
+   "op": "copy",
+   "formula": "copied leaf; the JSON key contains '/', which the token syntax cannot address",
+   "sources": [
+    {
+     "file": "results_remote/real/group/group_theory_c4.json",
+     "json_path": [
+      "crossnobis/C_L04/window_[50, 250]",
+      "clusters",
+      "1",
+      "p_fwer"
+     ]
+    }
+   ]
+  },
+  "s7_cn_l05_c2_nodes": {
+   "value": 1278,
+   "op": "copy",
+   "formula": "copied leaf; the JSON key contains '/', which the token syntax cannot address",
+   "sources": [
+    {
+     "file": "results_remote/real/group/group_theory_c4.json",
+     "json_path": [
+      "crossnobis/C_L05/window_[50, 250]",
+      "clusters",
+      "1",
+      "n_nodes"
+     ]
+    }
+   ]
+  },
+  "s7_cn_l05_c2_p": {
+   "value": 0.01953125,
+   "op": "copy",
+   "formula": "copied leaf; the JSON key contains '/', which the token syntax cannot address",
+   "sources": [
+    {
+     "file": "results_remote/real/group/group_theory_c4.json",
+     "json_path": [
+      "crossnobis/C_L05/window_[50, 250]",
+      "clusters",
+      "1",
+      "p_fwer"
+     ]
+    }
+   ]
+  },
+  "s7_cn_l08_c2_nodes": {
+   "value": 1027,
+   "op": "copy",
+   "formula": "copied leaf; the JSON key contains '/', which the token syntax cannot address",
+   "sources": [
+    {
+     "file": "results_remote/real/group/group_theory_c4.json",
+     "json_path": [
+      "crossnobis/C_L08/window_[50, 250]",
+      "clusters",
+      "1",
+      "n_nodes"
+     ]
+    }
+   ]
+  },
+  "s7_cn_l08_c2_p": {
+   "value": 0.03515625,
+   "op": "copy",
+   "formula": "copied leaf; the JSON key contains '/', which the token syntax cannot address",
+   "sources": [
+    {
+     "file": "results_remote/real/group/group_theory_c4.json",
+     "json_path": [
+      "crossnobis/C_L08/window_[50, 250]",
+      "clusters",
+      "1",
+      "p_fwer"
+     ]
+    }
+   ]
+  },
+  "s7_cn_l11_c2_nodes": {
+   "value": 605,
+   "op": "copy",
+   "formula": "copied leaf; the JSON key contains '/', which the token syntax cannot address",
+   "sources": [
+    {
+     "file": "results_remote/real/group/group_theory_c4.json",
+     "json_path": [
+      "crossnobis/C_L11/window_[50, 250]",
+      "clusters",
+      "1",
+      "n_nodes"
+     ]
+    }
+   ]
+  },
+  "s7_cn_l11_c2_p": {
+   "value": 0.03515625,
+   "op": "copy",
+   "formula": "copied leaf; the JSON key contains '/', which the token syntax cannot address",
+   "sources": [
+    {
+     "file": "results_remote/real/group/group_theory_c4.json",
+     "json_path": [
+      "crossnobis/C_L11/window_[50, 250]",
+      "clusters",
+      "1",
+      "p_fwer"
+     ]
+    }
+   ]
+  }
+ },
+ "checks": [
+  {
+   "claim": "S-lev: all 24 EEG cells of U1 at level E1 exist",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "claim": "S-lev: summed true detections of U1 at level E1 equal the G2 digest (eeg_levels_det_true/E1/U1)",
+   "pass": true,
+   "detail": "cells 89, digest 89"
+  },
+  {
+   "claim": "S-lev: every EEG cell of U1 at level E1 holds the same number of realisations",
+   "pass": true,
+   "detail": "[25]"
+  },
+  {
+   "claim": "S-lev: outcomes of U1 at level E1 sum to the realisations in every cell",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S-lev: all 24 EEG cells of M1 at level E1 exist",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "claim": "S-lev: summed true detections of M1 at level E1 equal the G2 digest (eeg_levels_det_true/E1/M1)",
+   "pass": true,
+   "detail": "cells 87, digest 87"
+  },
+  {
+   "claim": "S-lev: every EEG cell of M1 at level E1 holds the same number of realisations",
+   "pass": true,
+   "detail": "[25]"
+  },
+  {
+   "claim": "S-lev: outcomes of M1 at level E1 sum to the realisations in every cell",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S-lev: U1 and M1 have the same N at level E1",
+   "pass": true,
+   "detail": "{'U1': 600, 'M1': 600}"
+  },
+  {
+   "claim": "S-lev: all 24 EEG cells of U1 at level E2 exist",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "claim": "S-lev: summed true detections of U1 at level E2 equal the G2 digest (eeg_levels_det_true/E2/U1)",
+   "pass": true,
+   "detail": "cells 157, digest 157"
+  },
+  {
+   "claim": "S-lev: every EEG cell of U1 at level E2 holds the same number of realisations",
+   "pass": true,
+   "detail": "[25]"
+  },
+  {
+   "claim": "S-lev: outcomes of U1 at level E2 sum to the realisations in every cell",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S-lev: all 24 EEG cells of M1 at level E2 exist",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "claim": "S-lev: summed true detections of M1 at level E2 equal the G2 digest (eeg_levels_det_true/E2/M1)",
+   "pass": true,
+   "detail": "cells 109, digest 109"
+  },
+  {
+   "claim": "S-lev: every EEG cell of M1 at level E2 holds the same number of realisations",
+   "pass": true,
+   "detail": "[25]"
+  },
+  {
+   "claim": "S-lev: outcomes of M1 at level E2 sum to the realisations in every cell",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S-lev: U1 and M1 have the same N at level E2",
+   "pass": true,
+   "detail": "{'U1': 600, 'M1': 600}"
+  },
+  {
+   "claim": "S-lev: all 24 EEG cells of U1 at level E3 exist",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "claim": "S-lev: summed true detections of U1 at level E3 equal the G2 digest (eeg_levels_det_true/E3/U1)",
+   "pass": true,
+   "detail": "cells 299, digest 299"
+  },
+  {
+   "claim": "S-lev: every EEG cell of U1 at level E3 holds the same number of realisations",
+   "pass": true,
+   "detail": "[25]"
+  },
+  {
+   "claim": "S-lev: outcomes of U1 at level E3 sum to the realisations in every cell",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S-lev: all 24 EEG cells of M1 at level E3 exist",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "claim": "S-lev: summed true detections of M1 at level E3 equal the G2 digest (eeg_levels_det_true/E3/M1)",
+   "pass": true,
+   "detail": "cells 148, digest 148"
+  },
+  {
+   "claim": "S-lev: every EEG cell of M1 at level E3 holds the same number of realisations",
+   "pass": true,
+   "detail": "[25]"
+  },
+  {
+   "claim": "S-lev: outcomes of M1 at level E3 sum to the realisations in every cell",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S-lev: U1 and M1 have the same N at level E3",
+   "pass": true,
+   "detail": "{'U1': 600, 'M1': 600}"
+  },
+  {
+   "claim": "S-lev: all 24 EEG cells of U1 at level S2 exist",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "claim": "S-lev: summed true detections of U1 at level S2 equal the G2 digest (eeg_levels_det_true/S2/U1)",
+   "pass": true,
+   "detail": "cells 110, digest 110"
+  },
+  {
+   "claim": "S-lev: every EEG cell of U1 at level S2 holds the same number of realisations",
+   "pass": true,
+   "detail": "[25]"
+  },
+  {
+   "claim": "S-lev: outcomes of U1 at level S2 sum to the realisations in every cell",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S-lev: all 24 EEG cells of M1 at level S2 exist",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "claim": "S-lev: summed true detections of M1 at level S2 equal the G2 digest (eeg_levels_det_true/S2/M1)",
+   "pass": true,
+   "detail": "cells 176, digest 176"
+  },
+  {
+   "claim": "S-lev: every EEG cell of M1 at level S2 holds the same number of realisations",
+   "pass": true,
+   "detail": "[25]"
+  },
+  {
+   "claim": "S-lev: outcomes of M1 at level S2 sum to the realisations in every cell",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S-lev: U1 and M1 have the same N at level S2",
+   "pass": true,
+   "detail": "{'U1': 600, 'M1': 600}"
+  },
+  {
+   "claim": "S-lev: N is the same at every level",
+   "pass": true,
+   "detail": "{'E1': 600, 'E2': 600, 'E3': 600, 'S2': 600}"
+  },
+  {
+   "claim": "S-lev: N = cells x realisations per cell at every level",
+   "pass": true,
+   "detail": "{'E1': 600, 'E2': 600, 'E3': 600, 'S2': 600}"
+  },
+  {
+   "claim": "S1: manner-class counts sum to the number of target words (MODELS_FROZEN n_tokens)",
+   "pass": true,
+   "detail": "({'affricate': 1, 'fricative': 22, 'glide': 7, 'liquid': 6, 'nasal': 1, 'stop': 11, 'vowel': 16}, 64)"
+  },
+  {
+   "claim": "S1: every graded model RDM has one value per word pair (n_tokens x (n_tokens - 1) / 2)",
+   "pass": true,
+   "detail": "{'V2_M1': 2016, 'V2_M2': 2016, 'V2_M3': 2016, 'V2_legacy32': 2016, 'EXP_place': 2, 'EXP_voicing': 2}"
+  },
+  {
+   "claim": "S1: place and voicing RDMs are binary (same or different)",
+   "pass": true,
+   "detail": "{'V2_M1': 2016, 'V2_M2': 2016, 'V2_M3': 2016, 'V2_legacy32': 2016, 'EXP_place': 2, 'EXP_voicing': 2}"
+  },
+  {
+   "claim": "S1: every RDM drawn is labelled exploratory (supplementary only)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S2: listeners equal the group C4 A1 crossnobis map's listeners (group_c4.json; Fig 6a, main R9)",
+   "pass": true,
+   "detail": "(9, 9)"
+  },
+  {
+   "claim": "S2: the C4 window of the maps is the analysis-plan C4 window",
+   "pass": true,
+   "detail": "[50, 250]"
+  },
+  {
+   "claim": "S2: per-listener maps average to the group map (caption facts assertion)",
+   "pass": true,
+   "detail": "mean over listeners equals C4_maps.npz crossnobis_A1_mean (asserted)"
+  },
+  {
+   "claim": "S2: colour limits are symmetric",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S3: 7 methods x 2 modalities x 6 patches drawn, none without an observed value",
+   "pass": true,
+   "detail": "84"
+  },
+  {
+   "claim": "S3: every point rests on the same number of realisations",
+   "pass": true,
+   "detail": "[100]"
+  },
+  {
+   "claim": "S3: realisations behind each median lie within the detected ones",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S3: the S3 realisations equal 4 codes x the realisations per code (Q2 / cell n)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S4: dSPM counts cover 2 modalities x 4 codes x 7 methods",
+   "pass": true,
+   "detail": "56"
+  },
+  {
+   "claim": "S4: every dSPM count has the same n",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S4: dSPM outcomes sum to n",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S4: dSPM n = 6 patches x the realisations per cell",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S4: every two-source count has the same n",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S4: weak-source detection is evaluable in MEG and not in EEG for every method",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S4: every misspecification count has the same n",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S4: misspecification counts match the G2 digest (meg_misspec, true detections and n)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S5: caption facts meg|HG match q2_pareto (settings, settings without a detection)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S5: every meg HG setting has the Q2 number of realisations (main_derived q2_n_realisations)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S5: meg HG radii span the config Q2 radii",
+   "pass": true,
+   "detail": "[10.0, 15.0, 20.0, 25.0, 35.0]"
+  },
+  {
+   "claim": "S5: caption facts meg|STG match q2_pareto (settings, settings without a detection)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S5: every meg STG setting has the Q2 number of realisations (main_derived q2_n_realisations)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S5: meg STG radii span the config Q2 radii",
+   "pass": true,
+   "detail": "[10.0, 15.0, 20.0, 25.0, 35.0]"
+  },
+  {
+   "claim": "S5: caption facts eeg|HG match q2_pareto (settings, settings without a detection)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S5: every eeg HG setting has the Q2 number of realisations (main_derived q2_n_realisations)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S5: eeg HG radii span the config Q2 radii",
+   "pass": true,
+   "detail": "[10.0, 15.0, 20.0, 25.0, 35.0]"
+  },
+  {
+   "claim": "S5: caption facts eeg|STG match q2_pareto (settings, settings without a detection)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S5: every eeg STG setting has the Q2 number of realisations (main_derived q2_n_realisations)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S5: eeg STG radii span the config Q2 radii",
+   "pass": true,
+   "detail": "[10.0, 15.0, 20.0, 25.0, 35.0]"
+  },
+  {
+   "claim": "S5: every facet holds the same number of settings",
+   "pass": true,
+   "detail": "{('meg', 'HG'): 45, ('meg', 'STG'): 45, ('eeg', 'HG'): 45, ('eeg', 'STG'): 45}"
+  },
+  {
+   "claim": "S5: settings without a detection occur only in the MEG STG facet",
+   "pass": true,
+   "detail": "{('meg', 'HG'): 0, ('meg', 'STG'): 1, ('eeg', 'HG'): 0, ('eeg', 'STG'): 0}"
+  },
+  {
+   "claim": "S6: listeners equal group_fusion.json",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S6: partial: the caption facts' significant clusters are group_fusion.json's, a single positive one",
+   "pass": true,
+   "detail": "[(144, 0.03125)]"
+  },
+  {
+   "claim": "S6: partial: n_signs = 2^n (exhaustive)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S6: plain: the caption facts' significant clusters are group_fusion.json's, a single positive one",
+   "pass": true,
+   "detail": "[(163, 0.03125)]"
+  },
+  {
+   "claim": "S6: plain: n_signs = 2^n (exhaustive)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S6: the fusion window grid is the sensor window grid (q3_derived window tokens)",
+   "pass": true,
+   "detail": "([[-200.0, -150.0], [550.0, 600.0]], 25.0)"
+  },
+  {
+   "claim": "S6: the fusion grid has the sensor number of windows (q3_derived n_windows)",
+   "pass": true,
+   "detail": "31"
+  },
+  {
+   "claim": "S4: MEG weak-exclusive region under MNE is non-empty and matches weak_detection_evaluable",
+   "pass": true,
+   "detail": "17"
+  },
+  {
+   "claim": "S4: EEG weak-exclusive region under MNE is empty and matches weak_detection_evaluable",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "claim": "S6: two-sided test",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S7: crossnobis C_L00: caption-facts significant clusters equal group_theory_c4.json",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S7: crossnobis C_L01: caption-facts significant clusters equal group_theory_c4.json",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S7: crossnobis C_L02: caption-facts significant clusters equal group_theory_c4.json",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S7: crossnobis C_L03: caption-facts significant clusters equal group_theory_c4.json",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S7: crossnobis C_L04: caption-facts significant clusters equal group_theory_c4.json",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S7: crossnobis C_L05: caption-facts significant clusters equal group_theory_c4.json",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S7: crossnobis C_L06: caption-facts significant clusters equal group_theory_c4.json",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S7: crossnobis C_L07: caption-facts significant clusters equal group_theory_c4.json",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S7: crossnobis C_L08: caption-facts significant clusters equal group_theory_c4.json",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S7: crossnobis C_L09: caption-facts significant clusters equal group_theory_c4.json",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S7: crossnobis C_L10: caption-facts significant clusters equal group_theory_c4.json",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S7: crossnobis C_L11: caption-facts significant clusters equal group_theory_c4.json",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S7: crossnobis C_L12: caption-facts significant clusters equal group_theory_c4.json",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S7: correlation C_L00: caption-facts significant clusters equal group_theory_c4.json",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S7: correlation C_L01: caption-facts significant clusters equal group_theory_c4.json",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S7: correlation C_L02: caption-facts significant clusters equal group_theory_c4.json",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S7: correlation C_L03: caption-facts significant clusters equal group_theory_c4.json",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S7: correlation C_L04: caption-facts significant clusters equal group_theory_c4.json",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S7: correlation C_L05: caption-facts significant clusters equal group_theory_c4.json",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S7: correlation C_L06: caption-facts significant clusters equal group_theory_c4.json",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S7: correlation C_L07: caption-facts significant clusters equal group_theory_c4.json",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S7: correlation C_L08: caption-facts significant clusters equal group_theory_c4.json",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S7: correlation C_L09: caption-facts significant clusters equal group_theory_c4.json",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S7: correlation C_L10: caption-facts significant clusters equal group_theory_c4.json",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S7: correlation C_L11: caption-facts significant clusters equal group_theory_c4.json",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S7: correlation C_L12: caption-facts significant clusters equal group_theory_c4.json",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S7: maps with more than one significant cluster are crossnobis L04, L05, L08, L11 only",
+   "pass": true,
+   "detail": "[('crossnobis', 'C_L04'), ('crossnobis', 'C_L05'), ('crossnobis', 'C_L08'), ('crossnobis', 'C_L11')]"
+  },
+  {
+   "claim": "S7: layers with a significant cluster match q3_derived (11 crossnobis, 3 correlation keys)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "claim": "S7: second significant cluster of crossnobis C_L04 equals the caption facts",
+   "pass": true,
+   "detail": "(760, 0.04296875)"
+  },
+  {
+   "claim": "S7: second significant cluster of crossnobis C_L05 equals the caption facts",
+   "pass": true,
+   "detail": "(1278, 0.01953125)"
+  },
+  {
+   "claim": "S7: second significant cluster of crossnobis C_L08 equals the caption facts",
+   "pass": true,
+   "detail": "(1027, 0.03515625)"
+  },
+  {
+   "claim": "S7: second significant cluster of crossnobis C_L11 equals the caption facts",
+   "pass": true,
+   "detail": "(605, 0.03515625)"
+  },
+  {
+   "claim": "S7: colour limit is symmetric and below the largest |t|",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "checks_all_pass": true,
+ "provenance": {
+  "script": "/Users/jingmin/Downloads/rsa_v2_experiments/v3/manuscript/supp/derived/derive_supp.py",
+  "script_md5": "e01223e0d4aef0d7bed134385b2b5c43",
+  "common_md5": "5fd32a0deb943ed9e859b51f44c8a135",
+  "inputs": {
+   "/Users/jingmin/Downloads/rsa_v2_experiments/v3/local_integrity/config_A.json": "5eebb3218cffed1983852cb74da36159",
+   "/Users/jingmin/Downloads/rsa_v2_experiments/v3/results_remote/sim/cell_summary_eeg.json": "48a7dfa6a915d9cf54db8223c8717c06",
+   "/Users/jingmin/Downloads/rsa_v2_experiments/v3/results_remote/sim_qc/G2_DIGEST_NUMBERS.json": "d5638e580522d05953989b54384f021f",
+   "/Users/jingmin/Downloads/rsa_v2_experiments/v3/figures/out/FigS1.caption_facts.json": "939259052d1d86d7d88e08d59f9182cd",
+   "/Users/jingmin/Downloads/rsa_v2_experiments/v3/results_remote/real/models/MODELS_FROZEN.json": "8e6b0dd8611b5b3a7487f624fdc151c5",
+   "/Users/jingmin/Downloads/rsa_v2_experiments/v3/figures/out/FigS2.caption_facts.json": "c1eff453e9871cbea1dbd14d36e35666",
+   "/Users/jingmin/Downloads/rsa_v2_experiments/v3/results_remote/real/group/group_c4.json": "094215d61178993a018d832820627f88",
+   "/Users/jingmin/Downloads/rsa_v2_experiments/v3/results_remote/real/models/analysis_plan_v1.json": "0417593122f342097ba5252e666eb5af",
+   "/Users/jingmin/Downloads/rsa_v2_experiments/v3/figures/out/FigS3.caption_facts.json": "861cc93406e32df2e3c8c6b33aad19ac",
+   "/Users/jingmin/Downloads/rsa_v2_experiments/v3/figures/out/FigS4.caption_facts.json": "45d09a1b8bbbe353f3f9aadd2cf55ea7",
+   "/Users/jingmin/Downloads/rsa_v2_experiments/v3/figures/out/FigS5.caption_facts.json": "a1d49e65568c927199c0f7d85e555a65",
+   "/Users/jingmin/Downloads/rsa_v2_experiments/v3/results_remote/sim/q2_pareto_meg.json": "dc882a4149c89598fe63fc66872804fd",
+   "/Users/jingmin/Downloads/rsa_v2_experiments/v3/manuscript/derived/main_derived.json": "e867296557e4b92618e86adf237cc0f4",
+   "/Users/jingmin/Downloads/rsa_v2_experiments/v3/results_remote/sim/q2_pareto_eeg.json": "387d61229e653bccd0883eda3071e106",
+   "/Users/jingmin/Downloads/rsa_v2_experiments/v3/figures/out/FigS6.caption_facts.json": "e36cb0f89f42a722c85662b270c08fa6",
+   "/Users/jingmin/Downloads/rsa_v2_experiments/v3/results_remote/real/group/group_fusion.json": "cc305f046b243cb7af6b948d9c8ed313",
+   "/Users/jingmin/Downloads/rsa_v2_experiments/v3/manuscript/derived/q3_derived.json": "61deca3d151c78a8704e66116f0558ee",
+   "/Users/jingmin/Downloads/rsa_v2_experiments/v3/results_remote/sim/twosource_overlap_meg.json": "d916166d2561cd99662c7a02139b5507",
+   "/Users/jingmin/Downloads/rsa_v2_experiments/v3/results_remote/sim/twosource_overlap_eeg.json": "71f451d9a4bc4780609158795e2bb084",
+   "/Users/jingmin/Downloads/rsa_v2_experiments/v3/figures/out/FigS7.caption_facts.json": "24f05cc766798107d94688896f35f06e",
+   "/Users/jingmin/Downloads/rsa_v2_experiments/v3/results_remote/real/group/group_theory_c4.json": "ab772dd2c90d206339488fe4490b87f6"
+  },
+  "started": "2026-12-06T19:54:45+0000",
+  "finished": "2026-12-06T19:54:45+0000",
+  "host": "MacBook-Pro.local",
+  "python": "3.9.6",
+  "n_workers": 1,
+  "thread_caps": {
+   "OMP_NUM_THREADS": "2",
+   "MKL_NUM_THREADS": "2",
+   "OPENBLAS_NUM_THREADS": "2",
+   "VECLIB_MAXIMUM_THREADS": "2"
+  }
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "description": "Methods facts extracted read-only from Mac Studio v3 files (orchestrator, 2026-12-06): background-dipole sigma (sim/cache/group.json), story-data fsaverage searchlight neighbourhood sizes (real/results/smoke_E9.json; fsaverage geometry is common to all listeners), and story cohort acquisition facts (real/results/C0_inventory.json).",
+ "produced_utc": "2026-12-06T12:47:15+00:00",
+ "remote_root": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3",
+ "raw_extract_md5": "99e2993c257f9b90826d83db5e764330",
+ "sim_background": {
+  "source": "sim/cache/group.json",
+  "source_md5": "6337624ce35e379af0bd4927fef44c93",
+  "sigma_bg_global_nAm": 4.386832829177612,
+  "sigma_bg_rule": "single physical sigma = median over the MEG cohort (sim_config.json bg_sigma_rule)",
+  "per_subject_nAm": {
+   "E1_meg": 3.5416958889537344,
+   "E2_meg": 5.1790055626970135,
+   "E3_meg": 3.3886286698518577,
+   "E4_meg": 4.323572045687457,
+   "E5_meg": 4.386832829177612,
+   "E9_meg": 4.276489436981573,
+   "E10_meg": 5.450263272844028,
+   "E14_meg": 4.325868852031402,
+   "E15_meg": 5.321481037646081,
+   "E17_meg": 5.325429442925467,
+   "E18_meg": 4.724923571947547,
+   "E1_eeg": 4.277214161987472,
+   "E6_eeg": 4.94711225667219,
+   "E9_eeg": 4.933465055640763,
+   "E10_eeg": 4.549054889683331,
+   "E11_eeg": 4.503471051422951,
+   "E18_eeg": 4.23389709111881
+  },
+  "achieved_bg_to_sensor_ratio": {
+   "E1_meg": 1.5341917218625756,
+   "E2_meg": 0.7174793644937011,
+   "E3_meg": 1.675923566388536,
+   "E4_meg": 1.0294772868850097,
+   "E5_meg": 1.0,
+   "E9_meg": 1.0522704204740312,
+   "E10_meg": 0.6478391764668365,
+   "E14_meg": 1.0283843817000442,
+   "E15_meg": 0.6795745901639393,
+   "E17_meg": 0.6785672568701603,
+   "E18_meg": 0.8620105752482017,
+   "E1_eeg": 1.0519138603157987,
+   "E6_eeg": 0.7863187639201681,
+   "E9_eeg": 0.7906750905637301,
+   "E10_eeg": 0.9299504641016212,
+   "E11_eeg": 0.948871535896518,
+   "E18_eeg": 1.0735482640879344
+  },
+  "achieved_bg_to_sensor_ratio_range": [
+   0.648,
+   1.676
+  ]
+ },
+ "story_searchlight": {
+  "source": "real/results/smoke_E9.json",
+  "source_md5": "2ba2e4ecbef89358f6e11ab4e9a27fec",
+  "n_vertices_fsaverage_ico4": 5124,
+  "neighbourhood_size_20mm": {
+   "min": 25,
+   "median": 45.0,
+   "max": 82
+  }
+ },
+ "story_cohort": {
+  "source": "real/results/C0_inventory.json",
+  "source_md5": "2a3bc135301a56074f02bac9dcc7bfe0",
+  "members": [
+   "E1",
+   "E2",
+   "E3",
+   "E4",
+   "E6",
+   "E7",
+   "E9",
+   "E10",
+   "E11",
+   "E13",
+   "E14",
+   "E15",
+   "E17",
+   "E18"
+  ],
+  "n_members": 14,
+  "n_playbacks_heard": {
+   "E1": 4,
+   "E2": 8,
+   "E3": 8,
+   "E4": 8,
+   "E6": 8,
+   "E7": 8,
+   "E9": 8,
+   "E10": 8,
+   "E11": 8,
+   "E13": 8,
+   "E14": 8,
+   "E15": 8,
+   "E17": 8,
+   "E18": 8
+  },
+  "channels": {
+   "E1": {
+    "grad": 204,
+    "mag": 102,
+    "eeg": 64
+   },
+   "E2": {
+    "grad": 204,
+    "mag": 102,
+    "eeg": 64
+   },
+   "E3": {
+    "grad": 204,
+    "mag": 102,
+    "eeg": 64
+   },
+   "E4": {
+    "grad": 204,
+    "mag": 102,
+    "eeg": 64
+   },
+   "E6": {
+    "grad": 204,
+    "mag": 102,
+    "eeg": 64
+   },
+   "E7": {
+    "grad": 204,
+    "mag": 102,
+    "eeg": 64
+   },
+   "E9": {
+    "grad": 204,
+    "mag": 102,
+    "eeg": 64
+   },
+   "E10": {
+    "grad": 204,
+    "mag": 102,
+    "eeg": 64
+   },
+   "E11": {
+    "grad": 204,
+    "mag": 102,
+    "eeg": 64
+   },
+   "E13": {
+    "grad": 204,
+    "mag": 102,
+    "eeg": 64
+   },
+   "E14": {
+    "grad": 204,
+    "mag": 102,
+    "eeg": 64
+   },
+   "E15": {
+    "grad": 204,
+    "mag": 102,
+    "eeg": 64
+   },
+   "E17": {
+    "grad": 204,
+    "mag": 102,
+    "eeg": 64
+   },
+   "E18": {
+    "grad": 204,
+    "mag": 102,
+    "eeg": 64
+   }
+  }
+ }
+}

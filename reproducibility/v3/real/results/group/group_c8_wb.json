@@ -1,0 +1,185 @@
+{
+  "A1": {
+    "H_early": {
+      "r": 0.46857274023420054,
+      "ci95": [
+        -0.1079451237785766,
+        0.6681657103214007
+      ],
+      "n_boot": 10000,
+      "p_best_bootstrap": 0.7469
+    },
+    "H_assoc": {
+      "r": 0.3482616828687013,
+      "ci95": [
+        -0.2946685106164258,
+        0.465038459321675
+      ],
+      "n_boot": 10000,
+      "p_best_bootstrap": 0.1644
+    },
+    "H_lang": {
+      "r": -0.08874228793390761,
+      "ci95": [
+        -0.4223933109217201,
+        0.2471772749780361
+      ],
+      "n_boot": 10000,
+      "p_best_bootstrap": 0.0372
+    },
+    "H_distr": {
+      "r": 0.07074192028748194,
+      "ci95": [
+        -0.2937551211346855,
+        0.35505258866591793
+      ],
+      "n_boot": 10000,
+      "p_best_bootstrap": 0.0515
+    },
+    "best": "H_early",
+    "subjects": [
+      "E2",
+      "E3",
+      "E4",
+      "E9",
+      "E10",
+      "E14",
+      "E15",
+      "E17",
+      "E18"
+    ],
+    "observed_window_ms": [
+      50,
+      200
+    ],
+    "observed_source": "subjects/<S>_megsource.npz:olc__searchlight__crossnobis_A1",
+    "expectation_stated_beforehand": "H_lang expected to fit no better than H_early or H_assoc for acoustic and phonetic models",
+    "generator": "W-B frozen generator (simlib), DV-C14"
+  },
+  "D_q14": {
+    "H_early": {
+      "r": -0.2545310090860144,
+      "ci95": [
+        -0.5062967754857894,
+        0.2153826939161518
+      ],
+      "n_boot": 10000,
+      "p_best_bootstrap": 0.084
+    },
+    "H_assoc": {
+      "r": 0.01698485757435242,
+      "ci95": [
+        -0.4401917390626685,
+        0.36510962381640477
+      ],
+      "n_boot": 10000,
+      "p_best_bootstrap": 0.2205
+    },
+    "H_lang": {
+      "r": 0.20783294492429866,
+      "ci95": [
+        -0.22743009130614988,
+        0.5339052469156228
+      ],
+      "n_boot": 10000,
+      "p_best_bootstrap": 0.5827
+    },
+    "H_distr": {
+      "r": -0.10894604295054978,
+      "ci95": [
+        -0.37472543318708845,
+        0.4029445674711538
+      ],
+      "n_boot": 10000,
+      "p_best_bootstrap": 0.1128
+    },
+    "best": "H_lang",
+    "subjects": [
+      "E2",
+      "E3",
+      "E4",
+      "E9",
+      "E10",
+      "E14",
+      "E15",
+      "E17",
+      "E18"
+    ],
+    "observed_window_ms": [
+      50,
+      250
+    ],
+    "observed_source": "theory/<S>_theory_megsource_sl.npz:olc__searchlight__crossnobis_D_q14",
+    "expectation_stated_beforehand": "H_lang expected to fit no better than H_early or H_assoc for acoustic and phonetic models",
+    "generator": "W-B frozen generator (simlib), DV-C14"
+  },
+  "provenance": {
+    "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/code/c8_wb_group.py",
+    "script_md5": "d8db6d56c17f6a97085e561b7a3e52f9",
+    "code_md5": {
+      "baselines.py": "05289576468e535bb294bd46966f128a",
+      "build_models.py": "1a3673bb35ea6ed278f326cbaf15b72c",
+      "c0_d7_ir075.py": "818896fe29aa3f35c345b3beca5dc4c3",
+      "c0_inventory.py": "6e17e01b5738bd7b6f01c17a76fa8b6e",
+      "c8_leakage.py": "421fcc84c547dbd65fc0901bdba69ea3",
+      "c8_wb.py": "88be498b93fa54075143cc263d2cc1f2",
+      "c8_wb_group.py": "d8db6d56c17f6a97085e561b7a3e52f9",
+      "c8_wb_seeds.py": "faf2979a17666fbc018abfe820382082",
+      "common.py": "c6beaa74709794360acfbb9cbee4a1eb",
+      "common_metric.py": "f35ef5070a4bd882b5ad01ca479740ad",
+      "d8_extract_hubert.py": "9901d930e63e83b8305d7f2eaa36fac3",
+      "d8_extract_llm.py": "67955a610528fe566f8757a511a9957a",
+      "d8_freeze_v2.py": "f3bb107b039e0bc4faa71c943d154875",
+      "eeg_iso_diagnostic.py": "bd24eb86650be7534498704308982d3c",
+      "epochs_v3.py": "a97bd0a00c095dd140cc35090e515f43",
+      "example_participant.py": "4abab0cee76f85ac01a00c5689981f3f",
+      "freeze_plan.py": "3102928bb795a7605ea9d39f5d034162",
+      "geometry.py": "9765d0ad5a98b893774be72e2ffed4c3",
+      "group_extras.py": "c4f4cd309558d1dfcd1abafe5bdbbcf1",
+      "group_real.py": "676790b99590f69c70875f6b7b127af0",
+      "model_layer.py": "f6eba7ef44bcda450d6d2bf917d8d4b3",
+      "overlap.py": "694685c050a39a2003592f9bebaacc27",
+      "projection.py": "3c50b3739ad26a0e903a8ee63cf411d5",
+      "qc_source_anatomy.py": "536011a278e70f5b7e9f01b97b85bb45",
+      "rsa_core.py": "e193ed4ad15f2086153ae3098a60cc9d",
+      "run_source.py": "8ceccdfcc54499ba79b52ebc23e22b99",
+      "run_subject.py": "337ee1a40a35a135d7e6609df9a6307d",
+      "sensor_extras.py": "425f2c536b7b550d65f2223d99b10cf7",
+      "smoke_test.py": "d10de7d6e6aecce76ae6ab37bbd292c2",
+      "stats_real.py": "f66d62ff0ae1321855430f4cea7a1f09",
+      "theory_c4.py": "9d73db136dabbd01e02432069ce4a406",
+      "theory_models.py": "e2e3b64a3cbf9f3bdd1c1d64c24257bf",
+      "theory_source.py": "3584721cdd80692eff1ee8debaa9d3a1",
+      "thsl_qc_compare.py": "822851b660757e46fb1b32cbaf58d461",
+      "config_real.json": "ad25cbae673449f00eaec46337415577"
+    },
+    "input_md5": {
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/models/MODELS_FROZEN.json": "8e6b0dd8611b5b3a7487f624fdc151c5",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E10_megsource.npz": "7c0adfdc64479d5459e8be9c7ff78704",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E14_megsource.npz": "26abef825a20a74b8199a474e4bc1b66",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E15_megsource.npz": "c39e1a9bf45e227a54a07abf93c9abdf",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E17_megsource.npz": "c02a46c49bb56c42dd863204c04ecab1",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E18_megsource.npz": "7f4a4ac46ccb2d20760d68615f8fd95d",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E2_megsource.npz": "4d4a5499e90cde822c31f3673a7fc76e",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E3_megsource.npz": "18d14fa7900fd1ed7dfe7507bfc14a6e",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E4_megsource.npz": "7772d1760c06d51277cee84dd006581b",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_megsource.npz": "80e34f55cb92fca28c6ade0c9214d3be",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/theory/E10_theory_megsource_sl.npz": "b4a9ed963b9794302f6a23c34995b633",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/theory/E14_theory_megsource_sl.npz": "6dfc9a2a11538e2fdabc55edc4d92f39",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/theory/E15_theory_megsource_sl.npz": "dfff1433b2de374e9547c1d48884ec42",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/theory/E17_theory_megsource_sl.npz": "3acde9149aec932361966d379b911cf0",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/theory/E18_theory_megsource_sl.npz": "03ed877cf704cf3c7be9e7be17c20496",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/theory/E2_theory_megsource_sl.npz": "41fbfa7ca664123088a0065a51dbc4fe",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/theory/E3_theory_megsource_sl.npz": "5cc0fe9266535ec2a563d814450808a0",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/theory/E4_theory_megsource_sl.npz": "3b189dda81c90180d0e51e41fe9d4886",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/theory/E9_theory_megsource_sl.npz": "c8135d053e2d959020e002e773b36024"
+    },
+    "start_utc": "2026-12-04T20:18:50.183206Z",
+    "end_utc": "2026-12-04T20:18:50.579118Z",
+    "host": "Mac-Studio.local",
+    "n_workers": 1,
+    "python": "3.13.9",
+    "numpy": "2.3.3",
+    "pid": 81936
+  }
+}

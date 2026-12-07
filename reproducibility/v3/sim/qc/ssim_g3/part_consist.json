@@ -1,0 +1,85 @@
+{
+ "meg_n_cells": 97,
+ "meg_files_per_cell": [
+  25
+ ],
+ "meg_n_records": 80250,
+ "meg_records_per_realisation_range": [
+  13,
+  97
+ ],
+ "meg_subjects": [
+  [
+   "E1",
+   "E2",
+   "E3",
+   "E4",
+   "E5",
+   "E9",
+   "E10",
+   "E14",
+   "E15",
+   "E17",
+   "E18"
+  ]
+ ],
+ "meg_M2_variants_same_file": {
+  "corr_M2_M2e": 0.49579029487073734,
+  "corr_M2_M2d": 0.5128044264684104,
+  "identical_M2_M2e": false,
+  "identical_M2_M2d": false
+ },
+ "meg_files_with_all_three_M2_variants": [
+  2425,
+  2425
+ ],
+ "eeg_n_cells": 97,
+ "eeg_files_per_cell": [
+  25
+ ],
+ "eeg_n_records": 80250,
+ "eeg_records_per_realisation_range": [
+  13,
+  97
+ ],
+ "eeg_subjects": [
+  [
+   "E1",
+   "E6",
+   "E9",
+   "E10",
+   "E11",
+   "E18"
+  ]
+ ],
+ "eeg_M2_variants_same_file": {
+  "corr_M2_M2e": 0.682300709166484,
+  "corr_M2_M2d": 0.7098780574988209,
+  "identical_M2_M2e": false,
+  "identical_M2_M2d": false
+ },
+ "eeg_files_with_all_three_M2_variants": [
+  2425,
+  2425
+ ],
+ "nan_scan": {
+  "q2_pareto_meg.json": {
+   "NaN": 2,
+   "Inf": 0,
+   "null": 4
+  },
+  "smoke_tests.json": {
+   "NaN": 6,
+   "Inf": 0,
+   "null": 22
+  }
+ },
+ "nan_fields_cell_summary_meg.json": {},
+ "nan_fields_cell_summary_eeg.json": {},
+ "nan_fields_contrasts_meg.json": {},
+ "nan_fields_q2_pareto_meg.json": {
+  "settings/[]/sd_median_detected": 1,
+  "settings/[]/ple_geo_median_detected_ipsilateral": 1
+ },
+ "nan_fields_q2_pareto_eeg.json": {}
+}

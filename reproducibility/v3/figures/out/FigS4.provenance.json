@@ -1,0 +1,47 @@
+{
+ "figure": "FigS4",
+ "outputs": {
+  "FigS4.pdf": "590317a1d7695ce4987812a1c73c317f",
+  "FigS4.png": "90ca8ed1addae61108f5db7ca1c62ba3"
+ },
+ "size_mm": [
+  180.0,
+  116.0
+ ],
+ "png_dpi": 300,
+ "pdf_raster_dpi_for_rasterized_layers": 600,
+ "pattern_codes": {
+  "S4": "C"
+ },
+ "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/figures/code/figS4.py",
+ "script_md5": "2d13d3ed2890b71d73f38da1699c3bc1",
+ "figlib": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/figures/code/figlib.py",
+ "figlib_md5": "fff5103bb0c9bad2f5ee51f4c9494c40",
+ "inputs_md5": {
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/code/sim_config.json": "7b1b72eb40c85c6149c917b68e05850a",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/cell_summary_meg.json": "2537761e297731fb15fdcd10ee801f22",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/cell_summary_eeg.json": "48a7dfa6a915d9cf54db8223c8717c06",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/qc/ssim_g3/G2_DIGEST_NUMBERS.json": "d5638e580522d05953989b54384f021f"
+ },
+ "key_ledger": [],
+ "n_annotated_numbers": 0,
+ "layout_checks": {
+  "text_overlaps": [],
+  "outside_figure": [],
+  "text_below_min_pt": [],
+  "mathtext_scripts": [],
+  "lines_below_min_pt": []
+ },
+ "notes": [],
+ "started": "2026-12-06T23:35:54+0800",
+ "finished": "2026-12-06T23:35:54+0800",
+ "host": "Mac-Studio.local",
+ "python": "3.13.9",
+ "numpy": "2.3.3",
+ "matplotlib": "3.10.6",
+ "thread_caps": {
+  "OMP_NUM_THREADS": "4",
+  "OPENBLAS_NUM_THREADS": "4",
+  "VECLIB_MAXIMUM_THREADS": "4"
+ }
+}

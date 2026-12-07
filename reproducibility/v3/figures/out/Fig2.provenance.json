@@ -1,0 +1,562 @@
+{
+ "figure": "Fig2",
+ "outputs": {
+  "Fig2.pdf": "3c9159d5d9162cbc0410841ba98eeea4",
+  "Fig2.png": "cb88e5139c84f8f38c19ee05c81bd23c"
+ },
+ "size_mm": [
+  180.0,
+  192.0
+ ],
+ "png_dpi": 300,
+ "pdf_raster_dpi_for_rasterized_layers": 600,
+ "pattern_codes": {
+  "a": "S",
+  "b": "C",
+  "c": "D",
+  "d": "A"
+ },
+ "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/figures/code/fig2.py",
+ "script_md5": "b46da11a22056032e720942e3f221913",
+ "figlib": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/figures/code/figlib.py",
+ "figlib_md5": "fff5103bb0c9bad2f5ee51f4c9494c40",
+ "inputs_md5": {
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/code/sim_config.json": "7b1b72eb40c85c6149c917b68e05850a",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/models.json": "a40f2985b50a3fd398d1ab52b310dec7",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/compute_plan.json": "a137fbcbb4050fc1bdfa9e5917edccc1",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/snr_levels.json": "ccb5e7ddbec3a77b73ea2e16df77d416",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/B0_inventory.json": "1758f19b991baed57fce957a7a63720e",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/figures/inputs/config_A.json": "5eebb3218cffed1983852cb74da36159",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/cell_summary_meg.json": "2537761e297731fb15fdcd10ee801f22",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/cell_summary_eeg.json": "48a7dfa6a915d9cf54db8223c8717c06",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/qc/ssim_g3/G2_DIGEST_NUMBERS.json": "d5638e580522d05953989b54384f021f",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/qc/ssim_g3/PANEL_FACTCHECK.json": "30c86628f22e153451da4c90d8f7bab9",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/fig2c_ple_meg.json": "81ed923f2d8f4ba51c289b3f8a904992",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/H_Q1_verdict.json": "11a2ecb520ae6e6861ccb9edb0b0afb2",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/fig2d_maps_meg.json": "a245bedccae2025f1656115ad23c2e27",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/fig2d_maps_meg.npz": "111d0055654f0ddc88c09877cff7fcf7",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/corrected_MEG_anatomical_geometry_v1/fsaverage-ico4-src.fif": "888792b7d44a7d48b408b46c25ae90ee",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/lh.inflated": "95df985980d7eefa009ac104589ee3c5",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/lh.sulc": "d51f208d75e1aba12cea6229f2a65ec0",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/rh.inflated": "bb4d58289aefcdf8d017e45e531c4807",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/rh.sulc": "21663124fe6860dfde882d7cd717bd7b",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/thresholds_meg.json": "cf7de971a684abeb13ac3d953a334f89"
+ },
+ "key_ledger": [
+  {
+   "panel": "a",
+   "shown_as": "64",
+   "value": 64,
+   "file": "sim/code/sim_config.json",
+   "field": "design/n_conditions"
+  },
+  {
+   "panel": "a",
+   "shown_as": "8",
+   "value": 8,
+   "file": "sim/code/sim_config.json",
+   "field": "design/n_reps_main"
+  },
+  {
+   "panel": "a",
+   "shown_as": "8",
+   "value": 8,
+   "file": "sim/code/sim_config.json",
+   "field": "design/n_features"
+  },
+  {
+   "panel": "a",
+   "shown_as": "euclidean",
+   "value": "euclidean",
+   "file": "sim/code/sim_config.json",
+   "field": "design/model_rdm"
+  },
+  {
+   "panel": "a",
+   "shown_as": "left hemisphere",
+   "value": "lh",
+   "file": "sim/code/sim_config.json",
+   "field": "sites/hemi"
+  },
+  {
+   "panel": "a",
+   "shown_as": "HG: transverse temporal; STG: superior temporal, mid-lateral; IFG: pars opercularis",
+   "value": {
+    "HG": "transversetemporal",
+    "STG": "superiortemporal",
+    "IFG": "parsopercularis"
+   },
+   "file": "sim/code/sim_config.json",
+   "field": "sites/<site>/label"
+  },
+  {
+   "panel": "a",
+   "shown_as": "mid-lateral (STG)",
+   "value": {
+    "HG": "nearest_gen_vertex_to_label_centroid",
+    "STG": "mid_lateral",
+    "IFG": "nearest_gen_vertex_to_label_centroid"
+   },
+   "file": "sim/code/sim_config.json",
+   "field": "sites/<site>/rule"
+  },
+  {
+   "panel": "a",
+   "shown_as": "5 or 15",
+   "value": [
+    5,
+    15
+   ],
+   "file": "sim/code/sim_config.json",
+   "field": "patch_radii_mm"
+  },
+  {
+   "panel": "a",
+   "shown_as": "|N(mean 1, SD 0.5)|",
+   "value": [
+    1.0,
+    0.5
+   ],
+   "file": "sim/code/sim_config.json",
+   "field": "codes/hetero_gain_mean, codes/hetero_gain_sd"
+  },
+  {
+   "panel": "a",
+   "shown_as": "√0.5 · uniform + √0.5 · pattern",
+   "value": [
+    0.5,
+    0.5
+   ],
+   "file": "sim/code/sim_config.json",
+   "field": "codes/mixed_energy_fractions (energy fractions; amplitude weights = their square roots, generator.code_matrix)"
+  },
+  {
+   "panel": "a",
+   "shown_as": "uniform, heterogeneous, mixed, pure_pattern",
+   "value": [
+    "uniform",
+    "heterogeneous",
+    "mixed",
+    "pure_pattern"
+   ],
+   "file": "sim/code/sim_config.json",
+   "field": "codes/list"
+  },
+  {
+   "panel": "a",
+   "shown_as": "strong uniform HG-15 + weak pure_pattern STG-15 at 0.5× energy",
+   "value": {
+    "strong": {
+     "site": "HG",
+     "radius_mm": 15.0,
+     "code": "uniform",
+     "level": "E2"
+    },
+    "weak": {
+     "site": "STG",
+     "radius_mm": 15.0,
+     "code": "pure_pattern",
+     "energy_factor": 0.5
+    },
+    "modalities": [
+     "meg",
+     "eeg"
+    ],
+    "inverse": "MNE",
+    "R": 25
+   },
+   "file": "sim/code/sim_config.json",
+   "field": "arms/two_source"
+  },
+  {
+   "panel": "a",
+   "shown_as": "mixed code at HG-15, MNE, E2",
+   "value": {
+    "code": "mixed",
+    "level": "E2",
+    "site": "HG",
+    "radius_mm": 15.0,
+    "form": "fm = w_true*f + w_indep*g, w_indep = sqrt(1 - w_true^2), g = seeded independent draw, then column z-score (DV-B8)",
+    "w_true": 0.711090972829339,
+    "w_indep": 0.7031000130569081,
+    "target_rho": 0.5,
+    "rho_tolerance": 0.05,
+    "solve_bracket": [
+     0.3,
+     0.95
+    ],
+    "spec_example_weights": [
+     0.6,
+     0.8
+    ],
+    "modalities": [
+     "meg",
+     "eeg"
+    ],
+    "inverse": "MNE",
+    "R": 25
+   },
+   "file": "sim/code/sim_config.json",
+   "field": "arms/misspec (code, site, radius_mm, level, inverse)"
+  },
+  {
+   "panel": "a",
+   "shown_as": "0.71",
+   "value": 0.711090972829339,
+   "file": "sim/results/models.json",
+   "field": "w_true"
+  },
+  {
+   "panel": "a",
+   "shown_as": "0.70",
+   "value": 0.7031000130569081,
+   "file": "sim/results/models.json",
+   "field": "w_indep"
+  },
+  {
+   "panel": "a",
+   "shown_as": "0.50",
+   "value": 0.5000006883473225,
+   "file": "sim/results/models.json",
+   "field": "misspec_rdm_spearman_rho_achieved"
+  },
+  {
+   "panel": "a",
+   "shown_as": "3 levels, E1–E3",
+   "value": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "file": "sim/results/snr_levels.json",
+   "field": "Q_nAm (keys)"
+  },
+  {
+   "panel": "a",
+   "shown_as": "S2",
+   "value": "S2",
+   "file": "sim/code/sim_config.json",
+   "field": "amplitude/level_secondary"
+  },
+  {
+   "panel": "a",
+   "shown_as": "E2",
+   "value": "E2",
+   "file": "sim/code/sim_config.json",
+   "field": "hq1/level (= the level whose SNR defines S2, snr_levels S2_definition)"
+  },
+  {
+   "panel": "a",
+   "shown_as": "ico5",
+   "value": "ico5",
+   "file": "sim/code/sim_config.json",
+   "field": "generation/spacing"
+  },
+  {
+   "panel": "a",
+   "shown_as": "4 mm, 2°",
+   "value": [
+    4.0,
+    2.0
+   ],
+   "file": "sim/code/sim_config.json",
+   "field": "generation/trans_jitter_translation_mm, generation/trans_jitter_rotation_deg"
+  },
+  {
+   "panel": "a",
+   "shown_as": "25",
+   "value": 25,
+   "file": "sim/results/compute_plan.json",
+   "field": "R"
+  },
+  {
+   "panel": "c",
+   "shown_as": "n = 209",
+   "value": 209,
+   "file": "sim/qc/ssim_g3/G2_DIGEST_NUMBERS.json",
+   "field": "meg_E2_paired/all/M1-U1/n_both_ipsi"
+  },
+  {
+   "panel": "c",
+   "shown_as": "median line",
+   "value": 0.0,
+   "file": "sim/qc/ssim_g3/G2_DIGEST_NUMBERS.json",
+   "field": "meg_E2_paired/all/M1-U1/ple_geo_diff_median_ipsi",
+   "derivation": "drawn as the horizontal black line (not as text)"
+  },
+  {
+   "panel": "c",
+   "shown_as": "CI bar",
+   "value": [
+    0.0,
+    0.0
+   ],
+   "file": "sim/qc/ssim_g3/G2_DIGEST_NUMBERS.json",
+   "field": "meg_E2_paired/all/M1-U1/ple_geo_diff_ci",
+   "derivation": "drawn as the vertical black bar right of each column (not as text)"
+  },
+  {
+   "panel": "c",
+   "shown_as": "ringed points",
+   "value": 19,
+   "file": "sim/results/H_Q1_verdict.json",
+   "field": "n_ipsilateral_pairs",
+   "derivation": "rings drawn on the M2-U1 column only; count recomputed from fig2c_ple_meg.json and asserted equal"
+  },
+  {
+   "panel": "c",
+   "shown_as": "n = 95",
+   "value": 95,
+   "file": "sim/qc/ssim_g3/G2_DIGEST_NUMBERS.json",
+   "field": "meg_E2_paired/all/M2-U1/n_both_ipsi"
+  },
+  {
+   "panel": "c",
+   "shown_as": "median line",
+   "value": 13.5714,
+   "file": "sim/qc/ssim_g3/G2_DIGEST_NUMBERS.json",
+   "field": "meg_E2_paired/all/M2-U1/ple_geo_diff_median_ipsi",
+   "derivation": "drawn as the horizontal black line (not as text)"
+  },
+  {
+   "panel": "c",
+   "shown_as": "CI bar",
+   "value": [
+    7.8811,
+    17.3075
+   ],
+   "file": "sim/qc/ssim_g3/G2_DIGEST_NUMBERS.json",
+   "field": "meg_E2_paired/all/M2-U1/ple_geo_diff_ci",
+   "derivation": "drawn as the vertical black bar right of each column (not as text)"
+  },
+  {
+   "panel": "c",
+   "shown_as": "n = 134",
+   "value": 134,
+   "file": "sim/qc/ssim_g3/G2_DIGEST_NUMBERS.json",
+   "field": "meg_E2_paired/all/M2d-U1/n_both_ipsi"
+  },
+  {
+   "panel": "c",
+   "shown_as": "median line",
+   "value": 0.0,
+   "file": "sim/qc/ssim_g3/G2_DIGEST_NUMBERS.json",
+   "field": "meg_E2_paired/all/M2d-U1/ple_geo_diff_median_ipsi",
+   "derivation": "drawn as the horizontal black line (not as text)"
+  },
+  {
+   "panel": "c",
+   "shown_as": "CI bar",
+   "value": [
+    0.0,
+    0.0
+   ],
+   "file": "sim/qc/ssim_g3/G2_DIGEST_NUMBERS.json",
+   "field": "meg_E2_paired/all/M2d-U1/ple_geo_diff_ci",
+   "derivation": "drawn as the vertical black bar right of each column (not as text)"
+  },
+  {
+   "panel": "c",
+   "shown_as": "n = 136",
+   "value": 136,
+   "file": "sim/qc/ssim_g3/G2_DIGEST_NUMBERS.json",
+   "field": "meg_E2_paired/all/M2e-U1/n_both_ipsi"
+  },
+  {
+   "panel": "c",
+   "shown_as": "median line",
+   "value": 0.0,
+   "file": "sim/qc/ssim_g3/G2_DIGEST_NUMBERS.json",
+   "field": "meg_E2_paired/all/M2e-U1/ple_geo_diff_median_ipsi",
+   "derivation": "drawn as the horizontal black line (not as text)"
+  },
+  {
+   "panel": "c",
+   "shown_as": "CI bar",
+   "value": [
+    0.0,
+    0.0
+   ],
+   "file": "sim/qc/ssim_g3/G2_DIGEST_NUMBERS.json",
+   "field": "meg_E2_paired/all/M2e-U1/ple_geo_diff_ci",
+   "derivation": "drawn as the vertical black bar right of each column (not as text)"
+  },
+  {
+   "panel": "c",
+   "shown_as": "IFG-15",
+   "value": "IFG_15",
+   "file": "sim/qc/ssim_g3/G2_DIGEST_NUMBERS.json",
+   "field": "meg_E2_by_patch (patch key)"
+  },
+  {
+   "panel": "d",
+   "shown_as": "HG-15",
+   "value": "HG_15|uniform|E2",
+   "file": "sim/results/fig2d_maps_meg.json",
+   "field": "cells (key)"
+  },
+  {
+   "panel": "d",
+   "shown_as": "69 mm",
+   "value": 69.06232452392578,
+   "file": "sim/results/fig2d_maps_meg.json",
+   "field": "cells/HG_15|uniform|E2/selected_M2_ple_geo_mm",
+   "derivation": "sentinel (sim_config outcomes/ple_cross_hemisphere_geodesic_mm) shown as 'contralateral'"
+  },
+  {
+   "panel": "d",
+   "shown_as": "HG-15",
+   "value": "HG_15|pure_pattern|E2",
+   "file": "sim/results/fig2d_maps_meg.json",
+   "field": "cells (key)"
+  },
+  {
+   "panel": "d",
+   "shown_as": "contralateral",
+   "value": 10000.0,
+   "file": "sim/results/fig2d_maps_meg.json",
+   "field": "cells/HG_15|pure_pattern|E2/selected_M2_ple_geo_mm",
+   "derivation": "sentinel (sim_config outcomes/ple_cross_hemisphere_geodesic_mm) shown as 'contralateral'"
+  },
+  {
+   "panel": "d",
+   "shown_as": "STG-15",
+   "value": "STG_15|uniform|E2",
+   "file": "sim/results/fig2d_maps_meg.json",
+   "field": "cells (key)"
+  },
+  {
+   "panel": "d",
+   "shown_as": "99 mm",
+   "value": 98.93992614746094,
+   "file": "sim/results/fig2d_maps_meg.json",
+   "field": "cells/STG_15|uniform|E2/selected_M2_ple_geo_mm",
+   "derivation": "sentinel (sim_config outcomes/ple_cross_hemisphere_geodesic_mm) shown as 'contralateral'"
+  },
+  {
+   "panel": "d",
+   "shown_as": "STG-15",
+   "value": "STG_15|pure_pattern|E2",
+   "file": "sim/results/fig2d_maps_meg.json",
+   "field": "cells (key)"
+  },
+  {
+   "panel": "d",
+   "shown_as": "83 mm",
+   "value": 82.5158920288086,
+   "file": "sim/results/fig2d_maps_meg.json",
+   "field": "cells/STG_15|pure_pattern|E2/selected_M2_ple_geo_mm",
+   "derivation": "sentinel (sim_config outcomes/ple_cross_hemisphere_geodesic_mm) shown as 'contralateral'"
+  },
+  {
+   "panel": "d",
+   "shown_as": "2.0",
+   "value": 2.066287492509161,
+   "file": "sim/results/fig2d_maps_meg.npz",
+   "field": "max over cells x {U1,M1,M2,M2d} of '<cell>|selected|<m>' / fig2d_maps_meg.json cells/<cell>/thresholds/<m>",
+   "derivation": "colour-bar end tick (truncated to 2 significant digits, inside the range)"
+  }
+ ],
+ "n_annotated_numbers": 45,
+ "layout_checks": {
+  "text_overlaps": [],
+  "outside_figure": [],
+  "text_below_min_pt": [],
+  "mathtext_scripts": [],
+  "lines_below_min_pt": []
+ },
+ "notes": [
+  "Fig 2d colour-scale maximum (data-derived) = 2.066"
+ ],
+ "started": "2026-12-06T23:34:31+0800",
+ "finished": "2026-12-06T23:34:33+0800",
+ "host": "Mac-Studio.local",
+ "python": "3.13.9",
+ "numpy": "2.3.3",
+ "matplotlib": "3.10.6",
+ "thread_caps": {
+  "OMP_NUM_THREADS": "4",
+  "OPENBLAS_NUM_THREADS": "4",
+  "VECLIB_MAXIMUM_THREADS": "4"
+ },
+ "brain_fill_check": {
+  "outline_sets_inside_shown": 20,
+  "outlined_faces_checked": 1630,
+  "outlined_faces_unfilled": 0,
+  "outline_sets_not_inside_shown": 12,
+  "rule": "flat per-face colour: a face is coloured when at least 2 of its 3 vertices are shown, with the mean of those shown vertices (the same rule that defines which faces an outline encloses), otherwise background grey; no interpolation"
+ },
+ "schematic": {
+  "design_source": "sim/code/sim_config.json",
+  "glyph_layout_source": "figures/inputs/config_A.json",
+  "config_A_md5": "5eebb3218cffed1983852cb74da36159",
+  "ported_from": "local_integrity/code/make_figs.py:fig2a",
+  "glyph_random_numbers_used": false
+ },
+ "fig2b_true_detection_checks": {
+  "meg|uniform|M1": [
+   86,
+   86
+  ],
+  "meg|uniform|U1": [
+   70,
+   70
+  ],
+  "meg|heterogeneous|M1": [
+   90,
+   90
+  ],
+  "meg|heterogeneous|U1": [
+   72,
+   72
+  ],
+  "meg|mixed|M1": [
+   85,
+   85
+  ],
+  "meg|mixed|U1": [
+   43,
+   43
+  ],
+  "meg|pure_pattern|M1": [
+   36,
+   36
+  ],
+  "meg|pure_pattern|U1": [
+   10,
+   10
+  ],
+  "eeg|uniform|M1": [
+   42,
+   42
+  ],
+  "eeg|uniform|U1": [
+   71,
+   71
+  ],
+  "eeg|heterogeneous|M1": [
+   41,
+   41
+  ],
+  "eeg|heterogeneous|U1": [
+   58,
+   58
+  ],
+  "eeg|mixed|M1": [
+   25,
+   25
+  ],
+  "eeg|mixed|U1": [
+   26,
+   26
+  ],
+  "eeg|pure_pattern|M1": [
+   1,
+   1
+  ],
+  "eeg|pure_pattern|U1": [
+   2,
+   2
+  ]
+ }
+}

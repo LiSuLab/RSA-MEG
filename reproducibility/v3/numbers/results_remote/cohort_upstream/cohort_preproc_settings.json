@@ -1,0 +1,300 @@
+{
+ "source_dir": "/Users/jingmin/Documents/Codex/2026-09-07/pua-users-jingmin-codex-skills-pua/soto_repro/config",
+ "extracted_utc": "2026-12-06T13:40:01Z",
+ "note": "Read-only extraction of fixed preprocessing settings from the upstream per-participant approved configs (MNE Epochs reject = peak-to-peak amplitude).",
+ "per_subject": {
+  "E1": {
+   "reject": {
+    "eeg": 0.00015,
+    "mag": 4e-12,
+    "grad": 4e-10
+   },
+   "background_covariance_minimum_total_s": 20,
+   "background_covariance_minimum_chunk_s": 5,
+   "background_covariance_version": "all-nonplayback-v2",
+   "bad_channel_screening": [
+    "maxwell"
+   ]
+  },
+  "E2": {
+   "reject": {
+    "eeg": 0.00015,
+    "mag": 4e-12,
+    "grad": 4e-10
+   },
+   "background_covariance_minimum_total_s": 20,
+   "background_covariance_minimum_chunk_s": 5,
+   "background_covariance_version": "all-nonplayback-v2",
+   "bad_channel_screening": [
+    "maxwell"
+   ]
+  },
+  "E3": {
+   "reject": {
+    "eeg": 0.00015,
+    "mag": 4e-12,
+    "grad": 4e-10
+   },
+   "background_covariance_minimum_total_s": 20,
+   "background_covariance_minimum_chunk_s": 5,
+   "background_covariance_version": "all-nonplayback-v2",
+   "bad_channel_screening": [
+    "maxwell"
+   ]
+  },
+  "E4": {
+   "reject": {
+    "eeg": 0.00015,
+    "mag": 4e-12,
+    "grad": 4e-10
+   },
+   "background_covariance_minimum_total_s": 20,
+   "background_covariance_minimum_chunk_s": 5,
+   "background_covariance_version": "all-nonplayback-v2",
+   "bad_channel_screening": [
+    "maxwell"
+   ]
+  },
+  "E5": {
+   "reject": {
+    "eeg": 0.00015,
+    "mag": 4e-12,
+    "grad": 4e-10
+   },
+   "background_covariance_minimum_total_s": 20,
+   "background_covariance_minimum_chunk_s": 5,
+   "background_covariance_version": "all-nonplayback-v2",
+   "bad_channel_screening": [
+    "maxwell"
+   ]
+  },
+  "E6": {
+   "reject": {
+    "eeg": 0.00015,
+    "mag": 4e-12,
+    "grad": 4e-10
+   },
+   "background_covariance_minimum_total_s": 20,
+   "background_covariance_minimum_chunk_s": 5,
+   "background_covariance_version": "all-nonplayback-v2",
+   "bad_channel_screening": [
+    "maxwell"
+   ]
+  },
+  "E7": {
+   "reject": {
+    "eeg": 0.00015,
+    "mag": 4e-12,
+    "grad": 4e-10
+   },
+   "background_covariance_minimum_total_s": 20,
+   "background_covariance_minimum_chunk_s": 5,
+   "background_covariance_version": "all-nonplayback-v2",
+   "bad_channel_screening": [
+    "maxwell"
+   ]
+  },
+  "E8": {
+   "reject": {
+    "eeg": 0.00015,
+    "mag": 4e-12,
+    "grad": 4e-10
+   },
+   "background_covariance_minimum_total_s": 20,
+   "background_covariance_minimum_chunk_s": 5,
+   "background_covariance_version": "all-nonplayback-v2",
+   "bad_channel_screening": [
+    "maxwell"
+   ]
+  },
+  "E9": {
+   "reject": {
+    "eeg": 0.00015,
+    "mag": 4e-12,
+    "grad": 4e-10
+   },
+   "background_covariance_minimum_total_s": 20,
+   "background_covariance_minimum_chunk_s": 5,
+   "background_covariance_version": "all-nonplayback-v2",
+   "bad_channel_screening": [
+    "maxwell"
+   ]
+  },
+  "E10": {
+   "reject": {
+    "eeg": 0.00015,
+    "mag": 4e-12,
+    "grad": 4e-10
+   },
+   "background_covariance_minimum_total_s": 20,
+   "background_covariance_minimum_chunk_s": 5,
+   "background_covariance_version": "all-nonplayback-v2",
+   "bad_channel_screening": [
+    "maxwell"
+   ]
+  },
+  "E11": {
+   "reject": {
+    "eeg": 0.00015,
+    "mag": 4e-12,
+    "grad": 4e-10
+   },
+   "background_covariance_minimum_total_s": 20,
+   "background_covariance_minimum_chunk_s": 5,
+   "background_covariance_version": "all-nonplayback-v2",
+   "bad_channel_screening": [
+    "maxwell"
+   ]
+  },
+  "E12": {
+   "reject": {
+    "eeg": 0.00015,
+    "mag": 4e-12,
+    "grad": 4e-10
+   },
+   "background_covariance_minimum_total_s": 20,
+   "background_covariance_minimum_chunk_s": 5,
+   "background_covariance_version": "all-nonplayback-v2",
+   "bad_channel_screening": [
+    "maxwell"
+   ]
+  },
+  "E13": {
+   "reject": {
+    "eeg": 0.00015,
+    "mag": 4e-12,
+    "grad": 4e-10
+   },
+   "background_covariance_minimum_total_s": 20,
+   "background_covariance_minimum_chunk_s": 5,
+   "background_covariance_version": "all-nonplayback-v2",
+   "bad_channel_screening": [
+    "maxwell"
+   ]
+  },
+  "E14": {
+   "reject": {
+    "eeg": 0.00015,
+    "mag": 4e-12,
+    "grad": 4e-10
+   },
+   "background_covariance_minimum_total_s": 20,
+   "background_covariance_minimum_chunk_s": 5,
+   "background_covariance_version": "all-nonplayback-v2",
+   "bad_channel_screening": [
+    "maxwell"
+   ]
+  },
+  "E15": {
+   "reject": {
+    "eeg": 0.00015,
+    "mag": 4e-12,
+    "grad": 4e-10
+   },
+   "background_covariance_minimum_total_s": 20,
+   "background_covariance_minimum_chunk_s": 5,
+   "background_covariance_version": "all-nonplayback-v2",
+   "bad_channel_screening": [
+    "maxwell"
+   ]
+  },
+  "E16": {
+   "reject": {
+    "eeg": 0.00015,
+    "mag": 4e-12,
+    "grad": 4e-10
+   },
+   "background_covariance_minimum_total_s": 20,
+   "background_covariance_minimum_chunk_s": 5,
+   "background_covariance_version": "all-nonplayback-v2",
+   "bad_channel_screening": [
+    "maxwell"
+   ]
+  },
+  "E17": {
+   "reject": {
+    "eeg": 0.00015,
+    "mag": 4e-12,
+    "grad": 4e-10
+   },
+   "background_covariance_minimum_total_s": 20,
+   "background_covariance_minimum_chunk_s": 5,
+   "background_covariance_version": "all-nonplayback-v2",
+   "bad_channel_screening": [
+    "maxwell"
+   ]
+  },
+  "E18": {
+   "reject": {
+    "eeg": 0.00015,
+    "mag": 4e-12,
+    "grad": 4e-10
+   },
+   "background_covariance_minimum_total_s": 20,
+   "background_covariance_minimum_chunk_s": 5,
+   "background_covariance_version": "all-nonplayback-v2",
+   "bad_channel_screening": [
+    "maxwell"
+   ]
+  },
+  "E19": {
+   "reject": {
+    "eeg": 0.00015,
+    "mag": 4e-12,
+    "grad": 4e-10
+   },
+   "background_covariance_minimum_total_s": 20,
+   "background_covariance_minimum_chunk_s": 5,
+   "background_covariance_version": "all-nonplayback-v2",
+   "bad_channel_screening": [
+    "maxwell"
+   ]
+  },
+  "E20": {
+   "reject": {
+    "eeg": 0.00015,
+    "mag": 4e-12,
+    "grad": 4e-10
+   },
+   "background_covariance_minimum_total_s": 20,
+   "background_covariance_minimum_chunk_s": 5,
+   "background_covariance_version": "all-nonplayback-v2",
+   "bad_channel_screening": [
+    "maxwell"
+   ]
+  }
+ },
+ "source_md5": {
+  "E1_preprocessing_approved_v1.json": "91cfc0aae1da784f34746d077567ae7d",
+  "E2_preprocessing_approved_v1.json": "e16e8fd2ee4117e3da5b8723cefd7308",
+  "E3_preprocessing_approved_v1.json": "aae52b112853a81dc187c95bb66e340a",
+  "E4_preprocessing_approved_v1.json": "8c15f46426f458467894d072eee4aecd",
+  "E5_preprocessing_approved_v1.json": "8d3bb390b7cc6e3163941c938ec1b2ce",
+  "E6_preprocessing_approved_v1.json": "a361f4ef97488b5ac038419731b1e500",
+  "E7_preprocessing_approved_v1.json": "33e428c542c1e49e978432891c2a1e45",
+  "E8_preprocessing_approved_v1.json": "a70261bc950aa06ef093cabbfd037c2d",
+  "E9_preprocessing_approved_v1.json": "4b0ed235c618b3cf94740ca34c8fe21b",
+  "E10_preprocessing_approved_v1.json": "953580813cdaf9e1840c8587802da145",
+  "E11_preprocessing_approved_v1.json": "735f57bfd92d6000c47bbce6bc4150f9",
+  "E12_preprocessing_approved_v1.json": "1d1f6dce99721964eabf218f5c0fa3ee",
+  "E13_preprocessing_approved_v1.json": "c3c22eb9343777c43d5aed178fc802be",
+  "E14_preprocessing_approved_v1.json": "407ea53938ffc95862a660d3ca0856c8",
+  "E15_preprocessing_approved_v1.json": "a78be3d297e3a36de040c10a903f484d",
+  "E16_preprocessing_approved_v1.json": "f59e7d6e3c613b48dda385c20661e531",
+  "E17_preprocessing_approved_v1.json": "7a18d6b607533679b5d40af4f9d7a889",
+  "E18_preprocessing_approved_v1.json": "ca933f16cb7a51cacb83f022fa94d0e9",
+  "E19_preprocessing_approved_v1.json": "576e8fa9de72ec44cfa1335399364d6b",
+  "E20_preprocessing_approved_v1.json": "a3574dd5f4948846d4d8c75355274c1a"
+ },
+ "n_configs": 20,
+ "all_identical_reject_and_bg_minimum": true,
+ "common": [
+  {
+   "eeg": 0.00015,
+   "grad": 4e-10,
+   "mag": 4e-12
+  },
+  20,
+  "all-nonplayback-v2"
+ ]
+}

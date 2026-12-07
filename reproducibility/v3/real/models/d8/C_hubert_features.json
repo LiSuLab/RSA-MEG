@@ -1,0 +1,77 @@
+{
+ "model": "facebook/hubert-base-ls960",
+ "revision": "dba3bb02fda4248b6e082697eee756de8fe8aa8a",
+ "dir": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/models/hubert_base_ls960_dba3bb02",
+ "files": {
+  "pytorch_model.bin": {
+   "bytes": 377569754,
+   "sha256": "062249fffb353eab67547a2fbc129f7c31a2f459faf641b19e8fb007cc5c48ad",
+   "md5": "74df4f01a0f1326e3f6c23819c64868c"
+  },
+  "config.json": {
+   "bytes": 1385,
+   "sha256": "56be398848bbd9cbc720172b0d45b2f01cac7652f2968f0f31f5faf9f2986acc",
+   "md5": "50338b802a4ebd561c852e3839ff9c60"
+  },
+  "preprocessor_config.json": {
+   "bytes": 213,
+   "sha256": "4a93853b74278b7c769d07f5a861e5d12ceb5db2bced5620d335f87238cb9e86",
+   "md5": "32af96ecde5ddcb7ce323cf431971f9a"
+  }
+ },
+ "lfs_pointer": {
+  "version": "https://git-lfs.github.com/spec/v1",
+  "oid": "sha256:062249fffb353eab67547a2fbc129f7c31a2f459faf641b19e8fb007cc5c48ad",
+  "size": "377569754"
+ },
+ "torch_load_weights_only": true,
+ "torch_load_calls": [
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/models/hubert_base_ls960_dba3bb02/pytorch_model.bin",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/models/hubert_base_ls960_dba3bb02/pytorch_model.bin"
+ ],
+ "loading_info": {
+  "missing_keys": [
+   0,
+   []
+  ],
+  "unexpected_keys": [
+   0,
+   []
+  ],
+  "mismatched_keys": [
+   0,
+   []
+  ],
+  "error_msgs": [
+   0,
+   []
+  ]
+ },
+ "n_params": 94371712,
+ "layers": 13,
+ "dim": 768,
+ "layer_convention": "hidden_states[0] = transformer input (CNN features -> projection + positional conv); [L] = output of transformer layer L",
+ "audio": {
+  "path": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/data/stimuli/audio/stimulus.wav",
+  "md5": "e62165508dc7c366bcc91de029132563",
+  "fs": 48000,
+  "resample": "scipy.signal.resample_poly(x, 1, 3) -> 16 kHz"
+ },
+ "segment": "onset-8 s .. onset+4 s (clipped to the file), (x - mean) / (std + 1e-7)",
+ "window": "mean over frames whose start (a + k*320)/16000 lies in [onset, onset + 200 ms)",
+ "frames_per_target": {
+  "min": 10,
+  "max": 11
+ },
+ "device": "cpu",
+ "dtype": "float32",
+ "torch_threads": 1,
+ "torch": "2.13.0",
+ "transformers": "5.12.1",
+ "seconds": 56.94228410720825,
+ "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/code/d8_extract_hubert.py",
+ "script_md5": "9901d930e63e83b8305d7f2eaa36fac3",
+ "neural_data_read": false,
+ "output": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/models/d8/C_hubert_features.npz",
+ "output_md5": "da3d07d95a53135714e458a60e04e3c0"
+}

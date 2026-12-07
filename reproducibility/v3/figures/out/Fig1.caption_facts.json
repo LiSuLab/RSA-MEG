@@ -1,0 +1,173 @@
+{
+ "figure": "Fig1",
+ "pattern_codes": {
+  "a": "S",
+  "b": "L",
+  "c": "M",
+  "d": "A"
+ },
+ "panels": {
+  "a": {
+   "plotted": "Pipeline schematic (design only, not data): story-data branch (Q3) and simulation branch (Q1, Q2).",
+   "source": "playbacks: figures/inputs/METHODS_FACTS_REPS.json and METHODS_FACTS_COHORT.json (registered Methods facts; checked against their source real/results/C0_inventory.json); cohort N: group_sensor.json / group_source.json; words: real/models/token_table.json; windows: group_sensor.json; simulation design: sim/code/sim_config.json (the run config), compute_plan.json, B0_inventory.json; null calibration: thresholds_meg.json (incl. round 2) and manifest_null_meg.json",
+   "playbacks_per_word": {
+    "meg_sensor": "4–8",
+    "eeg_sensor": "3–8",
+    "meg_source": "4–6"
+   },
+   "playbacks_definition": {
+    "meg_sensor": "retained single playbacks per word (min over words and listeners - max)",
+    "eeg_sensor": "retained single playbacks per word (min over words and listeners - max)",
+    "meg_source": "playbacks in each listener's source-eligible runs (min - max over listeners)",
+    "cohorts": {
+     "meg_sensor": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E9",
+      "E10",
+      "E11",
+      "E13",
+      "E14",
+      "E15",
+      "E17",
+      "E18"
+     ],
+     "eeg_sensor": [
+      "E1",
+      "E6",
+      "E7",
+      "E9",
+      "E10",
+      "E11",
+      "E13",
+      "E18"
+     ],
+     "meg_source": [
+      "E2",
+      "E3",
+      "E4",
+      "E9",
+      "E10",
+      "E14",
+      "E15",
+      "E17",
+      "E18"
+     ]
+    }
+   },
+   "null_calibration_round2": {
+    "keys": [
+     "MNE|U1|20"
+    ],
+    "round": 2,
+    "n_cal": 1000,
+    "n_val": 500,
+    "rule": "round 2 (only if a gate key fails in round 1): 500 further calibration nulls n1000-n1499 (calibration = n0000-n0499 + n1000-n1499) and 500 fresh validation nulls n1500-n1999, computed for the failing gate keys only; only those keys are recalibrated and re-validated, every other key keeps its round-1 threshold and validation; a key failing again is marked FWER not controlled and excluded from matched-FWER comparisons (DV-B11a)"
+   },
+   "method_names": {
+    "U3": "neighbourhood variance map"
+   }
+  },
+  "b": {
+   "plotted": "Left: one listener's (E9) continuous recording over one story segment: speech waveform (min/max per sensor sample, i.e. per 1/fs bin), and one gradiometer, magnetometer and EEG channel; grey spans = the analysed epoch around each of the target words in the segment (labelled). Right: word-locked responses of the same channels, one thin line per target word (mean over that word's playbacks), black = mean over words.",
+   "channels": {
+    "grad": "MEG1343",
+    "mag": "MEG0211",
+    "eeg": "EEG041"
+   },
+   "segment_story_s": [
+    12.07,
+    37.63
+   ],
+   "target_words": [
+    "and",
+    "one",
+    "deserts",
+    "there's",
+    "discovering"
+   ],
+   "sampling_hz": 200,
+   "epoch_s": [
+    -0.2,
+    0.6
+   ],
+   "version": "overlap-corrected (olc) word-locked responses; the uncorrected versions are in the same file and not shown",
+   "units": {
+    "grad": "fT/cm",
+    "mag": "fT",
+    "eeg": "µV"
+   },
+   "source": "real/results/C2C6_example_E9.npz"
+  },
+  "c": {
+   "plotted": "Representational dissimilarity matrices over the target words, each shown as the rank of each word pair's dissimilarity divided by the number of pairs (diagonal blank). Facet 1: the example listener's gradiometer crossnobis RDM averaged over the H1 windows; facets 2-3: the frozen A1 and B1 model RDMs.",
+   "ordering": "words grouped by manner class (token_table.json 'manner'; classes in alphabetical order, words by condition index within a class); white lines = class boundaries; classes with fewer than 4 words are not labelled",
+   "manner_counts": {
+    "affricate": 1,
+    "fricative": 22,
+    "glide": 7,
+    "liquid": 6,
+    "nasal": 1,
+    "stop": 11,
+    "vowel": 16
+   },
+   "h1_window_ms": [
+    50,
+    200
+   ],
+   "source": "real/results/C2C6_example_E9.npz (sensor_rdm_grad_crossnobis_H1mean, model_rdm_A1, model_rdm_B1); real/models/token_table.json"
+  },
+  "d": {
+   "plotted": "Evoked (word-averaged) field of the example listener E9 at the latency of the largest gradiometer RMS within the H1 span; gradiometers as the RMS of each planar pair (sequential scale), magnetometers and EEG signed (diverging scale centred at zero).",
+   "latency_ms": 180.0,
+   "h1_span_ms": [
+    50,
+    200
+   ],
+   "facets": {
+    "grad": {
+     "vlim": [
+      0,
+      11.49976874194065
+     ],
+     "n_sensors": 102
+    },
+    "mag": {
+     "vlim": [
+      -53.51457598996682,
+      53.51457598996682
+     ],
+     "n_sensors": 102
+    },
+    "eeg": {
+     "vlim": [
+      -0.9924922323989449,
+      0.9924922323989449
+     ],
+     "n_sensors": 64
+    }
+   },
+   "projection": "sphere fit to the participant-mean sensor positions, azimuthal equidistant projection; MNE plot_topomap with linear image interpolation, no contours",
+   "source": "real/results/group/sensor_searchlight_and_topo.npz (evoked_per_participant__*, pos_mm_mean__*, ch__grad)"
+  }
+ },
+ "source_files": [
+  "figures/inputs/METHODS_FACTS_COHORT.json",
+  "figures/inputs/METHODS_FACTS_REPS.json",
+  "real/models/token_table.json",
+  "real/results/C0_inventory.json",
+  "real/results/C2C6_example_E9.npz",
+  "real/results/group/group_sensor.json",
+  "real/results/group/group_source.json",
+  "real/results/group/sensor_searchlight_and_topo.npz",
+  "sim/code/sim_config.json",
+  "sim/results/B0_inventory.json",
+  "sim/results/compute_plan.json",
+  "sim/results/manifest_null_meg.json",
+  "sim/results/models.json",
+  "sim/results/snr_levels.json",
+  "sim/results/thresholds_meg.json"
+ ]
+}

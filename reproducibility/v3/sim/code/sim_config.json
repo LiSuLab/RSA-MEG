@@ -1,0 +1,252 @@
+{
+  "_comment": "W-B (Q1/Q2 simulation) pre-specified parameters. Source of truth: V3_EXECUTION_SPEC.md (frozen 2026-12-04) sections 3.1-3.9. Every value here is either fixed by the spec (tag spec) or an implementation choice the spec left open (tag open; justified in DESIGN_SIM.md). Do not edit after G1 PASS without a DEVIATIONS.md entry.",
+  "version": "G1-2026-12-04",
+  "paths": {
+    "R": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03",
+    "operators": "revision_20261104_v2_experiments/operators",
+    "head_models": "revision_20261104_v2_experiments/head_models",
+    "subjects_dir": "subjects",
+    "v3": "revision_20261204_v3",
+    "sim": "revision_20261204_v3/sim"
+  },
+  "seed_master": 20261204,
+  "subjects_candidate": ["E1", "E2", "E3", "E4", "E5", "E6", "E7", "E8", "E9", "E10", "E11", "E12", "E13", "E14", "E15", "E16", "E17", "E18", "E19", "E20"],
+
+  "design": {
+    "n_conditions": 64,
+    "n_reps_main": 8,
+    "n_reps_variant": 2,
+    "n_features": 8,
+    "features_centred_across_conditions": true,
+    "model_rdm": "euclidean",
+    "_tags": "n_conditions/n_reps/n_features/model_rdm: spec 3.2; centring: open (RDM-invariant)"
+  },
+
+  "sites": {
+    "hemi": "lh",
+    "HG":  {"label": "transversetemporal", "rule": "nearest_gen_vertex_to_label_centroid"},
+    "STG": {"label": "superiortemporal",   "rule": "mid_lateral", "ap_band_mm": 5.0},
+    "IFG": {"label": "parsopercularis",    "rule": "nearest_gen_vertex_to_label_centroid"},
+    "_tags": "labels: spec 3.2; hemisphere and the mid-lateral rule: open"
+  },
+  "patch_radii_mm": [5.0, 15.0],
+
+  "codes": {
+    "list": ["uniform", "heterogeneous", "mixed", "pure_pattern"],
+    "hetero_gain_mean": 1.0,
+    "hetero_gain_sd": 0.5,
+    "mixed_energy_fractions": [0.5, 0.5],
+    "_tags": "spec 3.2 (Davis et al. 2014 heterogeneous gain); codes redrawn per subject x realisation (open)"
+  },
+
+  "generation": {
+    "spacing": "ico5",
+    "mindist_mm": 2.0,
+    "orientation": "fixed_cortical_normal",
+    "trans_jitter_translation_mm": 4.0,
+    "trans_jitter_rotation_deg": 2.0,
+    "jitter_rotation_centre": "head_frame_origin",
+    "n_background_dipoles": 500,
+    "background_locations": "fixed per subject x realisation, amplitudes iid N(0, sigma_bg^2) per trial",
+    "bg_to_sensor_whitened_power": 1.0,
+    "bg_sigma_rule": "single physical sigma_bg (nAm) = median over the MEG cohort of the per-subject sigma giving whitened bg power = ratio x rank; the same sigma is used for EEG",
+    "sensor_noise": "Gaussian N(0, C_meas) with C_meas = existing shrunk measured covariance (whitened: N(0, I_rank))",
+    "data_subspace_projection": "x <- pinv(B) B x with B = whitener@proj of the shrunk-cov inverse (mimics SSS/projector subspace of real data)",
+    "_tags": "ico5 = denser than oct-6 (spec allows densest feasible); jitter: spec; 500 dipoles: spec; ratio/sigma rule/projection: open"
+  },
+
+  "amplitude": {
+    "convention_primary": "fixed total patch source power P = (1/C) sum_c sum_v s_v(c)^2, identical across codes, sites, sizes; parameterised by Q_rms = sqrt(P) in nAm",
+    "convention_secondary": "fixed whitened single-trial sensor SNR at the middle level only (per subject scaled to the modality target)",
+    "levels_primary": ["E1", "E2", "E3"],
+    "level_secondary": "S2",
+    "snr_definition": "SNR_w = mean_c ||B G s(c)||^2 / (rank + E||B G_bg a||^2), single trial, whitened by the shrunk-cov whitener B; reported in dB",
+    "pilot_target_rates": [0.25, 0.50, 0.80],
+    "pilot_cell": {"modality": "meg", "inverse": "MNE", "code": "mixed", "site": "HG", "radius_mm": 15.0},
+    "pilot_detection_definition": "group map max > null-calibrated max-statistic threshold (any suprathreshold vertex)",
+    "pilot_rate_statistic": "mean of U1 and M2 detection rates",
+    "pilot_n_null": 200,
+    "pilot_Q_grid_nAm": [2.0, 3.0, 4.5, 6.5, 9.5, 14.0, 20.0, 30.0],
+    "pilot_R": 12,
+    "pilot_refine_Q_grid_nAm": [1.25, 1.5, 1.75, 2.25, 2.5, 2.75, 3.5],
+    "pilot_refine_note": "DEVIATIONS.md DV-B7: added after pass 1 put the 25-80 % transition between 2 and 3 nAm; fit on all Q values",
+    "pilot_verify_R": 24,
+    "pilot_verify_note": "descriptive verification at the frozen Q_E1..E3, new realisations, pilot thresholds; not used to refit",
+    "_tags": "levels/targets/pilot cell: spec 3.2; detection definition, grid, pilot sizes: open"
+  },
+
+  "inverse": {
+    "methods_main": ["MNE", "dSPM"],
+    "lambda2": 0.1111111111111111,
+    "pick_ori": "normal",
+    "nave": 1,
+    "covariances_main": "shrunk",
+    "covariances_q2": ["shrunk", "isotropic", "empirical"],
+    "q2_inverse_build": {"loose": 0.2, "depth": 0.8, "use_cps": true},
+    "_tags": "MNE/dSPM: spec 3.2; lambda2, pick_ori, loose/depth match the existing v2 operators"
+  },
+
+  "methods": {
+    "list_source": ["U1", "U2", "U3", "M1", "M2"],
+    "descriptive": ["F"],
+    "U1_split": "average over all 35 balanced 4+4 half-splits (== all ordered pairs of distinct repetitions)",
+    "U2_n_folds": 8,
+    "U2_fold_assignment": "fixed seeded partition of the 64 conditions into 8 folds of 8",
+    "U2_intercept": true,
+    "searchlight_radius_mm": 20.0,
+    "searchlight_metric": "geodesic on the subject full-resolution white surface between inverse source-space vertices, within hemisphere",
+    "M1_distance": "correlation distance of condition-mean patterns (centred across searchlight sources)",
+    "M2_distance": "crossnobis, leave-one-repetition-out folds (== all ordered pairs of distinct reps), Ledoit-Wolf (sklearn formula, assume_centered, n=512 residual vectors) residual covariance within the searchlight",
+    "rdm_comparison": "Spearman rho (ranks, ties averaged in the model RDM)",
+    "sensor_level": ["U1_channel_max", "crossnobis_whole_array"],
+    "M2_variants": {
+      "M2e": "cross-validated Euclidean: crossnobis estimator of M2 with Sigma = I (no noise normalisation)",
+      "M2d": "crossnobis with diagonal noise normalisation: each source divided by its residual SD (diag of E E^T / N, the matrix M2 shrinks)",
+      "computed_for": "every realisation (grid, nulls, two-source), main kernels at the main radius, every Q2 kernel x radius, misspecified model where M2 is; not in the 2-rep variant",
+      "label": "secondary, added at G1 after the pilot (DV-B10), in_verdict false"
+    },
+    "_tags": "spec 3.3; U1 all-splits average, folds, LW formula details: open; M2_variants: spec 3.6 (amended) / DV-B10"
+  },
+
+  "inference": {
+    "n_null_calib": 500,
+    "n_null_valid": 500,
+    "alpha": 0.05,
+    "threshold_quantile": 0.95,
+    "fwer_valid_range": [0.03, 0.07],
+    "fwer_gate_keys": ["MNE|U1|20", "MNE|U2|20", "MNE|U3|20", "MNE|M1|20", "MNE|M2|20", "dSPM|M1|20", "dSPM|M2|20"],
+    "fwer_gate_note": "spec 3.4 as amended 2026-12-04 (REVIEW_SIM_G1 FIX-A2): only these 7 keys are gated (dSPM U1/U2/U3 are identical to MNE: row-scaled kernel); every other key is reported with its 95 % Clopper-Pearson CI",
+    "fwer_gate_alpha": 0.05,
+    "fwer_gate_rule": "pass if the Clopper-Pearson interval at confidence 1 - fwer_gate_alpha / n_gate_keys (= 1 - 0.05/7) for the realised validation FWER contains the nominal FWER 1 - threshold_quantile (5 %)",
+    "fwer_descriptive_ci": 0.95,
+    "fwer_stop_rule": "round 2 (only if a gate key fails in round 1): 500 further calibration nulls n1000-n1499 (calibration = n0000-n0499 + n1000-n1499) and 500 fresh validation nulls n1500-n1999, computed for the failing gate keys only; only those keys are recalibrated and re-validated, every other key keeps its round-1 threshold and validation; a key failing again is marked FWER not controlled and excluded from matched-FWER comparisons (DV-B11a)",
+    "round2_null_content": "restricted nulls (DV-B11a): group maxima max|<key> of the round-1 failing gate keys only (read from the round-1 thresholds_<mod>.json gate_failed); no group maps, no Q2 / misspecified-model / 2-rep outputs, no sign-flip, no sensor or fidelity outputs; seeds identical to full nulls of the same index",
+    "n_null_calib_extra": 500,
+    "n_null_valid_round2": 500,
+    "fwer_apriori_n_sim": 20000,
+    "cluster_adjacency": "fsaverage ico4 triangulation (mne.spatial_src_adjacency)",
+    "signflip_methods": ["U1", "M1", "M2", "M2e", "M2d"],
+    "signflip_cluster_forming": "one-sample t across subjects > t_(0.95, N-1) (one-sided), cluster mass = sum t, FWER by max cluster mass over all 2^N sign flips",
+    "_tags": "spec 3.4; cluster-forming rule: open"
+  },
+
+  "outcomes": {
+    "truth": "cluster peak inside the group truth region = {v: mean_s PSFenv_s(v) >= 0.5 max} union the morphed patch, PSFenv_s = sqrt(sum_j w_j R_s[:, j]^2) over the inverse sources nearest to the generation patch (w_j = multiplicity), R_s = K_s G_s (operator's own forward), per kernel",
+    "ple": ["geodesic_fsaverage_white", "euclidean_fsaverage_white"],
+    "ple_cross_hemisphere_geodesic_mm": 10000.0,
+    "sd": "sqrt(sum_v w_v ||r_v - c||^2 / sum_v w_v), w_v = group statistic at suprathreshold v, c = centroid of the morphed patch union, Euclidean on fsaverage white",
+    "contralateral_peak": "geodesic PLE = 10000 mm sentinel is censored: counted (n_contralateral_peak), kept by rank in the pre-specified Wilcoxon, excluded from means/medians of distances (FIX-B6)",
+    "overlap_secondary": {
+      "label": "DV-B9: added at G1 after the pilot, in_verdict false",
+      "patch_hit": "1 if any cluster of the suprathreshold set S contains a vertex of the morphed patch union P",
+      "dice_T": "2|S n T| / (|S| + |T|), 0 if S empty; T = kernel-specific truth region",
+      "precision_T": "|S n T| / |S| (undefined if S empty)",
+      "recall_T": "|S n T| / |T|",
+      "extent": "|S| (vertices) and |S| / 5124",
+      "inference": ["maxstat", "signflip"],
+      "paired_contrasts_headline": [["M2", "U1"]],
+      "paired_contrasts": [["M2", "U1"], ["M1", "U1"], ["M2", "U3"]],
+      "paired_contrasts_variants": [["M2e", "U1"], ["M2d", "U1"], ["M2e", "M2"], ["M2d", "M2"]],
+      "n_boot": 10000,
+      "dice_sets": ["all_paired", "both_detected"],
+      "euclidean_ple_companion": "one-sided Wilcoxon signed-rank on Euclidean PLE (M2 - U1), both detected, same pooling as H_Q1(a), secondary"
+    },
+    "two_source_exclusive_truth": {
+      "rule": "each vertex of T_strong u T_weak is assigned to the patch with the larger mean max-normalised PSF; vertices in T_strong n T_weak whose PSF ratio is within ambiguous_psf_ratio are 'ambiguous' (credited to neither); a weak hit needs a cluster peak in the weak-exclusive region (FIX-B2)",
+      "ambiguous_psf_ratio": 1.25,
+      "categories": ["both", "strong_only", "weak_only", "neither"],
+      "false_cluster_split": true
+    },
+    "sensor_detection": "null-calibrated 95th-percentile thresholds of sensor|U1ch_max and sensor|CN_true_group per modality, same calibration / validation split; per-cell detection rate and n (FIX-B1)",
+    "psf_prediction": "per patch x kernel: PLE (geodesic, Euclidean) of the argmax of the noise-free mean PSF map psfmean, and the PSF-weighted SD over its half-max region (FIX-B8)",
+    "_tags": "spec 3.5; envelope/union/cap details: open; overlap/two-source/sensor/psf: REVIEW_SIM_G1 Group B, frozen before G2"
+  },
+
+  "grid": {
+    "modalities": ["meg", "eeg"],
+    "R": 25,
+    "sites": ["HG", "STG", "IFG"],
+    "radii_mm": [5.0, 15.0],
+    "codes": ["uniform", "heterogeneous", "mixed", "pure_pattern"],
+    "levels": ["E1", "E2", "E3", "S2"],
+    "include_2rep_variant": true,
+    "_tags": "spec 3.2; 2-rep variant (first 2 of the 8 repetitions of the same trials) included unless removed by the spec 3.9 cut order (G1 decision, DESIGN_SIM.md)"
+  },
+
+  "hq1": {
+    "modality": "meg", "inverse": "MNE", "level": "E2", "code": "mixed",
+    "sites": ["HG", "STG", "IFG"], "radii_mm": [5.0, 15.0],
+    "test_a": "one-sided Wilcoxon signed-rank on geodesic PLE (M2 - U1) in realisations where both detect, alpha 0.05, H1: M2 < U1",
+    "test_b": "rate of false-containing outcomes (true+false or only false) M2 - U1, 95% percentile bootstrap CI over realisations, 10000 resamples",
+    "n_boot": 10000,
+    "supported_rule": "p_a < 0.05 and CI_b upper < +0.05",
+    "reversed_rule": "one-sided p (U1 < M2) < 0.05",
+    "_tags": "spec 3.6"
+  },
+
+  "arms": {
+    "two_source": {"strong": {"site": "HG", "radius_mm": 15.0, "code": "uniform", "level": "E2"},
+                   "weak":   {"site": "STG", "radius_mm": 15.0, "code": "pure_pattern", "energy_factor": 0.5},
+                   "modalities": ["meg", "eeg"], "inverse": "MNE", "R": 25},
+    "misspec": {"code": "mixed", "level": "E2", "site": "HG", "radius_mm": 15.0,
+                "form": "fm = w_true*f + w_indep*g, w_indep = sqrt(1 - w_true^2), g = seeded independent draw, then column z-score (DV-B8)",
+                "w_true": 0.711090972829339, "w_indep": 0.7031000130569081, "target_rho": 0.5, "rho_tolerance": 0.05, "solve_bracket": [0.3, 0.95],
+                "spec_example_weights": [0.6, 0.8],
+                "modalities": ["meg", "eeg"], "inverse": "MNE", "R": 25},
+    "_tags": "spec 3.7; patch sizes / site of the misspecification arm: open"
+  },
+
+  "q2": {
+    "code": "mixed", "level": "E2", "sites": ["HG", "STG"], "radius_mm": 15.0,
+    "modalities": ["meg", "eeg"], "inverse": "MNE", "R": 25,
+    "covariances": ["shrunk", "isotropic", "empirical"],
+    "searchlight_radii_mm": [10.0, 15.0, 20.0, 25.0, 35.0],
+    "fidelity_reference": "model RDM (primary); noise-free patch-activity RDM (secondary)",
+    "n_boot_front": 1000,
+    "normalisations": {"full": "M2", "diagonal": "M2d", "none": "M2e"},
+    "normalisation_note": "third factor 'within-searchlight noise normalisation' (spec 3.6 amended, DV-B10)",
+    "n_stored_bootstrap_fronts": 100,
+    "main_effects": "marginal means over the other factors of fidelity, SD and geodesic PLE per level of covariance, radius and normalisation, with 95 % bootstrap CIs over realisations (FIX-B9)",
+    "_tags": "spec 3.8; normalisation factor: DV-B10"
+  },
+
+  "fig2d_export": {
+    "modalities": ["meg", "eeg"],
+    "kernel": "MNE",
+    "sites_radius_mm": [["STG", 15.0], ["HG", 15.0]],
+    "primary_site": "STG",
+    "level": "E2",
+    "codes": ["uniform", "pure_pattern"],
+    "maps": ["U1", "F", "U3", "M1", "M2", "M2e", "M2d"],
+    "content": "mean over R of the group maps; each also divided by its max-statistic threshold; PSF mean (psfmean) and truth region",
+    "selected_realisation_rule": "the realisation whose M2 geodesic PLE equals the cell median (lower median if R even; ties -> lowest r)",
+    "_tags": "FIX-B11; fixed before any grid result (codes: R5 plan Fig 2d, w=0 uniform / w=1 pure pattern; STG primary because pure-pattern HG fields cancel, known from G1 physics)"
+  },
+
+  "smoke": {
+    "high_snr_Q_factor_of_max_pilot_Q": 2.0,
+    "snr_ladder_factors_of_Q_E3": [1.0, 3.0, 9.0],
+    "snr_ladder_R": 3,
+    "plateau_fraction_of_max": 0.8,
+    "_tags": "G1 smoke tests only (open)"
+  },
+
+  "compute": {
+    "max_workers": 12,
+    "max_ram_gb": 120,
+    "budget_hours": 36.0,
+    "load_halve_threshold": 26.0,
+    "free_mem_halve_pct": 40,
+    "blas_threads": 1,
+    "nice": 10,
+    "cut_order": [
+      "dspm_only_hq1_primary",
+      "R_25_to_15",
+      "drop_2rep_variant",
+      "drop_IFG_5mm",
+      "q2_radii_10_20_35",
+      "eeg_arms_mne_only"
+    ],
+    "_tags": "spec 1 R2 and 3.9"
+  }
+}

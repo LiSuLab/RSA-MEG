@@ -1,0 +1,246 @@
+{
+ "tolerance": 0.001,
+ "tolerance_flagged": 0.02,
+ "deviation": "DV-B4",
+ "subjects": {
+  "E1_meg": {
+   "cache": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/derivatives/E1/sensors_approved_v1/run2_preprocessed_raw.fif",
+   "n_samples": 6200,
+   "sfreq": 200.0,
+   "saved_nfree": 6199,
+   "reproduce_shrunk_relerr_tstep0.2": 5.479503888965478e-05,
+   "reproduced": true,
+   "approximate": false,
+   "empirical_written": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/emp_cov/E1_meg_empirical-cov.fif",
+   "empirical_vs_shrunk_relerr": 0.06482755693518816,
+   "interval_source": "operators_manifest rank_evidence.noise_intervals_raw_start_seconds"
+  },
+  "E2_meg": {
+   "cache": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/derivatives/E2/sensors_approved_v1/run1_preprocessed_raw.fif",
+   "n_samples": 11600,
+   "sfreq": 200.0,
+   "saved_nfree": 11599,
+   "reproduce_shrunk_relerr_tstep0.2": 0.00045783061299799546,
+   "reproduced": true,
+   "approximate": false,
+   "empirical_written": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/emp_cov/E2_meg_empirical-cov.fif",
+   "empirical_vs_shrunk_relerr": 0.0758315910592207,
+   "interval_source": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/derivatives/E2/modality_meg_source_v1/operators_nominal_output_v1/run1_meg_operators_v1/MEG_noise_qa.json"
+  },
+  "E3_meg": {
+   "cache": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/derivatives/E3/sensors_approved_v1/run2_preprocessed_raw.fif",
+   "n_samples": 5000,
+   "sfreq": 200.0,
+   "saved_nfree": 4999,
+   "reproduce_shrunk_relerr_tstep0.2": 0.0001827654651030324,
+   "reproduced": true,
+   "approximate": false,
+   "empirical_written": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/emp_cov/E3_meg_empirical-cov.fif",
+   "empirical_vs_shrunk_relerr": 0.10521060277997676,
+   "interval_source": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/derivatives/E3/modality_meg_source_v1/operators_nominal_output_v1/run2_meg_operators_v1/MEG_noise_qa.json"
+  },
+  "E4_meg": {
+   "cache": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/derivatives/E4/sensors_approved_v1/run1_preprocessed_raw.fif",
+   "n_samples": 7400,
+   "sfreq": 200.0,
+   "saved_nfree": 7399,
+   "reproduce_shrunk_relerr_tstep0.2": 2.98317138374127e-05,
+   "reproduced": true,
+   "approximate": false,
+   "empirical_written": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/emp_cov/E4_meg_empirical-cov.fif",
+   "empirical_vs_shrunk_relerr": 0.0507918771270391,
+   "interval_source": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/derivatives/E4/modality_meg_source_v1/operators_nominal_output_v1/run1_meg_operators_v1/MEG_noise_qa.json"
+  },
+  "E5_meg": {
+   "cache": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/derivatives/E5/sensors_approved_v1/run1_preprocessed_raw.fif",
+   "n_samples": 7000,
+   "sfreq": 200.0,
+   "saved_nfree": 6999,
+   "reproduce_shrunk_relerr_tstep0.2": 0.0002956652565463446,
+   "reproduced": true,
+   "approximate": false,
+   "empirical_written": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/emp_cov/E5_meg_empirical-cov.fif",
+   "empirical_vs_shrunk_relerr": 0.092442915038311,
+   "interval_source": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/derivatives/E5/modality_meg_source_v1/operators/run1_meg_operators_v1/MEG_noise_qa.json"
+  },
+  "E9_meg": {
+   "cache": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/derivatives/E9/sensors_approved_v1/run1_preprocessed_raw.fif",
+   "n_samples": 9400,
+   "sfreq": 200.0,
+   "saved_nfree": 9399,
+   "reproduce_shrunk_relerr_tstep0.2": 5.7416409190670924e-05,
+   "reproduced": true,
+   "approximate": false,
+   "empirical_written": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/emp_cov/E9_meg_empirical-cov.fif",
+   "empirical_vs_shrunk_relerr": 0.04480063737564787,
+   "interval_source": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/derivatives/E9/modality_meg_source_v1/operators_nominal_output_v1/run1_meg_operators_v1/MEG_noise_qa.json"
+  },
+  "E10_meg": {
+   "cache": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/derivatives/E10/sensors_approved_v1/run1_preprocessed_raw.fif",
+   "n_samples": 9200,
+   "sfreq": 200.0,
+   "saved_nfree": 9199,
+   "reproduce_shrunk_relerr_tstep0.2": 5.459406856321278e-05,
+   "reproduced": true,
+   "approximate": false,
+   "empirical_written": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/emp_cov/E10_meg_empirical-cov.fif",
+   "empirical_vs_shrunk_relerr": 0.05387118505540717,
+   "interval_source": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/derivatives/E10/modality_meg_source_v1/operators_nominal_output_v1/run1_meg_operators_v1/MEG_noise_qa.json"
+  },
+  "E14_meg": {
+   "cache": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/derivatives/E14/sensors_approved_v1/run1_preprocessed_raw.fif",
+   "n_samples": 4600,
+   "sfreq": 200.0,
+   "saved_nfree": 4599,
+   "reproduce_shrunk_relerr_tstep0.2": 0.00010195924149787178,
+   "reproduced": true,
+   "approximate": false,
+   "empirical_written": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/emp_cov/E14_meg_empirical-cov.fif",
+   "empirical_vs_shrunk_relerr": 0.06587559793701354,
+   "interval_source": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/derivatives/E14/modality_meg_source_v1/operators_nominal_output_v1/run1_meg_operators_v1/MEG_noise_qa.json"
+  },
+  "E15_meg": {
+   "cache": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/derivatives/E15/sensors_approved_v1/run1_preprocessed_raw.fif",
+   "n_samples": 4200,
+   "sfreq": 200.0,
+   "saved_nfree": 4199,
+   "reproduce_shrunk_relerr_tstep0.2": 0.00015571611851978003,
+   "reproduced": true,
+   "approximate": false,
+   "empirical_written": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/emp_cov/E15_meg_empirical-cov.fif",
+   "empirical_vs_shrunk_relerr": 0.06521763006226285,
+   "interval_source": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/derivatives/E15/modality_meg_source_v1/operators_nominal_output_v1/run1_meg_operators_v1/MEG_noise_qa.json"
+  },
+  "E17_meg": {
+   "cache": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/derivatives/E17/sensors_approved_v1/run1_preprocessed_raw.fif",
+   "n_samples": 6400,
+   "sfreq": 200.0,
+   "saved_nfree": 6399,
+   "reproduce_shrunk_relerr_tstep0.2": 5.5290461266859263e-05,
+   "reproduced": true,
+   "approximate": false,
+   "empirical_written": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/emp_cov/E17_meg_empirical-cov.fif",
+   "empirical_vs_shrunk_relerr": 0.08099669427424545,
+   "interval_source": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/derivatives/E17/modality_meg_source_v1/operators_nominal_output_v1/run1_meg_operators_v1/MEG_noise_qa.json"
+  },
+  "E18_meg": {
+   "cache": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/derivatives/E18/sensors_approved_v1/run1_preprocessed_raw.fif",
+   "n_samples": 5800,
+   "sfreq": 200.0,
+   "saved_nfree": 5799,
+   "reproduce_shrunk_relerr_tstep0.2": 8.495314920847199e-05,
+   "reproduced": true,
+   "approximate": false,
+   "empirical_written": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/emp_cov/E18_meg_empirical-cov.fif",
+   "empirical_vs_shrunk_relerr": 0.06233133336414741,
+   "interval_source": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/derivatives/E18/modality_meg_source_v1/operators_nominal_output_v1/run1_meg_operators_v1/MEG_noise_qa.json"
+  },
+  "E1_eeg": {
+   "cache": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/derivatives/E1/sensors_approved_v1/run2_preprocessed_raw.fif",
+   "n_samples": 6200,
+   "sfreq": 200.0,
+   "saved_nfree": 6199,
+   "reproduce_shrunk_relerr_tstep0.2": 0.011195400745729221,
+   "reproduced": true,
+   "approximate": true,
+   "empirical_written": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/emp_cov/E1_eeg_empirical-cov.fif",
+   "empirical_vs_shrunk_relerr": 0.04114322401840746,
+   "interval_source": "operators_manifest rank_evidence.noise_intervals_raw_start_seconds"
+  },
+  "E6_eeg": {
+   "n_samples": 4000,
+   "saved_nfree": 3999,
+   "interval_source": "frozen-inputs JSON runs[0].training_intervals",
+   "reproduce_shrunk_relerr_tstep0.2": 0.00015372297320651965,
+   "reproduced": true,
+   "approximate": false,
+   "empirical_written": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/emp_cov/E6_eeg_empirical-cov.fif",
+   "empirical_vs_shrunk_relerr": 0.11787068373948337
+  },
+  "E9_eeg": {
+   "n_samples": 8000,
+   "saved_nfree": 7999,
+   "interval_source": "frozen-inputs JSON runs[0].training_intervals",
+   "reproduce_shrunk_relerr_tstep0.2": 4.671032059511852e-05,
+   "reproduced": true,
+   "approximate": false,
+   "empirical_written": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/emp_cov/E9_eeg_empirical-cov.fif",
+   "empirical_vs_shrunk_relerr": 0.04103006653974282
+  },
+  "E10_eeg": {
+   "n_samples": 6800,
+   "saved_nfree": 6799,
+   "interval_source": "frozen-inputs JSON runs[0].training_intervals",
+   "reproduce_shrunk_relerr_tstep0.2": 0.00011226734258052489,
+   "reproduced": true,
+   "approximate": false,
+   "empirical_written": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/emp_cov/E10_eeg_empirical-cov.fif",
+   "empirical_vs_shrunk_relerr": 0.022111466287787183
+  },
+  "E11_eeg": {
+   "n_samples": 8200,
+   "saved_nfree": 8199,
+   "interval_source": "frozen-inputs JSON runs[0].training_intervals",
+   "reproduce_shrunk_relerr_tstep0.2": 0.00034855770767438035,
+   "reproduced": true,
+   "approximate": false,
+   "empirical_written": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/emp_cov/E11_eeg_empirical-cov.fif",
+   "empirical_vs_shrunk_relerr": 0.0570818237282143
+  },
+  "E18_eeg": {
+   "n_samples": 14800,
+   "saved_nfree": 14799,
+   "interval_source": "frozen-inputs JSON runs[0].training_intervals",
+   "reproduce_shrunk_relerr_tstep0.2": 2.443325890080571e-08,
+   "reproduced": true,
+   "approximate": false,
+   "empirical_written": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/emp_cov/E18_eeg_empirical-cov.fif",
+   "empirical_vs_shrunk_relerr": 9.652611795639623e-05
+  }
+ },
+ "meg_all_reproduced": true,
+ "meg_reproduced_subjects": [
+  "E1",
+  "E2",
+  "E3",
+  "E4",
+  "E5",
+  "E9",
+  "E10",
+  "E14",
+  "E15",
+  "E17",
+  "E18"
+ ],
+ "eeg_all_reproduced": true,
+ "eeg_reproduced_subjects": [
+  "E1",
+  "E6",
+  "E9",
+  "E10",
+  "E11",
+  "E18"
+ ],
+ "decision": {
+  "meg": "empirical arm RUN for this modality",
+  "eeg": "empirical arm RUN for this modality"
+ },
+ "provenance": {
+  "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/code/build_empirical_cov.py",
+  "script_md5": "a70615b4f71fb0ee662abd50e6eb1694",
+  "simlib_md5": {
+   "common.py": "c9054b23ff5b31e0f4d72ab431e14256",
+   "geometry.py": "d6fa1492e4aba8f125c48dcadbadeec4"
+  },
+  "config_md5": "6c0927359adbe9149e4b0329a6259290",
+  "inputs_md5": {},
+  "start_utc": "2026-12-04T13:50:00+00:00",
+  "end_utc": "2026-12-04T13:50:17+00:00",
+  "host": "Mac-Studio.local",
+  "n_workers": 1,
+  "python": "3.13.9",
+  "numpy": "2.3.3",
+  "mne": "1.10.2",
+  "scipy": "1.16.2"
+ }
+}

@@ -1,0 +1,905 @@
+{
+  "item": "D7 / IR075",
+  "question": "Did the v2 \"isotropic\" source results silently use the shrunk operator through a fallback?",
+  "code": {
+    "v2_05": {
+      "md5": "3dd38fc3f8c30d3007070ea2c844c880",
+      "lines": {
+        "iso_runs\\.append": [
+          {
+            "line": 528,
+            "text": "iso_runs.append(X_iso_fs)"
+          },
+          {
+            "line": 530,
+            "text": "iso_runs.append(X_shrunk_fs)"
+          }
+        ],
+        "if op_dir\\.exists": [
+          {
+            "line": 487,
+            "text": "if op_dir.exists():"
+          }
+        ],
+        "support_trace_isotropic_full_eeg_source": [],
+        "make_inverse_operator": [
+          {
+            "line": 507,
+            "text": "inv_iso = mne.minimum_norm.make_inverse_operator("
+          }
+        ],
+        "cov_iso = ": [
+          {
+            "line": 506,
+            "text": "cov_iso = mne.Covariance(C_iso, list(cov['names']), list(cov['bads']), cov['projs'], int(cov['nfree']))"
+          }
+        ],
+        "actual_nave": [
+          {
+            "line": 517,
+            "text": "naves = g_data['actual_nave'] if 'actual_nave' in g_data.files else np.ones(64, dtype=int)"
+          }
+        ]
+      }
+    },
+    "v2_06": {
+      "md5": "6b86862ef858a046dea03e23139b9ef8",
+      "lines": {
+        "support_trace_isotropic": [
+          {
+            "line": 505,
+            "text": "inv_iso = mne.minimum_norm.read_inverse_operator(str(d / f\"{run}_support_trace_isotropic-inv.fif\"), verbose=False)"
+          },
+          {
+            "line": 596,
+            "text": "\"\"\"Load pooled 2-run EEG sensor data and both saved_loo_shrunk and support_trace_isotropic source reconstructions.\"\"\""
+          },
+          {
+            "line": 609,
+            "text": "f_is = d_src / f\"{run}_support_trace_isotropic_full_eeg_source.npz\""
+          }
+        ],
+        "except": [
+          {
+            "line": 113,
+            "text": "except Exception:"
+          }
+        ],
+        "fallback": [],
+        "make_inverse_operator\\(": [
+          {
+            "line": 444,
+            "text": "inv_iso = mne.minimum_norm.make_inverse_operator("
+          },
+          {
+            "line": 494,
+            "text": "inv_iso = mne.minimum_norm.make_inverse_operator("
+          }
+        ]
+      }
+    },
+    "v2_01": {
+      "md5": "cfb5871cf1683c98addbfe9f8680b08d",
+      "lines": {
+        "_isotropic-inv": [
+          {
+            "line": 550,
+            "text": "meg_iso_inv_p = sub_op_dir / f\"{sub}_meg_isotropic-inv.fif\""
+          },
+          {
+            "line": 557,
+            "text": "eeg_iso_inv_p = sub_op_dir / f\"{sub}_eeg_isotropic-inv.fif\""
+          },
+          {
+            "line": 635,
+            "text": "safe_symlink(op_dir / f\"{run_id}_support_trace_isotropic-inv.fif\", eeg_iso_inv_p)"
+          }
+        ],
+        "safe_symlink\\(.*isotropic": [
+          {
+            "line": 635,
+            "text": "safe_symlink(op_dir / f\"{run_id}_support_trace_isotropic-inv.fif\", eeg_iso_inv_p)"
+          }
+        ],
+        "make_isotropic_covariance\\(": [
+          {
+            "line": 433,
+            "text": "def make_isotropic_covariance(shrunk_cov: mne.Covariance, info: mne.Info) -> mne.Covariance:"
+          },
+          {
+            "line": 576,
+            "text": "meg_iso_cov = make_isotropic_covariance(meg_shrunk_cov, meg_info)"
+          },
+          {
+            "line": 615,
+            "text": "eeg_iso_cov = make_isotropic_covariance(eeg_shrunk_cov, eeg_info)"
+          },
+          {
+            "line": 649,
+            "text": "eeg_iso_cov = make_isotropic_covariance(eeg_shrunk_cov, eeg_info)"
+          }
+        ]
+      }
+    },
+    "reading": "v2_05 MEG: the isotropic arm is rebuilt per run (make_inverse_operator from the run operator directory with a per-type mean-variance diagonal covariance); if the run operator directory is missing, the shrunk source estimate is appended to the isotropic arm without any message (iso_runs.append(X_shrunk_fs)). v2_05 EEG: the isotropic arm reads separate *_support_trace_isotropic_full_eeg_source.npz files; no fallback branch (a missing file would raise). v2_06 EEG: both operators read from separate files; runs lacking either file are skipped. v2_01 EEG: operators/<S>/<S>_eeg_isotropic-inv.fif is a symlink to the bounded pipeline run1_support_trace_isotropic-inv.fif."
+  },
+  "meg": {
+    "per_subject": {
+      "E2": {
+        "source_runs_loaded": [
+          "run1",
+          "run2",
+          "run3"
+        ],
+        "runs_without_operator_dir": [],
+        "fallback_reached": false
+      },
+      "E3": {
+        "source_runs_loaded": [
+          "run2",
+          "run3"
+        ],
+        "runs_without_operator_dir": [],
+        "fallback_reached": false
+      },
+      "E4": {
+        "source_runs_loaded": [
+          "run1",
+          "run3"
+        ],
+        "runs_without_operator_dir": [],
+        "fallback_reached": false
+      },
+      "E9": {
+        "source_runs_loaded": [
+          "run1",
+          "run3"
+        ],
+        "runs_without_operator_dir": [],
+        "fallback_reached": false
+      },
+      "E10": {
+        "source_runs_loaded": [
+          "run1",
+          "run2",
+          "run3"
+        ],
+        "runs_without_operator_dir": [],
+        "fallback_reached": false
+      },
+      "E14": {
+        "source_runs_loaded": [
+          "run1",
+          "run3"
+        ],
+        "runs_without_operator_dir": [],
+        "fallback_reached": false
+      },
+      "E15": {
+        "source_runs_loaded": [
+          "run1",
+          "run3"
+        ],
+        "runs_without_operator_dir": [],
+        "fallback_reached": false
+      },
+      "E17": {
+        "source_runs_loaded": [
+          "run1",
+          "run2",
+          "run3"
+        ],
+        "runs_without_operator_dir": [],
+        "fallback_reached": false
+      },
+      "E18": {
+        "source_runs_loaded": [
+          "run1",
+          "run3"
+        ],
+        "runs_without_operator_dir": [],
+        "fallback_reached": false
+      }
+    },
+    "fallback_reached_any": false
+  },
+  "eeg": {
+    "E6": {
+      "files": {
+        "run1": {
+          "md5_shrunk": "5a4165e14855df7733f2fd1481994415",
+          "md5_isotropic": "3f1cc2afe13e61201ee8af6ec37843db",
+          "identical_files": false,
+          "data_rel_diff_iso_vs_shrunk": 0.6277292334290575,
+          "data_corr_iso_vs_shrunk": 0.8603135985792648,
+          "same_feature_ids": true
+        },
+        "run3": {
+          "md5_shrunk": "a937e5b51c4023729056ae16c496f2c5",
+          "md5_isotropic": "985793b716fc44c7aa9322ea8502461e",
+          "identical_files": false,
+          "data_rel_diff_iso_vs_shrunk": 0.6897684787725994,
+          "data_corr_iso_vs_shrunk": 0.8055571101893334,
+          "same_feature_ids": true
+        }
+      },
+      "operators": {
+        "run1": {
+          "real_paths": [
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E6/run1_saved_loo_shrunk-inv.fif",
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E6/run1_support_trace_isotropic-inv.fif"
+          ],
+          "identical_files": false,
+          "noise_cov_rel_diff": 0.97085438783521,
+          "source_cov_rel_diff": 0.06922450529728627,
+          "noise_cov_offdiag_energy_fraction": {
+            "shrunk": 0.8827194309544316,
+            "isotropic": 0.029877052696372468
+          },
+          "kernel_rel_diff": 0.6700693659165778,
+          "same_channels": true
+        },
+        "run3": {
+          "real_paths": [
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E6/run3_saved_loo_shrunk-inv.fif",
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E6/run3_support_trace_isotropic-inv.fif"
+          ],
+          "identical_files": false,
+          "noise_cov_rel_diff": 0.9409308315775318,
+          "source_cov_rel_diff": 0.3318961592978671,
+          "noise_cov_offdiag_energy_fraction": {
+            "shrunk": 0.8376184445152751,
+            "isotropic": 0.029877052696372464
+          },
+          "kernel_rel_diff": 0.7000974737947561,
+          "same_channels": true
+        }
+      },
+      "generation": {
+        "run1": {
+          "K_shrunk_x_sensor__vs__stored_shrunk_file": 0.999999999999997,
+          "K_shrunk_x_sensor__vs__stored_isotropic_file": 0.8619161906137494,
+          "K_isotropic_x_sensor__vs__stored_shrunk_file": 0.8619161878855046,
+          "K_isotropic_x_sensor__vs__stored_isotropic_file": 0.9999999999999978
+        },
+        "run3": {
+          "K_shrunk_x_sensor__vs__stored_shrunk_file": 0.9999999999999989,
+          "K_shrunk_x_sensor__vs__stored_isotropic_file": 0.8466202558510623,
+          "K_isotropic_x_sensor__vs__stored_shrunk_file": 0.8466202564375145,
+          "K_isotropic_x_sensor__vs__stored_isotropic_file": 0.9999999999999991
+        }
+      },
+      "v2_operators_dir": {
+        "shrunk": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E6/run1_saved_loo_shrunk-inv.fif",
+        "isotropic": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E6/run1_support_trace_isotropic-inv.fif"
+      }
+    },
+    "E9": {
+      "files": {
+        "run1": {
+          "md5_shrunk": "415a8786a23f01e6111804d966d31069",
+          "md5_isotropic": "b51020f291e837098fa871948af36fba",
+          "identical_files": false,
+          "data_rel_diff_iso_vs_shrunk": 0.7273854565626451,
+          "data_corr_iso_vs_shrunk": 0.7004633431984815,
+          "same_feature_ids": true
+        },
+        "run2": {
+          "md5_shrunk": "65e9bffa7ae262594a24d3c1cbd7bd26",
+          "md5_isotropic": "a8ec9d3b843aa990c2a0b66bf67dc98d",
+          "identical_files": false,
+          "data_rel_diff_iso_vs_shrunk": 0.6799626560216466,
+          "data_corr_iso_vs_shrunk": 0.7392105538061162,
+          "same_feature_ids": true
+        },
+        "run3": {
+          "md5_shrunk": "ea5b813521595157d3decce5facc0f20",
+          "md5_isotropic": "9596622605298fe79d4ae6865124deaa",
+          "identical_files": false,
+          "data_rel_diff_iso_vs_shrunk": 0.6786644895269337,
+          "data_corr_iso_vs_shrunk": 0.7367656448749466,
+          "same_feature_ids": true
+        },
+        "run4": {
+          "md5_shrunk": "4d3d05c2e07e16b8f515675ec2d745ee",
+          "md5_isotropic": "a1a7ed48bafd5269bda3d38ea6529bf9",
+          "identical_files": false,
+          "data_rel_diff_iso_vs_shrunk": 0.7278815824836422,
+          "data_corr_iso_vs_shrunk": 0.6863032931098695,
+          "same_feature_ids": true
+        }
+      },
+      "operators": {
+        "run1": {
+          "real_paths": [
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E9/run1_saved_loo_shrunk-inv.fif",
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E9/run1_support_trace_isotropic-inv.fif"
+          ],
+          "identical_files": false,
+          "noise_cov_rel_diff": 0.9416441346936183,
+          "source_cov_rel_diff": 0.04836149028595898,
+          "noise_cov_offdiag_energy_fraction": {
+            "shrunk": 0.765981527498554,
+            "isotropic": 0.029961988470827323
+          },
+          "kernel_rel_diff": 0.7492883661257598,
+          "same_channels": true
+        },
+        "run2": {
+          "real_paths": [
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E9/run2_saved_loo_shrunk-inv.fif",
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E9/run2_support_trace_isotropic-inv.fif"
+          ],
+          "identical_files": false,
+          "noise_cov_rel_diff": 0.9001792436108632,
+          "source_cov_rel_diff": 0.012106502155183742,
+          "noise_cov_offdiag_energy_fraction": {
+            "shrunk": 0.5038288622335123,
+            "isotropic": 0.02996198847082732
+          },
+          "kernel_rel_diff": 0.7530616762443323,
+          "same_channels": true
+        },
+        "run3": {
+          "real_paths": [
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E9/run3_saved_loo_shrunk-inv.fif",
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E9/run3_support_trace_isotropic-inv.fif"
+          ],
+          "identical_files": false,
+          "noise_cov_rel_diff": 0.9385842197666769,
+          "source_cov_rel_diff": 0.10074990527887237,
+          "noise_cov_offdiag_energy_fraction": {
+            "shrunk": 0.7311909215203162,
+            "isotropic": 0.02996198847082732
+          },
+          "kernel_rel_diff": 0.7270457851954031,
+          "same_channels": true
+        },
+        "run4": {
+          "real_paths": [
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E9/run4_saved_loo_shrunk-inv.fif",
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E9/run4_support_trace_isotropic-inv.fif"
+          ],
+          "identical_files": false,
+          "noise_cov_rel_diff": 0.9442125862451616,
+          "source_cov_rel_diff": 0.49662595934484544,
+          "noise_cov_offdiag_energy_fraction": {
+            "shrunk": 0.7914276036016,
+            "isotropic": 0.029961988470827313
+          },
+          "kernel_rel_diff": 0.7976583923053633,
+          "same_channels": true
+        }
+      },
+      "generation": {
+        "run1": {
+          "K_shrunk_x_sensor__vs__stored_shrunk_file": 0.9999999999999982,
+          "K_shrunk_x_sensor__vs__stored_isotropic_file": 0.705139437303005,
+          "K_isotropic_x_sensor__vs__stored_shrunk_file": 0.7051394427261017,
+          "K_isotropic_x_sensor__vs__stored_isotropic_file": 0.999999999999998
+        },
+        "run2": {
+          "K_shrunk_x_sensor__vs__stored_shrunk_file": 0.9999999999999984,
+          "K_shrunk_x_sensor__vs__stored_isotropic_file": 0.743405789271324,
+          "K_isotropic_x_sensor__vs__stored_shrunk_file": 0.7434057852503015,
+          "K_isotropic_x_sensor__vs__stored_isotropic_file": 0.9999999999999978
+        },
+        "run3": {
+          "K_shrunk_x_sensor__vs__stored_shrunk_file": 0.9999999999999991,
+          "K_shrunk_x_sensor__vs__stored_isotropic_file": 0.7513320301479935,
+          "K_isotropic_x_sensor__vs__stored_shrunk_file": 0.7513320293746294,
+          "K_isotropic_x_sensor__vs__stored_isotropic_file": 0.9999999999999979
+        },
+        "run4": {
+          "K_shrunk_x_sensor__vs__stored_shrunk_file": 0.9999999999999973,
+          "K_shrunk_x_sensor__vs__stored_isotropic_file": 0.6990514129254944,
+          "K_isotropic_x_sensor__vs__stored_shrunk_file": 0.6990514072153486,
+          "K_isotropic_x_sensor__vs__stored_isotropic_file": 0.9999999999999993
+        }
+      },
+      "v2_operators_dir": {
+        "shrunk": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E9/run1_saved_loo_shrunk-inv.fif",
+        "isotropic": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E9/run1_support_trace_isotropic-inv.fif"
+      }
+    },
+    "E10": {
+      "files": {
+        "run1": {
+          "md5_shrunk": "4063cc4bab3aed2b85abd4ced63ecb02",
+          "md5_isotropic": "53da00806a13563f177dfaf7b71e7507",
+          "identical_files": false,
+          "data_rel_diff_iso_vs_shrunk": 0.7229813262897833,
+          "data_corr_iso_vs_shrunk": 0.7343071564604939,
+          "same_feature_ids": true
+        },
+        "run2": {
+          "md5_shrunk": "d7fcb4490f91d63160460c76cc7f2c72",
+          "md5_isotropic": "40395b203def2f31766f01eb34aec0ad",
+          "identical_files": false,
+          "data_rel_diff_iso_vs_shrunk": 0.7692192386418978,
+          "data_corr_iso_vs_shrunk": 0.6764842909826397,
+          "same_feature_ids": true
+        }
+      },
+      "operators": {
+        "run1": {
+          "real_paths": [
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E10/run1_saved_loo_shrunk-inv.fif",
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E10/run1_support_trace_isotropic-inv.fif"
+          ],
+          "identical_files": false,
+          "noise_cov_rel_diff": 0.9774048321421854,
+          "source_cov_rel_diff": 0.6103034288967324,
+          "noise_cov_offdiag_energy_fraction": {
+            "shrunk": 0.9013318123309029,
+            "isotropic": 0.02946345138967953
+          },
+          "kernel_rel_diff": 0.766356699199727,
+          "same_channels": true
+        },
+        "run2": {
+          "real_paths": [
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E10/run2_saved_loo_shrunk-inv.fif",
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E10/run2_support_trace_isotropic-inv.fif"
+          ],
+          "identical_files": false,
+          "noise_cov_rel_diff": 0.9775836586318091,
+          "source_cov_rel_diff": 0.7427391415467269,
+          "noise_cov_offdiag_energy_fraction": {
+            "shrunk": 0.9087633912639559,
+            "isotropic": 0.02946345138967951
+          },
+          "kernel_rel_diff": 0.7835181257361364,
+          "same_channels": true
+        }
+      },
+      "generation": {
+        "run1": {
+          "K_shrunk_x_sensor__vs__stored_shrunk_file": 0.999999999999997,
+          "K_shrunk_x_sensor__vs__stored_isotropic_file": 0.7709716812015919,
+          "K_isotropic_x_sensor__vs__stored_shrunk_file": 0.7709716852677289,
+          "K_isotropic_x_sensor__vs__stored_isotropic_file": 0.9999999999999976
+        },
+        "run2": {
+          "K_shrunk_x_sensor__vs__stored_shrunk_file": 0.9999999999999972,
+          "K_shrunk_x_sensor__vs__stored_isotropic_file": 0.7173123239839512,
+          "K_isotropic_x_sensor__vs__stored_shrunk_file": 0.7173123239612986,
+          "K_isotropic_x_sensor__vs__stored_isotropic_file": 0.9999999999999973
+        }
+      },
+      "v2_operators_dir": {
+        "shrunk": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E10/run1_saved_loo_shrunk-inv.fif",
+        "isotropic": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E10/run1_support_trace_isotropic-inv.fif"
+      }
+    },
+    "E11": {
+      "files": {
+        "run1": {
+          "md5_shrunk": "1a4141ead41be595a566277fea238829",
+          "md5_isotropic": "5edebd5ade0040ee27a52d4fc133f4f5",
+          "identical_files": false,
+          "data_rel_diff_iso_vs_shrunk": 0.7313597042350226,
+          "data_corr_iso_vs_shrunk": 0.7571417538157608,
+          "same_feature_ids": true
+        },
+        "run2": {
+          "md5_shrunk": "618c4d3bf1db36e035a2688c27f8a08c",
+          "md5_isotropic": "e860159dd44df6b745a8b9d5b8fe1f78",
+          "identical_files": false,
+          "data_rel_diff_iso_vs_shrunk": 0.6825926782480053,
+          "data_corr_iso_vs_shrunk": 0.8044198125196275,
+          "same_feature_ids": true
+        },
+        "run3": {
+          "md5_shrunk": "0d726a10c8ad412f97b8cd0bf024fe5d",
+          "md5_isotropic": "daefcc49c2af2d3d147ac758ae7fe4e4",
+          "identical_files": false,
+          "data_rel_diff_iso_vs_shrunk": 0.7348669029137082,
+          "data_corr_iso_vs_shrunk": 0.7371690433004972,
+          "same_feature_ids": true
+        },
+        "run4": {
+          "md5_shrunk": "e851c34d7f0663f09992639741964fe1",
+          "md5_isotropic": "412e3795b3f59f7be55fcfc3fde911b8",
+          "identical_files": false,
+          "data_rel_diff_iso_vs_shrunk": 0.7121315255424662,
+          "data_corr_iso_vs_shrunk": 0.7604040698280108,
+          "same_feature_ids": true
+        }
+      },
+      "operators": {
+        "run1": {
+          "real_paths": [
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E11/run1_saved_loo_shrunk-inv.fif",
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E11/run1_support_trace_isotropic-inv.fif"
+          ],
+          "identical_files": false,
+          "noise_cov_rel_diff": 0.9380412745503409,
+          "source_cov_rel_diff": 0.1275538044582267,
+          "noise_cov_offdiag_energy_fraction": {
+            "shrunk": 0.7189564912029632,
+            "isotropic": 0.03014677253236046
+          },
+          "kernel_rel_diff": 0.7465573992191714,
+          "same_channels": true
+        },
+        "run2": {
+          "real_paths": [
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E11/run2_saved_loo_shrunk-inv.fif",
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E11/run2_support_trace_isotropic-inv.fif"
+          ],
+          "identical_files": false,
+          "noise_cov_rel_diff": 0.9358400686191225,
+          "source_cov_rel_diff": 0.23575765316994882,
+          "noise_cov_offdiag_energy_fraction": {
+            "shrunk": 0.8141768351094801,
+            "isotropic": 0.030146772532360464
+          },
+          "kernel_rel_diff": 0.7488037573655562,
+          "same_channels": true
+        },
+        "run3": {
+          "real_paths": [
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E11/run3_saved_loo_shrunk-inv.fif",
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E11/run3_support_trace_isotropic-inv.fif"
+          ],
+          "identical_files": false,
+          "noise_cov_rel_diff": 0.93920705532613,
+          "source_cov_rel_diff": 0.1346317206193037,
+          "noise_cov_offdiag_energy_fraction": {
+            "shrunk": 0.7105563856056176,
+            "isotropic": 0.030146772532360453
+          },
+          "kernel_rel_diff": 0.7892870723371334,
+          "same_channels": true
+        },
+        "run4": {
+          "real_paths": [
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E11/run4_saved_loo_shrunk-inv.fif",
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E11/run4_support_trace_isotropic-inv.fif"
+          ],
+          "identical_files": false,
+          "noise_cov_rel_diff": 0.9391815961450791,
+          "source_cov_rel_diff": 0.09988110135809017,
+          "noise_cov_offdiag_energy_fraction": {
+            "shrunk": 0.6691394179106096,
+            "isotropic": 0.03014677253236046
+          },
+          "kernel_rel_diff": 0.7807507613389209,
+          "same_channels": true
+        }
+      },
+      "generation": {
+        "run1": {
+          "K_shrunk_x_sensor__vs__stored_shrunk_file": 0.9999999999999984,
+          "K_shrunk_x_sensor__vs__stored_isotropic_file": 0.7886701761666559,
+          "K_isotropic_x_sensor__vs__stored_shrunk_file": 0.7886701762688162,
+          "K_isotropic_x_sensor__vs__stored_isotropic_file": 0.9999999999999976
+        },
+        "run2": {
+          "K_shrunk_x_sensor__vs__stored_shrunk_file": 0.9999999999999972,
+          "K_shrunk_x_sensor__vs__stored_isotropic_file": 0.7975415414016882,
+          "K_isotropic_x_sensor__vs__stored_shrunk_file": 0.7975415430274537,
+          "K_isotropic_x_sensor__vs__stored_isotropic_file": 0.9999999999999981
+        },
+        "run3": {
+          "K_shrunk_x_sensor__vs__stored_shrunk_file": 0.9999999999999973,
+          "K_shrunk_x_sensor__vs__stored_isotropic_file": 0.7415731161440611,
+          "K_isotropic_x_sensor__vs__stored_shrunk_file": 0.741573115628142,
+          "K_isotropic_x_sensor__vs__stored_isotropic_file": 0.999999999999998
+        },
+        "run4": {
+          "K_shrunk_x_sensor__vs__stored_shrunk_file": 0.9999999999999962,
+          "K_shrunk_x_sensor__vs__stored_isotropic_file": 0.769785686915412,
+          "K_isotropic_x_sensor__vs__stored_shrunk_file": 0.769785686853645,
+          "K_isotropic_x_sensor__vs__stored_isotropic_file": 0.9999999999999983
+        }
+      },
+      "v2_operators_dir": {
+        "shrunk": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E11/run1_saved_loo_shrunk-inv.fif",
+        "isotropic": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E11/run1_support_trace_isotropic-inv.fif"
+      }
+    },
+    "E18": {
+      "files": {
+        "run2": {
+          "md5_shrunk": "ba72711b42ea30f09039bfad6f8d6c7e",
+          "md5_isotropic": "112000dc255dbed01774cd44cf939186",
+          "identical_files": false,
+          "data_rel_diff_iso_vs_shrunk": 0.6627973225542294,
+          "data_corr_iso_vs_shrunk": 0.7877073737430073,
+          "same_feature_ids": true
+        },
+        "run3": {
+          "md5_shrunk": "ea3908b73bce116ce5a43d7bcddd4cc3",
+          "md5_isotropic": "f55e8e69a978fc9a6f28de83530c2c70",
+          "identical_files": false,
+          "data_rel_diff_iso_vs_shrunk": 0.7171110469459157,
+          "data_corr_iso_vs_shrunk": 0.7549928056939658,
+          "same_feature_ids": true
+        },
+        "run4": {
+          "md5_shrunk": "fc8a2674f0acfeea52dee9cf56701d72",
+          "md5_isotropic": "5280af4933b2b1f4412bff10f7decf94",
+          "identical_files": false,
+          "data_rel_diff_iso_vs_shrunk": 0.7060774049977308,
+          "data_corr_iso_vs_shrunk": 0.7483578438547835,
+          "same_feature_ids": true
+        }
+      },
+      "operators": {
+        "run2": {
+          "real_paths": [
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E18/run2_saved_loo_shrunk-inv.fif",
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E18/run2_support_trace_isotropic-inv.fif"
+          ],
+          "identical_files": false,
+          "noise_cov_rel_diff": 0.9651595167067551,
+          "source_cov_rel_diff": 0.09023699548728001,
+          "noise_cov_offdiag_energy_fraction": {
+            "shrunk": 0.8683554827323746,
+            "isotropic": 0.029551512146948632
+          },
+          "kernel_rel_diff": 0.7605020598165239,
+          "same_channels": true
+        },
+        "run3": {
+          "real_paths": [
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E18/run3_saved_loo_shrunk-inv.fif",
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E18/run3_support_trace_isotropic-inv.fif"
+          ],
+          "identical_files": false,
+          "noise_cov_rel_diff": 0.9660277528353687,
+          "source_cov_rel_diff": 0.12873271745576853,
+          "noise_cov_offdiag_energy_fraction": {
+            "shrunk": 0.8678974379240668,
+            "isotropic": 0.02955151214694864
+          },
+          "kernel_rel_diff": 0.7747745509643523,
+          "same_channels": true
+        },
+        "run4": {
+          "real_paths": [
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E18/run4_saved_loo_shrunk-inv.fif",
+            "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E18/run4_support_trace_isotropic-inv.fif"
+          ],
+          "identical_files": false,
+          "noise_cov_rel_diff": 0.972122953926297,
+          "source_cov_rel_diff": 0.28054472624147037,
+          "noise_cov_offdiag_energy_fraction": {
+            "shrunk": 0.8817475812158909,
+            "isotropic": 0.02955151214694865
+          },
+          "kernel_rel_diff": 0.7677516256874625,
+          "same_channels": true
+        }
+      },
+      "generation": {
+        "run2": {
+          "K_shrunk_x_sensor__vs__stored_shrunk_file": 0.9999999999999992,
+          "K_shrunk_x_sensor__vs__stored_isotropic_file": 0.8008247427245452,
+          "K_isotropic_x_sensor__vs__stored_shrunk_file": 0.8008247423389614,
+          "K_isotropic_x_sensor__vs__stored_isotropic_file": 0.9999999999999976
+        },
+        "run3": {
+          "K_shrunk_x_sensor__vs__stored_shrunk_file": 0.9999999999999984,
+          "K_shrunk_x_sensor__vs__stored_isotropic_file": 0.7798977467930656,
+          "K_isotropic_x_sensor__vs__stored_shrunk_file": 0.7798977449865114,
+          "K_isotropic_x_sensor__vs__stored_isotropic_file": 0.9999999999999974
+        },
+        "run4": {
+          "K_shrunk_x_sensor__vs__stored_shrunk_file": 0.9999999999999983,
+          "K_shrunk_x_sensor__vs__stored_isotropic_file": 0.7799457802119513,
+          "K_isotropic_x_sensor__vs__stored_shrunk_file": 0.779945779432036,
+          "K_isotropic_x_sensor__vs__stored_isotropic_file": 0.9999999999999978
+        }
+      },
+      "v2_operators_dir": {
+        "shrunk": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E18/run2_saved_loo_shrunk-inv.fif",
+        "isotropic": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E18/run2_support_trace_isotropic-inv.fif"
+      }
+    }
+  },
+  "v2_results_arm_max_abs_diff": {
+    "MEG/HG_sulcal_tangential/model1_loudness": 0.014731286714989755,
+    "MEG/HG_sulcal_tangential/model2_tonotopy": 0.014016416865586025,
+    "MEG/HG_sulcal_tangential/model3_manner": 0.00787624028064158,
+    "MEG/HG_sulcal_tangential/legacy_32band": 0.007808281685966527,
+    "MEG/HG_sulcal_tangential/partial_m2_given_m1": 0.014897464003939802,
+    "MEG/HG_sulcal_tangential/partial_m3_given_m12": 0.007612309540149995,
+    "MEG/Lateral_STG_gyral_radial/model1_loudness": 0.007220983587593214,
+    "MEG/Lateral_STG_gyral_radial/model2_tonotopy": 0.014675834886703792,
+    "MEG/Lateral_STG_gyral_radial/model3_manner": 0.01790980858743586,
+    "MEG/Lateral_STG_gyral_radial/legacy_32band": 0.010663651503608627,
+    "MEG/Lateral_STG_gyral_radial/partial_m2_given_m1": 0.015070242981718562,
+    "MEG/Lateral_STG_gyral_radial/partial_m3_given_m12": 0.018164642284773557,
+    "MEG/BanksSTS/model1_loudness": 0.01357932721863504,
+    "MEG/BanksSTS/model2_tonotopy": 0.011675312309038541,
+    "MEG/BanksSTS/model3_manner": 0.012564156004589728,
+    "MEG/BanksSTS/legacy_32band": 0.012507510715484872,
+    "MEG/BanksSTS/partial_m2_given_m1": 0.011973850883222715,
+    "MEG/BanksSTS/partial_m3_given_m12": 0.012613727282318802,
+    "MEG/Whole_Auditory_Cortex/model1_loudness": 0.007565616309838815,
+    "MEG/Whole_Auditory_Cortex/model2_tonotopy": 0.01485826059650169,
+    "MEG/Whole_Auditory_Cortex/model3_manner": 0.01757687109775008,
+    "MEG/Whole_Auditory_Cortex/legacy_32band": 0.010564467000886466,
+    "MEG/Whole_Auditory_Cortex/partial_m2_given_m1": 0.015167803633932839,
+    "MEG/Whole_Auditory_Cortex/partial_m3_given_m12": 0.017777241253966312,
+    "EEG/HG_sulcal_tangential/model1_loudness": 0.01468709898276326,
+    "EEG/HG_sulcal_tangential/model2_tonotopy": 0.012090635307085797,
+    "EEG/HG_sulcal_tangential/model3_manner": 0.013638428784845526,
+    "EEG/HG_sulcal_tangential/legacy_32band": 0.010706278623898205,
+    "EEG/HG_sulcal_tangential/partial_m2_given_m1": 0.011936566931458161,
+    "EEG/HG_sulcal_tangential/partial_m3_given_m12": 0.013283948964537523,
+    "EEG/Lateral_STG_gyral_radial/model1_loudness": 0.012308548787509872,
+    "EEG/Lateral_STG_gyral_radial/model2_tonotopy": 0.010761445414555272,
+    "EEG/Lateral_STG_gyral_radial/model3_manner": 0.013946489695206255,
+    "EEG/Lateral_STG_gyral_radial/legacy_32band": 0.0114154480136376,
+    "EEG/Lateral_STG_gyral_radial/partial_m2_given_m1": 0.010878268657559325,
+    "EEG/Lateral_STG_gyral_radial/partial_m3_given_m12": 0.013913337013912229,
+    "EEG/BanksSTS/model1_loudness": 0.013035116082599565,
+    "EEG/BanksSTS/model2_tonotopy": 0.01653014688863202,
+    "EEG/BanksSTS/model3_manner": 0.01898516426984128,
+    "EEG/BanksSTS/legacy_32band": 0.017515332716925614,
+    "EEG/BanksSTS/partial_m2_given_m1": 0.01661748354796193,
+    "EEG/BanksSTS/partial_m3_given_m12": 0.01913661581356735,
+    "EEG/Whole_Auditory_Cortex/model1_loudness": 0.010187796088207118,
+    "EEG/Whole_Auditory_Cortex/model2_tonotopy": 0.01029827114686455,
+    "EEG/Whole_Auditory_Cortex/model3_manner": 0.017325635032625613,
+    "EEG/Whole_Auditory_Cortex/legacy_32band": 0.012842201912363602,
+    "EEG/Whole_Auditory_Cortex/partial_m2_given_m1": 0.010228538844552326,
+    "EEG/Whole_Auditory_Cortex/partial_m3_given_m12": 0.017359038677056345
+  },
+  "v2_results_any_identical_arm": false,
+  "v2_logs": {
+    "v2_01.log": {
+      "mtime_epoch_s": 1793963282.7251093,
+      "n_lines": 103,
+      "mentions_fallback": false,
+      "traceback": true
+    },
+    "v2_02.log": {
+      "mtime_epoch_s": 1793962870.644507,
+      "n_lines": 56,
+      "mentions_fallback": false,
+      "traceback": false
+    },
+    "v2_03.log": {
+      "mtime_epoch_s": 1793963221.1274354,
+      "n_lines": 54,
+      "mentions_fallback": false,
+      "traceback": false
+    },
+    "v2_04.log": {
+      "mtime_epoch_s": 1793871198.5989058,
+      "n_lines": 200,
+      "mentions_fallback": false,
+      "traceback": false
+    },
+    "v2_05.log": {
+      "mtime_epoch_s": 1793962216.9065762,
+      "n_lines": 3,
+      "mentions_fallback": false,
+      "traceback": false
+    },
+    "v2_06.log": {
+      "mtime_epoch_s": 1793965090.550729,
+      "n_lines": 59,
+      "mentions_fallback": false,
+      "traceback": false
+    },
+    "v2_07.log": {
+      "mtime_epoch_s": 1793963283.1316764,
+      "n_lines": 4,
+      "mentions_fallback": false,
+      "traceback": false
+    }
+  },
+  "timestamps": {
+    "revision_20261104_v2_experiments/results/v2_soto_meg_eeg_rsa_group_inference_summary.json": 1793962216.6827857,
+    "revision_20261104_v2_experiments/scripts/v2_05_run_soto_meg_eeg_rsa_and_group_inference.py": 1793957922.0,
+    "revision_20261104_v2_experiments/logs/v2_05.log": 1793962216.9065762,
+    "revision_20261104_v2_experiments/logs/v2_01.log": 1793963282.7251093
+  },
+  "verdict": {
+    "MEG": "no",
+    "EEG": "no",
+    "overall": "no",
+    "evidence_summary": {
+      "meg_fallback_branch_exists_in_code": true,
+      "meg_fallback_reached": false,
+      "eeg_identical_arm_files": false,
+      "eeg_iso_file_vs_K_iso_x_sensor_median_r_min": 0.9999999999999973,
+      "eeg_iso_file_vs_K_shrunk_x_sensor_median_r_max": 0.8619161906137494,
+      "v2_results_any_identical_arm": false
+    },
+    "caveat": "The MEG fallback branch is silent (no log line), so its use can only be established from file existence at audit time; operator directories carry earlier timestamps than the v2_05 results, see timestamps."
+  },
+  "provenance": {
+    "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/code/c0_d7_ir075.py",
+    "script_md5": "818896fe29aa3f35c345b3beca5dc4c3",
+    "code_md5": {
+      "baselines.py": "d5b4648912c4fe1fdfc9c892a42c4ea5",
+      "build_models.py": "3a488fa8b0a9937dd7bfdfdc0f52b200",
+      "c0_d7_ir075.py": "818896fe29aa3f35c345b3beca5dc4c3",
+      "c0_inventory.py": "6e17e01b5738bd7b6f01c17a76fa8b6e",
+      "c8_leakage.py": "596f3972fb6457fd35f8a8c6d4e196a0",
+      "common.py": "595331396ae21b718eecd22d4c96cf64",
+      "common_metric.py": "2ff1732366b16a68d58b60b396af88f2",
+      "eeg_iso_diagnostic.py": "bd24eb86650be7534498704308982d3c",
+      "epochs_v3.py": "a97bd0a00c095dd140cc35090e515f43",
+      "example_participant.py": "c06ee55992e787b2f8274c27fed9c52e",
+      "geometry.py": "9765d0ad5a98b893774be72e2ffed4c3",
+      "group_extras.py": "9e9f6f0c44084850b979ebe0f2f3c94f",
+      "group_real.py": "66758f3b701adae512d62247f0f6f58d",
+      "overlap.py": "694685c050a39a2003592f9bebaacc27",
+      "projection.py": "e58e803be49610040953589d15fa0f88",
+      "qc_source_anatomy.py": "536011a278e70f5b7e9f01b97b85bb45",
+      "rsa_core.py": "008a7c1ee615780379f463bdfac8a1df",
+      "run_source.py": "4fe0238ec2c2cb8556ff38810693b29b",
+      "run_subject.py": "ac3c4626869e513a6c989c726575978d",
+      "sensor_extras.py": "93003fcab755f3e296652735da8ead13",
+      "smoke_test.py": "64d10a4c6df45b693e71208758d7b5e2",
+      "stats_real.py": "f66d62ff0ae1321855430f4cea7a1f09",
+      "config_real.json": "b925978bd8692723378944034512c352"
+    },
+    "input_md5": {
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/full_v1/sources/E11/run1_saved_loo_shrunk_full_eeg_source.npz": "1a4141ead41be595a566277fea238829",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/full_v1/sources/E11/run1_support_trace_isotropic_full_eeg_source.npz": "5edebd5ade0040ee27a52d4fc133f4f5",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/full_v1/sources/E11/run2_saved_loo_shrunk_full_eeg_source.npz": "618c4d3bf1db36e035a2688c27f8a08c",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/full_v1/sources/E11/run2_support_trace_isotropic_full_eeg_source.npz": "e860159dd44df6b745a8b9d5b8fe1f78",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/full_v1/sources/E11/run3_saved_loo_shrunk_full_eeg_source.npz": "0d726a10c8ad412f97b8cd0bf024fe5d",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/full_v1/sources/E11/run3_support_trace_isotropic_full_eeg_source.npz": "daefcc49c2af2d3d147ac758ae7fe4e4",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/full_v1/sources/E11/run4_saved_loo_shrunk_full_eeg_source.npz": "e851c34d7f0663f09992639741964fe1",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/full_v1/sources/E11/run4_support_trace_isotropic_full_eeg_source.npz": "412e3795b3f59f7be55fcfc3fde911b8",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/full_v1/sources/E18/run2_saved_loo_shrunk_full_eeg_source.npz": "ba72711b42ea30f09039bfad6f8d6c7e",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/full_v1/sources/E18/run2_support_trace_isotropic_full_eeg_source.npz": "112000dc255dbed01774cd44cf939186",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/full_v1/sources/E18/run3_saved_loo_shrunk_full_eeg_source.npz": "ea3908b73bce116ce5a43d7bcddd4cc3",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/full_v1/sources/E18/run3_support_trace_isotropic_full_eeg_source.npz": "f55e8e69a978fc9a6f28de83530c2c70",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/full_v1/sources/E18/run4_saved_loo_shrunk_full_eeg_source.npz": "fc8a2674f0acfeea52dee9cf56701d72",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/full_v1/sources/E18/run4_support_trace_isotropic_full_eeg_source.npz": "5280af4933b2b1f4412bff10f7decf94",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/full_v1/sources/E6/run1_saved_loo_shrunk_full_eeg_source.npz": "5a4165e14855df7733f2fd1481994415",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/full_v1/sources/E6/run1_support_trace_isotropic_full_eeg_source.npz": "3f1cc2afe13e61201ee8af6ec37843db",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/full_v1/sources/E6/run3_saved_loo_shrunk_full_eeg_source.npz": "a937e5b51c4023729056ae16c496f2c5",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/full_v1/sources/E6/run3_support_trace_isotropic_full_eeg_source.npz": "985793b716fc44c7aa9322ea8502461e",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/full_v1/sources/E9/run1_saved_loo_shrunk_full_eeg_source.npz": "415a8786a23f01e6111804d966d31069",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/full_v1/sources/E9/run1_support_trace_isotropic_full_eeg_source.npz": "b51020f291e837098fa871948af36fba",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/full_v1/sources/E9/run2_saved_loo_shrunk_full_eeg_source.npz": "65e9bffa7ae262594a24d3c1cbd7bd26",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/full_v1/sources/E9/run2_support_trace_isotropic_full_eeg_source.npz": "a8ec9d3b843aa990c2a0b66bf67dc98d",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/full_v1/sources/E9/run3_saved_loo_shrunk_full_eeg_source.npz": "ea5b813521595157d3decce5facc0f20",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/full_v1/sources/E9/run3_support_trace_isotropic_full_eeg_source.npz": "9596622605298fe79d4ae6865124deaa",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/full_v1/sources/E9/run4_saved_loo_shrunk_full_eeg_source.npz": "4d3d05c2e07e16b8f515675ec2d745ee",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/full_v1/sources/E9/run4_support_trace_isotropic_full_eeg_source.npz": "a1a7ed48bafd5269bda3d38ea6529bf9",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/prepared/E10/run1_saved_loo_shrunk_full_eeg_source.npz": "4063cc4bab3aed2b85abd4ced63ecb02",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/prepared/E10/run1_support_trace_isotropic_full_eeg_source.npz": "53da00806a13563f177dfaf7b71e7507",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/prepared/E10/run2_saved_loo_shrunk_full_eeg_source.npz": "d7fcb4490f91d63160460c76cc7f2c72",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_native_full_v4/prepared/E10/run2_support_trace_isotropic_full_eeg_source.npz": "40395b203def2f31766f01eb34aec0ad",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E10/run1_eeg.npz": "b93e9ad0369bc7a0898b899c17f3a894",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E10/run2_eeg.npz": "237c2a67197f8bce7f7fe5b8e4a03873",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E11/run1_eeg.npz": "5f8394fb677d6e9b2ec699984a54211b",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E11/run2_eeg.npz": "163812474c8c70626b99f54b64746ce5",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E11/run3_eeg.npz": "6a248677598400b5cc65ee25c11b02c4",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E11/run4_eeg.npz": "c1d9c04fa87001d077293238e95cde54",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E18/run2_eeg.npz": "ec12b2c6ff1f91b1a3a509dc2492802c",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E18/run3_eeg.npz": "26ff160222b01d328858e317bdec1c34",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E18/run4_eeg.npz": "c8b9dc8cd3b3b34361c15cb9bdb6a372",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E6/run1_eeg.npz": "3d5ccf7eec85fbf76edd06073d056860",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E6/run3_eeg.npz": "4ee64edcc25b41f61b176eb8004fbb16",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E9/run1_eeg.npz": "4c559e4f50ae4e656d30b6826348dde6",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E9/run2_eeg.npz": "13780a0708571560445ef14378a9d71c",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E9/run3_eeg.npz": "bdaa5aa2104b7d2d49dd6b88bba1949d",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/EEG_six_conditional_two_weight_bounded_v1/E9/run4_eeg.npz": "1ac0a334902281791607b288e469b878",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261104_v2_experiments/results/v2_soto_meg_eeg_rsa_group_inference_summary.json": "285a499495effbbcae8fd17581bdf8f1",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261104_v2_experiments/scripts/v2_01_audit_and_build_full_cohort_operators.py": "cfb5871cf1683c98addbfe9f8680b08d",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261104_v2_experiments/scripts/v2_05_run_soto_meg_eeg_rsa_and_group_inference.py": "3dd38fc3f8c30d3007070ea2c844c880",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261104_v2_experiments/scripts/v2_06_group_inverse_and_preprocessing_benchmark.py": "6b86862ef858a046dea03e23139b9ef8"
+    },
+    "start_utc": "2026-12-04T15:21:09.435694Z",
+    "end_utc": "2026-12-04T15:22:19.731194Z",
+    "host": "Mac-Studio.local",
+    "n_workers": 1,
+    "python": "3.13.9",
+    "numpy": "2.3.3",
+    "pid": 14548
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "time_utc": "2026-12-04T19:36:48.857030Z",
+  "n_c8_seeds": 720,
+  "n_duplicates_within_c8": 0,
+  "n_wb_g2_seed_ints": 75225,
+  "wb_file": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/supervisor_scratch/wb_g2_seed_ints.npy",
+  "wb_file_md5": "fb7d103ef3b57fd2805e69f5ed0a6d7d",
+  "collisions_with_wb": [],
+  "models": [
+    "A1",
+    "D_q14"
+  ],
+  "hypotheses": [
+    "H_early",
+    "H_assoc",
+    "H_lang",
+    "H_distr"
+  ],
+  "subjects": [
+    "E2",
+    "E3",
+    "E4",
+    "E9",
+    "E10",
+    "E14",
+    "E15",
+    "E17",
+    "E18"
+  ],
+  "n_realisations": 10,
+  "example": [
+    [
+      "wc_c8|meg|E2|H_early|A1|r0",
+      241573257
+    ],
+    [
+      "wc_c8|meg|E2|H_early|A1|r1",
+      2036411679
+    ],
+    [
+      "wc_c8|meg|E2|H_early|A1|r2",
+      1617460389
+    ]
+  ],
+  "simlib_md5": {
+    "api.py": "795e09d08ad63aedccd1b2dd0c254a2f",
+    "generator.py": "06c292dc5eb61b02553cc8345073a6d0",
+    "common.py": "bde09ef4a0fc6182db09020e9be67e32"
+  }
+}

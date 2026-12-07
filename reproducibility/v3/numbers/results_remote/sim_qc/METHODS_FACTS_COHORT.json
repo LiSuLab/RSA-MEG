@@ -1,0 +1,238 @@
+{
+ "description": "Per-listener run and playback counts from the Mac Studio C0 inventory (read-only), registered for Methods S2/S4 (C-METH 17).",
+ "produced_utc": "2026-12-06T13:32:37+00:00",
+ "source": "real/results/C0_inventory.json",
+ "source_md5": "2a3bc135301a56074f02bac9dcc7bfe0",
+ "raw_extract_md5": "0e04570282db21a87a459609d04f3c69",
+ "members": {
+  "E1": {
+   "n_raw_runs": 2,
+   "playbacks_per_run": {
+    "run1": 2,
+    "run2": 2
+   },
+   "n_playbacks": 4,
+   "v2_meg_source_runs": null,
+   "source_playbacks": null
+  },
+  "E2": {
+   "n_raw_runs": 4,
+   "playbacks_per_run": {
+    "run1": 2,
+    "run2": 2,
+    "run3": 2,
+    "run4": 2
+   },
+   "n_playbacks": 8,
+   "v2_meg_source_runs": [
+    "run1",
+    "run2",
+    "run3"
+   ],
+   "source_playbacks": 6
+  },
+  "E3": {
+   "n_raw_runs": 4,
+   "playbacks_per_run": {
+    "run1": 2,
+    "run2": 2,
+    "run3": 2,
+    "run4": 2
+   },
+   "n_playbacks": 8,
+   "v2_meg_source_runs": [
+    "run2",
+    "run3"
+   ],
+   "source_playbacks": 4
+  },
+  "E4": {
+   "n_raw_runs": 4,
+   "playbacks_per_run": {
+    "run1": 2,
+    "run2": 2,
+    "run3": 2,
+    "run4": 2
+   },
+   "n_playbacks": 8,
+   "v2_meg_source_runs": [
+    "run1",
+    "run3"
+   ],
+   "source_playbacks": 4
+  },
+  "E6": {
+   "n_raw_runs": 4,
+   "playbacks_per_run": {
+    "run1": 2,
+    "run2": 2,
+    "run3": 2,
+    "run4": 2
+   },
+   "n_playbacks": 8,
+   "v2_meg_source_runs": null,
+   "source_playbacks": null
+  },
+  "E7": {
+   "n_raw_runs": 4,
+   "playbacks_per_run": {
+    "run1": 2,
+    "run2": 2,
+    "run3": 2,
+    "run4": 2
+   },
+   "n_playbacks": 8,
+   "v2_meg_source_runs": null,
+   "source_playbacks": null
+  },
+  "E9": {
+   "n_raw_runs": 4,
+   "playbacks_per_run": {
+    "run1": 2,
+    "run2": 2,
+    "run3": 2,
+    "run4": 2
+   },
+   "n_playbacks": 8,
+   "v2_meg_source_runs": [
+    "run1",
+    "run3"
+   ],
+   "source_playbacks": 4
+  },
+  "E10": {
+   "n_raw_runs": 4,
+   "playbacks_per_run": {
+    "run1": 2,
+    "run2": 2,
+    "run3": 2,
+    "run4": 2
+   },
+   "n_playbacks": 8,
+   "v2_meg_source_runs": [
+    "run1",
+    "run2",
+    "run3"
+   ],
+   "source_playbacks": 6
+  },
+  "E11": {
+   "n_raw_runs": 4,
+   "playbacks_per_run": {
+    "run1": 2,
+    "run2": 2,
+    "run3": 2,
+    "run4": 2
+   },
+   "n_playbacks": 8,
+   "v2_meg_source_runs": null,
+   "source_playbacks": null
+  },
+  "E13": {
+   "n_raw_runs": 4,
+   "playbacks_per_run": {
+    "run1": 2,
+    "run2": 2,
+    "run3": 2,
+    "run4": 2
+   },
+   "n_playbacks": 8,
+   "v2_meg_source_runs": null,
+   "source_playbacks": null
+  },
+  "E14": {
+   "n_raw_runs": 4,
+   "playbacks_per_run": {
+    "run1": 2,
+    "run2": 2,
+    "run3": 2,
+    "run4": 2
+   },
+   "n_playbacks": 8,
+   "v2_meg_source_runs": [
+    "run1",
+    "run3"
+   ],
+   "source_playbacks": 4
+  },
+  "E15": {
+   "n_raw_runs": 4,
+   "playbacks_per_run": {
+    "run1": 2,
+    "run2": 2,
+    "run3": 2,
+    "run4": 2
+   },
+   "n_playbacks": 8,
+   "v2_meg_source_runs": [
+    "run1",
+    "run3"
+   ],
+   "source_playbacks": 4
+  },
+  "E17": {
+   "n_raw_runs": 4,
+   "playbacks_per_run": {
+    "run1": 2,
+    "run2": 2,
+    "run3": 2,
+    "run4": 2
+   },
+   "n_playbacks": 8,
+   "v2_meg_source_runs": [
+    "run1",
+    "run2",
+    "run3"
+   ],
+   "source_playbacks": 6
+  },
+  "E18": {
+   "n_raw_runs": 4,
+   "playbacks_per_run": {
+    "run1": 2,
+    "run2": 2,
+    "run3": 2,
+    "run4": 2
+   },
+   "n_playbacks": 8,
+   "v2_meg_source_runs": [
+    "run1",
+    "run3"
+   ],
+   "source_playbacks": 4
+  }
+ },
+ "summary": {
+  "n_members": 14,
+  "n_raw_runs": {
+   "E1": 2,
+   "E2": 4,
+   "E3": 4,
+   "E4": 4,
+   "E6": 4,
+   "E7": 4,
+   "E9": 4,
+   "E10": 4,
+   "E11": 4,
+   "E13": 4,
+   "E14": 4,
+   "E15": 4,
+   "E17": 4,
+   "E18": 4
+  },
+  "meg_source_listeners": [
+   "E2",
+   "E3",
+   "E4",
+   "E9",
+   "E10",
+   "E14",
+   "E15",
+   "E17",
+   "E18"
+  ],
+  "source_playbacks_min": 4,
+  "source_playbacks_max": 6,
+  "n_meg_source_runs_total": 21
+ }
+}

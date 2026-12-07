@@ -1,0 +1,245 @@
+{
+ "n_pairs": 150,
+ "n_both_detect": 21,
+ "n_zero_diff": 3,
+ "p_a_M2_less": 0.9995694861147781,
+ "p_a_U1_less": 0.0004305138852218818,
+ "p_method": "one-sided Wilcoxon signed-rank; asymptotic normal approximation (scipy method='auto', zeros or ties with n = 21 > 13; 3 zeros, 2 tie groups); zero differences dropped (zero_method='wilcox', 3 of 21, n = 18); tie-corrected variance; no continuity correction (correction=False); scipy 1.16.2",
+ "false_rate_M2": 0.23333333333333334,
+ "false_rate_U1": 0.23333333333333334,
+ "false_rate_diff": 0.0,
+ "false_rate_diff_ci95": [
+  -0.08666666666666667,
+  0.08666666666666667
+ ],
+ "verdict": "Reversed",
+ "n_detected_U1": 53,
+ "n_detected_M2": 36,
+ "n_contralateral_U1_detected": 2,
+ "n_contralateral_M2_detected": 7,
+ "n_contralateral_both_detected_pairs": 2,
+ "median_diff_mm_ipsilateral": 11.377836227416992,
+ "mean_diff_mm_ipsilateral": 18.48251317676745,
+ "n_ipsilateral_pairs": 19,
+ "per_cell": {
+  "meg_mixed_HG_15_E2": {
+   "n_pairs": 25,
+   "n_detected_U1": 10,
+   "n_detected_M2": 3,
+   "n_both_detect": 2,
+   "n_zero_diff": 0,
+   "n_contralateral_U1_detected": 0,
+   "n_contralateral_M2_detected": 0,
+   "n_contralateral_both_detected_pairs": 0,
+   "median_diff_mm_ipsilateral": 36.902488708496094,
+   "mean_diff_mm_ipsilateral": 36.902488708496094,
+   "n_ipsilateral_pairs": 2,
+   "false_rate_M2": 0.12,
+   "false_rate_U1": 0.12
+  },
+  "meg_mixed_HG_5_E2": {
+   "n_pairs": 25,
+   "n_detected_U1": 2,
+   "n_detected_M2": 1,
+   "n_both_detect": 0,
+   "n_zero_diff": 0,
+   "n_contralateral_U1_detected": 1,
+   "n_contralateral_M2_detected": 0,
+   "n_contralateral_both_detected_pairs": 0,
+   "median_diff_mm_ipsilateral": null,
+   "mean_diff_mm_ipsilateral": null,
+   "n_ipsilateral_pairs": 0,
+   "false_rate_M2": 0.04,
+   "false_rate_U1": 0.08
+  },
+  "meg_mixed_IFG_15_E2": {
+   "n_pairs": 25,
+   "n_detected_U1": 25,
+   "n_detected_M2": 18,
+   "n_both_detect": 18,
+   "n_zero_diff": 3,
+   "n_contralateral_U1_detected": 0,
+   "n_contralateral_M2_detected": 2,
+   "n_contralateral_both_detected_pairs": 2,
+   "median_diff_mm_ipsilateral": 11.733890056610107,
+   "mean_diff_mm_ipsilateral": 17.215574622154236,
+   "n_ipsilateral_pairs": 16,
+   "false_rate_M2": 0.68,
+   "false_rate_U1": 0.76
+  },
+  "meg_mixed_IFG_5_E2": {
+   "n_pairs": 25,
+   "n_detected_U1": 3,
+   "n_detected_M2": 3,
+   "n_both_detect": 0,
+   "n_zero_diff": 0,
+   "n_contralateral_U1_detected": 0,
+   "n_contralateral_M2_detected": 0,
+   "n_contralateral_both_detected_pairs": 0,
+   "median_diff_mm_ipsilateral": null,
+   "mean_diff_mm_ipsilateral": null,
+   "n_ipsilateral_pairs": 0,
+   "false_rate_M2": 0.12,
+   "false_rate_U1": 0.08
+  },
+  "meg_mixed_STG_15_E2": {
+   "n_pairs": 25,
+   "n_detected_U1": 7,
+   "n_detected_M2": 3,
+   "n_both_detect": 0,
+   "n_zero_diff": 0,
+   "n_contralateral_U1_detected": 1,
+   "n_contralateral_M2_detected": 2,
+   "n_contralateral_both_detected_pairs": 0,
+   "median_diff_mm_ipsilateral": null,
+   "mean_diff_mm_ipsilateral": null,
+   "n_ipsilateral_pairs": 0,
+   "false_rate_M2": 0.12,
+   "false_rate_U1": 0.2
+  },
+  "meg_mixed_STG_5_E2": {
+   "n_pairs": 25,
+   "n_detected_U1": 6,
+   "n_detected_M2": 8,
+   "n_both_detect": 1,
+   "n_zero_diff": 0,
+   "n_contralateral_U1_detected": 0,
+   "n_contralateral_M2_detected": 3,
+   "n_contralateral_both_detected_pairs": 0,
+   "median_diff_mm_ipsilateral": 1.913578987121582,
+   "mean_diff_mm_ipsilateral": 1.913578987121582,
+   "n_ipsilateral_pairs": 1,
+   "false_rate_M2": 0.32,
+   "false_rate_U1": 0.16
+  }
+ },
+ "secondary_companions": {
+  "euclidean_ple_wilcoxon": {
+   "added_after_pilot_G1": true,
+   "in_verdict": false,
+   "label": "secondary: Euclidean PLE, identical test to H_Q1(a) (FIX-B5)",
+   "definition": "one-sided Wilcoxon signed-rank on Euclidean PLE (M2 - U1), both detected, same pooling as H_Q1(a), secondary",
+   "n_both_detect": 21,
+   "n_zero_diff": 3,
+   "p_M2_less": 0.9997727396987351,
+   "p_U1_less": 0.00022726030126487686,
+   "p_method": "one-sided Wilcoxon signed-rank; asymptotic normal approximation (scipy method='auto', zeros or ties with n = 21 > 13; 3 zeros, 1 tie groups); zero differences dropped (zero_method='wilcox', 3 of 21, n = 18); tie-corrected variance; no continuity correction (correction=False); scipy 1.16.2",
+   "median_diff_mm": 10.725998878479004
+  },
+  "dvb9_overlap": {
+   "added_after_pilot_G1": true,
+   "in_verdict": false,
+   "label": "DV-B9: added at G1 after the pilot, in_verdict false",
+   "definitions": {
+    "patch_hit": "1 if any cluster of the suprathreshold set S contains a vertex of the morphed patch union P",
+    "dice_T": "2|S n T| / (|S| + |T|), 0 if S empty; T = kernel-specific truth region",
+    "precision_T": "|S n T| / |S| (undefined if S empty)",
+    "recall_T": "|S n T| / |T|",
+    "extent": "|S| (vertices) and |S| / 5124"
+   },
+   "U1": {
+    "n_patch_hit": 36,
+    "patch_hit_rate": 0.24,
+    "dice_T_mean_all": 0.023182647022794704,
+    "precision_T_median_detected": 0.7142857142857143,
+    "recall_T_median_detected": 0.017857142857142856,
+    "extent_median_detected": 3.0
+   },
+   "M2": {
+    "n_patch_hit": 17,
+    "patch_hit_rate": 0.11333333333333333,
+    "dice_T_mean_all": 0.03984848559620615,
+    "precision_T_median_detected": 0.12283292316106098,
+    "recall_T_median_detected": 0.02657563025210084,
+    "extent_median_detected": 17.0
+   },
+   "dice_T_diff_M2_minus_U1_all_paired": {
+    "n": 150,
+    "mean": 0.01666583857341144,
+    "ci95": [
+     0.0012643514557806608,
+     0.03407640607574923
+    ]
+   },
+   "dice_T_diff_M2_minus_U1_both_detected": {
+    "n": 21,
+    "mean": 0.16754220691300278,
+    "ci95": [
+     0.08437480886556863,
+     0.25788023514808356
+    ]
+   },
+   "patch_hit_diff_M2_minus_U1": {
+    "n": 150,
+    "mean": -0.12666666666666668,
+    "ci95": [
+     -0.19333333333333333,
+     -0.06666666666666667
+    ]
+   }
+  },
+  "seed": [
+   20261204,
+   752972142
+  ]
+ },
+ "spec": "V3_EXECUTION_SPEC 3.6; Group B (REVIEW_SIM_G1 B5-B7)",
+ "condition": {
+  "modality": "meg",
+  "inverse": "MNE",
+  "level": "E2",
+  "code": "mixed",
+  "sites": [
+   "HG",
+   "STG",
+   "IFG"
+  ],
+  "radii_mm": [
+   5.0,
+   15.0
+  ],
+  "test_a": "one-sided Wilcoxon signed-rank on geodesic PLE (M2 - U1) in realisations where both detect, alpha 0.05, H1: M2 < U1",
+  "test_b": "rate of false-containing outcomes (true+false or only false) M2 - U1, 95% percentile bootstrap CI over realisations, 10000 resamples",
+  "n_boot": 10000,
+  "supported_rule": "p_a < 0.05 and CI_b upper < +0.05",
+  "reversed_rule": "one-sided p (U1 < M2) < 0.05",
+  "_tags": "spec 3.6"
+ },
+ "searchlight_radius_mm": 20,
+ "inference": "maxstat",
+ "test_mode": false,
+ "contralateral_note": "pairs with a contralateral (10,000 mm sentinel) peak keep their rank in the pre-specified Wilcoxon; they are excluded from the ipsilateral median / mean and counted",
+ "caveat": "RSA maps cannot be sharper than the resolution matrix allows; 'Supported' means the univariate maps of these codes are noisier or more mislocalised, not super-resolution.",
+ "n_expected_pairs": 150,
+ "complete": true,
+ "fwer_not_controlled_primary_keys": [],
+ "provenance": {
+  "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/code/hq1_verdict_groupB.py",
+  "script_md5": "63378a9feb3cded64fcb3ba3ef4e1e27",
+  "simlib_md5": {
+   "api.py": "795e09d08ad63aedccd1b2dd0c254a2f",
+   "common.py": "bde09ef4a0fc6182db09020e9be67e32",
+   "generator.py": "06c292dc5eb61b02553cc8345073a6d0",
+   "geometry.py": "d6fa1492e4aba8f125c48dcadbadeec4",
+   "methods.py": "85b05b76bf03c0b97fb02904fa756937",
+   "stats.py": "755aae524128a2ed6960d58988b8b87c"
+  },
+  "config_md5": "7b1b72eb40c85c6149c917b68e05850a",
+  "inputs_md5": {
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/outcomes_meg.jsonl": "05283ced7e1849b1600002a458519369",
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/thresholds_meg.json": "cf7de971a684abeb13ac3d953a334f89"
+  },
+  "start_utc": "2026-12-06T11:10:43+00:00",
+  "end_utc": "2026-12-06T11:10:44+00:00",
+  "host": "Mac-Studio.local",
+  "n_workers": 1,
+  "python": "3.13.9",
+  "numpy": "2.3.3",
+  "mne": "1.10.2",
+  "scipy": "1.16.2",
+  "hq1_verdict_py_md5": "2901adaf5d47f7e299db13566679463e",
+  "manifests_md5": {
+   "manifest_runs_meg.json": "df57e039417b85a48e7439d9106b4ed6"
+  }
+ }
+}

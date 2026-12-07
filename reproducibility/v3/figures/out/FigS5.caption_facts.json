@@ -1,0 +1,2210 @@
+{
+ "figure": "FigS5",
+ "pattern_codes": {
+  "S5": "Sc"
+ },
+ "panels": {
+  "S5": {
+   "plotted": "Each point is one Q2 crossnobis setting (inverse noise covariance x searchlight radius x within-searchlight normalisation): x = number of detected realisations, y = median spatial spread (SD) over the detected realisations with its bootstrap CI (q2_pareto sd_ci95).",
+   "conditions": "mixed code, level E2, HG, STG patches of 15 mm, MNE; MEG and EEG",
+   "encodings": {
+    "colour and marker": "normalisation (full = M2, diagonal = M2d, none = M2e)",
+    "horizontal offset": "0.22 detections per normalisation step, so that settings with equal counts stay visible"
+   },
+   "x_axis": "0 to the largest detection count over all settings (9); each setting has 25 realisations",
+   "per_facet": {
+    "meg|HG": {
+     "n_settings": 45,
+     "n_without_detection": 0,
+     "settings": [
+      {
+       "covariance": "shrunk",
+       "radius_mm": 10.0,
+       "normalisation": "full",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 19.493464746323365,
+       "sd_ci95": [
+        7.4851143639508795,
+        45.31244411376438
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 10.0,
+       "normalisation": "diagonal",
+       "n_detected": 6,
+       "n": 25,
+       "sd_median_detected": 12.439413417188565,
+       "sd_ci95": [
+        11.240232063350106,
+        59.38812444785631
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 10.0,
+       "normalisation": "none",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 12.898706182254488,
+       "sd_ci95": [
+        11.623974025429625,
+        105.9117170263439
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 15.0,
+       "normalisation": "full",
+       "n_detected": 3,
+       "n": 25,
+       "sd_median_detected": 35.57992510363634,
+       "sd_ci95": [
+        31.13158939420899,
+        89.29852415051651
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 15.0,
+       "normalisation": "diagonal",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 14.80815680370988,
+       "sd_ci95": [
+        10.876938226040695,
+        72.01316721141919
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 15.0,
+       "normalisation": "none",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 12.41802226837732,
+       "sd_ci95": [
+        9.832201658679608,
+        72.01316721141919
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 20.0,
+       "normalisation": "full",
+       "n_detected": 3,
+       "n": 25,
+       "sd_median_detected": 30.745404794266012,
+       "sd_ci95": [
+        29.5730129763813,
+        32.66644424332086
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 20.0,
+       "normalisation": "diagonal",
+       "n_detected": 3,
+       "n": 25,
+       "sd_median_detected": 15.524410092275124,
+       "sd_ci95": [
+        11.578621003994705,
+        72.30940483661195
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 20.0,
+       "normalisation": "none",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 11.807718052676666,
+       "sd_ci95": [
+        4.989870963324685,
+        14.47006305530917
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 25.0,
+       "normalisation": "full",
+       "n_detected": 2,
+       "n": 25,
+       "sd_median_detected": 34.05369732946484,
+       "sd_ci95": [
+        32.94465410524741,
+        35.16274055368226
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 25.0,
+       "normalisation": "diagonal",
+       "n_detected": 3,
+       "n": 25,
+       "sd_median_detected": 11.116510767545234,
+       "sd_ci95": [
+        9.522062625833485,
+        15.680333153861914
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 25.0,
+       "normalisation": "none",
+       "n_detected": 3,
+       "n": 25,
+       "sd_median_detected": 11.114033723703606,
+       "sd_ci95": [
+        10.646192808530024,
+        15.011125693770511
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 35.0,
+       "normalisation": "full",
+       "n_detected": 2,
+       "n": 25,
+       "sd_median_detected": 37.33594599582361,
+       "sd_ci95": [
+        33.4091573649819,
+        41.26273462666531
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 35.0,
+       "normalisation": "diagonal",
+       "n_detected": 1,
+       "n": 25,
+       "sd_median_detected": 16.329729250756944,
+       "sd_ci95": [
+        16.329729250756944,
+        16.329729250756944
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 35.0,
+       "normalisation": "none",
+       "n_detected": 2,
+       "n": 25,
+       "sd_median_detected": 12.40259407519983,
+       "sd_ci95": [
+        9.998409140552395,
+        14.806779009847261
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 10.0,
+       "normalisation": "full",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 20.580626980296778,
+       "sd_ci95": [
+        9.305350842917539,
+        74.43512785937114
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 10.0,
+       "normalisation": "diagonal",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 32.18842134673715,
+       "sd_ci95": [
+        12.774507861306558,
+        83.01370993347795
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 10.0,
+       "normalisation": "none",
+       "n_detected": 2,
+       "n": 25,
+       "sd_median_detected": 12.776249292344934,
+       "sd_ci95": [
+        12.658208146247945,
+        12.894290438441923
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 15.0,
+       "normalisation": "full",
+       "n_detected": 3,
+       "n": 25,
+       "sd_median_detected": 24.82794762100466,
+       "sd_ci95": [
+        21.395457423271175,
+        86.48896416672892
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 15.0,
+       "normalisation": "diagonal",
+       "n_detected": 3,
+       "n": 25,
+       "sd_median_detected": 15.206638443698429,
+       "sd_ci95": [
+        10.92694640025903,
+        72.30647183357144
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 15.0,
+       "normalisation": "none",
+       "n_detected": 3,
+       "n": 25,
+       "sd_median_detected": 14.125077522282348,
+       "sd_ci95": [
+        10.921653571915508,
+        70.27405053622978
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 20.0,
+       "normalisation": "full",
+       "n_detected": 2,
+       "n": 25,
+       "sd_median_detected": 59.46447374324589,
+       "sd_ci95": [
+        30.903169624885685,
+        88.0257778616061
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 20.0,
+       "normalisation": "diagonal",
+       "n_detected": 3,
+       "n": 25,
+       "sd_median_detected": 45.07692664478391,
+       "sd_ci95": [
+        15.688917100829972,
+        73.08041325484324
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 20.0,
+       "normalisation": "none",
+       "n_detected": 3,
+       "n": 25,
+       "sd_median_detected": 14.825711849707321,
+       "sd_ci95": [
+        9.538935537434403,
+        46.45280025638463
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 25.0,
+       "normalisation": "full",
+       "n_detected": 1,
+       "n": 25,
+       "sd_median_detected": 31.06969245295382,
+       "sd_ci95": [
+        31.06969245295382,
+        31.06969245295382
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 25.0,
+       "normalisation": "diagonal",
+       "n_detected": 3,
+       "n": 25,
+       "sd_median_detected": 19.735603059089005,
+       "sd_ci95": [
+        15.92059591012235,
+        46.757237315059236
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 25.0,
+       "normalisation": "none",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 14.596285002871102,
+       "sd_ci95": [
+        10.62872470354539,
+        45.90007100554322
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 35.0,
+       "normalisation": "full",
+       "n_detected": 2,
+       "n": 25,
+       "sd_median_detected": 44.7137481644436,
+       "sd_ci95": [
+        41.14715886999735,
+        48.280337458889846
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 35.0,
+       "normalisation": "diagonal",
+       "n_detected": 1,
+       "n": 25,
+       "sd_median_detected": 16.833859735696507,
+       "sd_ci95": [
+        16.833859735696507,
+        16.833859735696507
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 35.0,
+       "normalisation": "none",
+       "n_detected": 2,
+       "n": 25,
+       "sd_median_detected": 16.78362231809912,
+       "sd_ci95": [
+        15.494456072101908,
+        18.072788564096328
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 10.0,
+       "normalisation": "full",
+       "n_detected": 1,
+       "n": 25,
+       "sd_median_detected": 20.002710418686824,
+       "sd_ci95": [
+        20.002710418686824,
+        20.002710418686824
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 10.0,
+       "normalisation": "diagonal",
+       "n_detected": 2,
+       "n": 25,
+       "sd_median_detected": 52.802458633316455,
+       "sd_ci95": [
+        13.973592856079517,
+        91.63132441055339
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 10.0,
+       "normalisation": "none",
+       "n_detected": 2,
+       "n": 25,
+       "sd_median_detected": 52.34457059552909,
+       "sd_ci95": [
+        12.805287179159913,
+        91.88385401189826
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 15.0,
+       "normalisation": "full",
+       "n_detected": 2,
+       "n": 25,
+       "sd_median_detected": 23.678308450181028,
+       "sd_ci95": [
+        21.927190002409404,
+        25.429426897952656
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 15.0,
+       "normalisation": "diagonal",
+       "n_detected": 3,
+       "n": 25,
+       "sd_median_detected": 80.95183775955866,
+       "sd_ci95": [
+        15.603109188127718,
+        92.52862738401488
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 15.0,
+       "normalisation": "none",
+       "n_detected": 3,
+       "n": 25,
+       "sd_median_detected": 19.38992393482747,
+       "sd_ci95": [
+        15.372655329726447,
+        93.0523241024681
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 20.0,
+       "normalisation": "full",
+       "n_detected": 1,
+       "n": 25,
+       "sd_median_detected": 20.70225148484813,
+       "sd_ci95": [
+        20.70225148484813,
+        20.70225148484813
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 20.0,
+       "normalisation": "diagonal",
+       "n_detected": 2,
+       "n": 25,
+       "sd_median_detected": 54.70766705471797,
+       "sd_ci95": [
+        16.282301627879583,
+        93.13303248155637
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 20.0,
+       "normalisation": "none",
+       "n_detected": 3,
+       "n": 25,
+       "sd_median_detected": 19.38992393482747,
+       "sd_ci95": [
+        15.829674699227716,
+        94.65409872755022
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 25.0,
+       "normalisation": "full",
+       "n_detected": 1,
+       "n": 25,
+       "sd_median_detected": 26.41439739014235,
+       "sd_ci95": [
+        26.41439739014235,
+        26.41439739014235
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 25.0,
+       "normalisation": "diagonal",
+       "n_detected": 2,
+       "n": 25,
+       "sd_median_detected": 56.13494830024324,
+       "sd_ci95": [
+        16.116238655223547,
+        96.15365794526294
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 25.0,
+       "normalisation": "none",
+       "n_detected": 2,
+       "n": 25,
+       "sd_median_detected": 56.293223904122364,
+       "sd_ci95": [
+        15.533055387299346,
+        97.05339242094539
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 35.0,
+       "normalisation": "full",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 45.49740405123825,
+       "sd_ci95": [
+        31.572370364115134,
+        51.36017257489511
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 35.0,
+       "normalisation": "diagonal",
+       "n_detected": 1,
+       "n": 25,
+       "sd_median_detected": 16.656576782326734,
+       "sd_ci95": [
+        16.656576782326734,
+        16.656576782326734
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 35.0,
+       "normalisation": "none",
+       "n_detected": 1,
+       "n": 25,
+       "sd_median_detected": 16.514768965524603,
+       "sd_ci95": [
+        16.514768965524603,
+        16.514768965524603
+       ]
+      }
+     ]
+    },
+    "meg|STG": {
+     "n_settings": 45,
+     "n_without_detection": 1,
+     "settings": [
+      {
+       "covariance": "shrunk",
+       "radius_mm": 10.0,
+       "normalisation": "full",
+       "n_detected": 2,
+       "n": 25,
+       "sd_median_detected": 59.324398561764156,
+       "sd_ci95": [
+        30.741104739874974,
+        87.90769238365334
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 10.0,
+       "normalisation": "diagonal",
+       "n_detected": 6,
+       "n": 25,
+       "sd_median_detected": 56.83869756918615,
+       "sd_ci95": [
+        20.23927671357682,
+        79.81950575458913
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 10.0,
+       "normalisation": "none",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 44.29544196717411,
+       "sd_ci95": [
+        9.980047063352147,
+        70.80583662341645
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 15.0,
+       "normalisation": "full",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 51.722047985908105,
+       "sd_ci95": [
+        20.888531083996384,
+        115.69470267006226
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 15.0,
+       "normalisation": "diagonal",
+       "n_detected": 6,
+       "n": 25,
+       "sd_median_detected": 56.037554109056956,
+       "sd_ci95": [
+        11.226439978201514,
+        82.8808838798
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 15.0,
+       "normalisation": "none",
+       "n_detected": 6,
+       "n": 25,
+       "sd_median_detected": 54.60187129825074,
+       "sd_ci95": [
+        19.728534902302616,
+        86.71547601397678
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 20.0,
+       "normalisation": "full",
+       "n_detected": 3,
+       "n": 25,
+       "sd_median_detected": 102.29000289777129,
+       "sd_ci95": [
+        82.93283343832572,
+        115.70154331906164
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 20.0,
+       "normalisation": "diagonal",
+       "n_detected": 6,
+       "n": 25,
+       "sd_median_detected": 55.046140842945235,
+       "sd_ci95": [
+        10.927550482439678,
+        82.6232658441148
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 20.0,
+       "normalisation": "none",
+       "n_detected": 8,
+       "n": 25,
+       "sd_median_detected": 54.607318357763816,
+       "sd_ci95": [
+        16.21801864379669,
+        79.84660927024463
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 25.0,
+       "normalisation": "full",
+       "n_detected": 3,
+       "n": 25,
+       "sd_median_detected": 90.71210490965927,
+       "sd_ci95": [
+        81.77736710681393,
+        102.6902035916395
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 25.0,
+       "normalisation": "diagonal",
+       "n_detected": 8,
+       "n": 25,
+       "sd_median_detected": 51.36248584804963,
+       "sd_ci95": [
+        17.213130028428335,
+        71.33345338345758
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 25.0,
+       "normalisation": "none",
+       "n_detected": 7,
+       "n": 25,
+       "sd_median_detected": 56.06690210860633,
+       "sd_ci95": [
+        23.65282010334531,
+        74.01664474437936
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 35.0,
+       "normalisation": "full",
+       "n_detected": 3,
+       "n": 25,
+       "sd_median_detected": 85.2045263540078,
+       "sd_ci95": [
+        63.410623481180394,
+        100.07767082757077
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 35.0,
+       "normalisation": "diagonal",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 66.41969563963117,
+       "sd_ci95": [
+        18.13648492718,
+        71.20142710578313
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 35.0,
+       "normalisation": "none",
+       "n_detected": 7,
+       "n": 25,
+       "sd_median_detected": 60.64561237108531,
+       "sd_ci95": [
+        28.207923299277965,
+        73.31164498768696
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 10.0,
+       "normalisation": "full",
+       "n_detected": 1,
+       "n": 25,
+       "sd_median_detected": 84.06740678319089,
+       "sd_ci95": [
+        84.06740678319089,
+        84.06740678319089
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 10.0,
+       "normalisation": "diagonal",
+       "n_detected": 7,
+       "n": 25,
+       "sd_median_detected": 68.46668905432232,
+       "sd_ci95": [
+        21.779760324310548,
+        111.10829368683842
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 10.0,
+       "normalisation": "none",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 44.35842400331878,
+       "sd_ci95": [
+        9.980047063352147,
+        117.49175613948837
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 15.0,
+       "normalisation": "full",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 52.992837445153825,
+       "sd_ci95": [
+        18.664652972663816,
+        96.37797504357037
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 15.0,
+       "normalisation": "diagonal",
+       "n_detected": 7,
+       "n": 25,
+       "sd_median_detected": 67.12902244620281,
+       "sd_ci95": [
+        22.172266460947334,
+        110.32484029079758
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 15.0,
+       "normalisation": "none",
+       "n_detected": 8,
+       "n": 25,
+       "sd_median_detected": 55.48451827713597,
+       "sd_ci95": [
+        20.216643528255236,
+        92.98585375636793
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 20.0,
+       "normalisation": "full",
+       "n_detected": 3,
+       "n": 25,
+       "sd_median_detected": 81.19848057121155,
+       "sd_ci95": [
+        35.54561742806129,
+        102.94960487738152
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 20.0,
+       "normalisation": "diagonal",
+       "n_detected": 7,
+       "n": 25,
+       "sd_median_detected": 45.646597663544604,
+       "sd_ci95": [
+        11.222107593327097,
+        82.64905358989587
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 20.0,
+       "normalisation": "none",
+       "n_detected": 6,
+       "n": 25,
+       "sd_median_detected": 55.808481291423305,
+       "sd_ci95": [
+        18.56397142720389,
+        100.12873522821502
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 25.0,
+       "normalisation": "full",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 81.64731969741818,
+       "sd_ci95": [
+        46.37350088709325,
+        102.83787543303296
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 25.0,
+       "normalisation": "diagonal",
+       "n_detected": 7,
+       "n": 25,
+       "sd_median_detected": 66.06743337731781,
+       "sd_ci95": [
+        18.455121826352883,
+        83.51848116934228
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 25.0,
+       "normalisation": "none",
+       "n_detected": 8,
+       "n": 25,
+       "sd_median_detected": 61.31936692082575,
+       "sd_ci95": [
+        22.746870125688627,
+        81.72377229993437
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 35.0,
+       "normalisation": "full",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 87.25716922580395,
+       "sd_ci95": [
+        66.949805879109,
+        100.30099099060946
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 35.0,
+       "normalisation": "diagonal",
+       "n_detected": 7,
+       "n": 25,
+       "sd_median_detected": 66.85657934110365,
+       "sd_ci95": [
+        29.02633846793297,
+        80.02625406258255
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 35.0,
+       "normalisation": "none",
+       "n_detected": 8,
+       "n": 25,
+       "sd_median_detected": 62.679143649502834,
+       "sd_ci95": [
+        29.013993358101324,
+        72.87283143821486
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 10.0,
+       "normalisation": "full",
+       "n_detected": 2,
+       "n": 25,
+       "sd_median_detected": 30.283544006863053,
+       "sd_ci95": [
+        7.515373303848637,
+        53.05171470987747
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 10.0,
+       "normalisation": "diagonal",
+       "n_detected": 0,
+       "n": 25,
+       "sd_median_detected": NaN,
+       "sd_ci95": [
+        null,
+        null
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 10.0,
+       "normalisation": "none",
+       "n_detected": 1,
+       "n": 25,
+       "sd_median_detected": 21.168083737197424,
+       "sd_ci95": [
+        21.168083737197424,
+        21.168083737197424
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 15.0,
+       "normalisation": "full",
+       "n_detected": 2,
+       "n": 25,
+       "sd_median_detected": 86.69265243544106,
+       "sd_ci95": [
+        58.12014199420673,
+        115.26516287667538
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 15.0,
+       "normalisation": "diagonal",
+       "n_detected": 1,
+       "n": 25,
+       "sd_median_detected": 21.168083737197424,
+       "sd_ci95": [
+        21.168083737197424,
+        21.168083737197424
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 15.0,
+       "normalisation": "none",
+       "n_detected": 1,
+       "n": 25,
+       "sd_median_detected": 14.179423720167664,
+       "sd_ci95": [
+        14.179423720167664,
+        14.179423720167664
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 20.0,
+       "normalisation": "full",
+       "n_detected": 3,
+       "n": 25,
+       "sd_median_detected": 84.24541796328808,
+       "sd_ci95": [
+        61.23857780235051,
+        92.37511918818385
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 20.0,
+       "normalisation": "diagonal",
+       "n_detected": 1,
+       "n": 25,
+       "sd_median_detected": 12.944975046358254,
+       "sd_ci95": [
+        12.944975046358254,
+        12.944975046358254
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 20.0,
+       "normalisation": "none",
+       "n_detected": 1,
+       "n": 25,
+       "sd_median_detected": 11.279993082742427,
+       "sd_ci95": [
+        11.279993082742427,
+        11.279993082742427
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 25.0,
+       "normalisation": "full",
+       "n_detected": 3,
+       "n": 25,
+       "sd_median_detected": 76.4169256884821,
+       "sd_ci95": [
+        59.20575380512021,
+        92.61307140245258
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 25.0,
+       "normalisation": "diagonal",
+       "n_detected": 1,
+       "n": 25,
+       "sd_median_detected": 12.026960993556576,
+       "sd_ci95": [
+        12.026960993556576,
+        12.026960993556576
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 25.0,
+       "normalisation": "none",
+       "n_detected": 1,
+       "n": 25,
+       "sd_median_detected": 10.331403569327623,
+       "sd_ci95": [
+        10.331403569327623,
+        10.331403569327623
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 35.0,
+       "normalisation": "full",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 73.03223067825044,
+       "sd_ci95": [
+        69.57485018671464,
+        88.07914327916079
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 35.0,
+       "normalisation": "diagonal",
+       "n_detected": 1,
+       "n": 25,
+       "sd_median_detected": 12.515405887267796,
+       "sd_ci95": [
+        12.515405887267796,
+        12.515405887267796
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 35.0,
+       "normalisation": "none",
+       "n_detected": 1,
+       "n": 25,
+       "sd_median_detected": 13.206168637344735,
+       "sd_ci95": [
+        13.206168637344735,
+        13.206168637344735
+       ]
+      }
+     ]
+    },
+    "eeg|HG": {
+     "n_settings": 45,
+     "n_without_detection": 0,
+     "settings": [
+      {
+       "covariance": "shrunk",
+       "radius_mm": 10.0,
+       "normalisation": "full",
+       "n_detected": 3,
+       "n": 25,
+       "sd_median_detected": 27.30576665063493,
+       "sd_ci95": [
+        16.082651192241638,
+        31.61061321305606
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 10.0,
+       "normalisation": "diagonal",
+       "n_detected": 7,
+       "n": 25,
+       "sd_median_detected": 31.25830556984891,
+       "sd_ci95": [
+        17.088795845539583,
+        80.54725839344565
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 10.0,
+       "normalisation": "none",
+       "n_detected": 8,
+       "n": 25,
+       "sd_median_detected": 69.2029071484251,
+       "sd_ci95": [
+        17.088795845539583,
+        92.19328087445068
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 15.0,
+       "normalisation": "full",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 35.878059819098596,
+       "sd_ci95": [
+        19.558756146864763,
+        90.86224804261302
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 15.0,
+       "normalisation": "diagonal",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 31.15514664368774,
+       "sd_ci95": [
+        10.313665977257875,
+        101.34843606070692
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 15.0,
+       "normalisation": "none",
+       "n_detected": 7,
+       "n": 25,
+       "sd_median_detected": 31.060850682659918,
+       "sd_ci95": [
+        20.002760472615034,
+        76.92987667310297
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 20.0,
+       "normalisation": "full",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 38.21198129157513,
+       "sd_ci95": [
+        24.609970378878653,
+        91.47082494122176
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 20.0,
+       "normalisation": "diagonal",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 25.76419183619053,
+       "sd_ci95": [
+        9.028328004067284,
+        77.85011958231924
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 20.0,
+       "normalisation": "none",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 30.347210598898354,
+       "sd_ci95": [
+        21.283245213130858,
+        84.60287138854414
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 25.0,
+       "normalisation": "full",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 41.9095359129511,
+       "sd_ci95": [
+        30.18626056804748,
+        91.96247174070292
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 25.0,
+       "normalisation": "diagonal",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 28.525861529811095,
+       "sd_ci95": [
+        17.87209135394294,
+        78.16101795626021
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 25.0,
+       "normalisation": "none",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 31.7823955606331,
+       "sd_ci95": [
+        18.64867167784635,
+        89.50572299899964
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 35.0,
+       "normalisation": "full",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 43.24633160977552,
+       "sd_ci95": [
+        32.73434185507038,
+        54.99088237792879
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 35.0,
+       "normalisation": "diagonal",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 28.444909056486974,
+       "sd_ci95": [
+        15.495163379089897,
+        78.79382382890654
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 35.0,
+       "normalisation": "none",
+       "n_detected": 2,
+       "n": 25,
+       "sd_median_detected": 47.15386997054136,
+       "sd_ci95": [
+        26.329393851402642,
+        67.97834608968007
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 10.0,
+       "normalisation": "full",
+       "n_detected": 3,
+       "n": 25,
+       "sd_median_detected": 26.06125151022293,
+       "sd_ci95": [
+        17.666496685916982,
+        30.02406768065949
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 10.0,
+       "normalisation": "diagonal",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 52.322116463964576,
+       "sd_ci95": [
+        27.277543447666776,
+        99.9692753224234
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 10.0,
+       "normalisation": "none",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 57.508707409179095,
+       "sd_ci95": [
+        27.756815013681553,
+        98.48645042643645
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 15.0,
+       "normalisation": "full",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 36.24472476316939,
+       "sd_ci95": [
+        23.015191048324755,
+        90.95891549771085
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 15.0,
+       "normalisation": "diagonal",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 30.593260602532304,
+       "sd_ci95": [
+        20.00276047261503,
+        99.83121447038776
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 15.0,
+       "normalisation": "none",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 31.181545553998166,
+       "sd_ci95": [
+        20.00276047261503,
+        74.3493418607091
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 20.0,
+       "normalisation": "full",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 39.10925092308478,
+       "sd_ci95": [
+        26.705777977372463,
+        93.48378280477023
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 20.0,
+       "normalisation": "diagonal",
+       "n_detected": 6,
+       "n": 25,
+       "sd_median_detected": 27.122944872755106,
+       "sd_ci95": [
+        13.175063255706409,
+        86.43410455265482
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 20.0,
+       "normalisation": "none",
+       "n_detected": 6,
+       "n": 25,
+       "sd_median_detected": 30.671260903500794,
+       "sd_ci95": [
+        19.788332598132715,
+        53.69979963049586
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 25.0,
+       "normalisation": "full",
+       "n_detected": 3,
+       "n": 25,
+       "sd_median_detected": 33.18463981285926,
+       "sd_ci95": [
+        30.976002877614462,
+        49.06781927054156
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 25.0,
+       "normalisation": "diagonal",
+       "n_detected": 6,
+       "n": 25,
+       "sd_median_detected": 31.681481465187495,
+       "sd_ci95": [
+        20.461857068036682,
+        77.56024156267345
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 25.0,
+       "normalisation": "none",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 28.873603524566985,
+       "sd_ci95": [
+        18.65076992952298,
+        74.83262946285784
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 35.0,
+       "normalisation": "full",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 44.1078277533386,
+       "sd_ci95": [
+        34.8552818487422,
+        52.56843275828167
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 35.0,
+       "normalisation": "diagonal",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 27.52110395122617,
+       "sd_ci95": [
+        14.704630632006921,
+        77.1561927005349
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 35.0,
+       "normalisation": "none",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 29.77772756999549,
+       "sd_ci95": [
+        24.511916361167494,
+        67.90462809772532
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 10.0,
+       "normalisation": "full",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 42.89765588131482,
+       "sd_ci95": [
+        16.082651192241638,
+        48.87865456472996
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 10.0,
+       "normalisation": "diagonal",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 41.96384191091072,
+       "sd_ci95": [
+        13.780446551959038,
+        72.55477761397945
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 10.0,
+       "normalisation": "none",
+       "n_detected": 2,
+       "n": 25,
+       "sd_median_detected": 32.37679874084203,
+       "sd_ci95": [
+        22.78975557077332,
+        41.96384191091073
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 15.0,
+       "normalisation": "full",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 35.13936062561041,
+       "sd_ci95": [
+        18.703751575752264,
+        55.52828137127598
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 15.0,
+       "normalisation": "diagonal",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 24.58359278873269,
+       "sd_ci95": [
+        8.903981595517633,
+        41.09480063460851
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 15.0,
+       "normalisation": "none",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 33.6918487918097,
+       "sd_ci95": [
+        8.903981595517633,
+        65.12818911485499
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 20.0,
+       "normalisation": "full",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 37.901697067208566,
+       "sd_ci95": [
+        32.37200112279995,
+        51.6669633920401
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 20.0,
+       "normalisation": "diagonal",
+       "n_detected": 3,
+       "n": 25,
+       "sd_median_detected": 33.643727896663165,
+       "sd_ci95": [
+        18.2032531788352,
+        37.065721537826725
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 20.0,
+       "normalisation": "none",
+       "n_detected": 1,
+       "n": 25,
+       "sd_median_detected": 29.468644240005098,
+       "sd_ci95": [
+        29.468644240005098,
+        29.468644240005098
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 25.0,
+       "normalisation": "full",
+       "n_detected": 3,
+       "n": 25,
+       "sd_median_detected": 37.31627875871577,
+       "sd_ci95": [
+        32.050613902900196,
+        41.189891496123764
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 25.0,
+       "normalisation": "diagonal",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 32.051654688400085,
+       "sd_ci95": [
+        17.04365523786945,
+        69.0207202194275
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 25.0,
+       "normalisation": "none",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 48.989315485577244,
+       "sd_ci95": [
+        22.96427432129756,
+        92.05814859595603
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 35.0,
+       "normalisation": "full",
+       "n_detected": 6,
+       "n": 25,
+       "sd_median_detected": 38.76960509911237,
+       "sd_ci95": [
+        34.44111834013787,
+        54.166549072386296
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 35.0,
+       "normalisation": "diagonal",
+       "n_detected": 8,
+       "n": 25,
+       "sd_median_detected": 31.11109146534029,
+       "sd_ci95": [
+        20.6485284313329,
+        73.61169014853917
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 35.0,
+       "normalisation": "none",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 54.814063792491645,
+       "sd_ci95": [
+        21.44832407287415,
+        92.97927795934625
+       ]
+      }
+     ]
+    },
+    "eeg|STG": {
+     "n_settings": 45,
+     "n_without_detection": 0,
+     "settings": [
+      {
+       "covariance": "shrunk",
+       "radius_mm": 10.0,
+       "normalisation": "full",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 28.01348709594427,
+       "sd_ci95": [
+        16.21644684361474,
+        36.81005667256868
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 10.0,
+       "normalisation": "diagonal",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 21.47897914852263,
+       "sd_ci95": [
+        18.974341475278187,
+        33.194075930303256
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 10.0,
+       "normalisation": "none",
+       "n_detected": 7,
+       "n": 25,
+       "sd_median_detected": 29.56483387819697,
+       "sd_ci95": [
+        23.40610917991099,
+        44.58176541882463
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 15.0,
+       "normalisation": "full",
+       "n_detected": 3,
+       "n": 25,
+       "sd_median_detected": 37.62728040600221,
+       "sd_ci95": [
+        31.770667636865788,
+        37.650507780450425
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 15.0,
+       "normalisation": "diagonal",
+       "n_detected": 6,
+       "n": 25,
+       "sd_median_detected": 24.780773412459737,
+       "sd_ci95": [
+        21.721681437235425,
+        29.984829021179614
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 15.0,
+       "normalisation": "none",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 26.6851256974614,
+       "sd_ci95": [
+        21.513962674125157,
+        30.473432817325392
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 20.0,
+       "normalisation": "full",
+       "n_detected": 3,
+       "n": 25,
+       "sd_median_detected": 32.624690369897564,
+       "sd_ci95": [
+        28.40616521711103,
+        44.87672626704717
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 20.0,
+       "normalisation": "diagonal",
+       "n_detected": 6,
+       "n": 25,
+       "sd_median_detected": 24.584278884216253,
+       "sd_ci95": [
+        17.34077276481108,
+        28.200486841995897
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 20.0,
+       "normalisation": "none",
+       "n_detected": 6,
+       "n": 25,
+       "sd_median_detected": 26.197184103139534,
+       "sd_ci95": [
+        20.634850869855825,
+        28.79829035590934
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 25.0,
+       "normalisation": "full",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 40.312211732918016,
+       "sd_ci95": [
+        28.65156357926884,
+        108.36613313989386
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 25.0,
+       "normalisation": "diagonal",
+       "n_detected": 6,
+       "n": 25,
+       "sd_median_detected": 20.732194784212844,
+       "sd_ci95": [
+        14.181431099400687,
+        27.994530167383783
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 25.0,
+       "normalisation": "none",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 23.81851357429411,
+       "sd_ci95": [
+        18.09393431328041,
+        30.029371629137806
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 35.0,
+       "normalisation": "full",
+       "n_detected": 3,
+       "n": 25,
+       "sd_median_detected": 36.63663444966857,
+       "sd_ci95": [
+        27.70416585527949,
+        47.531555423939494
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 35.0,
+       "normalisation": "diagonal",
+       "n_detected": 7,
+       "n": 25,
+       "sd_median_detected": 22.69196626571506,
+       "sd_ci95": [
+        14.79315859077155,
+        64.48369518289034
+       ]
+      },
+      {
+       "covariance": "shrunk",
+       "radius_mm": 35.0,
+       "normalisation": "none",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 20.235023395813798,
+       "sd_ci95": [
+        15.183982162652505,
+        28.579701960734873
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 10.0,
+       "normalisation": "full",
+       "n_detected": 7,
+       "n": 25,
+       "sd_median_detected": 31.913930219615384,
+       "sd_ci95": [
+        24.51943301666615,
+        72.84546349783469
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 10.0,
+       "normalisation": "diagonal",
+       "n_detected": 6,
+       "n": 25,
+       "sd_median_detected": 23.17014866619294,
+       "sd_ci95": [
+        19.385762500303244,
+        30.162914121823835
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 10.0,
+       "normalisation": "none",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 29.530989466502138,
+       "sd_ci95": [
+        17.699448262838835,
+        59.59869695945228
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 15.0,
+       "normalisation": "full",
+       "n_detected": 6,
+       "n": 25,
+       "sd_median_detected": 35.757676926607,
+       "sd_ci95": [
+        31.558793941755724,
+        80.00896503312043
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 15.0,
+       "normalisation": "diagonal",
+       "n_detected": 6,
+       "n": 25,
+       "sd_median_detected": 24.65655779406346,
+       "sd_ci95": [
+        18.95376620087029,
+        29.312017273845903
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 15.0,
+       "normalisation": "none",
+       "n_detected": 7,
+       "n": 25,
+       "sd_median_detected": 26.310618511610198,
+       "sd_ci95": [
+        18.372924018210277,
+        40.56809196905267
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 20.0,
+       "normalisation": "full",
+       "n_detected": 3,
+       "n": 25,
+       "sd_median_detected": 32.00658589935271,
+       "sd_ci95": [
+        28.817288210121465,
+        46.5976426723003
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 20.0,
+       "normalisation": "diagonal",
+       "n_detected": 6,
+       "n": 25,
+       "sd_median_detected": 23.885538811056282,
+       "sd_ci95": [
+        17.75821777620159,
+        28.238655886618766
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 20.0,
+       "normalisation": "none",
+       "n_detected": 6,
+       "n": 25,
+       "sd_median_detected": 23.928913383661946,
+       "sd_ci95": [
+        20.74332322239801,
+        28.769128439105543
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 25.0,
+       "normalisation": "full",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 45.56147388915394,
+       "sd_ci95": [
+        28.334564736874814,
+        108.36613313989386
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 25.0,
+       "normalisation": "diagonal",
+       "n_detected": 6,
+       "n": 25,
+       "sd_median_detected": 23.15018847329879,
+       "sd_ci95": [
+        16.33481198271406,
+        28.09049866582135
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 25.0,
+       "normalisation": "none",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 21.55863885473781,
+       "sd_ci95": [
+        16.229067463513154,
+        30.734562314708818
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 35.0,
+       "normalisation": "full",
+       "n_detected": 6,
+       "n": 25,
+       "sd_median_detected": 49.06901849039359,
+       "sd_ci95": [
+        22.398008367514407,
+        104.48319613244027
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 35.0,
+       "normalisation": "diagonal",
+       "n_detected": 7,
+       "n": 25,
+       "sd_median_detected": 23.956016653373144,
+       "sd_ci95": [
+        15.734716060933538,
+        35.17670016544052
+       ]
+      },
+      {
+       "covariance": "empirical",
+       "radius_mm": 35.0,
+       "normalisation": "none",
+       "n_detected": 4,
+       "n": 25,
+       "sd_median_detected": 19.61951182514904,
+       "sd_ci95": [
+        15.33435640834674,
+        26.6851256974614
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 10.0,
+       "normalisation": "full",
+       "n_detected": 6,
+       "n": 25,
+       "sd_median_detected": 28.268049003993116,
+       "sd_ci95": [
+        21.73468854856198,
+        39.31167285224306
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 10.0,
+       "normalisation": "diagonal",
+       "n_detected": 6,
+       "n": 25,
+       "sd_median_detected": 57.994150685087455,
+       "sd_ci95": [
+        20.6875601117488,
+        104.76251865429504
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 10.0,
+       "normalisation": "none",
+       "n_detected": 7,
+       "n": 25,
+       "sd_median_detected": 87.7547799884306,
+       "sd_ci95": [
+        19.53769811572584,
+        103.71905297193643
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 15.0,
+       "normalisation": "full",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 32.91966555462249,
+       "sd_ci95": [
+        29.487818112707387,
+        44.80428436855366
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 15.0,
+       "normalisation": "diagonal",
+       "n_detected": 6,
+       "n": 25,
+       "sd_median_detected": 26.006211634680728,
+       "sd_ci95": [
+        21.33762618986593,
+        95.33138780319574
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 15.0,
+       "normalisation": "none",
+       "n_detected": 9,
+       "n": 25,
+       "sd_median_detected": 50.45078210701519,
+       "sd_ci95": [
+        23.84539550265064,
+        105.80598433665364
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 20.0,
+       "normalisation": "full",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 34.07844191790491,
+       "sd_ci95": [
+        29.8449694883226,
+        67.55342946238318
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 20.0,
+       "normalisation": "diagonal",
+       "n_detected": 8,
+       "n": 25,
+       "sd_median_detected": 25.686729395031136,
+       "sd_ci95": [
+        21.634115864240723,
+        105.91164891714644
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 20.0,
+       "normalisation": "none",
+       "n_detected": 8,
+       "n": 25,
+       "sd_median_detected": 27.98782020288111,
+       "sd_ci95": [
+        20.03726980072032,
+        97.94128256238392
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 25.0,
+       "normalisation": "full",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 38.79557296466052,
+       "sd_ci95": [
+        29.502555515342827,
+        75.70804808903105
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 25.0,
+       "normalisation": "diagonal",
+       "n_detected": 6,
+       "n": 25,
+       "sd_median_detected": 25.549492639793883,
+       "sd_ci95": [
+        19.736863444740663,
+        94.63351452115816
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 25.0,
+       "normalisation": "none",
+       "n_detected": 8,
+       "n": 25,
+       "sd_median_detected": 27.066648714778417,
+       "sd_ci95": [
+        19.010066787598234,
+        95.07681781769213
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 35.0,
+       "normalisation": "full",
+       "n_detected": 5,
+       "n": 25,
+       "sd_median_detected": 49.258890238573365,
+       "sd_ci95": [
+        25.465158213480123,
+        68.72822173945285
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 35.0,
+       "normalisation": "diagonal",
+       "n_detected": 6,
+       "n": 25,
+       "sd_median_detected": 25.618026179340443,
+       "sd_ci95": [
+        20.565017685893352,
+        62.680752461868224
+       ]
+      },
+      {
+       "covariance": "isotropic",
+       "radius_mm": 35.0,
+       "normalisation": "none",
+       "n_detected": 7,
+       "n": 25,
+       "sd_median_detected": 25.141889014028266,
+       "sd_ci95": [
+        17.18762372211083,
+        90.02660744520317
+       ]
+      }
+     ]
+    }
+   },
+   "note": "Settings with no detected realisation have no SD and are not drawn (count per facet).",
+   "source": "sim/results/q2_pareto_<mod>.json fronts['<site>|crossnobis'].settings"
+  }
+ },
+ "source_files": [
+  "sim/code/sim_config.json",
+  "sim/results/q2_pareto_eeg.json",
+  "sim/results/q2_pareto_meg.json"
+ ]
+}

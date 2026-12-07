@@ -1,0 +1,1043 @@
+{
+  "subject": "E12",
+  "status": "CANDIDATE_TWO_FOLD_COVERAGE",
+  "conditions_status": "candidate",
+  "runs": [
+    {
+      "run": "run1",
+      "source_path": "sub-E12/meg/sub-E12_task-en_run-1_meg.fif",
+      "status": "RECORDED_ALIGNMENT_VERIFIED_PARTIAL_REPEATS",
+      "cache_signature": {
+        "timing_function_sha256": "bf4d82da13fda52a35b9804c74ab5d900a467fdc05924edf145cbc989f7e9f86",
+        "versions": {
+          "python": "3.13.9",
+          "numpy": "2.3.3",
+          "scipy": "1.16.2",
+          "mne": "1.10.2"
+        },
+        "audio_sha256": "996e9930e24930bb40602651616412b436964d59d6dc765dbb6c3996ef813972",
+        "conditions_sha256": "f31214a45273d09089207a8ab952e75aae467d71d97f4b02c908257b676053aa",
+        "raw_sha256": "47ae9a518a37579b0ab45d7fbd9aac0231f0bff7829635de91e6fee648c0304d",
+        "events_sha256": "9d716994246811dd798e20d53b0030d1aa3aaf1667590b82f561df36674c2cbf",
+        "timing_reference": {
+          "delay_s": 0.019,
+          "drift_s_per_s": 0.0005388,
+          "evidence": "kymata-core dataset4.yaml commit2501ba7817068dbe2fc09b8fe56486140b2f76c6; local recorded audio, not ear-arrival measurement"
+        },
+        "run_configuration": {
+          "id": "run1",
+          "fif": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/data/sub-E12/meg/sub-E12_task-en_run-1_meg.fif",
+          "events_tsv": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/data/sub-E12/meg/sub-E12_task-en_run-1_events.tsv",
+          "audio_trigger_code": 3,
+          "event_time_reference": "acquisition_zero",
+          "_trigger_repair_details": [
+            {
+              "raw_absolute_sample": 180757,
+              "raw_code": 3,
+              "canonical_audio_code": 3,
+              "nearest_tsv_onset": 180.757,
+              "nearest_tsv_code": 3,
+              "raw_minus_tsv_samples": 0
+            },
+            {
+              "raw_absolute_sample": 624526,
+              "raw_code": 3,
+              "canonical_audio_code": 3,
+              "nearest_tsv_onset": 624.526,
+              "nearest_tsv_code": 3,
+              "raw_minus_tsv_samples": 0
+            }
+          ]
+        },
+        "repeat_rule": "heldout_abs_r>=.9_residual<=.001_no_search_boundary_all64_epochbounds"
+      },
+      "inspection": {
+        "run": "run1",
+        "path": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/data/sub-E12/meg/sub-E12_task-en_run-1_meg.fif",
+        "first_samp": 50000,
+        "last_samp": 1033999,
+        "sfreq": 1000.0,
+        "seconds": 983.999,
+        "channel_counts": {
+          "eeg": 64,
+          "mag": 102,
+          "grad": 204,
+          "eog": 2,
+          "stim": 17
+        },
+        "coil_types": [
+          0,
+          1,
+          5,
+          3012,
+          3022
+        ],
+        "bads": [],
+        "digitization_points": 220,
+        "file_sha256": "47ae9a518a37579b0ab45d7fbd9aac0231f0bff7829635de91e6fee648c0304d",
+        "events_sha256": "9d716994246811dd798e20d53b0030d1aa3aaf1667590b82f561df36674c2cbf",
+        "original_tsv_clock_match": true,
+        "sample_clock_status": "matched_original_tsv",
+        "trigger_repair_details": [
+          {
+            "raw_absolute_sample": 180757,
+            "raw_code": 3,
+            "canonical_audio_code": 3,
+            "nearest_tsv_onset": 180.757,
+            "nearest_tsv_code": 3,
+            "raw_minus_tsv_samples": 0
+          },
+          {
+            "raw_absolute_sample": 624526,
+            "raw_code": 3,
+            "canonical_audio_code": 3,
+            "nearest_tsv_onset": 624.526,
+            "nearest_tsv_code": 3,
+            "raw_minus_tsv_samples": 0
+          }
+        ],
+        "audio_trigger_mask": 65535,
+        "trigger_repair_evidence": "none",
+        "included_repeat_indices": [
+          0,
+          1
+        ],
+        "repeat_exclusion_evidence": null,
+        "all_repeat_alignment_diagnostics": [],
+        "audio_samples": [
+          180757,
+          624526
+        ],
+        "clock_residual_samples": [
+          0,
+          0
+        ],
+        "sample_clock_pass": true,
+        "audio_alignment_verified": false,
+        "timing_pass": false
+      },
+      "alignment": {
+        "status": "RECORDED_AUDIO_ALIGNMENT",
+        "formula": "trigger_abs + round(sfreq*(delay_s+(1+drift_s_per_s)*onset_s))",
+        "audio_sha256": "996e9930e24930bb40602651616412b436964d59d6dc765dbb6c3996ef813972",
+        "runs_repeats": [
+          {
+            "run": "run1",
+            "repeat_index": 0,
+            "trigger_absolute_sample": 180757,
+            "delay_s": 0.018049999999999997,
+            "drift_s_per_s": 0.0005372999999999997,
+            "verified": true,
+            "fit_search_boundary": false,
+            "misc_channel": "MISC006",
+            "polarity": 1.0,
+            "waveform_preprocessing": "source monomean polyphase1kHz; source/recording zero-phaseButterworth4 20-300Hz",
+            "evidence": "recorded MISC006 affine fit, train25/200/380s heldout100/300s; kymata-core dataset4.yaml commit2501ba7817068dbe2fc09b8fe56486140b2f76c6; local recorded audio, not ear-arrival measurement",
+            "train_score": 0.9956562565297445,
+            "window_checks": [
+              {
+                "content_s": 25,
+                "split": "train",
+                "corr": 0.9951796721874985,
+                "residual_s": -3.469446951953614e-18,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 200,
+                "split": "train",
+                "corr": 0.9951814111604256,
+                "residual_s": -3.469446951953614e-18,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 380,
+                "split": "train",
+                "corr": 0.9966076862413096,
+                "residual_s": -3.469446951953614e-18,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 100,
+                "split": "heldout",
+                "corr": 0.9922462803182535,
+                "residual_s": -3.469446951953614e-18,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 300,
+                "split": "heldout",
+                "corr": 0.9932924933385769,
+                "residual_s": -3.469446951953614e-18,
+                "residual_search_boundary": false
+              }
+            ],
+            "time_reference": "corrected recorded local audio; ear arrival unverified",
+            "residual_grid_s": 5e-05,
+            "sample_rounding_bound_s": 0.0005,
+            "all_candidate_epoch_bounds_valid": true,
+            "candidate_corrected_sample_range": [
+              193852,
+              569504
+            ],
+            "recorded_available_content_end_s": 852.765758957712
+          },
+          {
+            "run": "run1",
+            "repeat_index": 1,
+            "trigger_absolute_sample": 624526,
+            "delay_s": 0.013499999999999998,
+            "drift_s_per_s": 0.0005922999999999997,
+            "verified": false,
+            "fit_search_boundary": false,
+            "misc_channel": "MISC006",
+            "polarity": 1.0,
+            "waveform_preprocessing": "source monomean polyphase1kHz; source/recording zero-phaseButterworth4 20-300Hz",
+            "evidence": "recorded MISC006 affine fit, train25/200/380s heldout100/300s; kymata-core dataset4.yaml commit2501ba7817068dbe2fc09b8fe56486140b2f76c6; local recorded audio, not ear-arrival measurement",
+            "train_score": 0.8439981051100393,
+            "window_checks": [
+              {
+                "content_s": 25,
+                "split": "train",
+                "corr": 0.7650435587960995,
+                "residual_s": 4.9999999999996445e-05,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 200,
+                "split": "train",
+                "corr": 0.772956006060032,
+                "residual_s": -0.0001500000000000032,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 380,
+                "split": "train",
+                "corr": 0.9939947504739862,
+                "residual_s": -3.469446951953614e-18,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 100,
+                "split": "heldout",
+                "corr": 0.8718343031171245,
+                "residual_s": 0.00034999999999999593,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 300,
+                "split": "heldout",
+                "corr": 0.26191182090703163,
+                "residual_s": -0.00020000000000000313,
+                "residual_search_boundary": false
+              }
+            ],
+            "time_reference": "corrected recorded local audio; ear arrival unverified",
+            "residual_grid_s": 5e-05,
+            "sample_rounding_bound_s": 0.0005,
+            "all_candidate_epoch_bounds_valid": true,
+            "candidate_corrected_sample_range": [
+              637617,
+              1013290
+            ],
+            "recorded_available_content_end_s": 409.2171206994097
+          }
+        ],
+        "train_content_s": [
+          25,
+          200,
+          380
+        ],
+        "heldout_content_s": [
+          100,
+          300
+        ]
+      },
+      "included_repeat_indices": [
+        0
+      ],
+      "excluded_repeat_indices": [
+        1
+      ],
+      "repeat_exclusion_evidence": "Prespecified independent recorded-audio heldout r>=.9, residual<=1ms, search not boundary, and all64 candidate epoch bounds; no neural effect used"
+    },
+    {
+      "run": "run2",
+      "source_path": "sub-E12/meg/sub-E12_task-en_run-2_meg.fif",
+      "status": "RECORDED_ALIGNMENT_VERIFIED",
+      "cache_signature": {
+        "timing_function_sha256": "bf4d82da13fda52a35b9804c74ab5d900a467fdc05924edf145cbc989f7e9f86",
+        "versions": {
+          "python": "3.13.9",
+          "numpy": "2.3.3",
+          "scipy": "1.16.2",
+          "mne": "1.10.2"
+        },
+        "audio_sha256": "996e9930e24930bb40602651616412b436964d59d6dc765dbb6c3996ef813972",
+        "conditions_sha256": "f31214a45273d09089207a8ab952e75aae467d71d97f4b02c908257b676053aa",
+        "raw_sha256": "44dda0489e943c0152ae85879c14fd182a026b4f3f40a660e244eba269e47867",
+        "events_sha256": "4727b5a1449bf134056c9e78a8a6e3a55240b7e514d05f23d562cb3aefc60acf",
+        "timing_reference": {
+          "delay_s": 0.019,
+          "drift_s_per_s": 0.0005388,
+          "evidence": "kymata-core dataset4.yaml commit2501ba7817068dbe2fc09b8fe56486140b2f76c6; local recorded audio, not ear-arrival measurement"
+        },
+        "run_configuration": {
+          "id": "run2",
+          "fif": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/data/sub-E12/meg/sub-E12_task-en_run-2_meg.fif",
+          "events_tsv": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/data/sub-E12/meg/sub-E12_task-en_run-2_events.tsv",
+          "audio_trigger_code": 3,
+          "event_time_reference": "acquisition_zero",
+          "_trigger_repair_details": [
+            {
+              "raw_absolute_sample": 54344,
+              "raw_code": 3,
+              "canonical_audio_code": 3,
+              "nearest_tsv_onset": 54.344,
+              "nearest_tsv_code": 3,
+              "raw_minus_tsv_samples": 0
+            },
+            {
+              "raw_absolute_sample": 495011,
+              "raw_code": 3,
+              "canonical_audio_code": 3,
+              "nearest_tsv_onset": 495.011,
+              "nearest_tsv_code": 3,
+              "raw_minus_tsv_samples": 0
+            }
+          ]
+        },
+        "repeat_rule": "heldout_abs_r>=.9_residual<=.001_no_search_boundary_all64_epochbounds"
+      },
+      "inspection": {
+        "run": "run2",
+        "path": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/data/sub-E12/meg/sub-E12_task-en_run-2_meg.fif",
+        "first_samp": 18000,
+        "last_samp": 902999,
+        "sfreq": 1000.0,
+        "seconds": 884.999,
+        "channel_counts": {
+          "eeg": 64,
+          "mag": 102,
+          "grad": 204,
+          "eog": 2,
+          "stim": 17
+        },
+        "coil_types": [
+          0,
+          1,
+          5,
+          3012,
+          3022
+        ],
+        "bads": [],
+        "digitization_points": 220,
+        "file_sha256": "44dda0489e943c0152ae85879c14fd182a026b4f3f40a660e244eba269e47867",
+        "events_sha256": "4727b5a1449bf134056c9e78a8a6e3a55240b7e514d05f23d562cb3aefc60acf",
+        "original_tsv_clock_match": true,
+        "sample_clock_status": "matched_original_tsv",
+        "trigger_repair_details": [
+          {
+            "raw_absolute_sample": 54344,
+            "raw_code": 3,
+            "canonical_audio_code": 3,
+            "nearest_tsv_onset": 54.344,
+            "nearest_tsv_code": 3,
+            "raw_minus_tsv_samples": 0
+          },
+          {
+            "raw_absolute_sample": 495011,
+            "raw_code": 3,
+            "canonical_audio_code": 3,
+            "nearest_tsv_onset": 495.011,
+            "nearest_tsv_code": 3,
+            "raw_minus_tsv_samples": 0
+          }
+        ],
+        "audio_trigger_mask": 65535,
+        "trigger_repair_evidence": "none",
+        "included_repeat_indices": [
+          0,
+          1
+        ],
+        "repeat_exclusion_evidence": null,
+        "all_repeat_alignment_diagnostics": [],
+        "audio_samples": [
+          54344,
+          495011
+        ],
+        "clock_residual_samples": [
+          0,
+          0
+        ],
+        "sample_clock_pass": true,
+        "audio_alignment_verified": false,
+        "timing_pass": false
+      },
+      "alignment": {
+        "status": "RECORDED_AUDIO_ALIGNMENT",
+        "formula": "trigger_abs + round(sfreq*(delay_s+(1+drift_s_per_s)*onset_s))",
+        "audio_sha256": "996e9930e24930bb40602651616412b436964d59d6dc765dbb6c3996ef813972",
+        "runs_repeats": [
+          {
+            "run": "run2",
+            "repeat_index": 0,
+            "trigger_absolute_sample": 54344,
+            "delay_s": 0.0184,
+            "drift_s_per_s": 0.0005372999999999997,
+            "verified": true,
+            "fit_search_boundary": false,
+            "misc_channel": "MISC006",
+            "polarity": 1.0,
+            "waveform_preprocessing": "source monomean polyphase1kHz; source/recording zero-phaseButterworth4 20-300Hz",
+            "evidence": "recorded MISC006 affine fit, train25/200/380s heldout100/300s; kymata-core dataset4.yaml commit2501ba7817068dbe2fc09b8fe56486140b2f76c6; local recorded audio, not ear-arrival measurement",
+            "train_score": 0.9936202946379167,
+            "window_checks": [
+              {
+                "content_s": 25,
+                "split": "train",
+                "corr": 0.993661934738992,
+                "residual_s": -3.469446951953614e-18,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 200,
+                "split": "train",
+                "corr": 0.9936368727185912,
+                "residual_s": -3.469446951953614e-18,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 380,
+                "split": "train",
+                "corr": 0.9935620764561668,
+                "residual_s": 4.9999999999996445e-05,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 100,
+                "split": "heldout",
+                "corr": 0.9930053096509435,
+                "residual_s": -3.469446951953614e-18,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 300,
+                "split": "heldout",
+                "corr": 0.9951996658525782,
+                "residual_s": -3.469446951953614e-18,
+                "residual_search_boundary": false
+              }
+            ],
+            "time_reference": "corrected recorded local audio; ear arrival unverified",
+            "residual_grid_s": 5e-05,
+            "sample_rounding_bound_s": 0.0005,
+            "all_candidate_epoch_bounds_valid": true,
+            "candidate_corrected_sample_range": [
+              67439,
+              443091
+            ],
+            "recorded_available_content_end_s": 848.1808724172503
+          },
+          {
+            "run": "run2",
+            "repeat_index": 1,
+            "trigger_absolute_sample": 495011,
+            "delay_s": 0.018200000000000008,
+            "drift_s_per_s": 0.0005372999999999999,
+            "verified": true,
+            "fit_search_boundary": false,
+            "misc_channel": "MISC006",
+            "polarity": 1.0,
+            "waveform_preprocessing": "source monomean polyphase1kHz; source/recording zero-phaseButterworth4 20-300Hz",
+            "evidence": "recorded MISC006 affine fit, train25/200/380s heldout100/300s; kymata-core dataset4.yaml commit2501ba7817068dbe2fc09b8fe56486140b2f76c6; local recorded audio, not ear-arrival measurement",
+            "train_score": 0.9943516210857625,
+            "window_checks": [
+              {
+                "content_s": 25,
+                "split": "train",
+                "corr": 0.9952134035395629,
+                "residual_s": -3.469446951953614e-18,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 200,
+                "split": "train",
+                "corr": 0.9938220239783914,
+                "residual_s": -3.469446951953614e-18,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 380,
+                "split": "train",
+                "corr": 0.9940194357393333,
+                "residual_s": 4.9999999999996445e-05,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 100,
+                "split": "heldout",
+                "corr": 0.9927027244315524,
+                "residual_s": -3.469446951953614e-18,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 300,
+                "split": "heldout",
+                "corr": 0.9928766294261494,
+                "residual_s": 4.9999999999996445e-05,
+                "residual_search_boundary": false
+              }
+            ],
+            "time_reference": "corrected recorded local audio; ear arrival unverified",
+            "residual_grid_s": 5e-05,
+            "sample_rounding_bound_s": 0.0005,
+            "all_candidate_epoch_bounds_valid": true,
+            "candidate_corrected_sample_range": [
+              508106,
+              883758
+            ],
+            "recorded_available_content_end_s": 407.75071554054006
+          }
+        ],
+        "train_content_s": [
+          25,
+          200,
+          380
+        ],
+        "heldout_content_s": [
+          100,
+          300
+        ]
+      },
+      "included_repeat_indices": [
+        0,
+        1
+      ],
+      "excluded_repeat_indices": [],
+      "repeat_exclusion_evidence": "Prespecified independent recorded-audio heldout r>=.9, residual<=1ms, search not boundary, and all64 candidate epoch bounds; no neural effect used"
+    },
+    {
+      "run": "run3",
+      "source_path": "sub-E12/meg/sub-E12_task-en_run-3_meg.fif",
+      "status": "RECORDED_ALIGNMENT_VERIFIED",
+      "cache_signature": {
+        "timing_function_sha256": "bf4d82da13fda52a35b9804c74ab5d900a467fdc05924edf145cbc989f7e9f86",
+        "versions": {
+          "python": "3.13.9",
+          "numpy": "2.3.3",
+          "scipy": "1.16.2",
+          "mne": "1.10.2"
+        },
+        "audio_sha256": "996e9930e24930bb40602651616412b436964d59d6dc765dbb6c3996ef813972",
+        "conditions_sha256": "f31214a45273d09089207a8ab952e75aae467d71d97f4b02c908257b676053aa",
+        "raw_sha256": "8b9a02b2d953f6fa7c662e01f9040489ade9ba860fc8bdb68cb2f0f45b262a30",
+        "events_sha256": "cd33c25b5d0a44a89ff22e882aa339baacf132ecca4af6ceaea42da4f9d44b60",
+        "timing_reference": {
+          "delay_s": 0.019,
+          "drift_s_per_s": 0.0005388,
+          "evidence": "kymata-core dataset4.yaml commit2501ba7817068dbe2fc09b8fe56486140b2f76c6; local recorded audio, not ear-arrival measurement"
+        },
+        "run_configuration": {
+          "id": "run3",
+          "fif": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/data/sub-E12/meg/sub-E12_task-en_run-3_meg.fif",
+          "events_tsv": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/data/sub-E12/meg/sub-E12_task-en_run-3_events.tsv",
+          "audio_trigger_code": 3,
+          "event_time_reference": "acquisition_zero",
+          "_trigger_repair_details": [
+            {
+              "raw_absolute_sample": 59551,
+              "raw_code": 3,
+              "canonical_audio_code": 3,
+              "nearest_tsv_onset": 59.551,
+              "nearest_tsv_code": 3,
+              "raw_minus_tsv_samples": 0
+            },
+            {
+              "raw_absolute_sample": 503687,
+              "raw_code": 3,
+              "canonical_audio_code": 3,
+              "nearest_tsv_onset": 503.687,
+              "nearest_tsv_code": 3,
+              "raw_minus_tsv_samples": 0
+            }
+          ]
+        },
+        "repeat_rule": "heldout_abs_r>=.9_residual<=.001_no_search_boundary_all64_epochbounds"
+      },
+      "inspection": {
+        "run": "run3",
+        "path": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/data/sub-E12/meg/sub-E12_task-en_run-3_meg.fif",
+        "first_samp": 21000,
+        "last_samp": 916999,
+        "sfreq": 1000.0,
+        "seconds": 895.999,
+        "channel_counts": {
+          "eeg": 64,
+          "mag": 102,
+          "grad": 204,
+          "eog": 2,
+          "stim": 17
+        },
+        "coil_types": [
+          0,
+          1,
+          5,
+          3012,
+          3022
+        ],
+        "bads": [],
+        "digitization_points": 220,
+        "file_sha256": "8b9a02b2d953f6fa7c662e01f9040489ade9ba860fc8bdb68cb2f0f45b262a30",
+        "events_sha256": "cd33c25b5d0a44a89ff22e882aa339baacf132ecca4af6ceaea42da4f9d44b60",
+        "original_tsv_clock_match": true,
+        "sample_clock_status": "matched_original_tsv",
+        "trigger_repair_details": [
+          {
+            "raw_absolute_sample": 59551,
+            "raw_code": 3,
+            "canonical_audio_code": 3,
+            "nearest_tsv_onset": 59.551,
+            "nearest_tsv_code": 3,
+            "raw_minus_tsv_samples": 0
+          },
+          {
+            "raw_absolute_sample": 503687,
+            "raw_code": 3,
+            "canonical_audio_code": 3,
+            "nearest_tsv_onset": 503.687,
+            "nearest_tsv_code": 3,
+            "raw_minus_tsv_samples": 0
+          }
+        ],
+        "audio_trigger_mask": 65535,
+        "trigger_repair_evidence": "none",
+        "included_repeat_indices": [
+          0,
+          1
+        ],
+        "repeat_exclusion_evidence": null,
+        "all_repeat_alignment_diagnostics": [],
+        "audio_samples": [
+          59551,
+          503687
+        ],
+        "clock_residual_samples": [
+          0,
+          0
+        ],
+        "sample_clock_pass": true,
+        "audio_alignment_verified": false,
+        "timing_pass": false
+      },
+      "alignment": {
+        "status": "RECORDED_AUDIO_ALIGNMENT",
+        "formula": "trigger_abs + round(sfreq*(delay_s+(1+drift_s_per_s)*onset_s))",
+        "audio_sha256": "996e9930e24930bb40602651616412b436964d59d6dc765dbb6c3996ef813972",
+        "runs_repeats": [
+          {
+            "run": "run3",
+            "repeat_index": 0,
+            "trigger_absolute_sample": 59551,
+            "delay_s": 0.0194,
+            "drift_s_per_s": 0.0005372999999999997,
+            "verified": true,
+            "fit_search_boundary": false,
+            "misc_channel": "MISC006",
+            "polarity": 1.0,
+            "waveform_preprocessing": "source monomean polyphase1kHz; source/recording zero-phaseButterworth4 20-300Hz",
+            "evidence": "recorded MISC006 affine fit, train25/200/380s heldout100/300s; kymata-core dataset4.yaml commit2501ba7817068dbe2fc09b8fe56486140b2f76c6; local recorded audio, not ear-arrival measurement",
+            "train_score": 0.9931882034469267,
+            "window_checks": [
+              {
+                "content_s": 25,
+                "split": "train",
+                "corr": 0.9936781539571298,
+                "residual_s": -3.469446951953614e-18,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 200,
+                "split": "train",
+                "corr": 0.9934540280309118,
+                "residual_s": -3.469446951953614e-18,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 380,
+                "split": "train",
+                "corr": 0.9924324283527385,
+                "residual_s": 4.9999999999996445e-05,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 100,
+                "split": "heldout",
+                "corr": 0.9931872585184526,
+                "residual_s": -3.469446951953614e-18,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 300,
+                "split": "heldout",
+                "corr": 0.9945590813890539,
+                "residual_s": 4.9999999999996445e-05,
+                "residual_search_boundary": false
+              }
+            ],
+            "time_reference": "corrected recorded local audio; ear arrival unverified",
+            "residual_grid_s": 5e-05,
+            "sample_rounding_bound_s": 0.0005,
+            "all_candidate_epoch_bounds_valid": true,
+            "candidate_corrected_sample_range": [
+              72647,
+              448299
+            ],
+            "recorded_available_content_end_s": 856.968151012461
+          },
+          {
+            "run": "run3",
+            "repeat_index": 1,
+            "trigger_absolute_sample": 503687,
+            "delay_s": 0.0201,
+            "drift_s_per_s": 0.0005372999999999997,
+            "verified": true,
+            "fit_search_boundary": false,
+            "misc_channel": "MISC006",
+            "polarity": 1.0,
+            "waveform_preprocessing": "source monomean polyphase1kHz; source/recording zero-phaseButterworth4 20-300Hz",
+            "evidence": "recorded MISC006 affine fit, train25/200/380s heldout100/300s; kymata-core dataset4.yaml commit2501ba7817068dbe2fc09b8fe56486140b2f76c6; local recorded audio, not ear-arrival measurement",
+            "train_score": 0.9951087819559409,
+            "window_checks": [
+              {
+                "content_s": 25,
+                "split": "train",
+                "corr": 0.9949268497804657,
+                "residual_s": -3.469446951953614e-18,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 200,
+                "split": "train",
+                "corr": 0.9946838473447317,
+                "residual_s": -3.469446951953614e-18,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 380,
+                "split": "train",
+                "corr": 0.9957156487426251,
+                "residual_s": 4.9999999999996445e-05,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 100,
+                "split": "heldout",
+                "corr": 0.9924816373042491,
+                "residual_s": -3.469446951953614e-18,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 300,
+                "split": "heldout",
+                "corr": 0.9928666257097077,
+                "residual_s": 4.9999999999996445e-05,
+                "residual_search_boundary": false
+              }
+            ],
+            "time_reference": "corrected recorded local audio; ear arrival unverified",
+            "residual_grid_s": 5e-05,
+            "sample_rounding_bound_s": 0.0005,
+            "all_candidate_epoch_bounds_valid": true,
+            "candidate_corrected_sample_range": [
+              516784,
+              892436
+            ],
+            "recorded_available_content_end_s": 413.06995751182893
+          }
+        ],
+        "train_content_s": [
+          25,
+          200,
+          380
+        ],
+        "heldout_content_s": [
+          100,
+          300
+        ]
+      },
+      "included_repeat_indices": [
+        0,
+        1
+      ],
+      "excluded_repeat_indices": [],
+      "repeat_exclusion_evidence": "Prespecified independent recorded-audio heldout r>=.9, residual<=1ms, search not boundary, and all64 candidate epoch bounds; no neural effect used"
+    },
+    {
+      "run": "run4",
+      "source_path": "sub-E12/meg/sub-E12_task-en_run-4_meg.fif",
+      "status": "RECORDED_ALIGNMENT_VERIFIED",
+      "cache_signature": {
+        "timing_function_sha256": "bf4d82da13fda52a35b9804c74ab5d900a467fdc05924edf145cbc989f7e9f86",
+        "versions": {
+          "python": "3.13.9",
+          "numpy": "2.3.3",
+          "scipy": "1.16.2",
+          "mne": "1.10.2"
+        },
+        "audio_sha256": "996e9930e24930bb40602651616412b436964d59d6dc765dbb6c3996ef813972",
+        "conditions_sha256": "f31214a45273d09089207a8ab952e75aae467d71d97f4b02c908257b676053aa",
+        "raw_sha256": "b4bcbf388d9d9a7ea123b5615479c365424e3c648ea248b2cf29c4e26eff4c8c",
+        "events_sha256": "0305704a45c2bb86dcc97904051f6c44e12f65e24e278994579d45681c77c6ab",
+        "timing_reference": {
+          "delay_s": 0.019,
+          "drift_s_per_s": 0.0005388,
+          "evidence": "kymata-core dataset4.yaml commit2501ba7817068dbe2fc09b8fe56486140b2f76c6; local recorded audio, not ear-arrival measurement"
+        },
+        "run_configuration": {
+          "id": "run4",
+          "fif": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/data/sub-E12/meg/sub-E12_task-en_run-4_meg.fif",
+          "events_tsv": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/data/sub-E12/meg/sub-E12_task-en_run-4_events.tsv",
+          "audio_trigger_code": 3,
+          "event_time_reference": "acquisition_zero",
+          "_trigger_repair_details": [
+            {
+              "raw_absolute_sample": 60103,
+              "raw_code": 3,
+              "canonical_audio_code": 3,
+              "nearest_tsv_onset": 60.103,
+              "nearest_tsv_code": 3,
+              "raw_minus_tsv_samples": 0
+            },
+            {
+              "raw_absolute_sample": 497969,
+              "raw_code": 3,
+              "canonical_audio_code": 3,
+              "nearest_tsv_onset": 497.969,
+              "nearest_tsv_code": 3,
+              "raw_minus_tsv_samples": 0
+            }
+          ]
+        },
+        "repeat_rule": "heldout_abs_r>=.9_residual<=.001_no_search_boundary_all64_epochbounds"
+      },
+      "inspection": {
+        "run": "run4",
+        "path": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/data/sub-E12/meg/sub-E12_task-en_run-4_meg.fif",
+        "first_samp": 22000,
+        "last_samp": 908999,
+        "sfreq": 1000.0,
+        "seconds": 886.999,
+        "channel_counts": {
+          "eeg": 64,
+          "mag": 102,
+          "grad": 204,
+          "eog": 2,
+          "stim": 17
+        },
+        "coil_types": [
+          0,
+          1,
+          5,
+          3012,
+          3022
+        ],
+        "bads": [],
+        "digitization_points": 220,
+        "file_sha256": "b4bcbf388d9d9a7ea123b5615479c365424e3c648ea248b2cf29c4e26eff4c8c",
+        "events_sha256": "0305704a45c2bb86dcc97904051f6c44e12f65e24e278994579d45681c77c6ab",
+        "original_tsv_clock_match": true,
+        "sample_clock_status": "matched_original_tsv",
+        "trigger_repair_details": [
+          {
+            "raw_absolute_sample": 60103,
+            "raw_code": 3,
+            "canonical_audio_code": 3,
+            "nearest_tsv_onset": 60.103,
+            "nearest_tsv_code": 3,
+            "raw_minus_tsv_samples": 0
+          },
+          {
+            "raw_absolute_sample": 497969,
+            "raw_code": 3,
+            "canonical_audio_code": 3,
+            "nearest_tsv_onset": 497.969,
+            "nearest_tsv_code": 3,
+            "raw_minus_tsv_samples": 0
+          }
+        ],
+        "audio_trigger_mask": 65535,
+        "trigger_repair_evidence": "none",
+        "included_repeat_indices": [
+          0,
+          1
+        ],
+        "repeat_exclusion_evidence": null,
+        "all_repeat_alignment_diagnostics": [],
+        "audio_samples": [
+          60103,
+          497969
+        ],
+        "clock_residual_samples": [
+          0,
+          0
+        ],
+        "sample_clock_pass": true,
+        "audio_alignment_verified": false,
+        "timing_pass": false
+      },
+      "alignment": {
+        "status": "RECORDED_AUDIO_ALIGNMENT",
+        "formula": "trigger_abs + round(sfreq*(delay_s+(1+drift_s_per_s)*onset_s))",
+        "audio_sha256": "996e9930e24930bb40602651616412b436964d59d6dc765dbb6c3996ef813972",
+        "runs_repeats": [
+          {
+            "run": "run4",
+            "repeat_index": 0,
+            "trigger_absolute_sample": 60103,
+            "delay_s": 0.02050000000000001,
+            "drift_s_per_s": 0.0005372999999999999,
+            "verified": true,
+            "fit_search_boundary": false,
+            "misc_channel": "MISC006",
+            "polarity": 1.0,
+            "waveform_preprocessing": "source monomean polyphase1kHz; source/recording zero-phaseButterworth4 20-300Hz",
+            "evidence": "recorded MISC006 affine fit, train25/200/380s heldout100/300s; kymata-core dataset4.yaml commit2501ba7817068dbe2fc09b8fe56486140b2f76c6; local recorded audio, not ear-arrival measurement",
+            "train_score": 0.993153226527628,
+            "window_checks": [
+              {
+                "content_s": 25,
+                "split": "train",
+                "corr": 0.9903121864679366,
+                "residual_s": -5.0000000000003384e-05,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 200,
+                "split": "train",
+                "corr": 0.9943499792782102,
+                "residual_s": -3.469446951953614e-18,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 380,
+                "split": "train",
+                "corr": 0.9947975138367374,
+                "residual_s": 4.9999999999996445e-05,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 100,
+                "split": "heldout",
+                "corr": 0.9912387289896193,
+                "residual_s": -5.0000000000003384e-05,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 300,
+                "split": "heldout",
+                "corr": 0.9959445705356335,
+                "residual_s": -3.469446951953614e-18,
+                "residual_search_boundary": false
+              }
+            ],
+            "time_reference": "corrected recorded local audio; ear arrival unverified",
+            "residual_grid_s": 5e-05,
+            "sample_rounding_bound_s": 0.0005,
+            "all_candidate_epoch_bounds_valid": true,
+            "candidate_corrected_sample_range": [
+              73201,
+              448852
+            ],
+            "recorded_available_content_end_s": 848.4196441252116
+          },
+          {
+            "run": "run4",
+            "repeat_index": 1,
+            "trigger_absolute_sample": 497969,
+            "delay_s": 0.017799999999999996,
+            "drift_s_per_s": 0.0005372999999999997,
+            "verified": true,
+            "fit_search_boundary": false,
+            "misc_channel": "MISC006",
+            "polarity": 1.0,
+            "waveform_preprocessing": "source monomean polyphase1kHz; source/recording zero-phaseButterworth4 20-300Hz",
+            "evidence": "recorded MISC006 affine fit, train25/200/380s heldout100/300s; kymata-core dataset4.yaml commit2501ba7817068dbe2fc09b8fe56486140b2f76c6; local recorded audio, not ear-arrival measurement",
+            "train_score": 0.9941446085526912,
+            "window_checks": [
+              {
+                "content_s": 25,
+                "split": "train",
+                "corr": 0.9921663545501519,
+                "residual_s": -5.0000000000003384e-05,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 200,
+                "split": "train",
+                "corr": 0.9957336066790098,
+                "residual_s": -3.469446951953614e-18,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 380,
+                "split": "train",
+                "corr": 0.9945338644289117,
+                "residual_s": 4.9999999999996445e-05,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 100,
+                "split": "heldout",
+                "corr": 0.992396422364152,
+                "residual_s": -5.0000000000003384e-05,
+                "residual_search_boundary": false
+              },
+              {
+                "content_s": 300,
+                "split": "heldout",
+                "corr": 0.9949369663543955,
+                "residual_s": -3.469446951953614e-18,
+                "residual_search_boundary": false
+              }
+            ],
+            "time_reference": "corrected recorded local audio; ear arrival unverified",
+            "residual_grid_s": 5e-05,
+            "sample_rounding_bound_s": 0.0005,
+            "all_candidate_epoch_bounds_valid": true,
+            "candidate_corrected_sample_range": [
+              511064,
+              886716
+            ],
+            "recorded_available_content_end_s": 410.7914817368628
+          }
+        ],
+        "train_content_s": [
+          25,
+          200,
+          380
+        ],
+        "heldout_content_s": [
+          100,
+          300
+        ]
+      },
+      "included_repeat_indices": [
+        0,
+        1
+      ],
+      "excluded_repeat_indices": [],
+      "repeat_exclusion_evidence": "Prespecified independent recorded-audio heldout r>=.9, residual<=1ms, search not boundary, and all64 candidate epoch bounds; no neural effect used"
+    }
+  ],
+  "timing_reference": {
+    "delay_s": 0.019,
+    "drift_s_per_s": 0.0005388,
+    "evidence": "kymata-core dataset4.yaml commit2501ba7817068dbe2fc09b8fe56486140b2f76c6; local recorded audio, not ear-arrival measurement"
+  },
+  "verified_folds": [
+    "run1",
+    "run2",
+    "run3",
+    "run4"
+  ]
+}

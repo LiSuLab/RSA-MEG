@@ -1,0 +1,190 @@
+{
+ "modality": "eeg",
+ "strong": "HG_15",
+ "weak": "STG_15",
+ "rule": "each vertex of T_strong u T_weak is assigned to the patch with the larger mean max-normalised PSF; vertices in T_strong n T_weak whose PSF ratio is within ambiguous_psf_ratio are 'ambiguous' (credited to neither); a weak hit needs a cluster peak in the weak-exclusive region (FIX-B2)",
+ "ambiguous_psf_ratio": 1.25,
+ "regions_per_kernel": {
+  "MNE": {
+   "n_T_strong": 257,
+   "n_T_weak": 97,
+   "n_overlap": 90,
+   "frac_T_weak_inside_T_strong": 0.9278350515463918,
+   "n_strong_exclusive": 201,
+   "n_weak_exclusive": 0,
+   "n_ambiguous": 63,
+   "weak_detection_evaluable": false,
+   "patch_union_vertex_labels": {
+    "strong_patch": {
+     "outside": 0,
+     "strong": 42,
+     "weak": 0,
+     "ambiguous": 2
+    },
+    "weak_patch": {
+     "outside": 0,
+     "strong": 21,
+     "weak": 0,
+     "ambiguous": 26
+    }
+   }
+  },
+  "MNE_emp": {
+   "n_T_strong": 267,
+   "n_T_weak": 99,
+   "n_overlap": 92,
+   "frac_T_weak_inside_T_strong": 0.9292929292929293,
+   "n_strong_exclusive": 207,
+   "n_weak_exclusive": 0,
+   "n_ambiguous": 67,
+   "weak_detection_evaluable": false,
+   "patch_union_vertex_labels": {
+    "strong_patch": {
+     "outside": 0,
+     "strong": 41,
+     "weak": 0,
+     "ambiguous": 3
+    },
+    "weak_patch": {
+     "outside": 0,
+     "strong": 18,
+     "weak": 0,
+     "ambiguous": 29
+    }
+   }
+  },
+  "MNE_iso": {
+   "n_T_strong": 320,
+   "n_T_weak": 122,
+   "n_overlap": 115,
+   "frac_T_weak_inside_T_strong": 0.9426229508196722,
+   "n_strong_exclusive": 245,
+   "n_weak_exclusive": 0,
+   "n_ambiguous": 82,
+   "weak_detection_evaluable": false,
+   "patch_union_vertex_labels": {
+    "strong_patch": {
+     "outside": 0,
+     "strong": 41,
+     "weak": 0,
+     "ambiguous": 3
+    },
+    "weak_patch": {
+     "outside": 0,
+     "strong": 15,
+     "weak": 0,
+     "ambiguous": 32
+    }
+   }
+  },
+  "dSPM": {
+   "n_T_strong": 276,
+   "n_T_weak": 290,
+   "n_overlap": 191,
+   "frac_T_weak_inside_T_strong": 0.6586206896551724,
+   "n_strong_exclusive": 98,
+   "n_weak_exclusive": 113,
+   "n_ambiguous": 164,
+   "weak_detection_evaluable": true,
+   "patch_union_vertex_labels": {
+    "strong_patch": {
+     "outside": 0,
+     "strong": 9,
+     "weak": 3,
+     "ambiguous": 32
+    },
+    "weak_patch": {
+     "outside": 0,
+     "strong": 0,
+     "weak": 34,
+     "ambiguous": 13
+    }
+   }
+  }
+ },
+ "patch_union_fs": {
+  "n_strong": 44,
+  "n_weak": 47,
+  "n_shared": 7
+ },
+ "per_head_model": {
+  "E1": {
+   "n_gen_strong": 80,
+   "n_gen_weak": 77,
+   "n_gen_shared": 2,
+   "n_fs_strong": 31,
+   "n_fs_weak": 21,
+   "n_fs_shared": 3
+  },
+  "E6": {
+   "n_gen_strong": 98,
+   "n_gen_weak": 85,
+   "n_gen_shared": 0,
+   "n_fs_strong": 34,
+   "n_fs_weak": 25,
+   "n_fs_shared": 0
+  },
+  "E9": {
+   "n_gen_strong": 82,
+   "n_gen_weak": 85,
+   "n_gen_shared": 0,
+   "n_fs_strong": 32,
+   "n_fs_weak": 32,
+   "n_fs_shared": 3
+  },
+  "E10": {
+   "n_gen_strong": 82,
+   "n_gen_weak": 76,
+   "n_gen_shared": 6,
+   "n_fs_strong": 33,
+   "n_fs_weak": 22,
+   "n_fs_shared": 5
+  },
+  "E11": {
+   "n_gen_strong": 76,
+   "n_gen_weak": 78,
+   "n_gen_shared": 0,
+   "n_fs_strong": 27,
+   "n_fs_weak": 22,
+   "n_fs_shared": 0
+  },
+  "E18": {
+   "n_gen_strong": 93,
+   "n_gen_weak": 97,
+   "n_gen_shared": 0,
+   "n_fs_strong": 34,
+   "n_fs_weak": 27,
+   "n_fs_shared": 0
+  }
+ },
+ "n_head_models_reported": 6,
+ "provenance": {
+  "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/code/evaluate_groupB.py",
+  "script_md5": "cd757ca0957bcc3008b770101846f016",
+  "simlib_md5": {
+   "api.py": "795e09d08ad63aedccd1b2dd0c254a2f",
+   "common.py": "bde09ef4a0fc6182db09020e9be67e32",
+   "generator.py": "06c292dc5eb61b02553cc8345073a6d0",
+   "geometry.py": "d6fa1492e4aba8f125c48dcadbadeec4",
+   "methods.py": "85b05b76bf03c0b97fb02904fa756937",
+   "stats.py": "755aae524128a2ed6960d58988b8b87c"
+  },
+  "config_md5": "7b1b72eb40c85c6149c917b68e05850a",
+  "inputs_md5": {
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/group.npz": "6dee3daad52940974027d2fe4f75e7a9"
+  },
+  "start_utc": "2026-12-05T20:17:16+00:00",
+  "end_utc": "2026-12-05T20:17:16+00:00",
+  "host": "Mac-Studio.local",
+  "n_workers": 1,
+  "python": "3.13.9",
+  "numpy": "2.3.3",
+  "mne": "1.10.2",
+  "scipy": "1.16.2",
+  "manifests_md5": {
+   "manifest_null_eeg.json": "39f32d2bfad76c58a1c32182b284f9f3",
+   "manifest_runs_eeg.json": "a19c037e784748025ab5503a476f156a"
+  },
+  "evaluate_py_md5": "a20aeb5378db07cae4b29f01348a3024"
+ }
+}

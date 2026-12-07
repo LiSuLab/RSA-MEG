@@ -1,0 +1,103 @@
+{
+ "figure": "Fig5",
+ "outputs": {
+  "Fig5.pdf": "52e6c2aa6f75cbd1fcfaa1ab621e0882",
+  "Fig5.png": "bb2bf832a71123d6bbbd1a88833f8543"
+ },
+ "size_mm": [
+  180.0,
+  150.0
+ ],
+ "png_dpi": 300,
+ "pdf_raster_dpi_for_rasterized_layers": 600,
+ "pattern_codes": {
+  "a": "L",
+  "b": "D",
+  "c": "M"
+ },
+ "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/figures/code/fig5.py",
+ "script_md5": "1a4784ffa5f37b1080d09a40600890f9",
+ "figlib": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/figures/code/figlib.py",
+ "figlib_md5": "fff5103bb0c9bad2f5ee51f4c9494c40",
+ "inputs_md5": {
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/group/group_sensor.json": "33ec88c8de83fcd31ae4216fe7405789",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/figures/inputs/config_A.json": "5eebb3218cffed1983852cb74da36159",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/group/group_fig3b.json": "1eaea9309cdbb54f13ba238369c017ee",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/models/MODELS_FROZEN.json": "8e6b0dd8611b5b3a7487f624fdc151c5",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/models/analysis_plan_v1.json": "0417593122f342097ba5252e666eb5af",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/group/group_theory_models.json": "1493e820004d3b73c22269b664dfc1b2"
+ },
+ "key_ledger": [
+  {
+   "panel": "a",
+   "shown_as": "0.05",
+   "value": 0.05,
+   "file": "figures/inputs/config_A.json",
+   "field": "stats/alpha/value",
+   "derivation": "manuscript cfg token {{cfg:stats/alpha/value}} (source local_integrity/config_A.json, copy in figures/inputs)"
+  },
+  {
+   "panel": "b",
+   "shown_as": "5 RDMs",
+   "value": [
+    "COV_prevA1",
+    "COV_nextA1",
+    "COV_donset",
+    "COV_dduration",
+    "COV_sibilant"
+   ],
+   "file": "real/models/MODELS_FROZEN.json",
+   "field": "analysis_plan/covariates",
+   "derivation": "covariate RDMs partialled out of RSA and GFP-RDM (model_layer.stat_for, covariates=True)"
+  },
+  {
+   "panel": "b",
+   "shown_as": "N = 12",
+   "value": 12,
+   "file": "real/results/group/group_fig3b.json",
+   "field": "grad/n"
+  },
+  {
+   "panel": "b",
+   "shown_as": "N = 8",
+   "value": 8,
+   "file": "real/results/group/group_fig3b.json",
+   "field": "eeg/n"
+  },
+  {
+   "panel": "c",
+   "shown_as": "0.05",
+   "value": 0.05,
+   "file": "figures/inputs/config_A.json",
+   "field": "stats/alpha/value",
+   "derivation": "manuscript cfg token {{cfg:stats/alpha/value}} (source local_integrity/config_A.json, copy in figures/inputs)"
+  },
+  {
+   "panel": "c",
+   "shown_as": "−0.05/0/0.05",
+   "value": 0.051242743158610625,
+   "file": "real/results/group/group_theory_models.json",
+   "field": "max |C_layer_time_panel group_mean| and |A1 mean| over both distances (colour limit); ticks truncated"
+  }
+ ],
+ "n_annotated_numbers": 6,
+ "layout_checks": {
+  "text_overlaps": [],
+  "outside_figure": [],
+  "text_below_min_pt": [],
+  "mathtext_scripts": [],
+  "lines_below_min_pt": []
+ },
+ "notes": [],
+ "started": "2026-12-06T23:35:43+0800",
+ "finished": "2026-12-06T23:35:44+0800",
+ "host": "Mac-Studio.local",
+ "python": "3.13.9",
+ "numpy": "2.3.3",
+ "matplotlib": "3.10.6",
+ "thread_caps": {
+  "OMP_NUM_THREADS": "4",
+  "OPENBLAS_NUM_THREADS": "4",
+  "VECLIB_MAXIMUM_THREADS": "4"
+ }
+}

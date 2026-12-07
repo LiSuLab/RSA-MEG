@@ -1,0 +1,72 @@
+{
+ "figure": "FigS1",
+ "pattern_codes": {
+  "S1": "M"
+ },
+ "panels": {
+  "S1": {
+   "plotted": "Exploratory model RDMs over the target words (the models labelled 'exploratory (supplementary only)' in the v3 freeze), each shown as the rank of each word pair's dissimilarity divided by the number of pairs (diagonal blank).",
+   "ordering": "as Fig 1c: words grouped by manner class (token_table.json 'manner'; classes in alphabetical order, words by condition index within a class); white lines = class boundaries; classes with fewer than 4 words are not labelled",
+   "manner_counts": {
+    "affricate": 1,
+    "fricative": 22,
+    "glide": 7,
+    "liquid": 6,
+    "nasal": 1,
+    "stop": 11,
+    "vowel": 16
+   },
+   "models": {
+    "V2_M1": {
+     "key": "rdm_V2_M1",
+     "title_shown": "v2 model 1",
+     "label": "exploratory (supplementary only)",
+     "definition": "v2 model 1 (exploratory; loaded from v2_three_tier_speech_model_rdms.npz; NOT a TVL model)",
+     "n_distinct_values": 2016
+    },
+    "V2_M2": {
+     "key": "rdm_V2_M2",
+     "title_shown": "v2 model 2",
+     "label": "exploratory (supplementary only)",
+     "definition": "v2 model 2 (exploratory; word-initial ERB spectral centroid + F0; NOT tonotopy)",
+     "n_distinct_values": 2016
+    },
+    "V2_M3": {
+     "key": "rdm_V2_M3",
+     "title_shown": "v2 model 3",
+     "label": "exploratory (supplementary only)",
+     "definition": "v2 model 3 (exploratory; hand-set manner prototype coordinates + 0.22 x acoustic residual)",
+     "n_distinct_values": 2016
+    },
+    "V2_legacy32": {
+     "key": "rdm_V2_legacy32",
+     "title_shown": "v2 legacy model",
+     "label": "exploratory (supplementary only)",
+     "definition": "v2 legacy_32band (exploratory; acoustic_model.mat)",
+     "n_distinct_values": 2016
+    },
+    "EXP_place": {
+     "key": "rdm_EXP_place",
+     "title_shown": "place",
+     "label": "exploratory (supplementary only)",
+     "definition": "place of articulation of first phone, one-hot Hamming (exploratory)",
+     "n_distinct_values": 2
+    },
+    "EXP_voicing": {
+     "key": "rdm_EXP_voicing",
+     "title_shown": "voicing",
+     "label": "exploratory (supplementary only)",
+     "definition": "voicing of first phone, one-hot Hamming (exploratory)",
+     "n_distinct_values": 2
+    }
+   },
+   "source": "real/models/models_frozen_v2.npz (MODELS_FROZEN.json models_npz, md5 checked)",
+   "note": "W-A's earlier S1 also showed a sibilant-onset RDM; in the v3 freeze that RDM (COV_sibilant) is a covariate, not an exploratory model, so it is not drawn. Place and voicing are the v3 exploratory models added to the four v2 models."
+  }
+ },
+ "source_files": [
+  "real/models/MODELS_FROZEN.json",
+  "real/models/models_frozen_v2.npz",
+  "real/models/token_table.json"
+ ]
+}

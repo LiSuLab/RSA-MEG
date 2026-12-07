@@ -1,0 +1,1660 @@
+{
+ "figure": "Fig3",
+ "pattern_codes": {
+  "a": "Sc",
+  "b": "I"
+ },
+ "panels": {
+  "a": {
+   "plotted": "Each Q2 setting (inverse noise covariance x searchlight radius x within-searchlight normalisation) as one point: x = median spatial spread (SD) over detected realisations, y = mean RDM fidelity (Spearman rho between the searchlight RDM at the patch centre and the true model RDM) over realisations. Lines join the settings on the Pareto front (lower SD, higher fidelity) of each family (M1; crossnobis over all three normalisations).",
+   "encodings": {
+    "colour": "method (M1 blue; crossnobis full M2 green, diagonal M2d magenta, none M2e yellow)",
+    "marker": "normalisation (redundant with colour)",
+    "front lines": "M1 front blue; crossnobis front near-black neutral #262626",
+    "fill shade": "bootstrap front frequency (white = never on the front, full colour = always; 1000 bootstrap resamples of realisations)",
+    "front details": "covariance, radius and normalisation of every front setting are listed in per_facet"
+   },
+   "conditions": "mixed code, level E2, HG, STG patches of 15 mm, MNE, 25 realisations; MEG and EEG",
+   "note": "No single optimal setting is declared (q2_pareto note, spec 3.8).",
+   "per_facet": {
+    "meg|HG": {
+     "M1": {
+      "n_settings": 15,
+      "n_not_plotted_no_detection": 0,
+      "front": [
+       {
+        "index": 5,
+        "covariance": "empirical",
+        "radius_mm": 10.0,
+        "normalisation": "correlation (M1)",
+        "sd_median_detected": 13.28067470075814,
+        "fidelity_model_mean": 0.025738882668506862,
+        "bootstrap_front_frequency": 0.949,
+        "n_detected": 24
+       },
+       {
+        "index": 1,
+        "covariance": "shrunk",
+        "radius_mm": 15.0,
+        "normalisation": "correlation (M1)",
+        "sd_median_detected": 14.21261520917061,
+        "fidelity_model_mean": 0.029084041094161378,
+        "bootstrap_front_frequency": 0.657,
+        "n_detected": 24
+       },
+       {
+        "index": 6,
+        "covariance": "empirical",
+        "radius_mm": 15.0,
+        "normalisation": "correlation (M1)",
+        "sd_median_detected": 14.35055553035841,
+        "fidelity_model_mean": 0.02984860463046723,
+        "bootstrap_front_frequency": 0.756,
+        "n_detected": 24
+       },
+       {
+        "index": 7,
+        "covariance": "empirical",
+        "radius_mm": 20.0,
+        "normalisation": "correlation (M1)",
+        "sd_median_detected": 14.7700602592008,
+        "fidelity_model_mean": 0.030947211965950294,
+        "bootstrap_front_frequency": 0.545,
+        "n_detected": 24
+       },
+       {
+        "index": 3,
+        "covariance": "shrunk",
+        "radius_mm": 25.0,
+        "normalisation": "correlation (M1)",
+        "sd_median_detected": 14.816661015989943,
+        "fidelity_model_mean": 0.03144692656160755,
+        "bootstrap_front_frequency": 0.764,
+        "n_detected": 24
+       },
+       {
+        "index": 8,
+        "covariance": "empirical",
+        "radius_mm": 25.0,
+        "normalisation": "correlation (M1)",
+        "sd_median_detected": 15.161192322518115,
+        "fidelity_model_mean": 0.032126470062119716,
+        "bootstrap_front_frequency": 0.999,
+        "n_detected": 24
+       }
+      ]
+     },
+     "crossnobis": {
+      "n_settings": 45,
+      "n_not_plotted_no_detection": 0,
+      "front": [
+       {
+        "index": 11,
+        "covariance": "shrunk",
+        "radius_mm": 25.0,
+        "normalisation": "none",
+        "sd_median_detected": 11.114033723703606,
+        "fidelity_model_mean": 0.03615869552383876,
+        "bootstrap_front_frequency": 0.241,
+        "n_detected": 3
+       },
+       {
+        "index": 10,
+        "covariance": "shrunk",
+        "radius_mm": 25.0,
+        "normalisation": "diagonal",
+        "sd_median_detected": 11.116510767545234,
+        "fidelity_model_mean": 0.03621500193820049,
+        "bootstrap_front_frequency": 0.367,
+        "n_detected": 3
+       },
+       {
+        "index": 8,
+        "covariance": "shrunk",
+        "radius_mm": 20.0,
+        "normalisation": "none",
+        "sd_median_detected": 11.807718052676666,
+        "fidelity_model_mean": 0.03676317735564556,
+        "bootstrap_front_frequency": 0.515,
+        "n_detected": 4
+       },
+       {
+        "index": 5,
+        "covariance": "shrunk",
+        "radius_mm": 15.0,
+        "normalisation": "none",
+        "sd_median_detected": 12.41802226837732,
+        "fidelity_model_mean": 0.0379387342735109,
+        "bootstrap_front_frequency": 0.931,
+        "n_detected": 5
+       }
+      ]
+     }
+    },
+    "meg|STG": {
+     "M1": {
+      "n_settings": 15,
+      "n_not_plotted_no_detection": 0,
+      "front": [
+       {
+        "index": 10,
+        "covariance": "isotropic",
+        "radius_mm": 10.0,
+        "normalisation": "correlation (M1)",
+        "sd_median_detected": 8.66506624745873,
+        "fidelity_model_mean": 0.021708677408547702,
+        "bootstrap_front_frequency": 0.761,
+        "n_detected": 11
+       },
+       {
+        "index": 6,
+        "covariance": "empirical",
+        "radius_mm": 15.0,
+        "normalisation": "correlation (M1)",
+        "sd_median_detected": 12.17260602582413,
+        "fidelity_model_mean": 0.027555804203803668,
+        "bootstrap_front_frequency": 0.879,
+        "n_detected": 16
+       }
+      ]
+     },
+     "crossnobis": {
+      "n_settings": 45,
+      "n_not_plotted_no_detection": 0,
+      "front": [
+       {
+        "index": 41,
+        "covariance": "isotropic",
+        "radius_mm": 25.0,
+        "normalisation": "none",
+        "sd_median_detected": 10.331403569327623,
+        "fidelity_model_mean": 0.021305351633927785,
+        "bootstrap_front_frequency": 0.367,
+        "n_detected": 1
+       },
+       {
+        "index": 38,
+        "covariance": "isotropic",
+        "radius_mm": 20.0,
+        "normalisation": "none",
+        "sd_median_detected": 11.279993082742427,
+        "fidelity_model_mean": 0.024000860285648903,
+        "bootstrap_front_frequency": 0.463,
+        "n_detected": 1
+       },
+       {
+        "index": 37,
+        "covariance": "isotropic",
+        "radius_mm": 20.0,
+        "normalisation": "diagonal",
+        "sd_median_detected": 12.944975046358254,
+        "fidelity_model_mean": 0.025195517235181552,
+        "bootstrap_front_frequency": 0.515,
+        "n_detected": 1
+       },
+       {
+        "index": 34,
+        "covariance": "isotropic",
+        "radius_mm": 15.0,
+        "normalisation": "diagonal",
+        "sd_median_detected": 21.168083737197424,
+        "fidelity_model_mean": 0.025444952385868504,
+        "bootstrap_front_frequency": 0.153,
+        "n_detected": 1
+       },
+       {
+        "index": 2,
+        "covariance": "shrunk",
+        "radius_mm": 10.0,
+        "normalisation": "none",
+        "sd_median_detected": 44.29544196717411,
+        "fidelity_model_mean": 0.027194088643564922,
+        "bootstrap_front_frequency": 0.241,
+        "n_detected": 5
+       },
+       {
+        "index": 22,
+        "covariance": "empirical",
+        "radius_mm": 20.0,
+        "normalisation": "diagonal",
+        "sd_median_detected": 45.646597663544604,
+        "fidelity_model_mean": 0.030591115948998115,
+        "bootstrap_front_frequency": 0.55,
+        "n_detected": 7
+       },
+       {
+        "index": 7,
+        "covariance": "shrunk",
+        "radius_mm": 20.0,
+        "normalisation": "diagonal",
+        "sd_median_detected": 55.046140842945235,
+        "fidelity_model_mean": 0.03083026294659993,
+        "bootstrap_front_frequency": 0.805,
+        "n_detected": 6
+       }
+      ]
+     }
+    },
+    "eeg|HG": {
+     "M1": {
+      "n_settings": 15,
+      "n_not_plotted_no_detection": 0,
+      "front": [
+       {
+        "index": 1,
+        "covariance": "shrunk",
+        "radius_mm": 15.0,
+        "normalisation": "correlation (M1)",
+        "sd_median_detected": 17.734464163553994,
+        "fidelity_model_mean": 0.026815890990255865,
+        "bootstrap_front_frequency": 0.394,
+        "n_detected": 17
+       },
+       {
+        "index": 3,
+        "covariance": "shrunk",
+        "radius_mm": 25.0,
+        "normalisation": "correlation (M1)",
+        "sd_median_detected": 18.004708251263878,
+        "fidelity_model_mean": 0.028402663598662906,
+        "bootstrap_front_frequency": 0.607,
+        "n_detected": 17
+       },
+       {
+        "index": 8,
+        "covariance": "empirical",
+        "radius_mm": 25.0,
+        "normalisation": "correlation (M1)",
+        "sd_median_detected": 20.0760688306285,
+        "fidelity_model_mean": 0.029955314876666913,
+        "bootstrap_front_frequency": 0.849,
+        "n_detected": 17
+       },
+       {
+        "index": 14,
+        "covariance": "isotropic",
+        "radius_mm": 35.0,
+        "normalisation": "correlation (M1)",
+        "sd_median_detected": 22.833212937135364,
+        "fidelity_model_mean": 0.03057622159239448,
+        "bootstrap_front_frequency": 0.648,
+        "n_detected": 16
+       }
+      ]
+     },
+     "crossnobis": {
+      "n_settings": 45,
+      "n_not_plotted_no_detection": 0,
+      "front": [
+       {
+        "index": 34,
+        "covariance": "isotropic",
+        "radius_mm": 15.0,
+        "normalisation": "diagonal",
+        "sd_median_detected": 24.58359278873269,
+        "fidelity_model_mean": 0.03497088341857307,
+        "bootstrap_front_frequency": 0.351,
+        "n_detected": 4
+       },
+       {
+        "index": 7,
+        "covariance": "shrunk",
+        "radius_mm": 20.0,
+        "normalisation": "diagonal",
+        "sd_median_detected": 25.76419183619053,
+        "fidelity_model_mean": 0.03838875455898232,
+        "bootstrap_front_frequency": 0.233,
+        "n_detected": 5
+       },
+       {
+        "index": 22,
+        "covariance": "empirical",
+        "radius_mm": 20.0,
+        "normalisation": "diagonal",
+        "sd_median_detected": 27.122944872755106,
+        "fidelity_model_mean": 0.041260643947171036,
+        "bootstrap_front_frequency": 0.81,
+        "n_detected": 6
+       }
+      ]
+     }
+    },
+    "eeg|STG": {
+     "M1": {
+      "n_settings": 15,
+      "n_not_plotted_no_detection": 0,
+      "front": [
+       {
+        "index": 12,
+        "covariance": "isotropic",
+        "radius_mm": 20.0,
+        "normalisation": "correlation (M1)",
+        "sd_median_detected": 18.056674848073474,
+        "fidelity_model_mean": 0.03258117220335407,
+        "bootstrap_front_frequency": 0.741,
+        "n_detected": 17
+       },
+       {
+        "index": 13,
+        "covariance": "isotropic",
+        "radius_mm": 25.0,
+        "normalisation": "correlation (M1)",
+        "sd_median_detected": 18.39406790602758,
+        "fidelity_model_mean": 0.033301960434376575,
+        "bootstrap_front_frequency": 0.953,
+        "n_detected": 18
+       }
+      ]
+     },
+     "crossnobis": {
+      "n_settings": 45,
+      "n_not_plotted_no_detection": 0,
+      "front": [
+       {
+        "index": 29,
+        "covariance": "empirical",
+        "radius_mm": 35.0,
+        "normalisation": "none",
+        "sd_median_detected": 19.61951182514904,
+        "fidelity_model_mean": 0.03439754471027603,
+        "bootstrap_front_frequency": 0.526,
+        "n_detected": 4
+       },
+       {
+        "index": 13,
+        "covariance": "shrunk",
+        "radius_mm": 35.0,
+        "normalisation": "diagonal",
+        "sd_median_detected": 22.69196626571506,
+        "fidelity_model_mean": 0.03514195473282598,
+        "bootstrap_front_frequency": 0.232,
+        "n_detected": 7
+       },
+       {
+        "index": 28,
+        "covariance": "empirical",
+        "radius_mm": 35.0,
+        "normalisation": "diagonal",
+        "sd_median_detected": 23.956016653373144,
+        "fidelity_model_mean": 0.036414297587471084,
+        "bootstrap_front_frequency": 0.455,
+        "n_detected": 7
+       },
+       {
+        "index": 44,
+        "covariance": "isotropic",
+        "radius_mm": 35.0,
+        "normalisation": "none",
+        "sd_median_detected": 25.141889014028266,
+        "fidelity_model_mean": 0.03841110583161935,
+        "bootstrap_front_frequency": 0.481,
+        "n_detected": 7
+       },
+       {
+        "index": 41,
+        "covariance": "isotropic",
+        "radius_mm": 25.0,
+        "normalisation": "none",
+        "sd_median_detected": 27.066648714778417,
+        "fidelity_model_mean": 0.03935034424532205,
+        "bootstrap_front_frequency": 0.506,
+        "n_detected": 8
+       },
+       {
+        "index": 32,
+        "covariance": "isotropic",
+        "radius_mm": 10.0,
+        "normalisation": "none",
+        "sd_median_detected": 87.7547799884306,
+        "fidelity_model_mean": 0.039675354937644444,
+        "bootstrap_front_frequency": 0.542,
+        "n_detected": 7
+       }
+      ]
+     }
+    }
+   },
+   "source": [
+    "sim/results/q2_pareto_meg.json fronts/<site>|<family>/settings",
+    "sim/results/q2_pareto_eeg.json fronts/<site>|<family>/settings"
+   ]
+  },
+  "b": {
+   "plotted": "Marginal means (markers) and 95 % bootstrap CIs over realisations (bars) of RDM fidelity and spatial spread (SD) per level of each Q2 factor, averaged over the other factors, per site and family (q2_pareto main_effects; FIX-B9).",
+   "encodings": {
+    "filled marker": "HG",
+    "open marker": "STG",
+    "colour": "normalisation column: M2 / M2d / M2e colours; other columns: M1 (blue) and crossnobis pooled over normalisations (near-black neutral #262626, assigned to no method; validated in palette_validation.json)",
+    "site key": "marker shape keys drawn in text grey"
+   },
+   "definition": "marginal means over the other factors of fidelity, SD and geodesic PLE per level of covariance, radius and normalisation, with 95 % bootstrap CIs over realisations (FIX-B9)",
+   "values": {
+    "meg|HG|crossnobis|normalisation|full": {
+     "fidelity_model": {
+      "mean": 0.01909689237608726,
+      "ci95": [
+       0.014991032395792185,
+       0.023422308020050228
+      ]
+     },
+     "sd": {
+      "mean": 31.610666581770367,
+      "ci95": [
+       26.180726272216553,
+       51.6791970773517
+      ]
+     }
+    },
+    "meg|HG|crossnobis|normalisation|diagonal": {
+     "fidelity_model": {
+      "mean": 0.03202664360111786,
+      "ci95": [
+       0.027955096678944528,
+       0.03606176686191764
+      ]
+     },
+     "sd": {
+      "mean": 30.700877206109585,
+      "ci95": [
+       15.258568331082916,
+       65.31209436230691
+      ]
+     }
+    },
+    "meg|HG|crossnobis|normalisation|none": {
+     "fidelity_model": {
+      "mean": 0.0320328164695344,
+      "ci95": [
+       0.027931509036301625,
+       0.03628761932944571
+      ]
+     },
+     "sd": {
+      "mean": 19.845362108156515,
+      "ci95": [
+       13.449097937586968,
+       55.83175089006232
+      ]
+     }
+    },
+    "meg|STG|crossnobis|normalisation|full": {
+     "fidelity_model": {
+      "mean": 0.01893334179623829,
+      "ci95": [
+       0.014791774275032742,
+       0.02311631153758966
+      ]
+     },
+     "sd": {
+      "mean": 75.13913768028092,
+      "ci95": [
+       52.508877847445156,
+       88.664834947121
+      ]
+     }
+    },
+    "meg|STG|crossnobis|normalisation|diagonal": {
+     "fidelity_model": {
+      "mean": 0.026670778219444566,
+      "ci95": [
+       0.021311742029265508,
+       0.03157158234010988
+      ]
+     },
+     "sd": {
+      "mean": 47.0375943968386,
+      "ci95": [
+       20.260321670983533,
+       79.01750922984444
+      ]
+     }
+    },
+    "meg|STG|crossnobis|normalisation|none": {
+     "fidelity_model": {
+      "mean": 0.025952138306924485,
+      "ci95": [
+       0.020404385084273013,
+       0.031015537563938437
+      ]
+     },
+     "sd": {
+      "mean": 41.33547686612446,
+      "ci95": [
+       20.461113156240906,
+       78.08045446928595
+      ]
+     }
+    },
+    "meg|HG|M1|radius_mm|10.0": {
+     "fidelity_model": {
+      "mean": 0.023964406549048634,
+      "ci95": [
+       0.02151854035029475,
+       0.026516733213110426
+      ]
+     },
+     "sd": {
+      "mean": 13.670861890661755,
+      "ci95": [
+       13.199277963267637,
+       14.627520138884845
+      ]
+     }
+    },
+    "meg|HG|M1|radius_mm|15.0": {
+     "fidelity_model": {
+      "mean": 0.027394328877875743,
+      "ci95": [
+       0.02515780350604275,
+       0.029867951709902345
+      ]
+     },
+     "sd": {
+      "mean": 14.738329068875204,
+      "ci95": [
+       14.158964249041146,
+       15.25372702491698
+      ]
+     }
+    },
+    "meg|HG|M1|radius_mm|20.0": {
+     "fidelity_model": {
+      "mean": 0.02841539363203055,
+      "ci95": [
+       0.02583592846271715,
+       0.0309180894168656
+      ]
+     },
+     "sd": {
+      "mean": 15.009879986034155,
+      "ci95": [
+       14.239141137679919,
+       15.663594123889006
+      ]
+     }
+    },
+    "meg|HG|M1|radius_mm|25.0": {
+     "fidelity_model": {
+      "mean": 0.029816321567420593,
+      "ci95": [
+       0.027268876455898858,
+       0.032386194175645484
+      ]
+     },
+     "sd": {
+      "mean": 15.546533333754846,
+      "ci95": [
+       14.613737617536437,
+       16.02986109507276
+      ]
+     }
+    },
+    "meg|HG|M1|radius_mm|35.0": {
+     "fidelity_model": {
+      "mean": 0.029525113868512563,
+      "ci95": [
+       0.026837056648166532,
+       0.032256692156950074
+      ]
+     },
+     "sd": {
+      "mean": 16.2712169354262,
+      "ci95": [
+       15.334145111066942,
+       18.107998800023925
+      ]
+     }
+    },
+    "meg|HG|crossnobis|radius_mm|10.0": {
+     "fidelity_model": {
+      "mean": 0.026863725306188413,
+      "ci95": [
+       0.023187636405324782,
+       0.03067284644580657
+      ]
+     },
+     "sd": {
+      "mean": 26.16962462363085,
+      "ci95": [
+       13.062924729370671,
+       65.52550880282045
+      ]
+     }
+    },
+    "meg|HG|crossnobis|radius_mm|15.0": {
+     "fidelity_model": {
+      "mean": 0.03001350864294135,
+      "ci95": [
+       0.026305305254257155,
+       0.03374360782817898
+      ]
+     },
+     "sd": {
+      "mean": 26.77620421191957,
+      "ci95": [
+       17.956870772224292,
+       61.76907869111162
+      ]
+     }
+    },
+    "meg|HG|crossnobis|radius_mm|20.0": {
+     "fidelity_model": {
+      "mean": 0.028809239459619447,
+      "ci95": [
+       0.02480339205340517,
+       0.03281599067053089
+      ]
+     },
+     "sd": {
+      "mean": 30.249387516816498,
+      "ci95": [
+       19.402669111974088,
+       58.16550601537497
+      ]
+     }
+    },
+    "meg|HG|crossnobis|radius_mm|25.0": {
+     "fidelity_model": {
+      "mean": 0.027898960277521798,
+      "ci95": [
+       0.023966953990743504,
+       0.03195885748901209
+      ]
+     },
+     "sd": {
+      "mean": 28.947599103348395,
+      "ci95": [
+       16.215067588245088,
+       48.84052274005686
+      ]
+     }
+    },
+    "meg|HG|crossnobis|radius_mm|35.0": {
+     "fidelity_model": {
+      "mean": 0.025008487058294858,
+      "ci95": [
+       0.02091903718833408,
+       0.029224806418175122
+      ]
+     },
+     "sd": {
+      "mean": 24.7853610376788,
+      "ci95": [
+       20.202212193168876,
+       42.38493916964929
+      ]
+     }
+    },
+    "meg|STG|M1|radius_mm|10.0": {
+     "fidelity_model": {
+      "mean": 0.024690304610415326,
+      "ci95": [
+       0.021290912902292125,
+       0.02836273702215531
+      ]
+     },
+     "sd": {
+      "mean": 11.880557764866909,
+      "ci95": [
+       10.418980062073125,
+       18.44672412905432
+      ]
+     }
+    },
+    "meg|STG|M1|radius_mm|15.0": {
+     "fidelity_model": {
+      "mean": 0.02538333212959239,
+      "ci95": [
+       0.02191589783507136,
+       0.029176733395799105
+      ]
+     },
+     "sd": {
+      "mean": 11.969047570105422,
+      "ci95": [
+       9.121417019887426,
+       19.81495789412746
+      ]
+     }
+    },
+    "meg|STG|M1|radius_mm|20.0": {
+     "fidelity_model": {
+      "mean": 0.024484655705563258,
+      "ci95": [
+       0.021206683570252082,
+       0.028075010577864688
+      ]
+     },
+     "sd": {
+      "mean": 12.638529776260427,
+      "ci95": [
+       10.061887124749022,
+       16.998897711698962
+      ]
+     }
+    },
+    "meg|STG|M1|radius_mm|25.0": {
+     "fidelity_model": {
+      "mean": 0.02398042135103672,
+      "ci95": [
+       0.021039538022234853,
+       0.027291215711650916
+      ]
+     },
+     "sd": {
+      "mean": 14.682070655629275,
+      "ci95": [
+       10.790069424893744,
+       19.866674181248285
+      ]
+     }
+    },
+    "meg|STG|M1|radius_mm|35.0": {
+     "fidelity_model": {
+      "mean": 0.02184443117809706,
+      "ci95": [
+       0.01880167294982686,
+       0.025119464077523156
+      ]
+     },
+     "sd": {
+      "mean": 18.228789248256042,
+      "ci95": [
+       14.123088860223126,
+       28.425750529393596
+      ]
+     }
+    },
+    "meg|STG|crossnobis|radius_mm|10.0": {
+     "fidelity_model": {
+      "mean": 0.026089157221084486,
+      "ci95": [
+       0.021566040218084497,
+       0.03062872628267492
+      ]
+     },
+     "sd": {
+      "mean": 51.10033571037711,
+      "ci95": [
+       21.553512217702266,
+       74.36197138994561
+      ]
+     }
+    },
+    "meg|STG|crossnobis|radius_mm|15.0": {
+     "fidelity_model": {
+      "mean": 0.025736362933483067,
+      "ci95": [
+       0.020774819812561456,
+       0.030413731426533273
+      ]
+     },
+     "sd": {
+      "mean": 51.112001272723845,
+      "ci95": [
+       24.46719960919761,
+       86.014187551132
+      ]
+     }
+    },
+    "meg|STG|crossnobis|radius_mm|20.0": {
+     "fidelity_model": {
+      "mean": 0.025091904901994647,
+      "ci95": [
+       0.020085221012007538,
+       0.02986014942612662
+      ]
+     },
+     "sd": {
+      "mean": 55.89637863522762,
+      "ci95": [
+       30.705807184433347,
+       85.82136921558573
+      ]
+     }
+    },
+    "meg|STG|crossnobis|radius_mm|25.0": {
+     "fidelity_model": {
+      "mean": 0.022822105225445786,
+      "ci95": [
+       0.017990346054550653,
+       0.02727660172550811
+      ]
+     },
+     "sd": {
+      "mean": 56.21676701258259,
+      "ci95": [
+       35.42780838382141,
+       80.1343615171908
+      ]
+     }
+    },
+    "meg|STG|crossnobis|radius_mm|35.0": {
+     "fidelity_model": {
+      "mean": 0.01952090025567091,
+      "ci95": [
+       0.015217507089222856,
+       0.023626114470822905
+      ]
+     },
+     "sd": {
+      "mean": 58.64628130933308,
+      "ci95": [
+       39.94267779709609,
+       79.93346467739414
+      ]
+     }
+    },
+    "meg|HG|M1|covariance|shrunk": {
+     "fidelity_model": {
+      "mean": 0.02929480300028676,
+      "ci95": [
+       0.026850538911418965,
+       0.03177622941943482
+      ]
+     },
+     "sd": {
+      "mean": 14.676779617011885,
+      "ci95": [
+       13.883782616097731,
+       15.34910839639177
+      ]
+     }
+    },
+    "meg|HG|M1|covariance|isotropic": {
+     "fidelity_model": {
+      "mean": 0.024175379481269788,
+      "ci95": [
+       0.02125291065471353,
+       0.02704379852779543
+      ]
+     },
+     "sd": {
+      "mean": 15.750438760157987,
+      "ci95": [
+       14.777431225173524,
+       16.614100748963565
+      ]
+     }
+    },
+    "meg|HG|M1|covariance|empirical": {
+     "fidelity_model": {
+      "mean": 0.029999156215376306,
+      "ci95": [
+       0.027470822212981614,
+       0.03247465823832106
+      ]
+     },
+     "sd": {
+      "mean": 14.714874351681422,
+      "ci95": [
+       13.852112584729047,
+       15.745073550170863
+      ]
+     }
+    },
+    "meg|HG|crossnobis|covariance|shrunk": {
+     "fidelity_model": {
+      "mean": 0.029568880621027235,
+      "ci95": [
+       0.025437928162569914,
+       0.03383063112212771
+      ]
+     },
+     "sd": {
+      "mean": 19.20451550688012,
+      "ci95": [
+       16.444883482940963,
+       38.38026769923859
+      ]
+     }
+    },
+    "meg|HG|crossnobis|covariance|isotropic": {
+     "fidelity_model": {
+      "mean": 0.024665481808594916,
+      "ci95": [
+       0.020768179391263214,
+       0.028478371376295334
+      ]
+     },
+     "sd": {
+      "mean": 37.432064777339384,
+      "ci95": [
+       18.731665680673782,
+       81.93473890978599
+      ]
+     }
+    },
+    "meg|HG|crossnobis|covariance|empirical": {
+     "fidelity_model": {
+      "mean": 0.028921990017117368,
+      "ci95": [
+       0.024795098854884127,
+       0.03317422773144887
+      ]
+     },
+     "sd": {
+      "mean": 25.52032561181697,
+      "ci95": [
+       18.77316963740357,
+       59.83483044147877
+      ]
+     }
+    },
+    "meg|STG|M1|covariance|shrunk": {
+     "fidelity_model": {
+      "mean": 0.026171323720158728,
+      "ci95": [
+       0.02255998094624551,
+       0.030050101031162207
+      ]
+     },
+     "sd": {
+      "mean": 15.57046210643864,
+      "ci95": [
+       12.937196282883074,
+       20.569261258794356
+      ]
+     }
+    },
+    "meg|STG|M1|covariance|isotropic": {
+     "fidelity_model": {
+      "mean": 0.01968861661920362,
+      "ci95": [
+       0.01690991314058359,
+       0.022700804044730953
+      ]
+     },
+     "sd": {
+      "mean": 11.810109948123555,
+      "ci95": [
+       9.144303213688978,
+       23.33150867919147
+      ]
+     }
+    },
+    "meg|STG|M1|covariance|empirical": {
+     "fidelity_model": {
+      "mean": 0.026369946645460503,
+      "ci95": [
+       0.022996656173923633,
+       0.029915831729452145
+      ]
+     },
+     "sd": {
+      "mean": 14.258824954508649,
+      "ci95": [
+       11.947224334409572,
+       17.216739769625402
+      ]
+     }
+    },
+    "meg|STG|crossnobis|covariance|shrunk": {
+     "fidelity_model": {
+      "mean": 0.02526558937576148,
+      "ci95": [
+       0.02025184026263005,
+       0.030186572110512774
+      ]
+     },
+     "sd": {
+      "mean": 63.01165338805735,
+      "ci95": [
+       32.97253585824573,
+       78.06544341109151
+      ]
+     }
+    },
+    "meg|STG|crossnobis|covariance|isotropic": {
+     "fidelity_model": {
+      "mean": 0.021024378743923357,
+      "ci95": [
+       0.015755367707557116,
+       0.025893242506556266
+      ]
+     },
+     "sd": {
+      "mean": 34.2493763702489,
+      "ci95": [
+       19.288576767160137,
+       87.94149481304962
+      ]
+     }
+    },
+    "meg|STG|crossnobis|covariance|empirical": {
+     "fidelity_model": {
+      "mean": 0.025266290202922502,
+      "ci95": [
+       0.02061021860108673,
+       0.030050551766075403
+      ]
+     },
+     "sd": {
+      "mean": 65.39863131649841,
+      "ci95": [
+       32.49294944335882,
+       86.70690213399615
+      ]
+     }
+    },
+    "eeg|HG|crossnobis|normalisation|full": {
+     "fidelity_model": {
+      "mean": 0.025587382635045897,
+      "ci95": [
+       0.018398986644505906,
+       0.03288327361156009
+      ]
+     },
+     "sd": {
+      "mean": 37.152264498578134,
+      "ci95": [
+       28.925449400394847,
+       65.76242710236939
+      ]
+     }
+    },
+    "eeg|HG|crossnobis|normalisation|diagonal": {
+     "fidelity_model": {
+      "mean": 0.036872131403864236,
+      "ci95": [
+       0.030671335819684217,
+       0.04294046925163662
+      ]
+     },
+     "sd": {
+      "mean": 31.84954871611586,
+      "ci95": [
+       23.231367384091424,
+       66.01145906606625
+      ]
+     }
+    },
+    "eeg|HG|crossnobis|normalisation|none": {
+     "fidelity_model": {
+      "mean": 0.03419385737145946,
+      "ci95": [
+       0.028062457620891938,
+       0.03981132271775722
+      ]
+     },
+     "sd": {
+      "mean": 39.12671666487494,
+      "ci95": [
+       26.326134274442403,
+       65.59869656001813
+      ]
+     }
+    },
+    "eeg|STG|crossnobis|normalisation|full": {
+     "fidelity_model": {
+      "mean": 0.024509600867507184,
+      "ci95": [
+       0.015806324634165248,
+       0.03320038667859822
+      ]
+     },
+     "sd": {
+      "mean": 36.85624061062051,
+      "ci95": [
+       29.81534313625016,
+       57.790903912112526
+      ]
+     }
+    },
+    "eeg|STG|crossnobis|normalisation|diagonal": {
+     "fidelity_model": {
+      "mean": 0.03386382451869333,
+      "ci95": [
+       0.02518033086616083,
+       0.04255469884034456
+      ]
+     },
+     "sd": {
+      "mean": 26.262750228469653,
+      "ci95": [
+       21.044791957501282,
+       46.70087129476109
+      ]
+     }
+    },
+    "eeg|STG|crossnobis|normalisation|none": {
+     "fidelity_model": {
+      "mean": 0.03424338786977912,
+      "ci95": [
+       0.0261046544339604,
+       0.04251871315599023
+      ]
+     },
+     "sd": {
+      "mean": 31.05675151451337,
+      "ci95": [
+       21.89266662623075,
+       50.599183285980274
+      ]
+     }
+    },
+    "eeg|HG|M1|radius_mm|10.0": {
+     "fidelity_model": {
+      "mean": 0.018073254406853163,
+      "ci95": [
+       0.014600123944229888,
+       0.02119371569636617
+      ]
+     },
+     "sd": {
+      "mean": 21.18899135509038,
+      "ci95": [
+       18.396810100512266,
+       27.464416053833347
+      ]
+     }
+    },
+    "eeg|HG|M1|radius_mm|15.0": {
+     "fidelity_model": {
+      "mean": 0.02658465265179984,
+      "ci95": [
+       0.022938415464266858,
+       0.02982406205542308
+      ]
+     },
+     "sd": {
+      "mean": 19.66630260499805,
+      "ci95": [
+       16.96042712532919,
+       24.42961539669793
+      ]
+     }
+    },
+    "eeg|HG|M1|radius_mm|20.0": {
+     "fidelity_model": {
+      "mean": 0.02706306518967419,
+      "ci95": [
+       0.023149558030015515,
+       0.030571031433336122
+      ]
+     },
+     "sd": {
+      "mean": 19.75270279744718,
+      "ci95": [
+       16.863001342902635,
+       25.986888050437276
+      ]
+     }
+    },
+    "eeg|HG|M1|radius_mm|25.0": {
+     "fidelity_model": {
+      "mean": 0.028934748723446924,
+      "ci95": [
+       0.024604213384504775,
+       0.032886738660680245
+      ]
+     },
+     "sd": {
+      "mean": 19.54865601691813,
+      "ci95": [
+       16.71237726399837,
+       24.959472638664774
+      ]
+     }
+    },
+    "eeg|HG|M1|radius_mm|35.0": {
+     "fidelity_model": {
+      "mean": 0.029569922791148808,
+      "ci95": [
+       0.02554672373044499,
+       0.03364385765336434
+      ]
+     },
+     "sd": {
+      "mean": 23.069870129452784,
+      "ci95": [
+       19.52396701282765,
+       28.91734423869488
+      ]
+     }
+    },
+    "eeg|HG|crossnobis|radius_mm|10.0": {
+     "fidelity_model": {
+      "mean": 0.031676335969687316,
+      "ci95": [
+       0.025516382219390128,
+       0.03774977642972697
+      ]
+     },
+     "sd": {
+      "mean": 42.32192792059368,
+      "ci95": [
+       27.946131162938073,
+       64.03729834207655
+      ]
+     }
+    },
+    "eeg|HG|crossnobis|radius_mm|15.0": {
+     "fidelity_model": {
+      "mean": 0.034320464413839444,
+      "ci95": [
+       0.028795446889241617,
+       0.039781538063185164
+      ]
+     },
+     "sd": {
+      "mean": 32.16982114125543,
+      "ci95": [
+       21.654020981627735,
+       68.59972505641119
+      ]
+     }
+    },
+    "eeg|HG|crossnobis|radius_mm|20.0": {
+     "fidelity_model": {
+      "mean": 0.033560072039458815,
+      "ci95": [
+       0.028209026670656053,
+       0.03918172989603018
+      ]
+     },
+     "sd": {
+      "mean": 32.471212181097954,
+      "ci95": [
+       24.658966296251116,
+       68.76535258608962
+      ]
+     }
+    },
+    "eeg|HG|crossnobis|radius_mm|25.0": {
+     "fidelity_model": {
+      "mean": 0.03181660462192263,
+      "ci95": [
+       0.026413727178043266,
+       0.03771501309203435
+      ]
+     },
+     "sd": {
+      "mean": 34.92386297096691,
+      "ci95": [
+       26.98632629613134,
+       67.29908618231865
+      ]
+     }
+    },
+    "eeg|HG|crossnobis|radius_mm|35.0": {
+     "fidelity_model": {
+      "mean": 0.029715475305707784,
+      "ci95": [
+       0.023691758502550987,
+       0.035551709668229736
+      ]
+     },
+     "sd": {
+      "mean": 38.327392252034265,
+      "ci95": [
+       29.758120332847312,
+       57.70654474837994
+      ]
+     }
+    },
+    "eeg|STG|M1|radius_mm|10.0": {
+     "fidelity_model": {
+      "mean": 0.026726832150274677,
+      "ci95": [
+       0.02283730662028797,
+       0.03024305406200518
+      ]
+     },
+     "sd": {
+      "mean": 20.56438407592717,
+      "ci95": [
+       17.125225032752695,
+       23.972178042934186
+      ]
+     }
+    },
+    "eeg|STG|M1|radius_mm|15.0": {
+     "fidelity_model": {
+      "mean": 0.02839563717418868,
+      "ci95": [
+       0.024231129795068737,
+       0.03205359498381666
+      ]
+     },
+     "sd": {
+      "mean": 20.03974002806575,
+      "ci95": [
+       16.186441001315142,
+       24.24630329452989
+      ]
+     }
+    },
+    "eeg|STG|M1|radius_mm|20.0": {
+     "fidelity_model": {
+      "mean": 0.030570331895950303,
+      "ci95": [
+       0.02652828686905721,
+       0.034145917108008385
+      ]
+     },
+     "sd": {
+      "mean": 19.708391526740154,
+      "ci95": [
+       17.150092330815724,
+       23.156169556223496
+      ]
+     }
+    },
+    "eeg|STG|M1|radius_mm|25.0": {
+     "fidelity_model": {
+      "mean": 0.0317898132127852,
+      "ci95": [
+       0.027810194714180805,
+       0.035235567444003316
+      ]
+     },
+     "sd": {
+      "mean": 20.845461235630825,
+      "ci95": [
+       18.110841916115437,
+       24.45282803449804
+      ]
+     }
+    },
+    "eeg|STG|M1|radius_mm|35.0": {
+     "fidelity_model": {
+      "mean": 0.030981766638789043,
+      "ci95": [
+       0.027181166211689634,
+       0.03455099564544395
+      ]
+     },
+     "sd": {
+      "mean": 23.623534853024825,
+      "ci95": [
+       20.239960985996362,
+       26.62283615078214
+      ]
+     }
+    },
+    "eeg|STG|crossnobis|radius_mm|10.0": {
+     "fidelity_model": {
+      "mean": 0.031208359582529002,
+      "ci95": [
+       0.02309074992075008,
+       0.03936968387828062
+      ]
+     },
+     "sd": {
+      "mean": 37.521038683609504,
+      "ci95": [
+       23.253596613733652,
+       51.28003091746176
+      ]
+     }
+    },
+    "eeg|STG|crossnobis|radius_mm|15.0": {
+     "fidelity_model": {
+      "mean": 0.030636195876097727,
+      "ci95": [
+       0.022485282091497708,
+       0.038856046060649935
+      ]
+     },
+     "sd": {
+      "mean": 31.688299116058047,
+      "ci95": [
+       25.89055926632739,
+       49.24559081109691
+      ]
+     }
+    },
+    "eeg|STG|crossnobis|radius_mm|20.0": {
+     "fidelity_model": {
+      "mean": 0.030408792410248513,
+      "ci95": [
+       0.022606804591356194,
+       0.03809513933442482
+      ]
+     },
+     "sd": {
+      "mean": 27.88668699634905,
+      "ci95": [
+       24.479077204870762,
+       47.493509567820155
+      ]
+     }
+    },
+    "eeg|STG|crossnobis|radius_mm|25.0": {
+     "fidelity_model": {
+      "mean": 0.031019334390390816,
+      "ci95": [
+       0.023241400250724433,
+       0.03913732026534907
+      ]
+     },
+     "sd": {
+      "mean": 29.616103958649816,
+      "ci95": [
+       24.629463145799704,
+       56.72461083481085
+      ]
+     }
+    },
+    "eeg|STG|crossnobis|radius_mm|35.0": {
+     "fidelity_model": {
+      "mean": 0.031088673167366694,
+      "ci95": [
+       0.022573783649501723,
+       0.039317592616530915
+      ]
+     },
+     "sd": {
+      "mean": 30.24744183467281,
+      "ci95": [
+       23.752752001549617,
+       46.98182166887151
+      ]
+     }
+    },
+    "eeg|HG|M1|covariance|shrunk": {
+     "fidelity_model": {
+      "mean": 0.025720181486109744,
+      "ci95": [
+       0.021687752936537675,
+       0.02947774524192476
+      ]
+     },
+     "sd": {
+      "mean": 19.1358274548716,
+      "ci95": [
+       16.334966708010203,
+       25.699801401133758
+      ]
+     }
+    },
+    "eeg|HG|M1|covariance|isotropic": {
+     "fidelity_model": {
+      "mean": 0.025503809995852257,
+      "ci95": [
+       0.021640498541540973,
+       0.028959812496782006
+      ]
+     },
+     "sd": {
+      "mean": 21.818865727578242,
+      "ci95": [
+       18.69572970974123,
+       26.660277184931573
+      ]
+     }
+    },
+    "eeg|HG|M1|covariance|empirical": {
+     "fidelity_model": {
+      "mean": 0.026911394775791752,
+      "ci95": [
+       0.022717400514385495,
+       0.030784421703330365
+      ]
+     },
+     "sd": {
+      "mean": 20.981220559894076,
+      "ci95": [
+       18.154780848040705,
+       27.02595954656002
+      ]
+     }
+    },
+    "eeg|HG|crossnobis|covariance|shrunk": {
+     "fidelity_model": {
+      "mean": 0.032102058433182215,
+      "ci95": [
+       0.026424875691538143,
+       0.03762133680358719
+      ]
+     },
+     "sd": {
+      "mean": 36.083154925414554,
+      "ci95": [
+       24.18552073318441,
+       74.80709013224005
+      ]
+     }
+    },
+    "eeg|HG|crossnobis|covariance|isotropic": {
+     "fidelity_model": {
+      "mean": 0.030255668243829456,
+      "ci95": [
+       0.024353105510257985,
+       0.03611767945823769
+      ]
+     },
+     "sd": {
+      "mean": 36.98127848218231,
+      "ci95": [
+       26.813810202164134,
+       51.86665107795762
+      ]
+     }
+    },
+    "eeg|HG|crossnobis|covariance|empirical": {
+     "fidelity_model": {
+      "mean": 0.03429564473335793,
+      "ci95": [
+       0.02822372051974161,
+       0.039894718782296765
+      ]
+     },
+     "sd": {
+      "mean": 35.06409647197208,
+      "ci95": [
+       26.240712028118473,
+       68.04950667756448
+      ]
+     }
+    },
+    "eeg|STG|M1|covariance|shrunk": {
+     "fidelity_model": {
+      "mean": 0.028174178042691587,
+      "ci95": [
+       0.024080089013661196,
+       0.03171318700852959
+      ]
+     },
+     "sd": {
+      "mean": 21.45811277685159,
+      "ci95": [
+       18.47467241735803,
+       24.758290870684874
+      ]
+     }
+    },
+    "eeg|STG|M1|covariance|isotropic": {
+     "fidelity_model": {
+      "mean": 0.03193474759663999,
+      "ci95": [
+       0.0281778546737182,
+       0.035433153605253995
+      ]
+     },
+     "sd": {
+      "mean": 19.45051258886329,
+      "ci95": [
+       15.981904490735772,
+       24.80197351708053
+      ]
+     }
+    },
+    "eeg|STG|M1|covariance|empirical": {
+     "fidelity_model": {
+      "mean": 0.028969703003861164,
+      "ci95": [
+       0.024868941510449317,
+       0.03259479601740652
+      ]
+     },
+     "sd": {
+      "mean": 21.96028166591835,
+      "ci95": [
+       18.06227279303609,
+       24.451386927102426
+      ]
+     }
+    },
+    "eeg|STG|crossnobis|covariance|shrunk": {
+     "fidelity_model": {
+      "mean": 0.028945641633912198,
+      "ci95": [
+       0.020705898849019203,
+       0.037760640894458505
+      ]
+     },
+     "sd": {
+      "mean": 27.732211813230865,
+      "ci95": [
+       24.434255038549843,
+       35.613788670838304
+      ]
+     }
+    },
+    "eeg|STG|crossnobis|covariance|isotropic": {
+     "fidelity_model": {
+      "mean": 0.033373064656798915,
+      "ci95": [
+       0.025310554807792075,
+       0.04078287795532903
+      ]
+     },
+     "sd": {
+      "mean": 37.5051433493881,
+      "ci95": [
+       25.416121569409203,
+       74.9625033729791
+      ]
+     }
+    },
+    "eeg|STG|crossnobis|covariance|empirical": {
+     "fidelity_model": {
+      "mean": 0.03029810696526854,
+      "ci95": [
+       0.02177389801002739,
+       0.03918045963483007
+      ]
+     },
+     "sd": {
+      "mean": 28.938387190984557,
+      "ci95": [
+       24.404226719627292,
+       43.13487010280556
+      ]
+     }
+    }
+   },
+   "source": [
+    "sim/results/q2_pareto_meg.json fronts/<site>|<family>/main_effects",
+    "sim/results/q2_pareto_eeg.json fronts/<site>|<family>/main_effects"
+   ]
+  }
+ },
+ "source_files": [
+  "sim/code/sim_config.json",
+  "sim/results/q2_pareto_eeg.json",
+  "sim/results/q2_pareto_meg.json"
+ ]
+}

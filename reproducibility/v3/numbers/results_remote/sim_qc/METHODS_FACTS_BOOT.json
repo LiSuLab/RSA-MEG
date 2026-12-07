@@ -1,0 +1,22 @@
+{
+ "extracted_utc": "2026-12-06T15:42:43Z",
+ "note": "Read-only extraction (orchestrator) of the pooled-summary bootstrap settings from the supervisor digest code; answers WM_REQUESTS R2.",
+ "pooled_bootstrap": {
+  "n_boot": 10000,
+  "ci_percentiles": [
+   2.5,
+   97.5
+  ],
+  "statistics": [
+   "median",
+   "mean"
+  ],
+  "source_file": "results_remote/sim_qc/code/ssim_digest.py",
+  "source_md5": "380d8f256a89cfec67efb360bb96575e",
+  "lines": {
+   "30": "b = x[rng.integers(0, x.size, size=(10000, x.size))]",
+   "32": "return [round(float(np.percentile(s, 2.5)), 4), round(float(np.percentile(s, 97.5)), 4)]",
+   "14": "rng = np.random.default_rng(20261207)"
+  }
+ }
+}

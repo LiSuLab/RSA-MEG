@@ -1,0 +1,322 @@
+{
+ "pilot_cell": {
+  "modality": "meg",
+  "inverse": "MNE",
+  "code": "mixed",
+  "site": "HG",
+  "radius_mm": 15.0
+ },
+ "pilot_thresholds": {
+  "U1": 0.03390518985688686,
+  "M2": 0.056771476007997985
+ },
+ "n_pilot_null": 200,
+ "threshold_quantile": 0.95,
+ "sweep": [
+  {
+   "Q_nAm": 1.25,
+   "n": 12,
+   "det_U1": 1,
+   "det_M2": 2,
+   "rate_U1": 0.08333333333333333,
+   "rate_M2": 0.16666666666666666,
+   "rate_mean": 0.125,
+   "snr_db_median": -37.373789719527025,
+   "snr_db_iqr": [
+    -38.84775615630831,
+    -35.720214359421774
+   ]
+  },
+  {
+   "Q_nAm": 1.5,
+   "n": 12,
+   "det_U1": 2,
+   "det_M2": 1,
+   "rate_U1": 0.16666666666666666,
+   "rate_M2": 0.08333333333333333,
+   "rate_mean": 0.125,
+   "snr_db_median": -35.83169698930138,
+   "snr_db_iqr": [
+    -37.446863323977006,
+    -34.03562017240158
+   ]
+  },
+  {
+   "Q_nAm": 1.75,
+   "n": 12,
+   "det_U1": 3,
+   "det_M2": 2,
+   "rate_U1": 0.25,
+   "rate_M2": 0.16666666666666666,
+   "rate_mean": 0.20833333333333331,
+   "snr_db_median": -34.517453977577915,
+   "snr_db_iqr": [
+    -36.044842952531255,
+    -32.77797653880876
+   ]
+  },
+  {
+   "Q_nAm": 2.0,
+   "n": 12,
+   "det_U1": 3,
+   "det_M2": 1,
+   "rate_U1": 0.25,
+   "rate_M2": 0.08333333333333333,
+   "rate_mean": 0.16666666666666666,
+   "snr_db_median": -33.27473318899302,
+   "snr_db_iqr": [
+    -34.48003489742267,
+    -31.71281268370636
+   ]
+  },
+  {
+   "Q_nAm": 2.25,
+   "n": 12,
+   "det_U1": 3,
+   "det_M2": 1,
+   "rate_U1": 0.25,
+   "rate_M2": 0.08333333333333333,
+   "rate_mean": 0.16666666666666666,
+   "snr_db_median": -32.40637831591675,
+   "snr_db_iqr": [
+    -33.6505226976105,
+    -30.564566751079866
+   ]
+  },
+  {
+   "Q_nAm": 2.5,
+   "n": 12,
+   "det_U1": 3,
+   "det_M2": 4,
+   "rate_U1": 0.25,
+   "rate_M2": 0.3333333333333333,
+   "rate_mean": 0.29166666666666663,
+   "snr_db_median": -31.342655769086107,
+   "snr_db_iqr": [
+    -32.86193756461143,
+    -29.649963706154583
+   ]
+  },
+  {
+   "Q_nAm": 2.75,
+   "n": 12,
+   "det_U1": 9,
+   "det_M2": 6,
+   "rate_U1": 0.75,
+   "rate_M2": 0.5,
+   "rate_mean": 0.625,
+   "snr_db_median": -30.726197720152694,
+   "snr_db_iqr": [
+    -31.894955789914164,
+    -28.727941352910424
+   ]
+  },
+  {
+   "Q_nAm": 3.0,
+   "n": 12,
+   "det_U1": 11,
+   "det_M2": 8,
+   "rate_U1": 0.9166666666666666,
+   "rate_M2": 0.6666666666666666,
+   "rate_mean": 0.7916666666666666,
+   "snr_db_median": -29.941499454466445,
+   "snr_db_iqr": [
+    -31.269330003692936,
+    -28.028707387995958
+   ]
+  },
+  {
+   "Q_nAm": 3.5,
+   "n": 12,
+   "det_U1": 12,
+   "det_M2": 10,
+   "rate_U1": 1.0,
+   "rate_M2": 0.8333333333333334,
+   "rate_mean": 0.9166666666666667,
+   "snr_db_median": -28.564212871207843,
+   "snr_db_iqr": [
+    -29.80320303085582,
+    -26.83526829322786
+   ]
+  },
+  {
+   "Q_nAm": 4.5,
+   "n": 12,
+   "det_U1": 12,
+   "det_M2": 11,
+   "rate_U1": 1.0,
+   "rate_M2": 0.9166666666666666,
+   "rate_mean": 0.9583333333333333,
+   "snr_db_median": -26.220757576652908,
+   "snr_db_iqr": [
+    -27.416632359762996,
+    -24.662645248165173
+   ]
+  },
+  {
+   "Q_nAm": 6.5,
+   "n": 12,
+   "det_U1": 12,
+   "det_M2": 12,
+   "rate_U1": 1.0,
+   "rate_M2": 1.0,
+   "rate_mean": 1.0,
+   "snr_db_median": -22.995442358781915,
+   "snr_db_iqr": [
+    -24.035257228234777,
+    -21.478664655400575
+   ]
+  },
+  {
+   "Q_nAm": 9.5,
+   "n": 12,
+   "det_U1": 12,
+   "det_M2": 12,
+   "rate_U1": 1.0,
+   "rate_M2": 1.0,
+   "rate_mean": 1.0,
+   "snr_db_median": -19.699346885289494,
+   "snr_db_iqr": [
+    -21.228697085572563,
+    -18.10197611501585
+   ]
+  },
+  {
+   "Q_nAm": 14.0,
+   "n": 12,
+   "det_U1": 12,
+   "det_M2": 12,
+   "rate_U1": 1.0,
+   "rate_M2": 1.0,
+   "rate_mean": 1.0,
+   "snr_db_median": -16.44220033115493,
+   "snr_db_iqr": [
+    -17.73818447825378,
+    -14.773076541365919
+   ]
+  },
+  {
+   "Q_nAm": 20.0,
+   "n": 12,
+   "det_U1": 12,
+   "det_M2": 12,
+   "rate_U1": 1.0,
+   "rate_M2": 1.0,
+   "rate_mean": 1.0,
+   "snr_db_median": -13.31188396247928,
+   "snr_db_iqr": [
+    -14.796204168863305,
+    -11.681914398840087
+   ]
+  },
+  {
+   "Q_nAm": 30.0,
+   "n": 12,
+   "det_U1": 12,
+   "det_M2": 12,
+   "rate_U1": 1.0,
+   "rate_M2": 1.0,
+   "rate_mean": 1.0,
+   "snr_db_median": -9.926027570420526,
+   "snr_db_iqr": [
+    -11.006272637630152,
+    -8.127901677662067
+   ]
+  }
+ ],
+ "logistic_fits": {
+  "U1": {
+   "a": -4.687900772513121,
+   "b_per_logQ": 5.456490809874768,
+   "converged": true
+  },
+  "M2": {
+   "a": -4.501514870558707,
+   "b_per_logQ": 4.468185426338944,
+   "converged": true
+  }
+ },
+ "mean_curve_at_frozen_Q": {
+  "E1": 0.25000001936585303,
+  "E2": 0.5000000012524481,
+  "E3": 0.7999999804194414
+ },
+ "Q_nAm": {
+  "E1": 2.0163481219614003,
+  "E2": 2.5241791291126994,
+  "E3": 3.3904899545769767
+ },
+ "target_rates": {
+  "E1": 0.25,
+  "E2": 0.5,
+  "E3": 0.8
+ },
+ "S2": {
+  "meg": {
+   "target_db": -31.3047818072959,
+   "per_subject_median_db": {
+    "E1": -31.677291471606438,
+    "E2": -31.517934030245783,
+    "E3": -36.67629836080815,
+    "E4": -30.58888097912522,
+    "E5": -29.66614564689103,
+    "E9": -33.392900673733365,
+    "E10": -26.52304550550889,
+    "E14": -26.125141232900692,
+    "E15": -32.67659398932811,
+    "E17": -32.44084731389707,
+    "E18": -29.832176096801255
+   }
+  },
+  "eeg": {
+   "target_db": -28.72618573242451,
+   "per_subject_median_db": {
+    "E1": -28.989513079621055,
+    "E6": -28.187383068451847,
+    "E9": -29.957177121706067,
+    "E10": -24.910802744656042,
+    "E11": -33.45616326336388,
+    "E18": -28.356531949342966
+   }
+  }
+ },
+ "provenance": {
+  "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/code/pilot_calibrate.py",
+  "script_md5": "d284adafd7b0827f807aa7ddac76680f",
+  "simlib_md5": {
+   "common.py": "c9054b23ff5b31e0f4d72ab431e14256",
+   "generator.py": "ec9672ef3a1e1d85b43a34ec3a26c6b4",
+   "geometry.py": "d6fa1492e4aba8f125c48dcadbadeec4",
+   "methods.py": "e4596d6e19c7e4ef29d1db298193e628",
+   "stats.py": "755aae524128a2ed6960d58988b8b87c"
+  },
+  "config_md5": "07886967b14b2d6fd7b6bc78a8d42ae4",
+  "inputs_md5": {
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/pilot/null/meg/n0000.npz": "621179e71860d6417dea8c707a763e1f",
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/pilot/signal/pilot_meg_mixed_HG_15_Q1.25/r000.npz": "50d0ae2a8e1540e13da96522302587a3",
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/pilot/signal/pilot_meg_mixed_HG_15_Q1.5/r000.npz": "c2b74274296fb99030e132308b7f96cf",
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/pilot/signal/pilot_meg_mixed_HG_15_Q1.75/r000.npz": "c73dbabe21b057fd08b6876a249ade8c",
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/pilot/signal/pilot_meg_mixed_HG_15_Q14/r000.npz": "6b08aaccf4b6de631db1bbb6d7ea2158",
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/pilot/signal/pilot_meg_mixed_HG_15_Q2.25/r000.npz": "e56d454562bc0c2eaed6597f25ddd1bb",
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/pilot/signal/pilot_meg_mixed_HG_15_Q2.5/r000.npz": "4b101d44ae4f0426983461a3db78f54a",
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/pilot/signal/pilot_meg_mixed_HG_15_Q2.75/r000.npz": "47a761de51af8ff8f056a6b5875447ff",
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/pilot/signal/pilot_meg_mixed_HG_15_Q2/r000.npz": "06376d31d6008b070c140016722d1482",
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/pilot/signal/pilot_meg_mixed_HG_15_Q20/r000.npz": "3bcdfcbffaea386cb6b9c3d6260de30d",
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/pilot/signal/pilot_meg_mixed_HG_15_Q3.5/r000.npz": "c8445d62be3aa4fbcc09f78630a40731",
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/pilot/signal/pilot_meg_mixed_HG_15_Q3/r000.npz": "ef02ef52c4b3b06bfee43043bd99bfca",
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/pilot/signal/pilot_meg_mixed_HG_15_Q30/r000.npz": "97fbe83ed3ed2079e26bc45222fcb52e",
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/pilot/signal/pilot_meg_mixed_HG_15_Q4.5/r000.npz": "3971b6e0943dd1bb9679e84b7116ccf2",
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/pilot/signal/pilot_meg_mixed_HG_15_Q6.5/r000.npz": "8a3c9ff0d428f12600dfd160bb614b1c",
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/pilot/signal/pilot_meg_mixed_HG_15_Q9.5/r000.npz": "d4ed1ffeb74dfad2a7b562f5bd3cbcb2"
+  },
+  "start_utc": "2026-12-04T14:29:37+00:00",
+  "end_utc": "2026-12-04T14:29:39+00:00",
+  "host": "Mac-Studio.local",
+  "n_workers": 1,
+  "python": "3.13.9",
+  "numpy": "2.3.3",
+  "mne": "1.10.2",
+  "scipy": "1.16.2",
+  "note": "pilot inputs: md5 listed for the first null file and r000 of every Q; all files under sim/pilot"
+ }
+}

@@ -1,0 +1,1247 @@
+{
+ "description": "Head-model facts for Methods, extracted read-only from the Mac Studio sim cache (sim/cache/hm_<subject>_<mod>.json). searchlight_sizes = number of inverse (ico4) sources within the geodesic radius (mm) per searchlight centre; per-head median, min and max as stored by build_cache. n_patch_* = generation (ico5) sources in the patch; n_patch_src_* = inverse sources in the patch. gen_vs_inv_forward_corr.median = per-head median correlation between generating and inversion gain columns.",
+ "produced_utc": "2026-12-06T12:36:31+00:00",
+ "producer": "orchestrator (read-only ssh + local summary)",
+ "remote_dir": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache",
+ "inputs_md5": {
+  "hm_E10_eeg.json": "78b0c56be0b188f52fdcec4984112c69",
+  "hm_E10_meg.json": "e69cf76a1d14c6889601eadbfaade316",
+  "hm_E11_eeg.json": "9443fbecb92d76cf405addef9ff7972b",
+  "hm_E14_meg.json": "d8ea831bc388f3e73624c20958546833",
+  "hm_E15_meg.json": "029802f2aeafe109e0f080fd8c4a4259",
+  "hm_E17_meg.json": "0aa2b016f9035919b5584f8e86f6fb4b",
+  "hm_E18_eeg.json": "19c7239f6be1d959bdffb39e6f2d9239",
+  "hm_E18_meg.json": "157bdb1c5146a50f94d4367d38f3e8c3",
+  "hm_E1_eeg.json": "5d78a939961c71ef1d7d21785f46289c",
+  "hm_E1_meg.json": "2067b7c31efe8d020656f9cce1ffcf51",
+  "hm_E2_meg.json": "d85b014c974158f2c04a59faf6259450",
+  "hm_E3_meg.json": "883126d790b37f707c46cc4f6dd8d6df",
+  "hm_E4_meg.json": "931f3bae8bf419d8ccb48850a54b0944",
+  "hm_E5_meg.json": "07c6d1085b7a25fd98cfcc419f32d02b",
+  "hm_E6_eeg.json": "5c9f0a46cbd067d6da6acf8a2de13e29",
+  "hm_E9_eeg.json": "774a7e3a3be6f9d7de93181be5b404ea",
+  "hm_E9_meg.json": "251333869345c06176f4e318181fa29b"
+ },
+ "raw_extract_md5": "168c8cab3343ddaa1255c93ea283cdc0",
+ "summary": {
+  "meg": {
+   "n_head_models": 11,
+   "searchlight_sizes": {
+    "10": {
+     "per_head_median_min": 7.0,
+     "per_head_median_max": 10.0,
+     "min": 1,
+     "max": 29
+    },
+    "15": {
+     "per_head_median_min": 16.0,
+     "per_head_median_max": 23.0,
+     "min": 7,
+     "max": 56
+    },
+    "20": {
+     "per_head_median_min": 29.0,
+     "per_head_median_max": 41.0,
+     "min": 11,
+     "max": 90
+    },
+    "25": {
+     "per_head_median_min": 46.0,
+     "per_head_median_max": 66.0,
+     "min": 20,
+     "max": 135
+    },
+    "35": {
+     "per_head_median_min": 93.0,
+     "per_head_median_max": 134.0,
+     "min": 43,
+     "max": 248
+    }
+   },
+   "gen_vs_inv_forward_corr_median": {
+    "min": 0.9486,
+    "max": 0.9845
+   },
+   "patch_counts": {
+    "HG": {
+     "n_patch_5": {
+      "min": 8,
+      "max": 11
+     },
+     "n_patch_15": {
+      "min": 69,
+      "max": 93
+     },
+     "n_patch_src_5": {
+      "min": 4,
+      "max": 6
+     },
+     "n_patch_src_15": {
+      "min": 22,
+      "max": 31
+     }
+    },
+    "STG": {
+     "n_patch_5": {
+      "min": 7,
+      "max": 10
+     },
+     "n_patch_15": {
+      "min": 65,
+      "max": 97
+     },
+     "n_patch_src_5": {
+      "min": 2,
+      "max": 5
+     },
+     "n_patch_src_15": {
+      "min": 20,
+      "max": 32
+     }
+    },
+    "IFG": {
+     "n_patch_5": {
+      "min": 6,
+      "max": 11
+     },
+     "n_patch_15": {
+      "min": 62,
+      "max": 89
+     },
+     "n_patch_src_5": {
+      "min": 3,
+      "max": 6
+     },
+     "n_patch_src_15": {
+      "min": 22,
+      "max": 29
+     }
+    }
+   }
+  },
+  "eeg": {
+   "n_head_models": 6,
+   "searchlight_sizes": {
+    "10": {
+     "per_head_median_min": 8.0,
+     "per_head_median_max": 10.0,
+     "min": 2,
+     "max": 30
+    },
+    "15": {
+     "per_head_median_min": 17.0,
+     "per_head_median_max": 23.0,
+     "min": 4,
+     "max": 56
+    },
+    "20": {
+     "per_head_median_min": 32.0,
+     "per_head_median_max": 41.0,
+     "min": 9,
+     "max": 90
+    },
+    "25": {
+     "per_head_median_min": 51.0,
+     "per_head_median_max": 66.0,
+     "min": 17,
+     "max": 135
+    },
+    "35": {
+     "per_head_median_min": 103.0,
+     "per_head_median_max": 134.0,
+     "min": 36,
+     "max": 248
+    }
+   },
+   "gen_vs_inv_forward_corr_median": {
+    "min": 0.9824,
+    "max": 0.9921
+   },
+   "patch_counts": {
+    "HG": {
+     "n_patch_5": {
+      "min": 9,
+      "max": 11
+     },
+     "n_patch_15": {
+      "min": 76,
+      "max": 98
+     },
+     "n_patch_src_5": {
+      "min": 3,
+      "max": 6
+     },
+     "n_patch_src_15": {
+      "min": 23,
+      "max": 33
+     }
+    },
+    "STG": {
+     "n_patch_5": {
+      "min": 8,
+      "max": 10
+     },
+     "n_patch_15": {
+      "min": 76,
+      "max": 97
+     },
+     "n_patch_src_5": {
+      "min": 2,
+      "max": 4
+     },
+     "n_patch_src_15": {
+      "min": 23,
+      "max": 32
+     }
+    },
+    "IFG": {
+     "n_patch_5": {
+      "min": 7,
+      "max": 10
+     },
+     "n_patch_15": {
+      "min": 67,
+      "max": 87
+     },
+     "n_patch_src_5": {
+      "min": 3,
+      "max": 6
+     },
+     "n_patch_src_15": {
+      "min": 25,
+      "max": 29
+     }
+    }
+   }
+  }
+ },
+ "summary_all_heads": {
+  "gen_vs_inv_forward_corr_median": {
+   "min": 0.9486,
+   "max": 0.9921
+  }
+ },
+ "per_head": {
+  "E10_eeg": {
+   "searchlight_sizes": {
+    "10": {
+     "median": 8.0,
+     "max": 29,
+     "min": 2
+    },
+    "15": {
+     "median": 18.0,
+     "max": 49,
+     "min": 7
+    },
+    "20": {
+     "median": 33.0,
+     "max": 81,
+     "min": 17
+    },
+    "25": {
+     "median": 53.0,
+     "max": 114,
+     "min": 29
+    },
+    "35": {
+     "median": 107.0,
+     "max": 211,
+     "min": 63
+    }
+   },
+   "gen_vs_inv_forward_corr": {
+    "median": 0.9838356221190592,
+    "p05": 0.8766658565664882,
+    "match_dist_mm_median": 0.0
+   },
+   "n_sources": 5117,
+   "n_gen_sources": 20484,
+   "rank": 62,
+   "sites": {
+    "HG": {
+     "label_n_vertices": 625,
+     "n_patch_5": 10,
+     "n_patch_src_5": 4,
+     "n_patch_15": 82,
+     "n_patch_src_15": 23
+    },
+    "STG": {
+     "label_n_vertices": 6212,
+     "n_patch_5": 8,
+     "n_patch_src_5": 4,
+     "n_patch_15": 76,
+     "n_patch_src_15": 26
+    },
+    "IFG": {
+     "label_n_vertices": 3466,
+     "n_patch_5": 8,
+     "n_patch_src_5": 3,
+     "n_patch_15": 69,
+     "n_patch_src_15": 25
+    }
+   }
+  },
+  "E10_meg": {
+   "searchlight_sizes": {
+    "10": {
+     "median": 8.0,
+     "max": 29,
+     "min": 2
+    },
+    "15": {
+     "median": 18.0,
+     "max": 49,
+     "min": 7
+    },
+    "20": {
+     "median": 33.0,
+     "max": 81,
+     "min": 17
+    },
+    "25": {
+     "median": 53.0,
+     "max": 114,
+     "min": 29
+    },
+    "35": {
+     "median": 107.0,
+     "max": 211,
+     "min": 63
+    }
+   },
+   "gen_vs_inv_forward_corr": {
+    "median": 0.9694188917854555,
+    "p05": 0.8406112495428029,
+    "match_dist_mm_median": 0.0
+   },
+   "n_sources": 5117,
+   "n_gen_sources": 20484,
+   "rank": 71,
+   "sites": {
+    "HG": {
+     "label_n_vertices": 625,
+     "n_patch_5": 10,
+     "n_patch_src_5": 4,
+     "n_patch_15": 82,
+     "n_patch_src_15": 23
+    },
+    "STG": {
+     "label_n_vertices": 6212,
+     "n_patch_5": 8,
+     "n_patch_src_5": 4,
+     "n_patch_15": 76,
+     "n_patch_src_15": 26
+    },
+    "IFG": {
+     "label_n_vertices": 3466,
+     "n_patch_5": 8,
+     "n_patch_src_5": 3,
+     "n_patch_15": 69,
+     "n_patch_src_15": 25
+    }
+   }
+  },
+  "E11_eeg": {
+   "searchlight_sizes": {
+    "10": {
+     "median": 8.0,
+     "max": 30,
+     "min": 3
+    },
+    "15": {
+     "median": 19.0,
+     "max": 51,
+     "min": 7
+    },
+    "20": {
+     "median": 34.0,
+     "max": 80,
+     "min": 18
+    },
+    "25": {
+     "median": 54.0,
+     "max": 119,
+     "min": 28
+    },
+    "35": {
+     "median": 110.0,
+     "max": 231,
+     "min": 56
+    }
+   },
+   "gen_vs_inv_forward_corr": {
+    "median": 0.9893554848914301,
+    "p05": 0.8895744563126721,
+    "match_dist_mm_median": 0.0
+   },
+   "n_sources": 5124,
+   "n_gen_sources": 20484,
+   "rank": 62,
+   "sites": {
+    "HG": {
+     "label_n_vertices": 825,
+     "n_patch_5": 9,
+     "n_patch_src_5": 4,
+     "n_patch_15": 76,
+     "n_patch_src_15": 27
+    },
+    "STG": {
+     "label_n_vertices": 6825,
+     "n_patch_5": 9,
+     "n_patch_src_5": 4,
+     "n_patch_15": 78,
+     "n_patch_src_15": 24
+    },
+    "IFG": {
+     "label_n_vertices": 2406,
+     "n_patch_5": 7,
+     "n_patch_src_5": 4,
+     "n_patch_15": 80,
+     "n_patch_src_15": 28
+    }
+   }
+  },
+  "E14_meg": {
+   "searchlight_sizes": {
+    "10": {
+     "median": 8.0,
+     "max": 27,
+     "min": 2
+    },
+    "15": {
+     "median": 18.0,
+     "max": 51,
+     "min": 8
+    },
+    "20": {
+     "median": 33.0,
+     "max": 84,
+     "min": 16
+    },
+    "25": {
+     "median": 53.0,
+     "max": 122,
+     "min": 27
+    },
+    "35": {
+     "median": 109.0,
+     "max": 217,
+     "min": 58
+    }
+   },
+   "gen_vs_inv_forward_corr": {
+    "median": 0.9706541838461715,
+    "p05": 0.8429313168455694,
+    "match_dist_mm_median": 0.0
+   },
+   "n_sources": 5124,
+   "n_gen_sources": 20484,
+   "rank": 72,
+   "sites": {
+    "HG": {
+     "label_n_vertices": 665,
+     "n_patch_5": 10,
+     "n_patch_src_5": 6,
+     "n_patch_15": 83,
+     "n_patch_src_15": 28
+    },
+    "STG": {
+     "label_n_vertices": 5658,
+     "n_patch_5": 7,
+     "n_patch_src_5": 3,
+     "n_patch_15": 78,
+     "n_patch_src_15": 25
+    },
+    "IFG": {
+     "label_n_vertices": 2298,
+     "n_patch_5": 11,
+     "n_patch_src_5": 4,
+     "n_patch_15": 89,
+     "n_patch_src_15": 28
+    }
+   }
+  },
+  "E15_meg": {
+   "searchlight_sizes": {
+    "10": {
+     "median": 7.0,
+     "max": 24,
+     "min": 1
+    },
+    "15": {
+     "median": 16.0,
+     "max": 45,
+     "min": 7
+    },
+    "20": {
+     "median": 29.0,
+     "max": 73,
+     "min": 11
+    },
+    "25": {
+     "median": 47.0,
+     "max": 107,
+     "min": 21
+    },
+    "35": {
+     "median": 96.0,
+     "max": 203,
+     "min": 54
+    }
+   },
+   "gen_vs_inv_forward_corr": {
+    "median": 0.9485635745865946,
+    "p05": 0.7887958613478824,
+    "match_dist_mm_median": 0.0
+   },
+   "n_sources": 5124,
+   "n_gen_sources": 20484,
+   "rank": 72,
+   "sites": {
+    "HG": {
+     "label_n_vertices": 829,
+     "n_patch_5": 9,
+     "n_patch_src_5": 5,
+     "n_patch_15": 69,
+     "n_patch_src_15": 22
+    },
+    "STG": {
+     "label_n_vertices": 6654,
+     "n_patch_5": 8,
+     "n_patch_src_5": 4,
+     "n_patch_15": 72,
+     "n_patch_src_15": 24
+    },
+    "IFG": {
+     "label_n_vertices": 2729,
+     "n_patch_5": 7,
+     "n_patch_src_5": 3,
+     "n_patch_15": 62,
+     "n_patch_src_15": 22
+    }
+   }
+  },
+  "E17_meg": {
+   "searchlight_sizes": {
+    "10": {
+     "median": 8.0,
+     "max": 26,
+     "min": 2
+    },
+    "15": {
+     "median": 18.0,
+     "max": 49,
+     "min": 7
+    },
+    "20": {
+     "median": 32.0,
+     "max": 76,
+     "min": 12
+    },
+    "25": {
+     "median": 50.0,
+     "max": 112,
+     "min": 22
+    },
+    "35": {
+     "median": 102.0,
+     "max": 208,
+     "min": 50
+    }
+   },
+   "gen_vs_inv_forward_corr": {
+    "median": 0.9614790373047253,
+    "p05": 0.7998067772924955,
+    "match_dist_mm_median": 0.0
+   },
+   "n_sources": 5124,
+   "n_gen_sources": 20484,
+   "rank": 73,
+   "sites": {
+    "HG": {
+     "label_n_vertices": 688,
+     "n_patch_5": 9,
+     "n_patch_src_5": 5,
+     "n_patch_15": 82,
+     "n_patch_src_15": 29
+    },
+    "STG": {
+     "label_n_vertices": 5755,
+     "n_patch_5": 7,
+     "n_patch_src_5": 3,
+     "n_patch_15": 65,
+     "n_patch_src_15": 20
+    },
+    "IFG": {
+     "label_n_vertices": 2322,
+     "n_patch_5": 9,
+     "n_patch_src_5": 4,
+     "n_patch_15": 74,
+     "n_patch_src_15": 25
+    }
+   }
+  },
+  "E18_eeg": {
+   "searchlight_sizes": {
+    "10": {
+     "median": 10.0,
+     "max": 27,
+     "min": 4
+    },
+    "15": {
+     "median": 23.0,
+     "max": 56,
+     "min": 10
+    },
+    "20": {
+     "median": 41.0,
+     "max": 90,
+     "min": 20
+    },
+    "25": {
+     "median": 66.0,
+     "max": 135,
+     "min": 35
+    },
+    "35": {
+     "median": 134.0,
+     "max": 248,
+     "min": 69
+    }
+   },
+   "gen_vs_inv_forward_corr": {
+    "median": 0.9912864465399439,
+    "p05": 0.9092047990587311,
+    "match_dist_mm_median": 0.0
+   },
+   "n_sources": 5123,
+   "n_gen_sources": 20484,
+   "rank": 62,
+   "sites": {
+    "HG": {
+     "label_n_vertices": 541,
+     "n_patch_5": 11,
+     "n_patch_src_5": 5,
+     "n_patch_15": 93,
+     "n_patch_src_15": 31
+    },
+    "STG": {
+     "label_n_vertices": 5027,
+     "n_patch_5": 8,
+     "n_patch_src_5": 2,
+     "n_patch_15": 97,
+     "n_patch_src_15": 32
+    },
+    "IFG": {
+     "label_n_vertices": 1922,
+     "n_patch_5": 10,
+     "n_patch_src_5": 6,
+     "n_patch_15": 87,
+     "n_patch_src_15": 29
+    }
+   }
+  },
+  "E18_meg": {
+   "searchlight_sizes": {
+    "10": {
+     "median": 10.0,
+     "max": 27,
+     "min": 4
+    },
+    "15": {
+     "median": 23.0,
+     "max": 56,
+     "min": 10
+    },
+    "20": {
+     "median": 41.0,
+     "max": 90,
+     "min": 20
+    },
+    "25": {
+     "median": 66.0,
+     "max": 135,
+     "min": 35
+    },
+    "35": {
+     "median": 134.0,
+     "max": 248,
+     "min": 69
+    }
+   },
+   "gen_vs_inv_forward_corr": {
+    "median": 0.9802542336336928,
+    "p05": 0.8639489129090405,
+    "match_dist_mm_median": 0.0
+   },
+   "n_sources": 5123,
+   "n_gen_sources": 20484,
+   "rank": 74,
+   "sites": {
+    "HG": {
+     "label_n_vertices": 541,
+     "n_patch_5": 11,
+     "n_patch_src_5": 5,
+     "n_patch_15": 93,
+     "n_patch_src_15": 31
+    },
+    "STG": {
+     "label_n_vertices": 5027,
+     "n_patch_5": 8,
+     "n_patch_src_5": 2,
+     "n_patch_15": 97,
+     "n_patch_src_15": 32
+    },
+    "IFG": {
+     "label_n_vertices": 1922,
+     "n_patch_5": 10,
+     "n_patch_src_5": 6,
+     "n_patch_15": 87,
+     "n_patch_src_15": 29
+    }
+   }
+  },
+  "E1_eeg": {
+   "searchlight_sizes": {
+    "10": {
+     "median": 8.0,
+     "max": 28,
+     "min": 3
+    },
+    "15": {
+     "median": 19.0,
+     "max": 48,
+     "min": 8
+    },
+    "20": {
+     "median": 34.0,
+     "max": 77,
+     "min": 16
+    },
+    "25": {
+     "median": 55.0,
+     "max": 117,
+     "min": 31
+    },
+    "35": {
+     "median": 112.0,
+     "max": 231,
+     "min": 64
+    }
+   },
+   "gen_vs_inv_forward_corr": {
+    "median": 0.9920581986054342,
+    "p05": 0.8985241552200576,
+    "match_dist_mm_median": 0.0
+   },
+   "n_sources": 5124,
+   "n_gen_sources": 20484,
+   "rank": 62,
+   "sites": {
+    "HG": {
+     "label_n_vertices": 690,
+     "n_patch_5": 10,
+     "n_patch_src_5": 5,
+     "n_patch_15": 80,
+     "n_patch_src_15": 25
+    },
+    "STG": {
+     "label_n_vertices": 6313,
+     "n_patch_5": 9,
+     "n_patch_src_5": 3,
+     "n_patch_15": 77,
+     "n_patch_src_15": 23
+    },
+    "IFG": {
+     "label_n_vertices": 2237,
+     "n_patch_5": 8,
+     "n_patch_src_5": 4,
+     "n_patch_15": 85,
+     "n_patch_src_15": 28
+    }
+   }
+  },
+  "E1_meg": {
+   "searchlight_sizes": {
+    "10": {
+     "median": 8.0,
+     "max": 28,
+     "min": 3
+    },
+    "15": {
+     "median": 19.0,
+     "max": 48,
+     "min": 8
+    },
+    "20": {
+     "median": 34.0,
+     "max": 77,
+     "min": 16
+    },
+    "25": {
+     "median": 55.0,
+     "max": 117,
+     "min": 31
+    },
+    "35": {
+     "median": 112.0,
+     "max": 231,
+     "min": 64
+    }
+   },
+   "gen_vs_inv_forward_corr": {
+    "median": 0.9844975798448451,
+    "p05": 0.8583378983335015,
+    "match_dist_mm_median": 0.0
+   },
+   "n_sources": 5124,
+   "n_gen_sources": 20484,
+   "rank": 74,
+   "sites": {
+    "HG": {
+     "label_n_vertices": 690,
+     "n_patch_5": 10,
+     "n_patch_src_5": 5,
+     "n_patch_15": 80,
+     "n_patch_src_15": 25
+    },
+    "STG": {
+     "label_n_vertices": 6313,
+     "n_patch_5": 9,
+     "n_patch_src_5": 3,
+     "n_patch_15": 77,
+     "n_patch_src_15": 23
+    },
+    "IFG": {
+     "label_n_vertices": 2237,
+     "n_patch_5": 8,
+     "n_patch_src_5": 4,
+     "n_patch_15": 85,
+     "n_patch_src_15": 28
+    }
+   }
+  },
+  "E2_meg": {
+   "searchlight_sizes": {
+    "10": {
+     "median": 7.0,
+     "max": 25,
+     "min": 3
+    },
+    "15": {
+     "median": 16.0,
+     "max": 44,
+     "min": 7
+    },
+    "20": {
+     "median": 29.0,
+     "max": 70,
+     "min": 15
+    },
+    "25": {
+     "median": 47.0,
+     "max": 103,
+     "min": 27
+    },
+    "35": {
+     "median": 96.0,
+     "max": 197,
+     "min": 55
+    }
+   },
+   "gen_vs_inv_forward_corr": {
+    "median": 0.953735375709176,
+    "p05": 0.8115947947144694,
+    "match_dist_mm_median": 0.0
+   },
+   "n_sources": 5124,
+   "n_gen_sources": 20484,
+   "rank": 70,
+   "sites": {
+    "HG": {
+     "label_n_vertices": 850,
+     "n_patch_5": 8,
+     "n_patch_src_5": 5,
+     "n_patch_15": 73,
+     "n_patch_src_15": 23
+    },
+    "STG": {
+     "label_n_vertices": 6629,
+     "n_patch_5": 8,
+     "n_patch_src_5": 5,
+     "n_patch_15": 73,
+     "n_patch_src_15": 23
+    },
+    "IFG": {
+     "label_n_vertices": 2544,
+     "n_patch_5": 8,
+     "n_patch_src_5": 5,
+     "n_patch_15": 68,
+     "n_patch_src_15": 25
+    }
+   }
+  },
+  "E3_meg": {
+   "searchlight_sizes": {
+    "10": {
+     "median": 7.0,
+     "max": 27,
+     "min": 2
+    },
+    "15": {
+     "median": 16.0,
+     "max": 48,
+     "min": 7
+    },
+    "20": {
+     "median": 29.0,
+     "max": 75,
+     "min": 12
+    },
+    "25": {
+     "median": 46.0,
+     "max": 107,
+     "min": 20
+    },
+    "35": {
+     "median": 93.0,
+     "max": 200,
+     "min": 43
+    }
+   },
+   "gen_vs_inv_forward_corr": {
+    "median": 0.956497394128165,
+    "p05": 0.7343824398957958,
+    "match_dist_mm_median": 0.0
+   },
+   "n_sources": 5123,
+   "n_gen_sources": 20484,
+   "rank": 71,
+   "sites": {
+    "HG": {
+     "label_n_vertices": 882,
+     "n_patch_5": 8,
+     "n_patch_src_5": 4,
+     "n_patch_15": 71,
+     "n_patch_src_15": 23
+    },
+    "STG": {
+     "label_n_vertices": 7879,
+     "n_patch_5": 7,
+     "n_patch_src_5": 5,
+     "n_patch_15": 70,
+     "n_patch_src_15": 22
+    },
+    "IFG": {
+     "label_n_vertices": 2652,
+     "n_patch_5": 7,
+     "n_patch_src_5": 3,
+     "n_patch_15": 67,
+     "n_patch_src_15": 22
+    }
+   }
+  },
+  "E4_meg": {
+   "searchlight_sizes": {
+    "10": {
+     "median": 7.0,
+     "max": 26,
+     "min": 1
+    },
+    "15": {
+     "median": 17.0,
+     "max": 47,
+     "min": 7
+    },
+    "20": {
+     "median": 31.0,
+     "max": 71,
+     "min": 13
+    },
+    "25": {
+     "median": 50.0,
+     "max": 107,
+     "min": 25
+    },
+    "35": {
+     "median": 102.0,
+     "max": 199,
+     "min": 51
+    }
+   },
+   "gen_vs_inv_forward_corr": {
+    "median": 0.9731311586309918,
+    "p05": 0.7971601282785891,
+    "match_dist_mm_median": 0.0
+   },
+   "n_sources": 5118,
+   "n_gen_sources": 20484,
+   "rank": 70,
+   "sites": {
+    "HG": {
+     "label_n_vertices": 731,
+     "n_patch_5": 9,
+     "n_patch_src_5": 4,
+     "n_patch_15": 75,
+     "n_patch_src_15": 24
+    },
+    "STG": {
+     "label_n_vertices": 6381,
+     "n_patch_5": 8,
+     "n_patch_src_5": 3,
+     "n_patch_15": 71,
+     "n_patch_src_15": 22
+    },
+    "IFG": {
+     "label_n_vertices": 2933,
+     "n_patch_5": 6,
+     "n_patch_src_5": 3,
+     "n_patch_15": 62,
+     "n_patch_src_15": 23
+    }
+   }
+  },
+  "E5_meg": {
+   "searchlight_sizes": {
+    "10": {
+     "median": 8.0,
+     "max": 28,
+     "min": 3
+    },
+    "15": {
+     "median": 19.0,
+     "max": 54,
+     "min": 7
+    },
+    "20": {
+     "median": 35.0,
+     "max": 84,
+     "min": 13
+    },
+    "25": {
+     "median": 56.0,
+     "max": 125,
+     "min": 26
+    },
+    "35": {
+     "median": 115.0,
+     "max": 240,
+     "min": 62
+    }
+   },
+   "gen_vs_inv_forward_corr": {
+    "median": 0.962155561992178,
+    "p05": 0.8235222123355742,
+    "match_dist_mm_median": 0.0
+   },
+   "n_sources": 5124,
+   "n_gen_sources": 20484,
+   "rank": 73,
+   "sites": {
+    "HG": {
+     "label_n_vertices": 674,
+     "n_patch_5": 9,
+     "n_patch_src_5": 5,
+     "n_patch_15": 86,
+     "n_patch_src_15": 26
+    },
+    "STG": {
+     "label_n_vertices": 5684,
+     "n_patch_5": 10,
+     "n_patch_src_5": 5,
+     "n_patch_15": 82,
+     "n_patch_src_15": 27
+    },
+    "IFG": {
+     "label_n_vertices": 2475,
+     "n_patch_5": 8,
+     "n_patch_src_5": 4,
+     "n_patch_15": 75,
+     "n_patch_src_15": 25
+    }
+   }
+  },
+  "E6_eeg": {
+   "searchlight_sizes": {
+    "10": {
+     "median": 8.0,
+     "max": 29,
+     "min": 2
+    },
+    "15": {
+     "median": 17.0,
+     "max": 47,
+     "min": 4
+    },
+    "20": {
+     "median": 32.0,
+     "max": 75,
+     "min": 9
+    },
+    "25": {
+     "median": 51.0,
+     "max": 111,
+     "min": 17
+    },
+    "35": {
+     "median": 103.0,
+     "max": 211,
+     "min": 36
+    }
+   },
+   "gen_vs_inv_forward_corr": {
+    "median": 0.9888129965321573,
+    "p05": 0.8631268300260803,
+    "match_dist_mm_median": 0.0
+   },
+   "n_sources": 5064,
+   "n_gen_sources": 20362,
+   "rank": 62,
+   "sites": {
+    "HG": {
+     "label_n_vertices": 657,
+     "n_patch_5": 10,
+     "n_patch_src_5": 3,
+     "n_patch_15": 98,
+     "n_patch_src_15": 33
+    },
+    "STG": {
+     "label_n_vertices": 6815,
+     "n_patch_5": 10,
+     "n_patch_src_5": 4,
+     "n_patch_15": 85,
+     "n_patch_src_15": 31
+    },
+    "IFG": {
+     "label_n_vertices": 2182,
+     "n_patch_5": 8,
+     "n_patch_src_5": 5,
+     "n_patch_15": 67,
+     "n_patch_src_15": 25
+    }
+   }
+  },
+  "E9_eeg": {
+   "searchlight_sizes": {
+    "10": {
+     "median": 8.0,
+     "max": 29,
+     "min": 3
+    },
+    "15": {
+     "median": 18.0,
+     "max": 50,
+     "min": 7
+    },
+    "20": {
+     "median": 32.0,
+     "max": 81,
+     "min": 13
+    },
+    "25": {
+     "median": 51.0,
+     "max": 116,
+     "min": 28
+    },
+    "35": {
+     "median": 105.0,
+     "max": 215,
+     "min": 60
+    }
+   },
+   "gen_vs_inv_forward_corr": {
+    "median": 0.9823577211963127,
+    "p05": 0.8780475090643343,
+    "match_dist_mm_median": 0.0
+   },
+   "n_sources": 5115,
+   "n_gen_sources": 20484,
+   "rank": 62,
+   "sites": {
+    "HG": {
+     "label_n_vertices": 605,
+     "n_patch_5": 10,
+     "n_patch_src_5": 6,
+     "n_patch_15": 82,
+     "n_patch_src_15": 23
+    },
+    "STG": {
+     "label_n_vertices": 5605,
+     "n_patch_5": 10,
+     "n_patch_src_5": 3,
+     "n_patch_15": 85,
+     "n_patch_src_15": 27
+    },
+    "IFG": {
+     "label_n_vertices": 2207,
+     "n_patch_5": 8,
+     "n_patch_src_5": 4,
+     "n_patch_15": 74,
+     "n_patch_src_15": 28
+    }
+   }
+  },
+  "E9_meg": {
+   "searchlight_sizes": {
+    "10": {
+     "median": 8.0,
+     "max": 29,
+     "min": 3
+    },
+    "15": {
+     "median": 18.0,
+     "max": 50,
+     "min": 7
+    },
+    "20": {
+     "median": 32.0,
+     "max": 81,
+     "min": 13
+    },
+    "25": {
+     "median": 51.0,
+     "max": 116,
+     "min": 28
+    },
+    "35": {
+     "median": 105.0,
+     "max": 215,
+     "min": 60
+    }
+   },
+   "gen_vs_inv_forward_corr": {
+    "median": 0.9602177298083321,
+    "p05": 0.8404090873224721,
+    "match_dist_mm_median": 0.0
+   },
+   "n_sources": 5115,
+   "n_gen_sources": 20484,
+   "rank": 73,
+   "sites": {
+    "HG": {
+     "label_n_vertices": 605,
+     "n_patch_5": 10,
+     "n_patch_src_5": 6,
+     "n_patch_15": 82,
+     "n_patch_src_15": 23
+    },
+    "STG": {
+     "label_n_vertices": 5605,
+     "n_patch_5": 10,
+     "n_patch_src_5": 3,
+     "n_patch_15": 85,
+     "n_patch_src_15": 27
+    },
+    "IFG": {
+     "label_n_vertices": 2207,
+     "n_patch_5": 8,
+     "n_patch_src_5": 4,
+     "n_patch_15": 74,
+     "n_patch_src_15": 28
+    }
+   }
+  }
+ },
+ "note": "DESIGN_SIM text values (20-mm searchlight median 29, up to 70; patches ~8-10/68-85) are superseded by these fields."
+}

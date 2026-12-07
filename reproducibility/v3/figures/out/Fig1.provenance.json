@@ -1,0 +1,482 @@
+{
+ "figure": "Fig1",
+ "outputs": {
+  "Fig1.pdf": "0dc6699ab4ef179fff102e5e3a7f4ec3",
+  "Fig1.png": "1d0e466fd4356c7da5ea49f9309608e7"
+ },
+ "size_mm": [
+  180.0,
+  186.0
+ ],
+ "png_dpi": 300,
+ "pdf_raster_dpi_for_rasterized_layers": 600,
+ "pattern_codes": {
+  "a": "S",
+  "b": "L",
+  "c": "M",
+  "d": "A"
+ },
+ "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/figures/code/fig1.py",
+ "script_md5": "cba60e1b555531d1558f2f4953d26674",
+ "figlib": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/figures/code/figlib.py",
+ "figlib_md5": "fff5103bb0c9bad2f5ee51f4c9494c40",
+ "inputs_md5": {
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/code/sim_config.json": "7b1b72eb40c85c6149c917b68e05850a",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/models.json": "a40f2985b50a3fd398d1ab52b310dec7",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/compute_plan.json": "a137fbcbb4050fc1bdfa9e5917edccc1",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/snr_levels.json": "ccb5e7ddbec3a77b73ea2e16df77d416",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/B0_inventory.json": "1758f19b991baed57fce957a7a63720e",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/C0_inventory.json": "2a3bc135301a56074f02bac9dcc7bfe0",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/group/group_sensor.json": "33ec88c8de83fcd31ae4216fe7405789",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/group/group_source.json": "ad5baed91ca31ca57690a9c818b89279",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/models/token_table.json": "93e57708ff7ec65ac06e594ab9f5c00f",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/figures/inputs/METHODS_FACTS_REPS.json": "b2e41803948ba078d49c496020b2ccef",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/figures/inputs/METHODS_FACTS_COHORT.json": "a8a4b8318930f9cdcdc94815587e0c3f",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/thresholds_meg.json": "cf7de971a684abeb13ac3d953a334f89",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/manifest_null_meg.json": "8126f367f0355cd79ec2c0ebf76ce90c",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/C2C6_example_E9.npz": "4cbf1fef79f239211aa4d1a202df6db9",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/group/sensor_searchlight_and_topo.npz": "8658a8b99a1f3eb5594d3a7b5b3ecd61"
+ },
+ "key_ledger": [
+  {
+   "panel": "a",
+   "shown_as": "4–8",
+   "value": [
+    4,
+    8
+   ],
+   "file": "figures/inputs/METHODS_FACTS_REPS.json",
+   "field": "members/<meg_sensor listener>/reps_per_word_meg/{min,max} (min of min, max of max)",
+   "derivation": "checked equal to real/results/C0_inventory.json members/<s>/v3_single_playback"
+  },
+  {
+   "panel": "a",
+   "shown_as": "3–8",
+   "value": [
+    3,
+    8
+   ],
+   "file": "figures/inputs/METHODS_FACTS_REPS.json",
+   "field": "members/<eeg_sensor listener>/reps_per_word_eeg/{min,max} (min of min, max of max)",
+   "derivation": "checked equal to real/results/C0_inventory.json members/<s>/v3_single_playback"
+  },
+  {
+   "panel": "a",
+   "shown_as": "4–6",
+   "value": [
+    4,
+    6
+   ],
+   "file": "figures/inputs/METHODS_FACTS_COHORT.json",
+   "field": "members/<meg_source listener>/source_playbacks (min-max)",
+   "derivation": "checked equal to C0_inventory playbacks_per_run summed over v2_meg_source/runs"
+  },
+  {
+   "panel": "a",
+   "shown_as": "64",
+   "value": 64,
+   "file": "real/models/token_table.json",
+   "field": "len(token list) = target words"
+  },
+  {
+   "panel": "a",
+   "shown_as": "12",
+   "value": 12,
+   "file": "real/results/group/group_sensor.json",
+   "field": "n_meg"
+  },
+  {
+   "panel": "a",
+   "shown_as": "9",
+   "value": 9,
+   "file": "real/results/group/group_source.json",
+   "field": "n_meg"
+  },
+  {
+   "panel": "a",
+   "shown_as": "8",
+   "value": 8,
+   "file": "real/results/group/group_sensor.json",
+   "field": "n_eeg"
+  },
+  {
+   "panel": "a",
+   "shown_as": "5",
+   "value": 5,
+   "file": "real/results/group/group_source.json",
+   "field": "n_eeg"
+  },
+  {
+   "panel": "a",
+   "shown_as": "−200 to 600",
+   "value": [
+    -200,
+    600
+   ],
+   "file": "real/results/group/group_sensor.json",
+   "field": "windows[0][0], windows[-1][1] (span of the RSA windows = analysed epoch)"
+  },
+  {
+   "panel": "a",
+   "shown_as": "50",
+   "value": 50,
+   "file": "real/results/group/group_sensor.json",
+   "field": "windows[0][1] - windows[0][0]"
+  },
+  {
+   "panel": "a",
+   "shown_as": "25",
+   "value": 25,
+   "file": "real/results/group/group_sensor.json",
+   "field": "windows[1][0] - windows[0][0]"
+  },
+  {
+   "panel": "a",
+   "shown_as": "95",
+   "value": 0.95,
+   "file": "sim/results/thresholds_meg.json",
+   "field": "quantile shown as a percentile; equals sim_config inference/threshold_quantile"
+  },
+  {
+   "panel": "a",
+   "shown_as": "1,000",
+   "value": 1000,
+   "file": "sim/results/thresholds_meg.json",
+   "field": "n_calibration_round2",
+   "derivation": "= len(calibration_files_round2); every file listed in manifest_null_meg.json"
+  },
+  {
+   "panel": "a",
+   "shown_as": "500",
+   "value": 500,
+   "file": "sim/results/thresholds_meg.json",
+   "field": "n_validation_round2",
+   "derivation": "= len(validation_files_round2); fresh (disjoint from all round-1 files); in manifest_null_meg.json"
+  },
+  {
+   "panel": "a",
+   "shown_as": "MEG U1 (H_Q1)",
+   "value": [
+    "MNE|U1|20"
+   ],
+   "file": "sim/results/thresholds_meg.json",
+   "field": "round2_keys"
+  },
+  {
+   "panel": "a",
+   "shown_as": "64",
+   "value": 64,
+   "file": "sim/code/sim_config.json",
+   "field": "design/n_conditions"
+  },
+  {
+   "panel": "a",
+   "shown_as": "8",
+   "value": 8,
+   "file": "sim/code/sim_config.json",
+   "field": "design/n_reps_main"
+  },
+  {
+   "panel": "a",
+   "shown_as": "4",
+   "value": [
+    "uniform",
+    "heterogeneous",
+    "mixed",
+    "pure_pattern"
+   ],
+   "file": "sim/code/sim_config.json",
+   "field": "codes/list"
+  },
+  {
+   "panel": "a",
+   "shown_as": "3",
+   "value": [
+    "HG",
+    "STG",
+    "IFG"
+   ],
+   "file": "sim/code/sim_config.json",
+   "field": "grid/sites"
+  },
+  {
+   "panel": "a",
+   "shown_as": "5 or 15",
+   "value": [
+    5,
+    15
+   ],
+   "file": "sim/code/sim_config.json",
+   "field": "patch_radii_mm"
+  },
+  {
+   "panel": "a",
+   "shown_as": "ico5",
+   "value": "ico5",
+   "file": "sim/code/sim_config.json",
+   "field": "generation/spacing"
+  },
+  {
+   "panel": "a",
+   "shown_as": "500",
+   "value": 500,
+   "file": "sim/code/sim_config.json",
+   "field": "generation/n_background_dipoles"
+  },
+  {
+   "panel": "a",
+   "shown_as": "11",
+   "value": 11,
+   "file": "sim/results/B0_inventory.json",
+   "field": "virtual_groups/N_meg"
+  },
+  {
+   "panel": "a",
+   "shown_as": "6",
+   "value": 6,
+   "file": "sim/results/B0_inventory.json",
+   "field": "virtual_groups/N_eeg"
+  },
+  {
+   "panel": "a",
+   "shown_as": "MNE / dSPM",
+   "value": [
+    "MNE",
+    "dSPM"
+   ],
+   "file": "sim/code/sim_config.json",
+   "field": "inverse/methods_main"
+  },
+  {
+   "panel": "a",
+   "shown_as": "20",
+   "value": 20,
+   "file": "sim/code/sim_config.json",
+   "field": "methods/searchlight_radius_mm"
+  },
+  {
+   "panel": "a",
+   "shown_as": "500",
+   "value": 500,
+   "file": "sim/code/sim_config.json",
+   "field": "inference/n_null_calib"
+  },
+  {
+   "panel": "a",
+   "shown_as": "500",
+   "value": 500,
+   "file": "sim/code/sim_config.json",
+   "field": "inference/n_null_valid"
+  },
+  {
+   "panel": "a",
+   "shown_as": "mixed, E2, HG-15 and STG-15",
+   "value": {
+    "code": "mixed",
+    "level": "E2",
+    "sites": [
+     "HG",
+     "STG"
+    ],
+    "radius_mm": 15
+   },
+   "file": "sim/code/sim_config.json",
+   "field": "q2/code, level, sites, radius_mm"
+  },
+  {
+   "panel": "a",
+   "shown_as": "shrunk / isotropic / empirical",
+   "value": [
+    "shrunk",
+    "isotropic",
+    "empirical"
+   ],
+   "file": "sim/code/sim_config.json",
+   "field": "q2/covariances"
+  },
+  {
+   "panel": "a",
+   "shown_as": "full / diagonal / none",
+   "value": [
+    "full",
+    "diagonal",
+    "none"
+   ],
+   "file": "sim/code/sim_config.json",
+   "field": "q2/normalisations (keys)"
+  },
+  {
+   "panel": "a",
+   "shown_as": "10, 15, 20, 25, 35",
+   "value": [
+    10,
+    15,
+    20,
+    25,
+    35
+   ],
+   "file": "sim/results/compute_plan.json",
+   "field": "q2_radii"
+  },
+  {
+   "panel": "b",
+   "shown_as": "segment",
+   "value": [
+    12.07,
+    37.63
+   ],
+   "file": "real/results/C2C6_example_E9.npz",
+   "field": "provenance_json/segment_story_s",
+   "derivation": "story time of the plotted segment (caption fact only)"
+  },
+  {
+   "panel": "b",
+   "shown_as": "and, one, deserts, there's, discovering",
+   "value": [
+    "and",
+    "one",
+    "deserts",
+    "there's",
+    "discovering"
+   ],
+   "file": "real/results/C2C6_example_E9.npz",
+   "field": "target_words"
+  },
+  {
+   "panel": "b",
+   "shown_as": "64",
+   "value": 64,
+   "file": "real/results/C2C6_example_E9.npz",
+   "field": "word_locked_grad_olc.shape[0]"
+  },
+  {
+   "panel": "c",
+   "shown_as": "50–200 ms",
+   "value": [
+    50,
+    200
+   ],
+   "file": "real/results/group/group_sensor.json",
+   "field": "windows[H1_windows[0]][0], windows[H1_windows[-1]][1]"
+  },
+  {
+   "panel": "d",
+   "shown_as": "180 ms",
+   "value": 180.0,
+   "file": "real/results/group/sensor_searchlight_and_topo.npz",
+   "field": "evoked_per_participant__grad[E9]: argmax over the H1 span of the RMS over combined gradiometer pairs",
+   "derivation": "time axis = C2C6_example_E9.npz 'times' (same epoch, same sample count, asserted)"
+  },
+  {
+   "panel": "d",
+   "shown_as": "0 / 11",
+   "value": [
+    0,
+    11.49976874194065
+   ],
+   "file": "real/results/group/sensor_searchlight_and_topo.npz",
+   "field": "evoked_per_participant__grad[E9] at the latency above: colour limits (max |value|); end ticks truncated to 2 significant digits"
+  },
+  {
+   "panel": "d",
+   "shown_as": "−53 / 53",
+   "value": [
+    -53.51457598996682,
+    53.51457598996682
+   ],
+   "file": "real/results/group/sensor_searchlight_and_topo.npz",
+   "field": "evoked_per_participant__mag[E9] at the latency above: colour limits (max |value|); end ticks truncated to 2 significant digits"
+  },
+  {
+   "panel": "d",
+   "shown_as": "−0.99 / 0.99",
+   "value": [
+    -0.9924922323989449,
+    0.9924922323989449
+   ],
+   "file": "real/results/group/sensor_searchlight_and_topo.npz",
+   "field": "evoked_per_participant__eeg[E9] at the latency above: colour limits (max |value|); end ticks truncated to 2 significant digits"
+  }
+ ],
+ "n_annotated_numbers": 40,
+ "layout_checks": {
+  "text_overlaps": [],
+  "outside_figure": [],
+  "text_below_min_pt": [],
+  "mathtext_scripts": [],
+  "lines_below_min_pt": []
+ },
+ "notes": [],
+ "started": "2026-12-06T23:35:32+0800",
+ "finished": "2026-12-06T23:35:33+0800",
+ "host": "Mac-Studio.local",
+ "python": "3.13.9",
+ "numpy": "2.3.3",
+ "matplotlib": "3.10.6",
+ "thread_caps": {
+  "OMP_NUM_THREADS": "4",
+  "OPENBLAS_NUM_THREADS": "4",
+  "VECLIB_MAXIMUM_THREADS": "4"
+ },
+ "schematic": {
+  "design_source": "sim/code/sim_config.json",
+  "ported_from": "local_integrity/code/make_figs.py:fig1a",
+  "playbacks_per_word": {
+   "meg_sensor": "4–8",
+   "eeg_sensor": "3–8",
+   "meg_source": "4–6",
+   "definition": {
+    "meg_sensor": "retained single playbacks per word (min over words and listeners - max)",
+    "eeg_sensor": "retained single playbacks per word (min over words and listeners - max)",
+    "meg_source": "playbacks in each listener's source-eligible runs (min - max over listeners)",
+    "cohorts": {
+     "meg_sensor": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E9",
+      "E10",
+      "E11",
+      "E13",
+      "E14",
+      "E15",
+      "E17",
+      "E18"
+     ],
+     "eeg_sensor": [
+      "E1",
+      "E6",
+      "E7",
+      "E9",
+      "E10",
+      "E11",
+      "E13",
+      "E18"
+     ],
+     "meg_source": [
+      "E2",
+      "E3",
+      "E4",
+      "E9",
+      "E10",
+      "E14",
+      "E15",
+      "E17",
+      "E18"
+     ]
+    }
+   }
+  },
+  "null_recalibration_round2": {
+   "label": "MEG U1 (H_Q1)",
+   "round": 2,
+   "n_cal": 1000,
+   "n_val": 500,
+   "keys": [
+    "MNE|U1|20"
+   ],
+   "rule": "round 2 (only if a gate key fails in round 1): 500 further calibration nulls n1000-n1499 (calibration = n0000-n0499 + n1000-n1499) and 500 fresh validation nulls n1500-n1999, computed for the failing gate keys only; only those keys are recalibrated and re-validated, every other key keeps its round-1 threshold and validation; a key failing again is marked FWER not controlled and excluded from matched-FWER comparisons (DV-B11a)"
+  }
+ }
+}

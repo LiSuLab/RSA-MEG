@@ -1,0 +1,1122 @@
+{
+ "figure": "Fig4",
+ "pattern_codes": {
+  "a": "L",
+  "b": "D",
+  "c": "I",
+  "d": "A"
+ },
+ "panels": {
+  "a": {
+   "plotted": "Group-mean partial Spearman rho (model RDM vs neural RDM, frozen covariates partialled out) per 50-ms window (plotted at window centres), +/- 1 SEM across listeners, for the A1, B1 and A2 models; rows: gradiometers (sensor RDM), HG and STG ROI source RDMs (MEG, overlap-corrected).",
+   "n": {
+    "gradiometers": 12,
+    "ROIs": 9
+   },
+   "encodings": {
+    "green": "crossnobis distance",
+    "blue": "correlation distance",
+    "grey span": "H1 window (A1 column) and H2 window (B1 column)",
+    "bars above the traces": "two-sided sign-flip cluster-mass clusters with FWER p < 0.05, one bar per cluster from the start of its first window to the end of its last window (colour = distance); where two clusters' spans touch or overlap, the bars are split at the midpoint and separated by a gap",
+    "filled bar": "positive cluster"
+   },
+   "cluster_signs_drawn": [
+    "positive"
+   ],
+   "cluster_alpha_note": "cluster alpha = manuscript cfg stats/alpha (figures/inputs/config_A.json)",
+   "per_trace": {
+    "grad|A1|crossnobis": {
+     "source": "real/results/group/group_sensor.json:time_courses_meg/olc/grad/prho_crossnobis_A1",
+     "n": 12,
+     "n_signs": 4096,
+     "cluster_forming_t": 2.200985160082949,
+     "clusters_drawn": [
+      {
+       "index": 0,
+       "sign": "positive",
+       "start_ms": 100,
+       "end_ms": 275,
+       "drawn_from_ms": 100,
+       "drawn_to_ms": 275,
+       "p_fwer": 0.00244140625,
+       "style": "filled bar"
+      }
+     ],
+     "all_clusters": [
+      {
+       "sign": "positive",
+       "start_win": 12,
+       "end_win": 17,
+       "mass": 19.10457758111314,
+       "p_fwer": 0.00244140625,
+       "start_ms": 100,
+       "end_ms": 275
+      },
+      {
+       "sign": "positive",
+       "start_win": 20,
+       "end_win": 20,
+       "mass": 2.5536424044129546,
+       "p_fwer": 0.50830078125,
+       "start_ms": 300,
+       "end_ms": 350
+      },
+      {
+       "sign": "negative",
+       "start_win": 25,
+       "end_win": 25,
+       "mass": -2.429019610680435,
+       "p_fwer": 0.5703125,
+       "start_ms": 425,
+       "end_ms": 475
+      }
+     ]
+    },
+    "grad|A1|correlation": {
+     "source": "real/results/group/group_sensor.json:time_courses_meg/olc/grad/prho_correlation_A1",
+     "n": 12,
+     "n_signs": 4096,
+     "cluster_forming_t": 2.200985160082949,
+     "clusters_drawn": [
+      {
+       "index": 0,
+       "sign": "positive",
+       "start_ms": 100,
+       "end_ms": 300,
+       "drawn_from_ms": 100,
+       "drawn_to_ms": 290.6666666666667,
+       "p_fwer": 0.00244140625,
+       "style": "filled bar"
+      },
+      {
+       "index": 1,
+       "sign": "positive",
+       "start_ms": 300,
+       "end_ms": 400,
+       "drawn_from_ms": 309.3333333333333,
+       "drawn_to_ms": 400,
+       "p_fwer": 0.01904296875,
+       "style": "filled bar"
+      }
+     ],
+     "all_clusters": [
+      {
+       "sign": "positive",
+       "start_win": 12,
+       "end_win": 18,
+       "mass": 28.044247978195394,
+       "p_fwer": 0.00244140625,
+       "start_ms": 100,
+       "end_ms": 300
+      },
+      {
+       "sign": "positive",
+       "start_win": 20,
+       "end_win": 22,
+       "mass": 12.368001707219385,
+       "p_fwer": 0.01904296875,
+       "start_ms": 300,
+       "end_ms": 400
+      },
+      {
+       "sign": "negative",
+       "start_win": 0,
+       "end_win": 1,
+       "mass": -5.0949546306320315,
+       "p_fwer": 0.1845703125,
+       "start_ms": -200,
+       "end_ms": -125
+      }
+     ]
+    },
+    "grad|B1|crossnobis": {
+     "source": "real/results/group/group_sensor.json:time_courses_meg/olc/grad/prho_crossnobis_B1",
+     "n": 12,
+     "n_signs": 4096,
+     "cluster_forming_t": 2.200985160082949,
+     "clusters_drawn": [],
+     "all_clusters": [
+      {
+       "sign": "negative",
+       "start_win": 2,
+       "end_win": 2,
+       "mass": -2.6403560757206033,
+       "p_fwer": 0.4697265625,
+       "start_ms": -150,
+       "end_ms": -100
+      },
+      {
+       "sign": "negative",
+       "start_win": 15,
+       "end_win": 16,
+       "mass": -7.049615338256517,
+       "p_fwer": 0.08056640625,
+       "start_ms": 175,
+       "end_ms": 250
+      },
+      {
+       "sign": "negative",
+       "start_win": 18,
+       "end_win": 19,
+       "mass": -7.708020752841792,
+       "p_fwer": 0.0654296875,
+       "start_ms": 250,
+       "end_ms": 325
+      }
+     ]
+    },
+    "grad|B1|correlation": {
+     "source": "real/results/group/group_sensor.json:time_courses_meg/olc/grad/prho_correlation_B1",
+     "n": 12,
+     "n_signs": 4096,
+     "cluster_forming_t": 2.200985160082949,
+     "clusters_drawn": [
+      {
+       "index": 0,
+       "sign": "positive",
+       "start_ms": 125,
+       "end_ms": 225,
+       "drawn_from_ms": 125,
+       "drawn_to_ms": 225,
+       "p_fwer": 0.0048828125,
+       "style": "filled bar"
+      },
+      {
+       "index": 2,
+       "sign": "positive",
+       "start_ms": 525,
+       "end_ms": 600,
+       "drawn_from_ms": 525,
+       "drawn_to_ms": 600,
+       "p_fwer": 0.04638671875,
+       "style": "filled bar"
+      }
+     ],
+     "all_clusters": [
+      {
+       "sign": "positive",
+       "start_win": 13,
+       "end_win": 15,
+       "mass": 11.870171881968117,
+       "p_fwer": 0.0048828125,
+       "start_ms": 125,
+       "end_ms": 225
+      },
+      {
+       "sign": "positive",
+       "start_win": 19,
+       "end_win": 19,
+       "mass": 2.212473690990466,
+       "p_fwer": 0.7109375,
+       "start_ms": 275,
+       "end_ms": 325
+      },
+      {
+       "sign": "positive",
+       "start_win": 29,
+       "end_win": 30,
+       "mass": 7.648682470306874,
+       "p_fwer": 0.04638671875,
+       "start_ms": 525,
+       "end_ms": 600
+      }
+     ]
+    },
+    "grad|A2|crossnobis": {
+     "source": "real/results/group/group_sensor.json:time_courses_meg/olc/grad/prho_crossnobis_A2",
+     "n": 12,
+     "n_signs": 4096,
+     "cluster_forming_t": 2.200985160082949,
+     "clusters_drawn": [
+      {
+       "index": 0,
+       "sign": "positive",
+       "start_ms": -200,
+       "end_ms": 0,
+       "drawn_from_ms": -200,
+       "drawn_to_ms": 0,
+       "p_fwer": 0.0048828125,
+       "style": "filled bar"
+      },
+      {
+       "index": 1,
+       "sign": "positive",
+       "start_ms": 125,
+       "end_ms": 375,
+       "drawn_from_ms": 125,
+       "drawn_to_ms": 375,
+       "p_fwer": 0.00048828125,
+       "style": "filled bar"
+      },
+      {
+       "index": 2,
+       "sign": "positive",
+       "start_ms": 425,
+       "end_ms": 550,
+       "drawn_from_ms": 425,
+       "drawn_to_ms": 550,
+       "p_fwer": 0.02099609375,
+       "style": "filled bar"
+      }
+     ],
+     "all_clusters": [
+      {
+       "sign": "positive",
+       "start_win": 0,
+       "end_win": 6,
+       "mass": 21.290596900306674,
+       "p_fwer": 0.0048828125,
+       "start_ms": -200,
+       "end_ms": 0
+      },
+      {
+       "sign": "positive",
+       "start_win": 13,
+       "end_win": 21,
+       "mass": 38.19047285439198,
+       "p_fwer": 0.00048828125,
+       "start_ms": 125,
+       "end_ms": 375
+      },
+      {
+       "sign": "positive",
+       "start_win": 25,
+       "end_win": 28,
+       "mass": 14.508397390300527,
+       "p_fwer": 0.02099609375,
+       "start_ms": 425,
+       "end_ms": 550
+      }
+     ]
+    },
+    "grad|A2|correlation": {
+     "source": "real/results/group/group_sensor.json:time_courses_meg/olc/grad/prho_correlation_A2",
+     "n": 12,
+     "n_signs": 4096,
+     "cluster_forming_t": 2.200985160082949,
+     "clusters_drawn": [
+      {
+       "index": 1,
+       "sign": "positive",
+       "start_ms": 225,
+       "end_ms": 350,
+       "drawn_from_ms": 225,
+       "drawn_to_ms": 350,
+       "p_fwer": 0.0146484375,
+       "style": "filled bar"
+      }
+     ],
+     "all_clusters": [
+      {
+       "sign": "positive",
+       "start_win": 13,
+       "end_win": 13,
+       "mass": 2.3320595908119364,
+       "p_fwer": 0.626953125,
+       "start_ms": 125,
+       "end_ms": 175
+      },
+      {
+       "sign": "positive",
+       "start_win": 17,
+       "end_win": 20,
+       "mass": 13.014541032353755,
+       "p_fwer": 0.0146484375,
+       "start_ms": 225,
+       "end_ms": 350
+      },
+      {
+       "sign": "positive",
+       "start_win": 26,
+       "end_win": 26,
+       "mass": 2.251241715513472,
+       "p_fwer": 0.6748046875,
+       "start_ms": 450,
+       "end_ms": 500
+      },
+      {
+       "sign": "negative",
+       "start_win": 0,
+       "end_win": 0,
+       "mass": -2.2825074319494303,
+       "p_fwer": 0.65283203125,
+       "start_ms": -200,
+       "end_ms": -150
+      }
+     ]
+    },
+    "HG|A1|crossnobis": {
+     "source": "real/results/group/group_source.json:meg_time_courses/olc/HG/prho_crossnobis_A1",
+     "n": 9,
+     "n_signs": 512,
+     "cluster_forming_t": 2.306004135204166,
+     "clusters_drawn": [
+      {
+       "index": 0,
+       "sign": "positive",
+       "start_ms": 175,
+       "end_ms": 325,
+       "drawn_from_ms": 175,
+       "drawn_to_ms": 325,
+       "p_fwer": 0.01171875,
+       "style": "filled bar"
+      }
+     ],
+     "all_clusters": [
+      {
+       "sign": "positive",
+       "start_win": 15,
+       "end_win": 19,
+       "mass": 15.001731395723187,
+       "p_fwer": 0.01171875,
+       "start_ms": 175,
+       "end_ms": 325
+      }
+     ]
+    },
+    "HG|A1|correlation": {
+     "source": "real/results/group/group_source.json:meg_time_courses/olc/HG/prho_correlation_A1",
+     "n": 9,
+     "n_signs": 512,
+     "cluster_forming_t": 2.306004135204166,
+     "clusters_drawn": [
+      {
+       "index": 0,
+       "sign": "positive",
+       "start_ms": 75,
+       "end_ms": 175,
+       "drawn_from_ms": 75,
+       "drawn_to_ms": 175,
+       "p_fwer": 0.01171875,
+       "style": "filled bar"
+      }
+     ],
+     "all_clusters": [
+      {
+       "sign": "positive",
+       "start_win": 11,
+       "end_win": 13,
+       "mass": 18.760604169811923,
+       "p_fwer": 0.01171875,
+       "start_ms": 75,
+       "end_ms": 175
+      },
+      {
+       "sign": "positive",
+       "start_win": 17,
+       "end_win": 18,
+       "mass": 6.418964020722724,
+       "p_fwer": 0.125,
+       "start_ms": 225,
+       "end_ms": 300
+      },
+      {
+       "sign": "positive",
+       "start_win": 20,
+       "end_win": 21,
+       "mass": 5.1977067305466065,
+       "p_fwer": 0.25,
+       "start_ms": 300,
+       "end_ms": 375
+      },
+      {
+       "sign": "negative",
+       "start_win": 29,
+       "end_win": 29,
+       "mass": -2.5002166020616188,
+       "p_fwer": 0.62109375,
+       "start_ms": 525,
+       "end_ms": 575
+      }
+     ]
+    },
+    "HG|B1|crossnobis": {
+     "source": "real/results/group/group_source.json:meg_time_courses/olc/HG/prho_crossnobis_B1",
+     "n": 9,
+     "n_signs": 512,
+     "cluster_forming_t": 2.306004135204166,
+     "clusters_drawn": [],
+     "all_clusters": [
+      {
+       "sign": "positive",
+       "start_win": 9,
+       "end_win": 10,
+       "mass": 5.286559993067226,
+       "p_fwer": 0.21875,
+       "start_ms": 25,
+       "end_ms": 100
+      },
+      {
+       "sign": "positive",
+       "start_win": 23,
+       "end_win": 23,
+       "mass": 2.4150479684620287,
+       "p_fwer": 0.65234375,
+       "start_ms": 375,
+       "end_ms": 425
+      },
+      {
+       "sign": "positive",
+       "start_win": 29,
+       "end_win": 29,
+       "mass": 3.1180701295877946,
+       "p_fwer": 0.40234375,
+       "start_ms": 525,
+       "end_ms": 575
+      }
+     ]
+    },
+    "HG|B1|correlation": {
+     "source": "real/results/group/group_source.json:meg_time_courses/olc/HG/prho_correlation_B1",
+     "n": 9,
+     "n_signs": 512,
+     "cluster_forming_t": 2.306004135204166,
+     "clusters_drawn": [],
+     "all_clusters": [
+      {
+       "sign": "positive",
+       "start_win": 14,
+       "end_win": 14,
+       "mass": 2.7774840790280164,
+       "p_fwer": 0.40625,
+       "start_ms": 150,
+       "end_ms": 200
+      }
+     ]
+    },
+    "HG|A2|crossnobis": {
+     "source": "real/results/group/group_source.json:meg_time_courses/olc/HG/prho_crossnobis_A2",
+     "n": 9,
+     "n_signs": 512,
+     "cluster_forming_t": 2.306004135204166,
+     "clusters_drawn": [],
+     "all_clusters": [
+      {
+       "sign": "positive",
+       "start_win": 18,
+       "end_win": 18,
+       "mass": 2.761090496361516,
+       "p_fwer": 0.484375,
+       "start_ms": 250,
+       "end_ms": 300
+      },
+      {
+       "sign": "positive",
+       "start_win": 21,
+       "end_win": 21,
+       "mass": 2.7725133585016373,
+       "p_fwer": 0.484375,
+       "start_ms": 325,
+       "end_ms": 375
+      },
+      {
+       "sign": "positive",
+       "start_win": 26,
+       "end_win": 27,
+       "mass": 6.584768368592597,
+       "p_fwer": 0.1640625,
+       "start_ms": 450,
+       "end_ms": 525
+      },
+      {
+       "sign": "negative",
+       "start_win": 30,
+       "end_win": 30,
+       "mass": -2.8131954251287263,
+       "p_fwer": 0.47265625,
+       "start_ms": 550,
+       "end_ms": 600
+      }
+     ]
+    },
+    "HG|A2|correlation": {
+     "source": "real/results/group/group_source.json:meg_time_courses/olc/HG/prho_correlation_A2",
+     "n": 9,
+     "n_signs": 512,
+     "cluster_forming_t": 2.306004135204166,
+     "clusters_drawn": [],
+     "all_clusters": []
+    },
+    "STG|A1|crossnobis": {
+     "source": "real/results/group/group_source.json:meg_time_courses/olc/STG/prho_crossnobis_A1",
+     "n": 9,
+     "n_signs": 512,
+     "cluster_forming_t": 2.306004135204166,
+     "clusters_drawn": [
+      {
+       "index": 0,
+       "sign": "positive",
+       "start_ms": 175,
+       "end_ms": 300,
+       "drawn_from_ms": 175,
+       "drawn_to_ms": 300,
+       "p_fwer": 0.03515625,
+       "style": "filled bar"
+      }
+     ],
+     "all_clusters": [
+      {
+       "sign": "positive",
+       "start_win": 15,
+       "end_win": 18,
+       "mass": 11.031491521085133,
+       "p_fwer": 0.03515625,
+       "start_ms": 175,
+       "end_ms": 300
+      }
+     ]
+    },
+    "STG|A1|correlation": {
+     "source": "real/results/group/group_source.json:meg_time_courses/olc/STG/prho_correlation_A1",
+     "n": 9,
+     "n_signs": 512,
+     "cluster_forming_t": 2.306004135204166,
+     "clusters_drawn": [],
+     "all_clusters": [
+      {
+       "sign": "positive",
+       "start_win": 12,
+       "end_win": 12,
+       "mass": 2.6566847500102906,
+       "p_fwer": 0.5078125,
+       "start_ms": 100,
+       "end_ms": 150
+      },
+      {
+       "sign": "positive",
+       "start_win": 17,
+       "end_win": 18,
+       "mass": 6.374531613398658,
+       "p_fwer": 0.140625,
+       "start_ms": 225,
+       "end_ms": 300
+      },
+      {
+       "sign": "positive",
+       "start_win": 20,
+       "end_win": 20,
+       "mass": 2.579522885957113,
+       "p_fwer": 0.5390625,
+       "start_ms": 300,
+       "end_ms": 350
+      },
+      {
+       "sign": "negative",
+       "start_win": 24,
+       "end_win": 24,
+       "mass": -4.59945969425065,
+       "p_fwer": 0.3046875,
+       "start_ms": 400,
+       "end_ms": 450
+      },
+      {
+       "sign": "negative",
+       "start_win": 29,
+       "end_win": 29,
+       "mass": -2.539445025884227,
+       "p_fwer": 0.5546875,
+       "start_ms": 525,
+       "end_ms": 575
+      }
+     ]
+    },
+    "STG|B1|crossnobis": {
+     "source": "real/results/group/group_source.json:meg_time_courses/olc/STG/prho_crossnobis_B1",
+     "n": 9,
+     "n_signs": 512,
+     "cluster_forming_t": 2.306004135204166,
+     "clusters_drawn": [],
+     "all_clusters": [
+      {
+       "sign": "positive",
+       "start_win": 7,
+       "end_win": 7,
+       "mass": 2.436159521826238,
+       "p_fwer": 0.66015625,
+       "start_ms": -25,
+       "end_ms": 25
+      },
+      {
+       "sign": "positive",
+       "start_win": 23,
+       "end_win": 23,
+       "mass": 4.1815182307578285,
+       "p_fwer": 0.26171875,
+       "start_ms": 375,
+       "end_ms": 425
+      },
+      {
+       "sign": "negative",
+       "start_win": 1,
+       "end_win": 2,
+       "mass": -6.065642254887303,
+       "p_fwer": 0.1015625,
+       "start_ms": -175,
+       "end_ms": -100
+      },
+      {
+       "sign": "negative",
+       "start_win": 18,
+       "end_win": 19,
+       "mass": -5.6213829877836154,
+       "p_fwer": 0.16015625,
+       "start_ms": 250,
+       "end_ms": 325
+      }
+     ]
+    },
+    "STG|B1|correlation": {
+     "source": "real/results/group/group_source.json:meg_time_courses/olc/STG/prho_correlation_B1",
+     "n": 9,
+     "n_signs": 512,
+     "cluster_forming_t": 2.306004135204166,
+     "clusters_drawn": [],
+     "all_clusters": []
+    },
+    "STG|A2|crossnobis": {
+     "source": "real/results/group/group_source.json:meg_time_courses/olc/STG/prho_crossnobis_A2",
+     "n": 9,
+     "n_signs": 512,
+     "cluster_forming_t": 2.306004135204166,
+     "clusters_drawn": [
+      {
+       "index": 0,
+       "sign": "positive",
+       "start_ms": -200,
+       "end_ms": -50,
+       "drawn_from_ms": -200,
+       "drawn_to_ms": -50,
+       "p_fwer": 0.01953125,
+       "style": "filled bar"
+      }
+     ],
+     "all_clusters": [
+      {
+       "sign": "positive",
+       "start_win": 0,
+       "end_win": 4,
+       "mass": 14.747206696378916,
+       "p_fwer": 0.01953125,
+       "start_ms": -200,
+       "end_ms": -50
+      },
+      {
+       "sign": "positive",
+       "start_win": 17,
+       "end_win": 18,
+       "mass": 6.267138611778014,
+       "p_fwer": 0.1484375,
+       "start_ms": 225,
+       "end_ms": 300
+      },
+      {
+       "sign": "positive",
+       "start_win": 26,
+       "end_win": 27,
+       "mass": 5.978008620330167,
+       "p_fwer": 0.1640625,
+       "start_ms": 450,
+       "end_ms": 525
+      },
+      {
+       "sign": "negative",
+       "start_win": 30,
+       "end_win": 30,
+       "mass": -3.8053784101227275,
+       "p_fwer": 0.27734375,
+       "start_ms": 550,
+       "end_ms": 600
+      }
+     ]
+    },
+    "STG|A2|correlation": {
+     "source": "real/results/group/group_source.json:meg_time_courses/olc/STG/prho_correlation_A2",
+     "n": 9,
+     "n_signs": 512,
+     "cluster_forming_t": 2.306004135204166,
+     "clusters_drawn": [],
+     "all_clusters": [
+      {
+       "sign": "positive",
+       "start_win": 19,
+       "end_win": 20,
+       "mass": 4.960224003718846,
+       "p_fwer": 0.25390625,
+       "start_ms": 275,
+       "end_ms": 350
+      },
+      {
+       "sign": "negative",
+       "start_win": 10,
+       "end_win": 10,
+       "mass": -2.744596351079512,
+       "p_fwer": 0.5234375,
+       "start_ms": 50,
+       "end_ms": 100
+      },
+      {
+       "sign": "negative",
+       "start_win": 28,
+       "end_win": 29,
+       "mass": -5.818779145892832,
+       "p_fwer": 0.1640625,
+       "start_ms": 500,
+       "end_ms": 575
+      }
+     ]
+    }
+   }
+  },
+  "b": {
+   "plotted": "Per-listener pre-registered test values: mean partial rho over the H1 (A1) or H2 (B1) windows, gradiometers, overlap-corrected, for both distances (crossnobis = the pre-specified distance; correlation shown alongside). Thin grey lines join a listener's two values; thick bars = group means.",
+   "tests": {
+    "H1/olc/crossnobis": {
+     "mean": 0.02590710876229832,
+     "p_one_sided": 0.000244140625,
+     "n": 12,
+     "n_signs": 4096,
+     "alpha": 0.025,
+     "significant": true,
+     "role": "PRIMARY",
+     "windows_ms": [
+      [
+       50,
+       100
+      ],
+      [
+       75,
+       125
+      ],
+      [
+       100,
+       150
+      ],
+      [
+       125,
+       175
+      ],
+      [
+       150,
+       200
+      ]
+     ],
+     "model": "A1",
+     "test": "one-sided exact sign-flip of the mean",
+     "correction": "Bonferroni over H1 and H2 (alpha 0.025 each)",
+     "subjects": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E9",
+      "E10",
+      "E11",
+      "E13",
+      "E14",
+      "E15",
+      "E17",
+      "E18"
+     ]
+    },
+    "H1/olc/correlation": {
+     "mean": 0.02106621340546631,
+     "p_one_sided": 0.0009765625,
+     "n": 12,
+     "n_signs": 4096,
+     "alpha": 0.025,
+     "significant": true,
+     "role": "secondary (reported alongside)",
+     "windows_ms": [
+      [
+       50,
+       100
+      ],
+      [
+       75,
+       125
+      ],
+      [
+       100,
+       150
+      ],
+      [
+       125,
+       175
+      ],
+      [
+       150,
+       200
+      ]
+     ],
+     "model": "A1",
+     "test": "one-sided exact sign-flip of the mean",
+     "correction": "Bonferroni over H1 and H2 (alpha 0.025 each)",
+     "subjects": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E9",
+      "E10",
+      "E11",
+      "E13",
+      "E14",
+      "E15",
+      "E17",
+      "E18"
+     ]
+    },
+    "H2/olc/crossnobis": {
+     "mean": -0.006779770323505854,
+     "p_one_sided": 0.829833984375,
+     "n": 12,
+     "n_signs": 4096,
+     "alpha": 0.025,
+     "significant": false,
+     "role": "PRIMARY",
+     "windows_ms": [
+      [
+       100,
+       150
+      ],
+      [
+       125,
+       175
+      ],
+      [
+       150,
+       200
+      ],
+      [
+       175,
+       225
+      ],
+      [
+       200,
+       250
+      ]
+     ],
+     "model": "B1",
+     "test": "one-sided exact sign-flip of the mean",
+     "correction": "Bonferroni over H1 and H2 (alpha 0.025 each)",
+     "subjects": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E9",
+      "E10",
+      "E11",
+      "E13",
+      "E14",
+      "E15",
+      "E17",
+      "E18"
+     ]
+    },
+    "H2/olc/correlation": {
+     "mean": 0.02193728635603488,
+     "p_one_sided": 0.000244140625,
+     "n": 12,
+     "n_signs": 4096,
+     "alpha": 0.025,
+     "significant": true,
+     "role": "secondary (reported alongside)",
+     "windows_ms": [
+      [
+       100,
+       150
+      ],
+      [
+       125,
+       175
+      ],
+      [
+       150,
+       200
+      ],
+      [
+       175,
+       225
+      ],
+      [
+       200,
+       250
+      ]
+     ],
+     "model": "B1",
+     "test": "one-sided exact sign-flip of the mean",
+     "correction": "Bonferroni over H1 and H2 (alpha 0.025 each)",
+     "subjects": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E9",
+      "E10",
+      "E11",
+      "E13",
+      "E14",
+      "E15",
+      "E17",
+      "E18"
+     ]
+    }
+   },
+   "annotation": "p = one-sided exact sign-flip p over all 2^N sign patterns (k/N shown at the smallest attainable p); count = listeners with a positive value"
+  },
+  "c": {
+   "plotted": "Repetition curve: H1 (A1) and H2 (B1) tests recomputed with k playbacks per word drawn at random (20 draws per k); left: mean partial rho over draws; right: fraction of draws with one-sided p < 0.025, with binomial Clopper-Pearson 95% CIs over the draws; points only, no connecting lines. Where all draws at a k are identical (every word uses all its retained playbacks) no CI is drawn.",
+   "k": [
+    2,
+    4,
+    8
+   ],
+   "tick_labels": [
+    "2",
+    "4",
+    "7–8"
+   ],
+   "values": {
+    "H1/k2": {
+     "detection_rate": 0.1,
+     "mean_effect": 0.00463599100301246,
+     "n_draws": 20,
+     "n_valid_draws": 20,
+     "n": 12,
+     "draws_identical": false,
+     "detection_ci": [
+      0.012348527170294813,
+      0.31698271401908235
+     ],
+     "detections": [
+      2,
+      20
+     ]
+    },
+    "H1/k4": {
+     "detection_rate": 0.25,
+     "mean_effect": 0.013588367571454086,
+     "n_draws": 20,
+     "n_valid_draws": 20,
+     "n": 12,
+     "draws_identical": false,
+     "detection_ci": [
+      0.08657146910143462,
+      0.49104587170795744
+     ],
+     "detections": [
+      5,
+      20
+     ]
+    },
+    "H1/k8": {
+     "detection_rate": 1.0,
+     "mean_effect": 0.028171444201153858,
+     "n_draws": 20,
+     "n_valid_draws": 20,
+     "n": 11,
+     "draws_identical": true,
+     "detection_ci": null,
+     "detections": [
+      20,
+      20
+     ]
+    },
+    "H2/k2": {
+     "detection_rate": 0.0,
+     "mean_effect": -0.00423342215830961,
+     "n_draws": 20,
+     "n_valid_draws": 20,
+     "n": 12,
+     "draws_identical": false,
+     "detection_ci": [
+      0.0,
+      0.16843347098308528
+     ],
+     "detections": [
+      0,
+      20
+     ]
+    },
+    "H2/k4": {
+     "detection_rate": 0.0,
+     "mean_effect": -0.003808416381511429,
+     "n_draws": 20,
+     "n_valid_draws": 20,
+     "n": 12,
+     "draws_identical": false,
+     "detection_ci": [
+      0.0,
+      0.16843347098308528
+     ],
+     "detections": [
+      0,
+      20
+     ]
+    },
+    "H2/k8": {
+     "detection_rate": 0.0,
+     "mean_effect": -0.006577175212254635,
+     "n_draws": 20,
+     "n_valid_draws": 20,
+     "n": 11,
+     "draws_identical": true,
+     "detection_ci": null,
+     "detections": [
+      0,
+      20
+     ]
+    }
+   },
+   "note": "at k = 8 (the number of playbacks heard) every word uses all its retained playbacks (7 or 8 after rejection); a participant enters only if every word has >= 7 retained (E1, 4 playbacks, is left out). At k = 2 and 4 a participant enters only if every word has >= k retained. DV-C6. Draws take k retained playbacks per word (no empty word)."
+  },
+  "d": {
+   "plotted": "Gradiometer sensor-searchlight group-mean partial rho map (A1 model, H1 window): one value per sensor site (the two planar gradiometers of a site share one searchlight value), diverging scale centred at 0; circles mark the sites of the significant cluster.",
+   "searchlight": {
+    "key": "grad/A1/H1",
+    "n": 12,
+    "n_signs": 4096,
+    "radius_mm": 40.0,
+    "window_ms": [
+     50,
+     200
+    ],
+    "cluster_forming_t": 2.200985160082949,
+    "clusters": [
+     {
+      "sign": "positive",
+      "n_nodes": 58,
+      "mass": 187.98574621453315,
+      "p_fwer": 0.00634765625
+     },
+     {
+      "sign": "positive",
+      "n_nodes": 18,
+      "mass": 50.110827088725394,
+      "p_fwer": 0.0869140625
+     },
+     {
+      "sign": "positive",
+      "n_nodes": 2,
+      "mass": 6.2077603986340755,
+      "p_fwer": 0.5009765625
+     }
+    ],
+    "clusters_marked": 1,
+    "colour_limit_abs_mean_partial_rho": 0.03858702629804611,
+    "test": "two-sided exhaustive sign-flip cluster mass over sensors (adjacency = 40 mm neighbourhood)",
+    "colour": "group-mean partial rho (sensor_searchlight_and_topo.npz ssl__grad__A1_H1__mean); sign equals the sign of the stored t map at every site"
+   },
+   "projection": "sphere fit to the participant-mean sensor positions, azimuthal equidistant projection; MNE plot_topomap, linear image interpolation, no contours"
+  }
+ },
+ "source_files": [
+  "figures/inputs/config_A.json",
+  "real/results/C0_inventory.json",
+  "real/results/group/group_sensor.json",
+  "real/results/group/group_sensor_sl.json",
+  "real/results/group/group_source.json",
+  "real/results/group/sensor_searchlight_and_topo.npz"
+ ]
+}

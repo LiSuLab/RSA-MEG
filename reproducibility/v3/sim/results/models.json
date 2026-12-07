@@ -1,0 +1,128 @@
+{
+ "features_seed": [
+  20261204,
+  1069603859
+ ],
+ "misspec_seed": [
+  20261204,
+  836557299
+ ],
+ "u2_folds_seed": [
+  20261204,
+  1070700317
+ ],
+ "u2_folds": [
+  [
+   7,
+   11,
+   14,
+   17,
+   21,
+   4,
+   25,
+   9
+  ],
+  [
+   60,
+   48,
+   59,
+   24,
+   44,
+   18,
+   23,
+   8
+  ],
+  [
+   55,
+   51,
+   36,
+   46,
+   10,
+   3,
+   63,
+   42
+  ],
+  [
+   39,
+   58,
+   27,
+   43,
+   12,
+   50,
+   26,
+   41
+  ],
+  [
+   40,
+   38,
+   15,
+   5,
+   47,
+   29,
+   19,
+   13
+  ],
+  [
+   53,
+   22,
+   57,
+   20,
+   33,
+   45,
+   56,
+   62
+  ],
+  [
+   30,
+   37,
+   28,
+   54,
+   1,
+   35,
+   32,
+   0
+  ],
+  [
+   16,
+   34,
+   31,
+   6,
+   52,
+   61,
+   49,
+   2
+  ]
+ ],
+ "features_md5": "b9dbbe8163770d8a8c21b4653a0cd701",
+ "true_rdm_md5": "6459dbff46c22de52815470c97b22220",
+ "misspec_rdm_md5": "6bfaee119f0d2f55e5d75574abc621a1",
+ "misspec_form": "fm = w_true*f + w_indep*g, w_indep = sqrt(1 - w_true^2), g = seeded independent draw, then column z-score (DV-B8)",
+ "w_true": 0.711090972829339,
+ "w_indep": 0.7031000130569081,
+ "misspec_rdm_spearman_rho_achieved": 0.5000006883473225,
+ "target_rho": 0.5,
+ "rho_with_spec_example_weights": 0.3634326308031267,
+ "deviation": "DV-B8",
+ "provenance": {
+  "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/code/freeze_models.py",
+  "script_md5": "9e24d7967fe811e984e5e96b0a102bad",
+  "simlib_md5": {
+   "api.py": "795e09d08ad63aedccd1b2dd0c254a2f",
+   "common.py": "bde09ef4a0fc6182db09020e9be67e32",
+   "generator.py": "06c292dc5eb61b02553cc8345073a6d0",
+   "geometry.py": "d6fa1492e4aba8f125c48dcadbadeec4",
+   "methods.py": "85b05b76bf03c0b97fb02904fa756937",
+   "stats.py": "755aae524128a2ed6960d58988b8b87c"
+  },
+  "config_md5": "7b1b72eb40c85c6149c917b68e05850a",
+  "inputs_md5": {},
+  "start_utc": "2026-12-04T15:58:02+00:00",
+  "end_utc": "2026-12-04T15:58:02+00:00",
+  "host": "Mac-Studio.local",
+  "n_workers": 1,
+  "python": "3.13.9",
+  "numpy": "2.3.3",
+  "mne": "1.10.2",
+  "scipy": "1.16.2"
+ }
+}

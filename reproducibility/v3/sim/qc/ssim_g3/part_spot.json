@@ -1,0 +1,1290 @@
+{
+ "meg_cell_summary": {
+  "meg_pure_pattern_STG_5_E2|dSPM|M1|20|maxstat": {
+   "n_realisations": [
+    25,
+    25,
+    true
+   ],
+   "n_detected": [
+    21,
+    21,
+    true
+   ],
+   "detection_rate": [
+    0.84,
+    0.84,
+    true
+   ],
+   "n_false_containing": [
+    6,
+    6,
+    true
+   ],
+   "rate_only_true": [
+    0.6,
+    0.6,
+    true
+   ],
+   "n_contralateral_peak": [
+    0,
+    0,
+    true
+   ],
+   "ple_geo_median_detected_ipsilateral": [
+    3.5753397941589355,
+    3.5753397941589355,
+    true
+   ],
+   "ple_eu_median_detected": [
+    3.5389492511749268,
+    3.5389492511749268,
+    true
+   ],
+   "sd_median_detected": [
+    16.07684898951635,
+    16.07684898951635,
+    true
+   ]
+  },
+  "meg_mixed_IFG_15_S2|dSPM|M1|20|maxstat": {
+   "n_realisations": [
+    25,
+    25,
+    true
+   ],
+   "n_detected": [
+    21,
+    21,
+    true
+   ],
+   "detection_rate": [
+    0.84,
+    0.84,
+    true
+   ],
+   "n_false_containing": [
+    8,
+    8,
+    true
+   ],
+   "rate_only_true": [
+    0.52,
+    0.52,
+    true
+   ],
+   "n_contralateral_peak": [
+    2,
+    2,
+    true
+   ],
+   "ple_geo_median_detected_ipsilateral": [
+    0.0,
+    0.0,
+    true
+   ],
+   "ple_eu_median_detected": [
+    0.0,
+    0.0,
+    true
+   ],
+   "sd_median_detected": [
+    14.961755418108284,
+    14.961755418108284,
+    true
+   ]
+  },
+  "meg_mixed_IFG_15_E3|MNE|U2|20|maxstat": {
+   "n_realisations": [
+    25,
+    25,
+    true
+   ],
+   "n_detected": [
+    25,
+    25,
+    true
+   ],
+   "detection_rate": [
+    1.0,
+    1.0,
+    true
+   ],
+   "n_false_containing": [
+    25,
+    25,
+    true
+   ],
+   "rate_only_true": [
+    0.0,
+    0.0,
+    true
+   ],
+   "n_contralateral_peak": [
+    0,
+    0,
+    true
+   ],
+   "ple_geo_median_detected_ipsilateral": [
+    0.0,
+    0.0,
+    true
+   ],
+   "ple_eu_median_detected": [
+    0.0,
+    0.0,
+    true
+   ],
+   "sd_median_detected": [
+    20.727195873120444,
+    20.727195873120444,
+    true
+   ]
+  },
+  "meg_mixed_STG_5_S2|MNE|M1rep2|20|maxstat": {
+   "n_realisations": [
+    25,
+    25,
+    true
+   ],
+   "n_detected": [
+    1,
+    1,
+    true
+   ],
+   "detection_rate": [
+    0.04,
+    0.04,
+    true
+   ],
+   "n_false_containing": [
+    1,
+    1,
+    true
+   ],
+   "rate_only_true": [
+    0.0,
+    0.0,
+    true
+   ],
+   "n_contralateral_peak": [
+    1,
+    1,
+    true
+   ],
+   "ple_geo_median_detected_ipsilateral": [
+    null,
+    null,
+    true
+   ],
+   "ple_eu_median_detected": [
+    75.86503601074219,
+    75.86503601074219,
+    true
+   ],
+   "sd_median_detected": [
+    81.24044201138437,
+    81.24044201138437,
+    true
+   ]
+  },
+  "meg_mixed_HG_15_E2|MNE|U1|20|maxstat": {
+   "n_realisations": [
+    25,
+    25,
+    true
+   ],
+   "n_detected": [
+    10,
+    10,
+    true
+   ],
+   "detection_rate": [
+    0.4,
+    0.4,
+    true
+   ],
+   "n_false_containing": [
+    3,
+    3,
+    true
+   ],
+   "rate_only_true": [
+    0.28,
+    0.28,
+    true
+   ],
+   "n_contralateral_peak": [
+    0,
+    0,
+    true
+   ],
+   "ple_geo_median_detected_ipsilateral": [
+    0.0,
+    0.0,
+    true
+   ],
+   "ple_eu_median_detected": [
+    0.0,
+    0.0,
+    true
+   ],
+   "sd_median_detected": [
+    12.325296257399494,
+    12.325296257399494,
+    true
+   ]
+  },
+  "meg_mixed_STG_15_E2|MNE|M2|20|maxstat": {
+   "n_realisations": [
+    25,
+    25,
+    true
+   ],
+   "n_detected": [
+    3,
+    3,
+    true
+   ],
+   "detection_rate": [
+    0.12,
+    0.12,
+    true
+   ],
+   "n_false_containing": [
+    3,
+    3,
+    true
+   ],
+   "rate_only_true": [
+    0.0,
+    0.0,
+    true
+   ],
+   "n_contralateral_peak": [
+    2,
+    2,
+    true
+   ],
+   "ple_geo_median_detected_ipsilateral": [
+    126.09408569335938,
+    126.09408569335938,
+    true
+   ],
+   "ple_eu_median_detected": [
+    102.2088394165039,
+    102.2088394165039,
+    true
+   ],
+   "sd_median_detected": [
+    102.29000289777129,
+    102.29000289777129,
+    true
+   ]
+  }
+ },
+ "meg_twosource_cell_summary_sample": {
+  "meg_twosource|MNE|M2|20|maxstat": {
+   "weak_detection_evaluable": true,
+   "n_weak_exclusive_vertices": 17,
+   "n_weak_detected_exclusive": 2,
+   "n_strong_detected_exclusive": 12,
+   "n_any_false_cluster": 20,
+   "n_realisations": 25
+  },
+  "meg_twosource|MNE|U1|20|maxstat": {
+   "weak_detection_evaluable": true,
+   "n_weak_exclusive_vertices": 17,
+   "n_weak_detected_exclusive": 0,
+   "n_strong_detected_exclusive": 24,
+   "n_any_false_cluster": 13,
+   "n_realisations": 25
+  }
+ },
+ "meg_twosource_U1_own": {
+  "n_strong_detected_exclusive": 24,
+  "n_weak_detected_exclusive": 0,
+  "n_any_false_cluster": 13
+ },
+ "meg_twosource_M2_own": {
+  "n_strong_detected_exclusive": 12,
+  "n_weak_detected_exclusive": 2,
+  "n_any_false_cluster": 20
+ },
+ "meg_contrasts": {
+  "meg_mixed_HG_15_E2|MNE|maxstat|M1-U1": {
+   "n_pairs": [
+    25,
+    25,
+    true
+   ],
+   "n_detected_A": [
+    24,
+    24,
+    true
+   ],
+   "n_detected_B": [
+    10,
+    10,
+    true
+   ],
+   "n_both_detected": [
+    10,
+    10,
+    true
+   ],
+   "n_both_detected_censored_contralateral": [
+    0,
+    0,
+    true
+   ],
+   "ple_geo_diff_median": [
+    0.0,
+    0.0,
+    true
+   ],
+   "ple_eu_diff_median": [
+    1.2278599739074707,
+    1.2278599739074707,
+    true
+   ],
+   "fc_diff_mean": [
+    -0.04,
+    -0.04,
+    true
+   ]
+  },
+  "meg_mixed_STG_15_E2|MNE|maxstat|M2d-M2": {
+   "n_pairs": [
+    25,
+    25,
+    true
+   ],
+   "n_detected_A": [
+    6,
+    6,
+    true
+   ],
+   "n_detected_B": [
+    3,
+    3,
+    true
+   ],
+   "n_both_detected": [
+    3,
+    3,
+    true
+   ],
+   "n_both_detected_censored_contralateral": [
+    2,
+    2,
+    true
+   ],
+   "ple_geo_diff_median": [
+    -52.808067321777344,
+    -52.808067321777344,
+    true
+   ],
+   "ple_eu_diff_median": [
+    -29.55425262451172,
+    -29.55425262451172,
+    true
+   ],
+   "fc_diff_mean": [
+    0.04,
+    0.04,
+    true
+   ]
+  },
+  "meg_mixed_IFG_15_E2|MNE|maxstat|M2e-U1": {
+   "n_pairs": [
+    25,
+    25,
+    true
+   ],
+   "n_detected_A": [
+    20,
+    20,
+    true
+   ],
+   "n_detected_B": [
+    25,
+    25,
+    true
+   ],
+   "n_both_detected": [
+    20,
+    20,
+    true
+   ],
+   "n_both_detected_censored_contralateral": [
+    0,
+    0,
+    true
+   ],
+   "ple_geo_diff_median": [
+    0.0,
+    0.0,
+    true
+   ],
+   "ple_eu_diff_median": [
+    0.0,
+    0.0,
+    true
+   ],
+   "fc_diff_mean": [
+    -0.4,
+    -0.4,
+    true
+   ]
+  },
+  "meg_uniform_HG_15_E3|dSPM|maxstat|M1-U1": {
+   "n_pairs": [
+    25,
+    25,
+    true
+   ],
+   "n_detected_A": [
+    25,
+    25,
+    true
+   ],
+   "n_detected_B": [
+    25,
+    25,
+    true
+   ],
+   "n_both_detected": [
+    25,
+    25,
+    true
+   ],
+   "n_both_detected_censored_contralateral": [
+    0,
+    0,
+    true
+   ],
+   "ple_geo_diff_median": [
+    0.0,
+    0.0,
+    true
+   ],
+   "ple_eu_diff_median": [
+    0.0,
+    0.0,
+    true
+   ],
+   "fc_diff_mean": [
+    -0.12,
+    -0.12,
+    true
+   ]
+  }
+ },
+ "meg_C4_contrasts": {
+  "n_signal_cells": 96,
+  "n_missing": 0,
+  "missing_first": [],
+  "n_excluded": 0,
+  "n_contrasts_total": 2520
+ },
+ "meg_q2": {
+  "HG|crossnobis": {
+   "n_settings": 45,
+   "own_front": [
+    5,
+    8,
+    10,
+    11
+   ],
+   "WB_front": [
+    5,
+    8,
+    10,
+    11
+   ],
+   "all_setting_metrics_agree": true,
+   "example_front_point": {
+    "setting": [
+     "MNE",
+     15.0,
+     "M2e"
+    ],
+    "own": [
+     0.0379387342735109,
+     12.41802226837732,
+     0.0
+    ],
+    "WB": [
+     0.0379387342735109,
+     12.41802226837732,
+     0.0
+    ]
+   },
+   "n_realisations": [
+    25,
+    25
+   ]
+  },
+  "STG|M1": {
+   "n_settings": 15,
+   "own_front": [
+    6,
+    10
+   ],
+   "WB_front": [
+    6,
+    10
+   ],
+   "all_setting_metrics_agree": true,
+   "example_front_point": {
+    "setting": [
+     "MNE_emp",
+     15.0,
+     "M1"
+    ],
+    "own": [
+     0.027555804203803668,
+     12.17260602582413,
+     0.0
+    ],
+    "WB": [
+     0.027555804203803668,
+     12.17260602582413,
+     0.0
+    ]
+   },
+   "n_realisations": [
+    25,
+    25
+   ]
+  }
+ },
+ "meg_twosource_overlap": {
+  "MNE": {
+   "n_T_strong": [
+    208,
+    208
+   ],
+   "n_T_weak": [
+    127,
+    127
+   ],
+   "n_overlap": [
+    111,
+    111
+   ],
+   "n_strong_exclusive": [
+    115,
+    115
+   ],
+   "n_weak_exclusive": [
+    17,
+    17
+   ],
+   "n_ambiguous": [
+    92,
+    92
+   ],
+   "weak_detection_evaluable": [
+    true,
+    true
+   ]
+  },
+  "dSPM": {
+   "n_T_strong": [
+    184,
+    184
+   ],
+   "n_T_weak": [
+    168,
+    168
+   ],
+   "n_overlap": [
+    148,
+    148
+   ],
+   "n_strong_exclusive": [
+    60,
+    60
+   ],
+   "n_weak_exclusive": [
+    27,
+    27
+   ],
+   "n_ambiguous": [
+    117,
+    117
+   ],
+   "weak_detection_evaluable": [
+    true,
+    true
+   ]
+  }
+ },
+ "meg_sensor_cells": {
+  "meg_mixed_HG_15_E2|sensor|U1ch_max": [
+   7,
+   7,
+   25
+  ],
+  "meg_mixed_HG_15_E2|sensor|CN_true_group": [
+   5,
+   5,
+   25
+  ],
+  "meg_uniform_IFG_5_E1|sensor|U1ch_max": [
+   3,
+   3,
+   25
+  ],
+  "meg_uniform_IFG_5_E1|sensor|CN_true_group": [
+   7,
+   7,
+   25
+  ]
+ },
+ "eeg_cell_summary": {
+  "eeg_heterogeneous_HG_15_E1|MNE|M2e|20|signflip": {
+   "n_realisations": [
+    25,
+    25,
+    true
+   ],
+   "n_detected": [
+    0,
+    0,
+    true
+   ],
+   "detection_rate": [
+    0.0,
+    0.0,
+    true
+   ],
+   "n_false_containing": [
+    0,
+    0,
+    true
+   ],
+   "rate_only_true": [
+    0.0,
+    0.0,
+    true
+   ],
+   "n_contralateral_peak": [
+    0,
+    0,
+    true
+   ],
+   "ple_geo_median_detected_ipsilateral": [
+    null,
+    null,
+    true
+   ],
+   "ple_eu_median_detected": [
+    null,
+    null,
+    true
+   ],
+   "sd_median_detected": [
+    null,
+    null,
+    true
+   ]
+  },
+  "eeg_mixed_HG_15_E3|MNE|M2e|20|maxstat": {
+   "n_realisations": [
+    25,
+    25,
+    true
+   ],
+   "n_detected": [
+    18,
+    18,
+    true
+   ],
+   "detection_rate": [
+    0.72,
+    0.72,
+    true
+   ],
+   "n_false_containing": [
+    15,
+    15,
+    true
+   ],
+   "rate_only_true": [
+    0.12,
+    0.12,
+    true
+   ],
+   "n_contralateral_peak": [
+    2,
+    2,
+    true
+   ],
+   "ple_geo_median_detected_ipsilateral": [
+    10.391312837600708,
+    10.391312837600708,
+    true
+   ],
+   "ple_eu_median_detected": [
+    9.632869720458984,
+    9.632869720458984,
+    true
+   ],
+   "sd_median_detected": [
+    23.776593698199584,
+    23.776593698199584,
+    true
+   ]
+  },
+  "eeg_heterogeneous_IFG_5_S2|dSPM|M2e|20|maxstat": {
+   "n_realisations": [
+    25,
+    25,
+    true
+   ],
+   "n_detected": [
+    8,
+    8,
+    true
+   ],
+   "detection_rate": [
+    0.32,
+    0.32,
+    true
+   ],
+   "n_false_containing": [
+    4,
+    4,
+    true
+   ],
+   "rate_only_true": [
+    0.16,
+    0.16,
+    true
+   ],
+   "n_contralateral_peak": [
+    0,
+    0,
+    true
+   ],
+   "ple_geo_median_detected_ipsilateral": [
+    9.273628234863281,
+    9.273628234863281,
+    true
+   ],
+   "ple_eu_median_detected": [
+    7.36119532585144,
+    7.36119532585144,
+    true
+   ],
+   "sd_median_detected": [
+    20.012464308168738,
+    20.012464308168738,
+    true
+   ]
+  },
+  "eeg_mixed_STG_5_E3|MNE|M2|20|signflip": {
+   "n_realisations": [
+    25,
+    25,
+    true
+   ],
+   "n_detected": [
+    9,
+    9,
+    true
+   ],
+   "detection_rate": [
+    0.36,
+    0.36,
+    true
+   ],
+   "n_false_containing": [
+    8,
+    8,
+    true
+   ],
+   "rate_only_true": [
+    0.04,
+    0.04,
+    true
+   ],
+   "n_contralateral_peak": [
+    2,
+    2,
+    true
+   ],
+   "ple_geo_median_detected_ipsilateral": [
+    54.57177734375,
+    54.57177734375,
+    true
+   ],
+   "ple_eu_median_detected": [
+    52.858734130859375,
+    52.858734130859375,
+    true
+   ],
+   "sd_median_detected": [
+    42.3124541870249,
+    42.3124541870249,
+    true
+   ]
+  },
+  "eeg_mixed_HG_15_E2|MNE|U1|20|maxstat": {
+   "n_realisations": [
+    25,
+    25,
+    true
+   ],
+   "n_detected": [
+    10,
+    10,
+    true
+   ],
+   "detection_rate": [
+    0.4,
+    0.4,
+    true
+   ],
+   "n_false_containing": [
+    10,
+    10,
+    true
+   ],
+   "rate_only_true": [
+    0.0,
+    0.0,
+    true
+   ],
+   "n_contralateral_peak": [
+    1,
+    1,
+    true
+   ],
+   "ple_geo_median_detected_ipsilateral": [
+    15.5975980758667,
+    15.5975980758667,
+    true
+   ],
+   "ple_eu_median_detected": [
+    11.06363582611084,
+    11.06363582611084,
+    true
+   ],
+   "sd_median_detected": [
+    20.882070055429743,
+    20.882070055429743,
+    true
+   ]
+  },
+  "eeg_mixed_STG_15_E2|MNE|M2|20|maxstat": {
+   "n_realisations": [
+    25,
+    25,
+    true
+   ],
+   "n_detected": [
+    3,
+    3,
+    true
+   ],
+   "detection_rate": [
+    0.12,
+    0.12,
+    true
+   ],
+   "n_false_containing": [
+    3,
+    3,
+    true
+   ],
+   "rate_only_true": [
+    0.0,
+    0.0,
+    true
+   ],
+   "n_contralateral_peak": [
+    0,
+    0,
+    true
+   ],
+   "ple_geo_median_detected_ipsilateral": [
+    34.71623611450195,
+    34.71623611450195,
+    true
+   ],
+   "ple_eu_median_detected": [
+    18.92827796936035,
+    18.92827796936035,
+    true
+   ],
+   "sd_median_detected": [
+    32.624690369897564,
+    32.624690369897564,
+    true
+   ]
+  }
+ },
+ "eeg_twosource_cell_summary_sample": {
+  "eeg_twosource|MNE|M2|20|maxstat": {
+   "weak_detection_evaluable": false,
+   "n_weak_exclusive_vertices": 0,
+   "n_weak_detected_exclusive": null,
+   "n_strong_detected_exclusive": 6,
+   "n_any_false_cluster": 9,
+   "n_realisations": 25
+  },
+  "eeg_twosource|MNE|U1|20|maxstat": {
+   "weak_detection_evaluable": false,
+   "n_weak_exclusive_vertices": 0,
+   "n_weak_detected_exclusive": null,
+   "n_strong_detected_exclusive": 25,
+   "n_any_false_cluster": 24,
+   "n_realisations": 25
+  }
+ },
+ "eeg_twosource_U1_own": {
+  "n_strong_detected_exclusive": 25,
+  "n_weak_detected_exclusive": 0,
+  "n_any_false_cluster": 24
+ },
+ "eeg_twosource_M2_own": {
+  "n_strong_detected_exclusive": 6,
+  "n_weak_detected_exclusive": 0,
+  "n_any_false_cluster": 9
+ },
+ "eeg_contrasts": {
+  "eeg_mixed_HG_15_E2|MNE|maxstat|M1-U1": {
+   "n_pairs": [
+    25,
+    25,
+    true
+   ],
+   "n_detected_A": [
+    15,
+    15,
+    true
+   ],
+   "n_detected_B": [
+    10,
+    10,
+    true
+   ],
+   "n_both_detected": [
+    9,
+    9,
+    true
+   ],
+   "n_both_detected_censored_contralateral": [
+    1,
+    1,
+    true
+   ],
+   "ple_geo_diff_median": [
+    -6.295047283172607,
+    -6.295047283172607,
+    true
+   ],
+   "ple_eu_diff_median": [
+    -5.102136135101318,
+    -5.102136135101318,
+    true
+   ],
+   "fc_diff_mean": [
+    0.08,
+    0.08,
+    true
+   ]
+  },
+  "eeg_mixed_STG_15_E2|MNE|maxstat|M2d-M2": {
+   "n_pairs": [
+    25,
+    25,
+    true
+   ],
+   "n_detected_A": [
+    6,
+    6,
+    true
+   ],
+   "n_detected_B": [
+    3,
+    3,
+    true
+   ],
+   "n_both_detected": [
+    3,
+    3,
+    true
+   ],
+   "n_both_detected_censored_contralateral": [
+    0,
+    0,
+    true
+   ],
+   "ple_geo_diff_median": [
+    -16.09719467163086,
+    -16.09719467163086,
+    true
+   ],
+   "ple_eu_diff_median": [
+    -9.088615417480469,
+    -9.088615417480469,
+    true
+   ],
+   "fc_diff_mean": [
+    0.12,
+    0.12,
+    true
+   ]
+  },
+  "eeg_mixed_IFG_15_E2|MNE|maxstat|M2e-U1": {
+   "n_pairs": [
+    25,
+    25,
+    true
+   ],
+   "n_detected_A": [
+    10,
+    10,
+    true
+   ],
+   "n_detected_B": [
+    22,
+    22,
+    true
+   ],
+   "n_both_detected": [
+    8,
+    8,
+    true
+   ],
+   "n_both_detected_censored_contralateral": [
+    2,
+    2,
+    true
+   ],
+   "ple_geo_diff_median": [
+    11.745452165603638,
+    11.745452165603638,
+    true
+   ],
+   "ple_eu_diff_median": [
+    10.459814071655273,
+    10.459814071655273,
+    true
+   ],
+   "fc_diff_mean": [
+    -0.48,
+    -0.48,
+    true
+   ]
+  },
+  "eeg_uniform_HG_15_E3|dSPM|maxstat|M1-U1": {
+   "n_pairs": [
+    25,
+    25,
+    true
+   ],
+   "n_detected_A": [
+    25,
+    25,
+    true
+   ],
+   "n_detected_B": [
+    25,
+    25,
+    true
+   ],
+   "n_both_detected": [
+    25,
+    25,
+    true
+   ],
+   "n_both_detected_censored_contralateral": [
+    0,
+    0,
+    true
+   ],
+   "ple_geo_diff_median": [
+    -0.691342830657959,
+    -0.691342830657959,
+    true
+   ],
+   "ple_eu_diff_median": [
+    -0.16605520248413086,
+    -0.16605520248413086,
+    true
+   ],
+   "fc_diff_mean": [
+    0.04,
+    0.04,
+    true
+   ]
+  }
+ },
+ "eeg_C4_contrasts": {
+  "n_signal_cells": 96,
+  "n_missing": 0,
+  "missing_first": [],
+  "n_excluded": 0,
+  "n_contrasts_total": 2520
+ },
+ "eeg_q2": {
+  "HG|crossnobis": {
+   "n_settings": 45,
+   "own_front": [
+    7,
+    22,
+    34
+   ],
+   "WB_front": [
+    7,
+    22,
+    34
+   ],
+   "all_setting_metrics_agree": true,
+   "example_front_point": {
+    "setting": [
+     "MNE",
+     20.0,
+     "M2d"
+    ],
+    "own": [
+     0.03838875455898232,
+     25.76419183619053,
+     11.955669403076172
+    ],
+    "WB": [
+     0.03838875455898232,
+     25.76419183619053,
+     11.955669403076172
+    ]
+   },
+   "n_realisations": [
+    25,
+    25
+   ]
+  },
+  "STG|M1": {
+   "n_settings": 15,
+   "own_front": [
+    12,
+    13
+   ],
+   "WB_front": [
+    12,
+    13
+   ],
+   "all_setting_metrics_agree": true,
+   "example_front_point": {
+    "setting": [
+     "MNE_iso",
+     20.0,
+     "M1"
+    ],
+    "own": [
+     0.03258117220335407,
+     18.056674848073474,
+     5.8526105880737305
+    ],
+    "WB": [
+     0.03258117220335407,
+     18.056674848073474,
+     5.8526105880737305
+    ]
+   },
+   "n_realisations": [
+    25,
+    25
+   ]
+  }
+ },
+ "eeg_twosource_overlap": {
+  "MNE": {
+   "n_T_strong": [
+    257,
+    257
+   ],
+   "n_T_weak": [
+    97,
+    97
+   ],
+   "n_overlap": [
+    90,
+    90
+   ],
+   "n_strong_exclusive": [
+    201,
+    201
+   ],
+   "n_weak_exclusive": [
+    0,
+    0
+   ],
+   "n_ambiguous": [
+    63,
+    63
+   ],
+   "weak_detection_evaluable": [
+    false,
+    false
+   ]
+  },
+  "dSPM": {
+   "n_T_strong": [
+    276,
+    276
+   ],
+   "n_T_weak": [
+    290,
+    290
+   ],
+   "n_overlap": [
+    191,
+    191
+   ],
+   "n_strong_exclusive": [
+    98,
+    98
+   ],
+   "n_weak_exclusive": [
+    113,
+    113
+   ],
+   "n_ambiguous": [
+    164,
+    164
+   ],
+   "weak_detection_evaluable": [
+    true,
+    true
+   ]
+  }
+ },
+ "eeg_sensor_cells": {
+  "eeg_mixed_HG_15_E2|sensor|U1ch_max": [
+   4,
+   4,
+   25
+  ],
+  "eeg_mixed_HG_15_E2|sensor|CN_true_group": [
+   2,
+   2,
+   25
+  ],
+  "eeg_uniform_IFG_5_E1|sensor|U1ch_max": [
+   3,
+   3,
+   25
+  ],
+  "eeg_uniform_IFG_5_E1|sensor|CN_true_group": [
+   6,
+   6,
+   25
+  ]
+ }
+}

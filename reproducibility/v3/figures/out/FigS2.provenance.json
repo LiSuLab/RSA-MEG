@@ -1,0 +1,58 @@
+{
+ "figure": "FigS2",
+ "outputs": {
+  "FigS2.pdf": "1a6d995c2f4910c573debd17a415ba68",
+  "FigS2.png": "ea5926f50fb27f1ecd31296000680441"
+ },
+ "size_mm": [
+  180.0,
+  78.0
+ ],
+ "png_dpi": 300,
+ "pdf_raster_dpi_for_rasterized_layers": 600,
+ "pattern_codes": {
+  "S2": "A"
+ },
+ "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/figures/code/figS2.py",
+ "script_md5": "36405fc1b506a331cc06add862f3f55b",
+ "figlib": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/figures/code/figlib.py",
+ "figlib_md5": "fff5103bb0c9bad2f5ee51f4c9494c40",
+ "inputs_md5": {
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/corrected_MEG_anatomical_geometry_v1/fsaverage-ico4-src.fif": "888792b7d44a7d48b408b46c25ae90ee",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/lh.inflated": "95df985980d7eefa009ac104589ee3c5",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/lh.sulc": "d51f208d75e1aba12cea6229f2a65ec0",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/rh.inflated": "bb4d58289aefcdf8d017e45e531c4807",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/rh.sulc": "21663124fe6860dfde882d7cd717bd7b",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/group/C4_maps.npz": "58f75a3ef817e49bab02d2f93bfc161e",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/group/group_c4.json": "094215d61178993a018d832820627f88"
+ },
+ "key_ledger": [
+  {
+   "panel": "S2",
+   "shown_as": "±0.13",
+   "value": 0.13188491761684418,
+   "file": "real/results/group/C4_maps.npz",
+   "field": "max |crossnobis_A1_per_participant| (colour limit); end ticks truncated to 2 significant digits"
+  }
+ ],
+ "n_annotated_numbers": 1,
+ "layout_checks": {
+  "text_overlaps": [],
+  "outside_figure": [],
+  "text_below_min_pt": [],
+  "mathtext_scripts": [],
+  "lines_below_min_pt": []
+ },
+ "notes": [],
+ "started": "2026-12-06T23:34:38+0800",
+ "finished": "2026-12-06T23:34:39+0800",
+ "host": "Mac-Studio.local",
+ "python": "3.13.9",
+ "numpy": "2.3.3",
+ "matplotlib": "3.10.6",
+ "thread_caps": {
+  "OMP_NUM_THREADS": "4",
+  "OPENBLAS_NUM_THREADS": "4",
+  "VECLIB_MAXIMUM_THREADS": "4"
+ }
+}

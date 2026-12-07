@@ -1,0 +1,772 @@
+{
+ "figure": "FigS4",
+ "pattern_codes": {
+  "S4": "C"
+ },
+ "panels": {
+  "S4": {
+   "plotted": "Stacked counts of realisations per method. Top: four-way detection outcome with the dSPM kernel, summed over all patches at level E2, per encoding code (MEG; EEG row below). Bottom left: two-source arm outcome. Bottom right: four-way outcome with the true model RDM and with the misspecified model RDM (methods that use a model RDM).",
+   "encodings": {
+    "four-way (top, bottom right)": "solid = only true clusters; hatched = true + false clusters; light = only false clusters; empty = no cluster",
+    "two-source (bottom left)": "solid = both sources detected; light = strong source only; cross-hatched = weak source only; empty = neither (weak-source credit needs a cluster peak in the weak-exclusive region)",
+    "colour": "method"
+   },
+   "settings": {
+    "dSPM": "maxstat inference, 20-mm searchlight",
+    "two_source": {
+     "strong": {
+      "site": "HG",
+      "radius_mm": 15.0,
+      "code": "uniform",
+      "level": "E2"
+     },
+     "weak": {
+      "site": "STG",
+      "radius_mm": 15.0,
+      "code": "pure_pattern",
+      "energy_factor": 0.5
+     },
+     "modalities": [
+      "meg",
+      "eeg"
+     ],
+     "inverse": "MNE",
+     "R": 25
+    },
+    "misspec": {
+     "code": "mixed",
+     "level": "E2",
+     "site": "HG",
+     "radius_mm": 15.0,
+     "form": "fm = w_true*f + w_indep*g, w_indep = sqrt(1 - w_true^2), g = seeded independent draw, then column z-score (DV-B8)",
+     "w_true": 0.711090972829339,
+     "w_indep": 0.7031000130569081,
+     "target_rho": 0.5,
+     "rho_tolerance": 0.05,
+     "solve_bracket": [
+      0.3,
+      0.95
+     ],
+     "spec_example_weights": [
+      0.6,
+      0.8
+     ],
+     "modalities": [
+      "meg",
+      "eeg"
+     ],
+     "inverse": "MNE",
+     "R": 25
+    }
+   },
+   "counts": {
+    "dSPM": {
+     "meg": {
+      "uniform": {
+       "U1": {
+        "n_realisations": 150,
+        "n_only_true": 38,
+        "n_true_plus_false": 37,
+        "n_only_false": 7,
+        "n_none": 68
+       },
+       "U2": {
+        "n_realisations": 150,
+        "n_only_true": 45,
+        "n_true_plus_false": 79,
+        "n_only_false": 1,
+        "n_none": 25
+       },
+       "U3": {
+        "n_realisations": 150,
+        "n_only_true": 56,
+        "n_true_plus_false": 18,
+        "n_only_false": 5,
+        "n_none": 71
+       },
+       "M1": {
+        "n_realisations": 150,
+        "n_only_true": 69,
+        "n_true_plus_false": 45,
+        "n_only_false": 5,
+        "n_none": 31
+       },
+       "M2": {
+        "n_realisations": 150,
+        "n_only_true": 8,
+        "n_true_plus_false": 28,
+        "n_only_false": 13,
+        "n_none": 101
+       },
+       "M2d": {
+        "n_realisations": 150,
+        "n_only_true": 54,
+        "n_true_plus_false": 10,
+        "n_only_false": 9,
+        "n_none": 77
+       },
+       "M2e": {
+        "n_realisations": 150,
+        "n_only_true": 56,
+        "n_true_plus_false": 8,
+        "n_only_false": 7,
+        "n_none": 79
+       }
+      },
+      "heterogeneous": {
+       "U1": {
+        "n_realisations": 150,
+        "n_only_true": 46,
+        "n_true_plus_false": 33,
+        "n_only_false": 9,
+        "n_none": 62
+       },
+       "U2": {
+        "n_realisations": 150,
+        "n_only_true": 36,
+        "n_true_plus_false": 79,
+        "n_only_false": 2,
+        "n_none": 33
+       },
+       "U3": {
+        "n_realisations": 150,
+        "n_only_true": 58,
+        "n_true_plus_false": 17,
+        "n_only_false": 4,
+        "n_none": 71
+       },
+       "M1": {
+        "n_realisations": 150,
+        "n_only_true": 57,
+        "n_true_plus_false": 57,
+        "n_only_false": 3,
+        "n_none": 33
+       },
+       "M2": {
+        "n_realisations": 150,
+        "n_only_true": 4,
+        "n_true_plus_false": 25,
+        "n_only_false": 16,
+        "n_none": 105
+       },
+       "M2d": {
+        "n_realisations": 150,
+        "n_only_true": 42,
+        "n_true_plus_false": 13,
+        "n_only_false": 6,
+        "n_none": 89
+       },
+       "M2e": {
+        "n_realisations": 150,
+        "n_only_true": 41,
+        "n_true_plus_false": 12,
+        "n_only_false": 9,
+        "n_none": 88
+       }
+      },
+      "mixed": {
+       "U1": {
+        "n_realisations": 150,
+        "n_only_true": 39,
+        "n_true_plus_false": 11,
+        "n_only_false": 13,
+        "n_none": 87
+       },
+       "U2": {
+        "n_realisations": 150,
+        "n_only_true": 59,
+        "n_true_plus_false": 53,
+        "n_only_false": 2,
+        "n_none": 36
+       },
+       "U3": {
+        "n_realisations": 150,
+        "n_only_true": 40,
+        "n_true_plus_false": 8,
+        "n_only_false": 11,
+        "n_none": 91
+       },
+       "M1": {
+        "n_realisations": 150,
+        "n_only_true": 68,
+        "n_true_plus_false": 33,
+        "n_only_false": 3,
+        "n_none": 46
+       },
+       "M2": {
+        "n_realisations": 150,
+        "n_only_true": 3,
+        "n_true_plus_false": 14,
+        "n_only_false": 19,
+        "n_none": 114
+       },
+       "M2d": {
+        "n_realisations": 150,
+        "n_only_true": 27,
+        "n_true_plus_false": 6,
+        "n_only_false": 10,
+        "n_none": 107
+       },
+       "M2e": {
+        "n_realisations": 150,
+        "n_only_true": 29,
+        "n_true_plus_false": 7,
+        "n_only_false": 11,
+        "n_none": 103
+       }
+      },
+      "pure_pattern": {
+       "U1": {
+        "n_realisations": 150,
+        "n_only_true": 9,
+        "n_true_plus_false": 2,
+        "n_only_false": 10,
+        "n_none": 129
+       },
+       "U2": {
+        "n_realisations": 150,
+        "n_only_true": 42,
+        "n_true_plus_false": 7,
+        "n_only_false": 3,
+        "n_none": 98
+       },
+       "U3": {
+        "n_realisations": 150,
+        "n_only_true": 8,
+        "n_true_plus_false": 1,
+        "n_only_false": 9,
+        "n_none": 132
+       },
+       "M1": {
+        "n_realisations": 150,
+        "n_only_true": 29,
+        "n_true_plus_false": 7,
+        "n_only_false": 8,
+        "n_none": 106
+       },
+       "M2": {
+        "n_realisations": 150,
+        "n_only_true": 0,
+        "n_true_plus_false": 1,
+        "n_only_false": 14,
+        "n_none": 135
+       },
+       "M2d": {
+        "n_realisations": 150,
+        "n_only_true": 9,
+        "n_true_plus_false": 1,
+        "n_only_false": 7,
+        "n_none": 133
+       },
+       "M2e": {
+        "n_realisations": 150,
+        "n_only_true": 10,
+        "n_true_plus_false": 2,
+        "n_only_false": 6,
+        "n_none": 132
+       }
+      }
+     },
+     "eeg": {
+      "uniform": {
+       "U1": {
+        "n_realisations": 150,
+        "n_only_true": 38,
+        "n_true_plus_false": 55,
+        "n_only_false": 6,
+        "n_none": 51
+       },
+       "U2": {
+        "n_realisations": 150,
+        "n_only_true": 22,
+        "n_true_plus_false": 112,
+        "n_only_false": 4,
+        "n_none": 12
+       },
+       "U3": {
+        "n_realisations": 150,
+        "n_only_true": 56,
+        "n_true_plus_false": 32,
+        "n_only_false": 4,
+        "n_none": 58
+       },
+       "M1": {
+        "n_realisations": 150,
+        "n_only_true": 46,
+        "n_true_plus_false": 80,
+        "n_only_false": 4,
+        "n_none": 20
+       },
+       "M2": {
+        "n_realisations": 150,
+        "n_only_true": 10,
+        "n_true_plus_false": 37,
+        "n_only_false": 24,
+        "n_none": 79
+       },
+       "M2d": {
+        "n_realisations": 150,
+        "n_only_true": 42,
+        "n_true_plus_false": 18,
+        "n_only_false": 15,
+        "n_none": 75
+       },
+       "M2e": {
+        "n_realisations": 150,
+        "n_only_true": 39,
+        "n_true_plus_false": 16,
+        "n_only_false": 17,
+        "n_none": 78
+       }
+      },
+      "heterogeneous": {
+       "U1": {
+        "n_realisations": 150,
+        "n_only_true": 51,
+        "n_true_plus_false": 28,
+        "n_only_false": 3,
+        "n_none": 68
+       },
+       "U2": {
+        "n_realisations": 150,
+        "n_only_true": 32,
+        "n_true_plus_false": 98,
+        "n_only_false": 3,
+        "n_none": 17
+       },
+       "U3": {
+        "n_realisations": 150,
+        "n_only_true": 50,
+        "n_true_plus_false": 24,
+        "n_only_false": 7,
+        "n_none": 69
+       },
+       "M1": {
+        "n_realisations": 150,
+        "n_only_true": 49,
+        "n_true_plus_false": 65,
+        "n_only_false": 13,
+        "n_none": 23
+       },
+       "M2": {
+        "n_realisations": 150,
+        "n_only_true": 6,
+        "n_true_plus_false": 21,
+        "n_only_false": 24,
+        "n_none": 99
+       },
+       "M2d": {
+        "n_realisations": 150,
+        "n_only_true": 31,
+        "n_true_plus_false": 18,
+        "n_only_false": 9,
+        "n_none": 92
+       },
+       "M2e": {
+        "n_realisations": 150,
+        "n_only_true": 28,
+        "n_true_plus_false": 18,
+        "n_only_false": 13,
+        "n_none": 91
+       }
+      },
+      "mixed": {
+       "U1": {
+        "n_realisations": 150,
+        "n_only_true": 27,
+        "n_true_plus_false": 10,
+        "n_only_false": 5,
+        "n_none": 108
+       },
+       "U2": {
+        "n_realisations": 150,
+        "n_only_true": 48,
+        "n_true_plus_false": 52,
+        "n_only_false": 5,
+        "n_none": 45
+       },
+       "U3": {
+        "n_realisations": 150,
+        "n_only_true": 29,
+        "n_true_plus_false": 10,
+        "n_only_false": 9,
+        "n_none": 102
+       },
+       "M1": {
+        "n_realisations": 150,
+        "n_only_true": 42,
+        "n_true_plus_false": 37,
+        "n_only_false": 10,
+        "n_none": 61
+       },
+       "M2": {
+        "n_realisations": 150,
+        "n_only_true": 5,
+        "n_true_plus_false": 9,
+        "n_only_false": 15,
+        "n_none": 121
+       },
+       "M2d": {
+        "n_realisations": 150,
+        "n_only_true": 15,
+        "n_true_plus_false": 5,
+        "n_only_false": 11,
+        "n_none": 119
+       },
+       "M2e": {
+        "n_realisations": 150,
+        "n_only_true": 15,
+        "n_true_plus_false": 5,
+        "n_only_false": 11,
+        "n_none": 119
+       }
+      },
+      "pure_pattern": {
+       "U1": {
+        "n_realisations": 150,
+        "n_only_true": 2,
+        "n_true_plus_false": 0,
+        "n_only_false": 4,
+        "n_none": 144
+       },
+       "U2": {
+        "n_realisations": 150,
+        "n_only_true": 4,
+        "n_true_plus_false": 0,
+        "n_only_false": 7,
+        "n_none": 139
+       },
+       "U3": {
+        "n_realisations": 150,
+        "n_only_true": 0,
+        "n_true_plus_false": 0,
+        "n_only_false": 8,
+        "n_none": 142
+       },
+       "M1": {
+        "n_realisations": 150,
+        "n_only_true": 5,
+        "n_true_plus_false": 1,
+        "n_only_false": 10,
+        "n_none": 134
+       },
+       "M2": {
+        "n_realisations": 150,
+        "n_only_true": 1,
+        "n_true_plus_false": 0,
+        "n_only_false": 5,
+        "n_none": 144
+       },
+       "M2d": {
+        "n_realisations": 150,
+        "n_only_true": 1,
+        "n_true_plus_false": 0,
+        "n_only_false": 15,
+        "n_none": 134
+       },
+       "M2e": {
+        "n_realisations": 150,
+        "n_only_true": 1,
+        "n_true_plus_false": 0,
+        "n_only_false": 14,
+        "n_none": 135
+       }
+      }
+     }
+    },
+    "two_source": {
+     "meg": {
+      "U1": {
+       "n_both": 0,
+       "n_strong_only": 24,
+       "n_weak_only": 0,
+       "n_neither": 1,
+       "n_realisations": 25,
+       "n_any_false_cluster": 13,
+       "weak_detection_evaluable": true
+      },
+      "U2": {
+       "n_both": 3,
+       "n_strong_only": 22,
+       "n_weak_only": 0,
+       "n_neither": 0,
+       "n_realisations": 25,
+       "n_any_false_cluster": 25,
+       "weak_detection_evaluable": true
+      },
+      "U3": {
+       "n_both": 0,
+       "n_strong_only": 20,
+       "n_weak_only": 0,
+       "n_neither": 5,
+       "n_realisations": 25,
+       "n_any_false_cluster": 7,
+       "weak_detection_evaluable": true
+      },
+      "M1": {
+       "n_both": 0,
+       "n_strong_only": 25,
+       "n_weak_only": 0,
+       "n_neither": 0,
+       "n_realisations": 25,
+       "n_any_false_cluster": 15,
+       "weak_detection_evaluable": true
+      },
+      "M2": {
+       "n_both": 1,
+       "n_strong_only": 11,
+       "n_weak_only": 1,
+       "n_neither": 12,
+       "n_realisations": 25,
+       "n_any_false_cluster": 20,
+       "weak_detection_evaluable": true
+      },
+      "M2d": {
+       "n_both": 0,
+       "n_strong_only": 11,
+       "n_weak_only": 0,
+       "n_neither": 14,
+       "n_realisations": 25,
+       "n_any_false_cluster": 8,
+       "weak_detection_evaluable": true
+      },
+      "M2e": {
+       "n_both": 0,
+       "n_strong_only": 15,
+       "n_weak_only": 0,
+       "n_neither": 10,
+       "n_realisations": 25,
+       "n_any_false_cluster": 5,
+       "weak_detection_evaluable": true
+      }
+     },
+     "eeg": {
+      "U1": {
+       "n_both": null,
+       "n_strong_only": 25,
+       "n_weak_only": null,
+       "n_neither": 0,
+       "n_realisations": 25,
+       "n_any_false_cluster": 24,
+       "weak_detection_evaluable": false
+      },
+      "U2": {
+       "n_both": null,
+       "n_strong_only": 25,
+       "n_weak_only": null,
+       "n_neither": 0,
+       "n_realisations": 25,
+       "n_any_false_cluster": 25,
+       "weak_detection_evaluable": false
+      },
+      "U3": {
+       "n_both": null,
+       "n_strong_only": 15,
+       "n_weak_only": null,
+       "n_neither": 10,
+       "n_realisations": 25,
+       "n_any_false_cluster": 21,
+       "weak_detection_evaluable": false
+      },
+      "M1": {
+       "n_both": null,
+       "n_strong_only": 16,
+       "n_weak_only": null,
+       "n_neither": 9,
+       "n_realisations": 25,
+       "n_any_false_cluster": 24,
+       "weak_detection_evaluable": false
+      },
+      "M2": {
+       "n_both": null,
+       "n_strong_only": 6,
+       "n_weak_only": null,
+       "n_neither": 19,
+       "n_realisations": 25,
+       "n_any_false_cluster": 9,
+       "weak_detection_evaluable": false
+      },
+      "M2d": {
+       "n_both": null,
+       "n_strong_only": 11,
+       "n_weak_only": null,
+       "n_neither": 14,
+       "n_realisations": 25,
+       "n_any_false_cluster": 15,
+       "weak_detection_evaluable": false
+      },
+      "M2e": {
+       "n_both": null,
+       "n_strong_only": 10,
+       "n_weak_only": null,
+       "n_neither": 15,
+       "n_realisations": 25,
+       "n_any_false_cluster": 15,
+       "weak_detection_evaluable": false
+      },
+      "_note": [
+       "not evaluable: the HG and STG PSF regions do not separate in EEG under MNE"
+      ]
+     }
+    },
+    "misspec": {
+     "meg": {
+      "U2": {
+       "n_realisations": 25,
+       "n_only_true": 13,
+       "n_true_plus_false": 12,
+       "n_only_false": 0,
+       "n_none": 0
+      },
+      "U2mis": {
+       "n_realisations": 25,
+       "n_only_true": 9,
+       "n_true_plus_false": 2,
+       "n_only_false": 1,
+       "n_none": 13
+      },
+      "M1": {
+       "n_realisations": 25,
+       "n_only_true": 22,
+       "n_true_plus_false": 2,
+       "n_only_false": 0,
+       "n_none": 1
+      },
+      "M1mis": {
+       "n_realisations": 25,
+       "n_only_true": 6,
+       "n_true_plus_false": 0,
+       "n_only_false": 0,
+       "n_none": 19
+      },
+      "M2": {
+       "n_realisations": 25,
+       "n_only_true": 0,
+       "n_true_plus_false": 1,
+       "n_only_false": 2,
+       "n_none": 22
+      },
+      "M2mis": {
+       "n_realisations": 25,
+       "n_only_true": 0,
+       "n_true_plus_false": 0,
+       "n_only_false": 1,
+       "n_none": 24
+      },
+      "M2d": {
+       "n_realisations": 25,
+       "n_only_true": 2,
+       "n_true_plus_false": 0,
+       "n_only_false": 1,
+       "n_none": 22
+      },
+      "M2dmis": {
+       "n_realisations": 25,
+       "n_only_true": 0,
+       "n_true_plus_false": 0,
+       "n_only_false": 0,
+       "n_none": 25
+      },
+      "M2e": {
+       "n_realisations": 25,
+       "n_only_true": 4,
+       "n_true_plus_false": 0,
+       "n_only_false": 0,
+       "n_none": 21
+      },
+      "M2emis": {
+       "n_realisations": 25,
+       "n_only_true": 0,
+       "n_true_plus_false": 0,
+       "n_only_false": 0,
+       "n_none": 25
+      }
+     },
+     "eeg": {
+      "U2": {
+       "n_realisations": 25,
+       "n_only_true": 1,
+       "n_true_plus_false": 23,
+       "n_only_false": 0,
+       "n_none": 1
+      },
+      "U2mis": {
+       "n_realisations": 25,
+       "n_only_true": 2,
+       "n_true_plus_false": 0,
+       "n_only_false": 4,
+       "n_none": 19
+      },
+      "M1": {
+       "n_realisations": 25,
+       "n_only_true": 3,
+       "n_true_plus_false": 6,
+       "n_only_false": 6,
+       "n_none": 10
+      },
+      "M1mis": {
+       "n_realisations": 25,
+       "n_only_true": 2,
+       "n_true_plus_false": 1,
+       "n_only_false": 1,
+       "n_none": 21
+      },
+      "M2": {
+       "n_realisations": 25,
+       "n_only_true": 0,
+       "n_true_plus_false": 2,
+       "n_only_false": 2,
+       "n_none": 21
+      },
+      "M2mis": {
+       "n_realisations": 25,
+       "n_only_true": 0,
+       "n_true_plus_false": 0,
+       "n_only_false": 1,
+       "n_none": 24
+      },
+      "M2d": {
+       "n_realisations": 25,
+       "n_only_true": 1,
+       "n_true_plus_false": 0,
+       "n_only_false": 4,
+       "n_none": 20
+      },
+      "M2dmis": {
+       "n_realisations": 25,
+       "n_only_true": 0,
+       "n_true_plus_false": 1,
+       "n_only_false": 2,
+       "n_none": 22
+      },
+      "M2e": {
+       "n_realisations": 25,
+       "n_only_true": 0,
+       "n_true_plus_false": 0,
+       "n_only_false": 5,
+       "n_none": 20
+      },
+      "M2emis": {
+       "n_realisations": 25,
+       "n_only_true": 0,
+       "n_true_plus_false": 0,
+       "n_only_false": 2,
+       "n_none": 23
+      }
+     }
+    }
+   },
+   "sources": {
+    "counts": "sim/results/cell_summary_<mod>.json cells['<cell>|<kernel>|<method>|<radius>|maxstat']",
+    "patches_and_codes": "sim/qc/ssim_g3/G2_DIGEST_NUMBERS.json <mod>_E2_by_patch, <mod>_E2_by_code_method (keys only)"
+   },
+   "note": "dSPM U1 kept its round-1 threshold (G2 digest section 9); EEG two-source weak-source detection is not evaluable (cell weak_detection_evaluable = false)."
+  }
+ },
+ "source_files": [
+  "sim/code/sim_config.json",
+  "sim/qc/ssim_g3/G2_DIGEST_NUMBERS.json",
+  "sim/results/cell_summary_eeg.json",
+  "sim/results/cell_summary_meg.json"
+ ]
+}

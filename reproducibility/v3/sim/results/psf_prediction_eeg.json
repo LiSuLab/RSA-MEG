@@ -1,0 +1,227 @@
+{
+ "modality": "eeg",
+ "definition": "per patch x kernel: PLE (geodesic, Euclidean) of the argmax of the noise-free mean PSF map psfmean, and the PSF-weighted SD over its half-max region (FIX-B8)",
+ "entries": {
+  "MNE|HG_15": {
+   "peak_vertex": 2283,
+   "ple_geo_mm": 17.47796630859375,
+   "ple_eu_mm": 14.68882942199707,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 28.086327461045496,
+   "n_halfmax_vertices": 229
+  },
+  "MNE|HG_5": {
+   "peak_vertex": 2283,
+   "ple_geo_mm": 25.117834091186523,
+   "ple_eu_mm": 19.735166549682617,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 28.756163625957342,
+   "n_halfmax_vertices": 178
+  },
+  "MNE|IFG_15": {
+   "peak_vertex": 992,
+   "ple_geo_mm": 24.639848709106445,
+   "ple_eu_mm": 15.697981834411621,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 25.877042173910674,
+   "n_halfmax_vertices": 142
+  },
+  "MNE|IFG_5": {
+   "peak_vertex": 1008,
+   "ple_geo_mm": 22.975393295288086,
+   "ple_eu_mm": 15.086892127990723,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 24.419184026593094,
+   "n_halfmax_vertices": 128
+  },
+  "MNE|STG_15": {
+   "peak_vertex": 2283,
+   "ple_geo_mm": 0.0,
+   "ple_eu_mm": 0.0,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 20.98888369456111,
+   "n_halfmax_vertices": 74
+  },
+  "MNE|STG_5": {
+   "peak_vertex": 2283,
+   "ple_geo_mm": 4.430637836456299,
+   "ple_eu_mm": 4.066245079040527,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 19.972465542462622,
+   "n_halfmax_vertices": 43
+  },
+  "MNE_emp|HG_15": {
+   "peak_vertex": 2283,
+   "ple_geo_mm": 17.47796630859375,
+   "ple_eu_mm": 14.68882942199707,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 28.554359906326372,
+   "n_halfmax_vertices": 239
+  },
+  "MNE_emp|HG_5": {
+   "peak_vertex": 2283,
+   "ple_geo_mm": 25.117834091186523,
+   "ple_eu_mm": 19.735166549682617,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 28.925034213971824,
+   "n_halfmax_vertices": 189
+  },
+  "MNE_emp|IFG_15": {
+   "peak_vertex": 1008,
+   "ple_geo_mm": 12.400110244750977,
+   "ple_eu_mm": 11.084891319274902,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 26.83819787362805,
+   "n_halfmax_vertices": 136
+  },
+  "MNE_emp|IFG_5": {
+   "peak_vertex": 1008,
+   "ple_geo_mm": 22.975393295288086,
+   "ple_eu_mm": 15.086892127990723,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 24.804543232841816,
+   "n_halfmax_vertices": 115
+  },
+  "MNE_emp|STG_15": {
+   "peak_vertex": 2283,
+   "ple_geo_mm": 0.0,
+   "ple_eu_mm": 0.0,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 21.312559506504165,
+   "n_halfmax_vertices": 76
+  },
+  "MNE_emp|STG_5": {
+   "peak_vertex": 2283,
+   "ple_geo_mm": 4.430637836456299,
+   "ple_eu_mm": 4.066245079040527,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 20.18974450370655,
+   "n_halfmax_vertices": 44
+  },
+  "MNE_iso|HG_15": {
+   "peak_vertex": 2283,
+   "ple_geo_mm": 17.47796630859375,
+   "ple_eu_mm": 14.68882942199707,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 29.259755455850456,
+   "n_halfmax_vertices": 295
+  },
+  "MNE_iso|HG_5": {
+   "peak_vertex": 2283,
+   "ple_geo_mm": 25.117834091186523,
+   "ple_eu_mm": 19.735166549682617,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 29.640177468532062,
+   "n_halfmax_vertices": 258
+  },
+  "MNE_iso|IFG_15": {
+   "peak_vertex": 1008,
+   "ple_geo_mm": 12.400110244750977,
+   "ple_eu_mm": 11.084891319274902,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 26.973260245002827,
+   "n_halfmax_vertices": 204
+  },
+  "MNE_iso|IFG_5": {
+   "peak_vertex": 1541,
+   "ple_geo_mm": 32.92449188232422,
+   "ple_eu_mm": 24.0080623626709,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 25.473949676283766,
+   "n_halfmax_vertices": 158
+  },
+  "MNE_iso|STG_15": {
+   "peak_vertex": 2283,
+   "ple_geo_mm": 0.0,
+   "ple_eu_mm": 0.0,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 22.34053925286553,
+   "n_halfmax_vertices": 105
+  },
+  "MNE_iso|STG_5": {
+   "peak_vertex": 2283,
+   "ple_geo_mm": 4.430637836456299,
+   "ple_eu_mm": 4.066245079040527,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 23.060997810338524,
+   "n_halfmax_vertices": 64
+  },
+  "dSPM|HG_15": {
+   "peak_vertex": 1640,
+   "ple_geo_mm": 0.0,
+   "ple_eu_mm": 0.0,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 24.191865607666063,
+   "n_halfmax_vertices": 274
+  },
+  "dSPM|HG_5": {
+   "peak_vertex": 913,
+   "ple_geo_mm": 30.197668075561523,
+   "ple_eu_mm": 10.614261627197266,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 19.239991894029632,
+   "n_halfmax_vertices": 84
+  },
+  "dSPM|IFG_15": {
+   "peak_vertex": 1891,
+   "ple_geo_mm": 7.020124435424805,
+   "ple_eu_mm": 7.011425971984863,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 30.31515971065096,
+   "n_halfmax_vertices": 448
+  },
+  "dSPM|IFG_5": {
+   "peak_vertex": 272,
+   "ple_geo_mm": 17.909366607666016,
+   "ple_eu_mm": 15.143415451049805,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 28.121046873325664,
+   "n_halfmax_vertices": 237
+  },
+  "dSPM|STG_15": {
+   "peak_vertex": 1637,
+   "ple_geo_mm": 11.29621410369873,
+   "ple_eu_mm": 6.779760360717773,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 22.69803612788582,
+   "n_halfmax_vertices": 289
+  },
+  "dSPM|STG_5": {
+   "peak_vertex": 1637,
+   "ple_geo_mm": 18.815765380859375,
+   "ple_eu_mm": 9.735227584838867,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 25.8878700626031,
+   "n_halfmax_vertices": 377
+  }
+ },
+ "provenance": {
+  "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/code/evaluate_groupB.py",
+  "script_md5": "cd757ca0957bcc3008b770101846f016",
+  "simlib_md5": {
+   "api.py": "795e09d08ad63aedccd1b2dd0c254a2f",
+   "common.py": "bde09ef4a0fc6182db09020e9be67e32",
+   "generator.py": "06c292dc5eb61b02553cc8345073a6d0",
+   "geometry.py": "d6fa1492e4aba8f125c48dcadbadeec4",
+   "methods.py": "85b05b76bf03c0b97fb02904fa756937",
+   "stats.py": "755aae524128a2ed6960d58988b8b87c"
+  },
+  "config_md5": "7b1b72eb40c85c6149c917b68e05850a",
+  "inputs_md5": {
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/group.npz": "6dee3daad52940974027d2fe4f75e7a9"
+  },
+  "start_utc": "2026-12-05T20:17:15+00:00",
+  "end_utc": "2026-12-05T20:17:15+00:00",
+  "host": "Mac-Studio.local",
+  "n_workers": 1,
+  "python": "3.13.9",
+  "numpy": "2.3.3",
+  "mne": "1.10.2",
+  "scipy": "1.16.2",
+  "manifests_md5": {
+   "manifest_null_eeg.json": "39f32d2bfad76c58a1c32182b284f9f3",
+   "manifest_runs_eeg.json": "a19c037e784748025ab5503a476f156a"
+  },
+  "evaluate_py_md5": "a20aeb5378db07cae4b29f01348a3024"
+ }
+}

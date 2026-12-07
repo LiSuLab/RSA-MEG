@@ -1,0 +1,498 @@
+{
+ "G2_FREEZE_md5": "abe910457e651dab59cac4637f4bdb39",
+ "G2_FREEZE_md5_expected": "abe910457e651dab59cac4637f4bdb39",
+ "frozen_utc": "2026-12-04T16:00:48+00:00",
+ "code_now_vs_freeze": {
+  "run_sim.py": true,
+  "simlib/common.py": true,
+  "simlib/generator.py": true,
+  "simlib/methods.py": true,
+  "simlib/stats.py": true,
+  "simlib/geometry.py": true,
+  "simlib/api.py": true,
+  "run_job.sh": true,
+  "g2_run_all.sh": true
+ },
+ "config_now_vs_freeze": true,
+ "inputs_now_vs_freeze": {
+  "snr_levels.json": true,
+  "models.json": true,
+  "compute_plan.json": true,
+  "B0_inventory.json": true,
+  "group.npz": true,
+  "fsbase.npz": true,
+  "hm_E1_meg.npz": true,
+  "hm_E2_meg.npz": true,
+  "hm_E3_meg.npz": true,
+  "hm_E4_meg.npz": true,
+  "hm_E5_meg.npz": true,
+  "hm_E9_meg.npz": true,
+  "hm_E10_meg.npz": true,
+  "hm_E14_meg.npz": true,
+  "hm_E15_meg.npz": true,
+  "hm_E17_meg.npz": true,
+  "hm_E18_meg.npz": true,
+  "hm_E1_eeg.npz": true,
+  "hm_E6_eeg.npz": true,
+  "hm_E9_eeg.npz": true,
+  "hm_E10_eeg.npz": true,
+  "hm_E11_eeg.npz": true,
+  "hm_E18_eeg.npz": true
+ },
+ "frozen_code_mtime_before_freeze": {
+  "run_sim.py": true,
+  "simlib/common.py": true,
+  "simlib/generator.py": true,
+  "simlib/methods.py": true,
+  "simlib/stats.py": true,
+  "simlib/geometry.py": true,
+  "simlib/api.py": true,
+  "run_job.sh": true,
+  "g2_run_all.sh": true
+ },
+ "eval_code_now_vs_SSIM_reviewed": {
+  "evaluate_groupB.py": true,
+  "groupb_metrics.py": true,
+  "groupb_tests.py": true,
+  "hq1_verdict_groupB.py": true,
+  "q2_pareto_groupB.py": true,
+  "g2_evaluate_groupB.sh": true,
+  "evaluate.py": true,
+  "hq1_verdict.py": true,
+  "q2_pareto.py": true,
+  "g2_evaluate.sh": true
+ },
+ "npz_runs_meg": {
+  "n": 2425,
+  "n_bad_provenance_or_prefreeze": 0,
+  "first_bad": [],
+  "start_min": "2026-12-05 12:26:30+00:00",
+  "start_max": "2026-12-05 17:23:54+00:00",
+  "n_mtime_before_freeze": 0
+ },
+ "manifest_runs_meg": {
+  "n_listed": 2425,
+  "n_on_disk": 2425,
+  "listed_eq_disk": true,
+  "n_md5_mismatch": 0
+ },
+ "npz_null_meg": {
+  "n": 2000,
+  "n_bad_provenance_or_prefreeze": 0,
+  "first_bad": [],
+  "start_min": "2026-12-04 16:14:46+00:00",
+  "start_max": "2026-12-05 02:59:23+00:00",
+  "n_mtime_before_freeze": 0
+ },
+ "manifest_null_meg": {
+  "n_listed": 2000,
+  "n_on_disk": 2000,
+  "listed_eq_disk": true,
+  "n_md5_mismatch": 0
+ },
+ "npz_runs_eeg": {
+  "n": 2425,
+  "n_bad_provenance_or_prefreeze": 0,
+  "first_bad": [],
+  "start_min": "2026-12-05 17:24:19+00:00",
+  "start_max": "2026-12-05 20:08:45+00:00",
+  "n_mtime_before_freeze": 0
+ },
+ "manifest_runs_eeg": {
+  "n_listed": 2425,
+  "n_on_disk": 2425,
+  "listed_eq_disk": true,
+  "n_md5_mismatch": 0
+ },
+ "npz_null_eeg": {
+  "n": 1000,
+  "n_bad_provenance_or_prefreeze": 0,
+  "first_bad": [],
+  "start_min": "2026-12-05 02:59:29+00:00",
+  "start_max": "2026-12-05 12:22:59+00:00",
+  "n_mtime_before_freeze": 0
+ },
+ "manifest_null_eeg": {
+  "n_listed": 1000,
+  "n_on_disk": 1000,
+  "listed_eq_disk": true,
+  "n_md5_mismatch": 0
+ },
+ "result_provenance": {
+  "B0_inventory.json": {
+   "script": "b0_inventory.py",
+   "script_md5_ok": true,
+   "start": "2026-12-04T13:38:04+00:00",
+   "after_freeze": false,
+   "after_driver_end": false,
+   "config_md5_ok": false,
+   "inputs_md5_match_now": true
+  },
+  "H_Q1_verdict.json": {
+   "script": "hq1_verdict_groupB.py",
+   "script_md5_ok": true,
+   "start": "2026-12-05T20:17:23+00:00",
+   "after_freeze": true,
+   "after_driver_end": true,
+   "config_md5_ok": true,
+   "inputs_md5_match_now": true
+  },
+  "cell_summary_eeg.json": {
+   "script": "evaluate_groupB.py",
+   "script_md5_ok": true,
+   "start": "2026-12-05T20:16:45+00:00",
+   "after_freeze": true,
+   "after_driver_end": true,
+   "config_md5_ok": true,
+   "inputs_md5_match_now": true
+  },
+  "cell_summary_meg.json": {
+   "script": "evaluate_groupB.py",
+   "script_md5_ok": true,
+   "start": "2026-12-05T20:15:06+00:00",
+   "after_freeze": true,
+   "after_driver_end": true,
+   "config_md5_ok": true,
+   "inputs_md5_match_now": true
+  },
+  "compute_plan.json": {
+   "script": "timing.py",
+   "script_md5_ok": true,
+   "start": "2026-12-04T15:58:01+00:00",
+   "after_freeze": false,
+   "after_driver_end": false,
+   "config_md5_ok": true,
+   "inputs_md5_match_now": true
+  },
+  "contrasts_eeg.json": {
+   "script": "evaluate_groupB.py",
+   "script_md5_ok": true,
+   "start": "2026-12-05T20:17:00+00:00",
+   "after_freeze": true,
+   "after_driver_end": true,
+   "config_md5_ok": true,
+   "inputs_md5_match_now": true
+  },
+  "contrasts_meg.json": {
+   "script": "evaluate_groupB.py",
+   "script_md5_ok": true,
+   "start": "2026-12-05T20:15:20+00:00",
+   "after_freeze": true,
+   "after_driver_end": true,
+   "config_md5_ok": true,
+   "inputs_md5_match_now": true
+  },
+  "empirical_cov_build.json": {
+   "script": "build_empirical_cov.py",
+   "script_md5_ok": true,
+   "start": "2026-12-04T13:50:00+00:00",
+   "after_freeze": false,
+   "after_driver_end": false,
+   "config_md5_ok": false,
+   "inputs_md5_match_now": true
+  },
+  "fig2c_ple_eeg.json": {
+   "script": "evaluate_groupB.py",
+   "script_md5_ok": true,
+   "start": "2026-12-05T20:17:16+00:00",
+   "after_freeze": true,
+   "after_driver_end": true,
+   "config_md5_ok": true,
+   "inputs_md5_match_now": true
+  },
+  "fig2c_ple_meg.json": {
+   "script": "evaluate_groupB.py",
+   "script_md5_ok": true,
+   "start": "2026-12-05T20:15:37+00:00",
+   "after_freeze": true,
+   "after_driver_end": true,
+   "config_md5_ok": true,
+   "inputs_md5_match_now": true
+  },
+  "fig2d_maps_eeg.json": {
+   "script": "evaluate_groupB.py",
+   "script_md5_ok": true,
+   "start": "2026-12-05T20:17:17+00:00",
+   "after_freeze": true,
+   "after_driver_end": true,
+   "config_md5_ok": true,
+   "inputs_md5_match_now": true
+  },
+  "fig2d_maps_meg.json": {
+   "script": "evaluate_groupB.py",
+   "script_md5_ok": true,
+   "start": "2026-12-05T20:15:38+00:00",
+   "after_freeze": true,
+   "after_driver_end": true,
+   "config_md5_ok": true,
+   "inputs_md5_match_now": true
+  },
+  "manifest_null_eeg.json": {
+   "script": "evaluate_groupB.py",
+   "script_md5_ok": true,
+   "start": "2026-12-05T20:15:43+00:00",
+   "after_freeze": true,
+   "after_driver_end": true,
+   "config_md5_ok": true,
+   "inputs_md5_match_now": true
+  },
+  "manifest_null_meg.json": {
+   "script": "evaluate_groupB.py",
+   "script_md5_ok": true,
+   "start": "2026-12-05T20:14:04+00:00",
+   "after_freeze": true,
+   "after_driver_end": true,
+   "config_md5_ok": true,
+   "inputs_md5_match_now": true
+  },
+  "manifest_runs_eeg.json": {
+   "script": "evaluate_groupB.py",
+   "script_md5_ok": true,
+   "start": "2026-12-05T20:15:43+00:00",
+   "after_freeze": true,
+   "after_driver_end": true,
+   "config_md5_ok": true,
+   "inputs_md5_match_now": true
+  },
+  "manifest_runs_meg.json": {
+   "script": "evaluate_groupB.py",
+   "script_md5_ok": true,
+   "start": "2026-12-05T20:14:04+00:00",
+   "after_freeze": true,
+   "after_driver_end": true,
+   "config_md5_ok": true,
+   "inputs_md5_match_now": true
+  },
+  "models.json": {
+   "script": "freeze_models.py",
+   "script_md5_ok": true,
+   "start": "2026-12-04T15:58:02+00:00",
+   "after_freeze": false,
+   "after_driver_end": false,
+   "config_md5_ok": true,
+   "inputs_md5_match_now": true
+  },
+  "pilot_calibration.json": {
+   "script": "pilot_calibrate.py",
+   "script_md5_ok": true,
+   "start": "2026-12-04T14:29:37+00:00",
+   "after_freeze": false,
+   "after_driver_end": false,
+   "config_md5_ok": false,
+   "inputs_md5_match_now": true
+  },
+  "pilot_calibration_pass1.json": {
+   "script": "pilot_calibrate.py",
+   "script_md5_ok": true,
+   "start": "2026-12-04T14:26:15+00:00",
+   "after_freeze": false,
+   "after_driver_end": false,
+   "config_md5_ok": false,
+   "inputs_md5_match_now": true
+  },
+  "pilot_verification.json": {
+   "script": "pilot_calibrate.py",
+   "script_md5_ok": true,
+   "start": "2026-12-04T14:31:11+00:00",
+   "after_freeze": false,
+   "after_driver_end": false,
+   "config_md5_ok": false,
+   "inputs_md5_match_now": true
+  },
+  "psf_prediction_eeg.json": {
+   "script": "evaluate_groupB.py",
+   "script_md5_ok": true,
+   "start": "2026-12-05T20:17:15+00:00",
+   "after_freeze": true,
+   "after_driver_end": true,
+   "config_md5_ok": true,
+   "inputs_md5_match_now": true
+  },
+  "psf_prediction_meg.json": {
+   "script": "evaluate_groupB.py",
+   "script_md5_ok": true,
+   "start": "2026-12-05T20:15:35+00:00",
+   "after_freeze": true,
+   "after_driver_end": true,
+   "config_md5_ok": true,
+   "inputs_md5_match_now": true
+  },
+  "q2_pareto_eeg.json": {
+   "script": "q2_pareto_groupB.py",
+   "script_md5_ok": true,
+   "start": "2026-12-05T20:17:18+00:00",
+   "after_freeze": true,
+   "after_driver_end": true,
+   "config_md5_ok": true,
+   "inputs_md5_match_now": true
+  },
+  "q2_pareto_meg.json": {
+   "script": "q2_pareto_groupB.py",
+   "script_md5_ok": true,
+   "start": "2026-12-05T20:15:38+00:00",
+   "after_freeze": true,
+   "after_driver_end": true,
+   "config_md5_ok": true,
+   "inputs_md5_match_now": true
+  },
+  "sensor_detection_eeg.json": {
+   "script": "evaluate_groupB.py",
+   "script_md5_ok": true,
+   "start": "2026-12-05T20:17:13+00:00",
+   "after_freeze": true,
+   "after_driver_end": true,
+   "config_md5_ok": true,
+   "inputs_md5_match_now": true
+  },
+  "sensor_detection_meg.json": {
+   "script": "evaluate_groupB.py",
+   "script_md5_ok": true,
+   "start": "2026-12-05T20:15:34+00:00",
+   "after_freeze": true,
+   "after_driver_end": true,
+   "config_md5_ok": true,
+   "inputs_md5_match_now": true
+  },
+  "smoke_tests.json": {
+   "script": "smoke_tests.py",
+   "script_md5_ok": true,
+   "start": "2026-12-04T15:58:22+00:00",
+   "after_freeze": false,
+   "after_driver_end": false,
+   "config_md5_ok": true,
+   "inputs_md5_match_now": true
+  },
+  "snr_levels.json": {
+   "script": "pilot_calibrate.py",
+   "script_md5_ok": true,
+   "start": "2026-12-04T14:29:37+00:00",
+   "after_freeze": false,
+   "after_driver_end": false,
+   "config_md5_ok": false,
+   "inputs_md5_match_now": true
+  },
+  "thresholds_eeg.json": {
+   "script": "evaluate.py",
+   "script_md5_ok": true,
+   "start": "2026-12-05T12:26:22+00:00",
+   "after_freeze": true,
+   "after_driver_end": false,
+   "config_md5_ok": true,
+   "inputs_md5_match_now": true
+  },
+  "thresholds_meg.json": {
+   "script": "evaluate.py",
+   "script_md5_ok": true,
+   "start": "2026-12-05T02:59:26+00:00",
+   "after_freeze": true,
+   "after_driver_end": false,
+   "config_md5_ok": true,
+   "inputs_md5_match_now": true
+  },
+  "thresholds_meg_round1.json": {
+   "script": "evaluate.py",
+   "script_md5_ok": true,
+   "start": "2026-12-05T02:57:12+00:00",
+   "after_freeze": true,
+   "after_driver_end": false,
+   "config_md5_ok": true,
+   "inputs_md5_match_now": true
+  },
+  "timing_measured.json": {
+   "script": "timing_runs.py",
+   "script_md5_ok": true,
+   "start": "2026-12-04T15:19:37+00:00",
+   "after_freeze": false,
+   "after_driver_end": false,
+   "config_md5_ok": false,
+   "inputs_md5_match_now": true
+  },
+  "timing_projection.json": {
+   "script": "timing.py",
+   "script_md5_ok": true,
+   "start": "2026-12-04T15:58:01+00:00",
+   "after_freeze": false,
+   "after_driver_end": false,
+   "config_md5_ok": true,
+   "inputs_md5_match_now": true
+  },
+  "twosource_overlap_eeg.json": {
+   "script": "evaluate_groupB.py",
+   "script_md5_ok": true,
+   "start": "2026-12-05T20:17:16+00:00",
+   "after_freeze": true,
+   "after_driver_end": true,
+   "config_md5_ok": true,
+   "inputs_md5_match_now": true
+  },
+  "twosource_overlap_meg.json": {
+   "script": "evaluate_groupB.py",
+   "script_md5_ok": true,
+   "start": "2026-12-05T20:15:36+00:00",
+   "after_freeze": true,
+   "after_driver_end": true,
+   "config_md5_ok": true,
+   "inputs_md5_match_now": true
+  }
+ },
+ "C1_old_g2_evaluate_artifacts": [],
+ "C1_g2b_logs": [
+  "sim_G2B_contrasts_eeg.log",
+  "sim_G2B_contrasts_meg.log",
+  "sim_G2B_fig2c_eeg.log",
+  "sim_G2B_fig2c_meg.log",
+  "sim_G2B_fig2d_eeg.log",
+  "sim_G2B_fig2d_meg.log",
+  "sim_G2B_hq1.log",
+  "sim_G2B_manifest_eeg.log",
+  "sim_G2B_manifest_meg.log",
+  "sim_G2B_outcomes_eeg.log",
+  "sim_G2B_outcomes_meg.log",
+  "sim_G2B_psf_eeg.log",
+  "sim_G2B_psf_meg.log",
+  "sim_G2B_q2_eeg.log",
+  "sim_G2B_q2_meg.log",
+  "sim_G2B_sensor_eeg.log",
+  "sim_G2B_sensor_meg.log",
+  "sim_G2B_summary_eeg.log",
+  "sim_G2B_summary_meg.log",
+  "sim_G2B_twosource_eeg.log",
+  "sim_G2B_twosource_meg.log"
+ ],
+ "C3_RUNNING_files": [],
+ "status_sim_G2": {
+  "DONE_g2b_waiter.json": 0,
+  "DONE_sim_G2B_contrasts_eeg.json": 0,
+  "DONE_sim_G2B_contrasts_meg.json": 0,
+  "DONE_sim_G2B_fig2c_eeg.json": 0,
+  "DONE_sim_G2B_fig2c_meg.json": 0,
+  "DONE_sim_G2B_fig2d_eeg.json": 0,
+  "DONE_sim_G2B_fig2d_meg.json": 0,
+  "DONE_sim_G2B_hq1.json": 0,
+  "DONE_sim_G2B_manifest_eeg.json": 0,
+  "DONE_sim_G2B_manifest_meg.json": 0,
+  "DONE_sim_G2B_outcomes_eeg.json": 0,
+  "DONE_sim_G2B_outcomes_meg.json": 0,
+  "DONE_sim_G2B_psf_eeg.json": 0,
+  "DONE_sim_G2B_psf_meg.json": 0,
+  "DONE_sim_G2B_q2_eeg.json": 0,
+  "DONE_sim_G2B_q2_meg.json": 0,
+  "DONE_sim_G2B_sensor_eeg.json": 0,
+  "DONE_sim_G2B_sensor_meg.json": 0,
+  "DONE_sim_G2B_summary_eeg.json": 0,
+  "DONE_sim_G2B_summary_meg.json": 0,
+  "DONE_sim_G2B_twosource_eeg.json": 0,
+  "DONE_sim_G2B_twosource_meg.json": 0,
+  "DONE_sim_G2_driver.json": 0,
+  "DONE_sim_G2_grid_eeg.json": 0,
+  "DONE_sim_G2_grid_meg.json": 0,
+  "DONE_sim_G2_null_eeg.json": 0,
+  "DONE_sim_G2_null_meg.json": 0,
+  "DONE_sim_G2_null_meg_round2.json": 0,
+  "DONE_sim_G2_thresholds_eeg.json": 0,
+  "DONE_sim_G2_thresholds_meg.json": 3,
+  "DONE_sim_G2_thresholds_meg_round2.json": 0,
+  "DONE_sim_G2_twosource_eeg.json": 0,
+  "DONE_sim_G2_twosource_meg.json": 0
+ }
+}

@@ -1,0 +1,350 @@
+{
+  "_comment": "W-C real-data config. Every analysis parameter used by real/code/*.py is read from here (spec R1). Spec: v3/spec/V3_EXECUTION_SPEC.md \u00a74.",
+  "root": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03",
+  "v3": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3",
+  "real": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real",
+  "cohorts": {
+    "meg_sensor": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E9",
+      "E10",
+      "E11",
+      "E13",
+      "E14",
+      "E15",
+      "E17",
+      "E18"
+    ],
+    "meg_source": [
+      "E2",
+      "E3",
+      "E4",
+      "E9",
+      "E10",
+      "E14",
+      "E15",
+      "E17",
+      "E18"
+    ],
+    "eeg_sensor": [
+      "E1",
+      "E6",
+      "E7",
+      "E9",
+      "E10",
+      "E11",
+      "E13",
+      "E18"
+    ],
+    "eeg_source": [
+      "E6",
+      "E9",
+      "E10",
+      "E11",
+      "E18"
+    ]
+  },
+  "v2_meg_sensor_source_path_fallback": [
+    "E2",
+    "E3",
+    "E4",
+    "E14",
+    "E15",
+    "E17"
+  ],
+  "pipeline_check_subjects": [
+    "E9",
+    "E10",
+    "E18"
+  ],
+  "pipeline_check_rule": {
+    "statistic": "median over (subject, common run, condition) of Pearson r between the two paths' condition-average grad arrays (channels x time, 0-300 ms)",
+    "threshold_median_r": 0.99
+  },
+  "example_participant": {
+    "id": "E9",
+    "reason": "pre-specified on data completeness before any v3 RSA: 4 runs / 8 playbacks with caches, member of all four cohorts (MEG sensor, MEG source, EEG sensor, EEG source)"
+  },
+  "smoke_participant": "E9",
+  "paths": {
+    "condition_ids": "condition_ids.json",
+    "wav": "data/stimuli/audio/stimulus.wav",
+    "mfa_word": "data/stimuli/audio/mfa_word.txt",
+    "mfa_word_stime": "data/stimuli/audio/mfa_word_stime.txt",
+    "mfa_phone": "data/stimuli/audio/mfa_phoneme.txt",
+    "mfa_phone_stime": "data/stimuli/audio/mfa_phoneme_stime.txt",
+    "v2_model_npz": "revision_20261104_v2_experiments/results/v2_three_tier_speech_model_rdms.npz",
+    "legacy_model_mat": "acoustic_model.mat",
+    "fsaverage_src": "analysis/corrected_MEG_anatomical_geometry_v1/fsaverage-ico4-src.fif",
+    "morph_dir": "analysis/corrected_MEG_anatomical_geometry_v1",
+    "subjects_dir": "subjects",
+    "v2_operators": "revision_20261104_v2_experiments/operators",
+    "v2_eeg_source_full": "analysis/EEG_native_full_v4/full_v1/sources",
+    "v2_eeg_source_prepared": "analysis/EEG_native_full_v4/prepared",
+    "eeg_morph_dir": "analysis/EEG_full_native_anatomical_geometry_v4"
+  },
+  "epochs": {
+    "sfreq": 200.0,
+    "extract_tmin": -0.5,
+    "extract_tmax": 0.6,
+    "analysis_tmin": -0.2,
+    "analysis_tmax": 0.6,
+    "reject_tmin": -0.5,
+    "reject_tmax": 0.6,
+    "reject_meg": {
+      "grad": 4e-10,
+      "mag": 4e-12
+    },
+    "reject_eeg": {
+      "eeg": 0.00015
+    },
+    "baseline": null,
+    "max_repetitions": 8
+  },
+  "overlap": {
+    "lags_s": [
+      -0.2,
+      0.8
+    ],
+    "alpha_grid": [
+      1e-05,
+      0.0001,
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "alpha_units": "multiples of mean diagonal of X'X",
+    "cv_folds": 5,
+    "target_exclusion_s": [
+      -0.2,
+      0.6
+    ],
+    "artifact_block_s": 1.0,
+    "artifact_p2p": {
+      "grad": 4e-10,
+      "mag": 4e-12,
+      "eeg": 0.00015
+    },
+    "segment_pad_s": 1.0,
+    "nontarget_tokens_excluded": [
+      "<sp>",
+      "sp",
+      "sil",
+      ""
+    ]
+  },
+  "windows": {
+    "start_ms": -200,
+    "stop_ms": 600,
+    "width_ms": 50,
+    "step_ms": 25
+  },
+  "hypotheses": {
+    "note": "H1/H2 (model, window, sensor, distance, version), alpha and test are read from MODELS_FROZEN.json -> analysis_plan (model_layer.py)"
+  },
+  "block_permutation": {
+    "n_perm": 10000,
+    "seed": 20261204
+  },
+  "cluster": {
+    "t_threshold_two_sided_p": 0.05,
+    "exhaustive_max_n": 13
+  },
+  "noise_ceiling": {
+    "method": "Nili 2014 upper (all) and lower (leave-one-participant-out), on covariate-residualised rank RDMs"
+  },
+  "repetition_curve": {
+    "k": [
+      2,
+      4,
+      8
+    ],
+    "n_draws": 20,
+    "seed": 20261205,
+    "n_splits_reliability": 20,
+    "draw": "per word: k of its retained playbacks drawn at random (FIX-1); crossnobis from the per-word-subset estimator rsa_core.crossnobis_from_gram_perword (only products of different playbacks)",
+    "k_max_rule": {
+      "k": 8,
+      "min_retained": 7,
+      "note": "at k = 8 (the number of playbacks heard) every word uses all its retained playbacks (7 or 8 after rejection); a participant enters only if every word has >= 7 retained (E1, 4 playbacks, is left out). At k = 2 and 4 a participant enters only if every word has >= k retained. DV-C6."
+    },
+    "split_half": "disjoint random halves of each word's retained playbacks, floor(n_c/2) each; skipped if any word has < 4 retained"
+  },
+  "u1": {
+    "n_splits": 20,
+    "seed": 20261206
+  },
+  "decoding": {
+    "n_folds": 8,
+    "seed": 20261207,
+    "lda_shrinkage": "auto",
+    "lda_priors": "uniform over the classes present in the training fold",
+    "min_word_types_per_class": 2,
+    "ridge_alphas": [
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      100.0,
+      1000.0,
+      10000.0
+    ],
+    "a1_n_pcs": 3,
+    "cv_correlation": "within-test-fold centred predictions and targets, pooled over folds (removes the negative training-mean bias of pooled CV r)",
+    "null_check_n_perm": 20,
+    "null_check_seed": 20261210,
+    "null_n_perm": 100,
+    "null_seed": 20261211,
+    "empirical_chance": "per participant: the same decoding/regression with all targets block-permuted at the word-type level (stats_real.block_permutations), null_n_perm permutations; primary decoding statistic = observed minus the null mean (DEVIATIONS DV-C5)",
+    "stelzer_n_draw": 10000,
+    "stelzer_seed": 20261213
+  },
+  "regression_baseline": {
+    "ridge_alphas": [
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      100.0,
+      1000.0,
+      10000.0
+    ]
+  },
+  "label_shuffle": {
+    "n_shuffles": 100,
+    "seed": 20261208
+  },
+  "rsa": {
+    "primary_distance": "crossnobis",
+    "secondary_distance": "correlation",
+    "crossnobis_cov": "Ledoit-Wolf shrinkage of single-playback residuals (epoch minus condition mean) pooled over all analysis samples, per sensor type / searchlight / ROI",
+    "crossnobis_window_feature": "per-sample whitened patterns, cross-fold inner products averaged over the samples of the window (= spatiotemporal crossnobis with block-diagonal spatial noise model)",
+    "correlation_window_feature": "condition means over all playbacks, channels x samples of the window concatenated (v2 convention)",
+    "sensor_types_meg": [
+      "grad",
+      "mag"
+    ],
+    "sensor_types_eeg": [
+      "eeg"
+    ],
+    "models_note": "model lists, covariates, mutual partialling and the rank statistic are read from real/models/MODELS_FROZEN.json -> analysis_plan (model_layer.py)"
+  },
+  "source": {
+    "lambda2": 0.1111111111111111,
+    "method": "MNE",
+    "pick_ori": "normal",
+    "nave": 1,
+    "rois": {
+      "HG": [
+        "transversetemporal"
+      ],
+      "STG": [
+        "superiortemporal"
+      ]
+    },
+    "srcregr_null": {
+      "n_perm": 50,
+      "seed": 20261215,
+      "scheme": "FIX-11 (DEVIATIONS DV-C11): per participant, regression_map with the feature rows permuted by word-type-blocked permutations (stats_real.block_permutations, identity dropped), same folds, C4 windows only; Fig 6a group test on r minus the participant null mean"
+    },
+    "searchlight_radius_mm": 20.0,
+    "searchlight_metric": "graph-geodesic along fsaverage ico4 white-surface mesh edges, within hemisphere",
+    "ctf_broad_region": [
+      "transversetemporal",
+      "superiortemporal",
+      "bankssts"
+    ],
+    "ctf_shells_mm": [
+      10,
+      20
+    ],
+    "models_note": "C4 models, contrasts and window, and the searchlight model sets are read from MODELS_FROZEN.json -> analysis_plan"
+  },
+  "c8": {
+    "hypotheses": {
+      "H_early": [
+        "transversetemporal"
+      ],
+      "H_assoc": [
+        "superiortemporal",
+        "bankssts"
+      ],
+      "H_lang": [
+        "middletemporal",
+        "bankssts",
+        "parsopercularis",
+        "parstriangularis"
+      ],
+      "H_distr": [
+        "__all__"
+      ]
+    },
+    "code": "mixed",
+    "n_reps": "participant",
+    "n_realisations": 10,
+    "n_background_dipoles": 500,
+    "source_energy_level": "middle (sim/results/snr_levels.json when frozen by W-B; placeholder until then)",
+    "placeholder_snr_db": 0.0,
+    "seed": 20261209,
+    "n_boot": 10000,
+    "n_reps_note": "number of simulated repetitions = the participant's number of source-eligible playbacks (as in the observed searchlight)",
+    "models_note": "C8 models and their observed windows (the models' windows) are read from MODELS_FROZEN.json -> analysis_plan"
+  },
+  "compute": {
+    "max_workers": 6,
+    "max_ram_gb": 80,
+    "nice": 10,
+    "budget_hours": 36,
+    "cut_order": [
+      "C4 correlation distance",
+      "C8 for B1 (keep A1)",
+      "repetition curve 2 and 8 only"
+    ]
+  },
+  "estimation": {
+    "dz_ci": "noncentral-t inversion, bracket expanded around the observed t until the cdf is finite and changes sign (FIX-4); bootstrap percentile fallback",
+    "bootstrap_n": 10000,
+    "bootstrap_seed": 20261212
+  },
+  "sensor_searchlight": {
+    "radius_mm": 40.0,
+    "types": [
+      "grad",
+      "eeg"
+    ],
+    "topo_times_ms": [
+      100,
+      200
+    ],
+    "distance": "3-D distance between sensor positions (MEG: device coordinates, identical across participants; EEG: each participant's digitised head positions; group adjacency from the mean EEG positions)",
+    "role": "Option B data display; grad = MEG, EEG descriptive; two-sided exhaustive sign-flip cluster over sensors (adjacency = the same 40 mm neighbourhood)",
+    "models_note": "read from MODELS_FROZEN.json -> analysis_plan.sensor_searchlight_models"
+  },
+  "fig3b": {
+    "n_perm": 1000,
+    "seed": 20261214,
+    "checkpoint_every": 50,
+    "permutation": "per-playback word-type block relabelling of the epochs; the same permutations for every method (DV-C7)"
+  },
+  "fusion": {
+    "role": "S6 exploratory",
+    "distance": "crossnobis",
+    "version": "olc",
+    "statistic": "Pearson r of covariate-residualised ranks (= partial Spearman with the frozen covariates) between the MEG-grad RDM at t1 and the EEG RDM at t2; plain Spearman also saved",
+    "test": "two-sided exhaustive sign-flip cluster mass on the window x window grid (4-neighbour adjacency)"
+  },
+  "group_rdm": {
+    "peak_rule": "window with the largest group-mean A1 partial rho (olc, grad, crossnobis) among the windows fully inside 50-250 ms",
+    "peak_range_ms": [
+      50,
+      250
+    ],
+    "rdm": "mean over participants of each participant's rank-transformed crossnobis RDM (all 31 windows saved)"
+  }
+}

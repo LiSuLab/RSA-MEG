@@ -1,0 +1,2176 @@
+{
+ "figure": "Fig6",
+ "pattern_codes": {
+  "a": "A",
+  "b": "I"
+ },
+ "panels": {
+  "a": {
+   "plotted": "Group-mean maps on the inflated fsaverage cortex (left and right lateral views), MEG source cohort, C4 maps (mean over the analysis windows fully inside 50–250 ms; DESIGN_REAL C4). Left block: RSA searchlight, group-mean crossnobis partial rho, for A1, B1 and the A1-B1 contrast. Right block: source-level feature-regression map, group mean of the cross-validated r minus its null mean, for A1 and B1. Each block has its own colour bar. Surface faces with fewer than 2 vertices at or above the cluster-forming |t| are left grey (t from the same files; see rendering). Bottom row: group-mean cross-talk function (CTF) energy share of the HG and STG ROI estimates (vertex-mean variant), per vertex, in per mille, on one scale.",
+   "maps": {
+    "rsa|A1": {
+     "source": "real/results/group/group_c4.json:crossnobis/A1/window_[50, 250]",
+     "colour_source": "real/results/group/C4_maps.npz:crossnobis_A1_mean",
+     "n_vertices_coloured": 253,
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "test": "two-sided exhaustive sign-flip spatial cluster mass on fsaverage ico4 adjacency",
+     "annotation": "largest cluster 203 vertices, p = 0.25",
+     "clusters": [
+      {
+       "sign": "positive",
+       "n_nodes": 203,
+       "p_fwer": 0.25390625
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 14,
+       "p_fwer": 0.5546875
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 9,
+       "p_fwer": 0.62109375
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 5,
+       "p_fwer": 0.66015625
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 6,
+       "p_fwer": 0.66015625
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 0.7578125
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 0.7578125
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 0.76171875
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 0.76953125
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 0.7890625
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 0.81640625
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 0.828125
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 0.84765625
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 0.84765625
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 0.84765625
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 0.85546875
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 0.859375
+      }
+     ],
+     "n_vertices_excluded_no_data": null
+    },
+    "reg|A1": {
+     "source": "real/results/group/group_srcregr.json:A1/window_[50, 250]",
+     "colour_source": "real/results/group/srcregr_maps.npz:A1_mean",
+     "n_vertices_coloured": 418,
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "test": "two-sided exhaustive sign-flip spatial cluster mass on fsaverage ico4 adjacency, vertices with morphed data in every participant",
+     "annotation": "cluster 25 vertices, p = 0.035",
+     "clusters": [
+      {
+       "sign": "positive",
+       "n_nodes": 25,
+       "p_fwer": 0.03515625
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 16,
+       "p_fwer": 0.171875
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 13,
+       "p_fwer": 0.22265625
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 12,
+       "p_fwer": 0.32421875
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 10,
+       "p_fwer": 0.359375
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 11,
+       "p_fwer": 0.51953125
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 8,
+       "p_fwer": 0.578125
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 9,
+       "p_fwer": 0.625
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 6,
+       "p_fwer": 0.6484375
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 9,
+       "p_fwer": 0.65234375
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 7,
+       "p_fwer": 0.8828125
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 7,
+       "p_fwer": 0.93359375
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 6,
+       "p_fwer": 0.9453125
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 5,
+       "p_fwer": 0.94921875
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 6,
+       "p_fwer": 0.9609375
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 5,
+       "p_fwer": 0.96875
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 4,
+       "p_fwer": 0.98046875
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 3,
+       "p_fwer": 0.984375
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 4,
+       "p_fwer": 0.984375
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 4,
+       "p_fwer": 0.99609375
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 4,
+       "p_fwer": 0.99609375
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 3,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 3,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 3,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 3,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 3,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 3,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 3,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 3,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 3,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 4,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 3,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 4,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 3,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 3,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 4,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 3,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 3,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 3,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      }
+     ],
+     "n_vertices_excluded_no_data": 125
+    },
+    "rsa|B1": {
+     "source": "real/results/group/group_c4.json:crossnobis/B1/window_[50, 250]",
+     "colour_source": "real/results/group/C4_maps.npz:crossnobis_B1_mean",
+     "n_vertices_coloured": 614,
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "test": "two-sided exhaustive sign-flip spatial cluster mass on fsaverage ico4 adjacency",
+     "annotation": "largest cluster 305 vertices, p = 0.11",
+     "clusters": [
+      {
+       "sign": "positive",
+       "n_nodes": 305,
+       "p_fwer": 0.11328125
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 158,
+       "p_fwer": 0.1875
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 60,
+       "p_fwer": 0.390625
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 33,
+       "p_fwer": 0.51171875
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 17,
+       "p_fwer": 0.62890625
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 5,
+       "p_fwer": 0.80078125
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 5,
+       "p_fwer": 0.8046875
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 4,
+       "p_fwer": 0.8203125
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 4,
+       "p_fwer": 0.82421875
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 3,
+       "p_fwer": 0.84375
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 3,
+       "p_fwer": 0.84375
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 0.8671875
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 0.87890625
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 0.91015625
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 0.9296875
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 0.94921875
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 0.953125
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 0.95703125
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 0.95703125
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 0.95703125
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 0.95703125
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 0.95703125
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 0.95703125
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 0.95703125
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 0.95703125
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 0.95703125
+      }
+     ],
+     "n_vertices_excluded_no_data": null
+    },
+    "reg|B1": {
+     "source": "real/results/group/group_srcregr.json:B1/window_[50, 250]",
+     "colour_source": "real/results/group/srcregr_maps.npz:B1_mean",
+     "n_vertices_coloured": 198,
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "test": "two-sided exhaustive sign-flip spatial cluster mass on fsaverage ico4 adjacency, vertices with morphed data in every participant",
+     "annotation": "largest cluster 10 vertices, p = 0.71",
+     "clusters": [
+      {
+       "sign": "negative",
+       "n_nodes": 9,
+       "p_fwer": 0.60546875
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 10,
+       "p_fwer": 0.71484375
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 7,
+       "p_fwer": 0.87109375
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 4,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 3,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 3,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 3,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 3,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 3,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 3,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 2,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      },
+      {
+       "sign": "negative",
+       "n_nodes": 1,
+       "p_fwer": 1.0
+      }
+     ],
+     "n_vertices_excluded_no_data": 125
+    },
+    "rsa|A1_minus_B1": {
+     "source": "real/results/group/group_c4.json:crossnobis/A1_minus_B1/window_[50, 250]",
+     "colour_source": "real/results/group/C4_maps.npz:crossnobis_A1_minus_B1_mean",
+     "n_vertices_coloured": 51,
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "test": "two-sided exhaustive sign-flip spatial cluster mass on fsaverage ico4 adjacency",
+     "annotation": "largest cluster 50 vertices, p = 0.48",
+     "clusters": [
+      {
+       "sign": "positive",
+       "n_nodes": 50,
+       "p_fwer": 0.484375
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1,
+       "p_fwer": 0.87109375
+      }
+     ],
+     "n_vertices_excluded_no_data": null
+    },
+    "ctf|HG": {
+     "source": "real/results/group/group_ctf_maps.npz:HG__vertexmean_energy__mean",
+     "n": 9,
+     "display": "share of CTF energy per vertex, in per mille (x 1000), on the common scale of both ROIs",
+     "sum_over_fsaverage_vertices": {
+      "group_mean_map": 0.9724190808256026,
+      "per_participant_min_max": [
+       0.9469119297414181,
+       1.0071777791153522
+      ]
+     }
+    },
+    "ctf|STG": {
+     "source": "real/results/group/group_ctf_maps.npz:STG__vertexmean_energy__mean",
+     "n": 9,
+     "display": "share of CTF energy per vertex, in per mille (x 1000), on the common scale of both ROIs",
+     "sum_over_fsaverage_vertices": {
+      "group_mean_map": 0.9496712159146341,
+      "per_participant_min_max": [
+       0.9159118796828949,
+       0.9834377733964743
+      ]
+     }
+    }
+   },
+   "colour_scale": {
+    "rsa_partial_rho": [
+     -0.04541252180933952,
+     0.04541252180933952
+    ],
+    "regression_r_minus_null": [
+     -0.12107642201913728,
+     0.12107642201913728
+    ],
+    "colour_bar_ticks": {
+     "rsa": [
+      -0.045,
+      0,
+      0.045
+     ],
+     "reg": [
+      -0.12,
+      0,
+      0.12
+     ]
+    }
+   },
+   "ctf": {
+    "quantity": "vertexmean_energy (real/code/geometry.py ctf_profile): for every ROI vertex, its row of the MNE resolution matrix R = K G is squared and divided by its sum over all sources (energy share, sums to 1 in the participant's source space), then averaged over the ROI vertices; per participant mean over runs, morphed to fsaverage ico4; group mean over participants",
+    "display": "per mille (share x 1000), one scale for HG and STG",
+    "sum_check": {
+     "HG": {
+      "group_mean_map": 0.9724190808256026,
+      "per_participant_min_max": [
+       0.9469119297414181,
+       1.0071777791153522
+      ]
+     },
+     "STG": {
+      "group_mean_map": 0.9496712159146341,
+      "per_participant_min_max": [
+       0.9159118796828949,
+       0.9834377733964743
+      ]
+     }
+    },
+    "assumption": "equal-variance independent sources; depends on source-space density"
+   },
+   "layout": "columns: RSA block (left), regression block (right); rows A1, B1, A1-B1 (no A1-B1 regression map); CTF maps in the bottom row; colour bars and outline key in the free regression slot of the A1-B1 row",
+   "encodings": {
+    "solid outline": "cluster with two-sided sign-flip cluster-mass FWER p < 0.05",
+    "dashed outline": "where no cluster reaches that level: the largest cluster (its size and p are printed)"
+   },
+   "data_note": "No A1-B1 regression map exists in srcregr_maps.npz; none was computed (C-ORCH 1). CTF maps are keyed by ROI, not by model.",
+   "rendering": "flat per-face colour: a face is coloured when at least 2 of its 3 vertices are shown, with the mean of those shown vertices (the same rule that defines which faces an outline encloses), otherwise background grey; no interpolation; rasterised at 600 dpi inside the PDF"
+  },
+  "b": {
+   "plotted": "C8 leakage-prediction fits for A1 only (model D is not shown: PI decision D9, Supplementary Note X): correlation r (95 % bootstrap CI) between each a priori hypothesis's predicted searchlight map (simulated through the frozen generator) and the observed group A1 map; filled marker = best-fitting hypothesis; number right of each row = fraction of bootstrap resamples in which it ranks first (p_best_bootstrap). Rows use the hypothesis names (early auditory, association, language, distributed), not the codes.",
+   "fits": {
+    "models_in_file": [
+     "A1",
+     "D_q14"
+    ],
+    "shown": [
+     "A1"
+    ],
+    "hypothesis_regions": {
+     "H_early": [
+      "transversetemporal"
+     ],
+     "H_assoc": [
+      "superiortemporal",
+      "bankssts"
+     ],
+     "H_lang": [
+      "middletemporal",
+      "bankssts",
+      "parsopercularis",
+      "parstriangularis"
+     ],
+     "H_distr": [
+      "__all__"
+     ]
+    },
+    "A1|H_early": {
+     "r": 0.46857274023420054,
+     "ci95": [
+      -0.1079451237785766,
+      0.6681657103214007
+     ],
+     "n_boot": 10000,
+     "p_best_bootstrap": 0.7469
+    },
+    "A1|H_assoc": {
+     "r": 0.3482616828687013,
+     "ci95": [
+      -0.2946685106164258,
+      0.465038459321675
+     ],
+     "n_boot": 10000,
+     "p_best_bootstrap": 0.1644
+    },
+    "A1|H_lang": {
+     "r": -0.08874228793390761,
+     "ci95": [
+      -0.4223933109217201,
+      0.2471772749780361
+     ],
+     "n_boot": 10000,
+     "p_best_bootstrap": 0.0372
+    },
+    "A1|H_distr": {
+     "r": 0.07074192028748194,
+     "ci95": [
+      -0.2937551211346855,
+      0.35505258866591793
+     ],
+     "n_boot": 10000,
+     "p_best_bootstrap": 0.0515
+    },
+    "A1|meta": {
+     "best": "H_early",
+     "observed_window_ms": [
+      50,
+      200
+     ],
+     "observed_source": "subjects/<S>_megsource.npz:olc__searchlight__crossnobis_A1",
+     "subjects": [
+      "E2",
+      "E3",
+      "E4",
+      "E9",
+      "E10",
+      "E14",
+      "E15",
+      "E17",
+      "E18"
+     ],
+     "expectation_stated_beforehand": "H_lang expected to fit no better than H_early or H_assoc for acoustic and phonetic models",
+     "generator": "W-B frozen generator (simlib), DV-C14"
+    }
+   },
+   "hypothesis_names": {
+    "H_early": "early auditory",
+    "H_assoc": "association",
+    "H_lang": "language",
+    "H_distr": "distributed"
+   }
+  }
+ },
+ "source_files": [
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/corrected_MEG_anatomical_geometry_v1/fsaverage-ico4-src.fif",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/lh.inflated",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/lh.sulc",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/rh.inflated",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/rh.sulc",
+  "figures/inputs/config_A.json",
+  "real/code/config_real.json",
+  "real/results/group/C4_maps.npz",
+  "real/results/group/group_c4.json",
+  "real/results/group/group_c8_wb.json",
+  "real/results/group/group_ctf_maps.npz",
+  "real/results/group/group_srcregr.json",
+  "real/results/group/srcregr_maps.npz"
+ ]
+}

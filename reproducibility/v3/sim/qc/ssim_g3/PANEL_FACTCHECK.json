@@ -1,0 +1,1485 @@
+{
+ "provenance": {
+  "script": "ssim_factcheck.py",
+  "script_md5": "79b6bffdf9d8acabd6d805b6dfa440ef",
+  "inputs_md5": {
+   "outcomes_meg.jsonl": "05283ced7e1849b1600002a458519369",
+   "outcomes_eeg.jsonl": "92863860a76c02c9f451df9759332643"
+  },
+  "scope": "MNE, maxstat, searchlight 20 mm; true = only_true + true_plus_false; fc = true_plus_false + only_false"
+ },
+ "meg_item1_rep2": {
+  "M1": {
+   "n": 600,
+   "n_detected": 392,
+   "n_true_detected": 297,
+   "n_false_containing": 205
+  },
+  "M1rep2": {
+   "n": 600,
+   "n_detected": 92,
+   "n_true_detected": 40,
+   "n_false_containing": 65
+  },
+  "U1": {
+   "n": 600,
+   "n_detected": 231,
+   "n_true_detected": 195,
+   "n_false_containing": 143
+  },
+  "U1rep2": {
+   "n": 600,
+   "n_detected": 41,
+   "n_true_detected": 4,
+   "n_false_containing": 38
+  },
+  "M2": {
+   "n": 600,
+   "n_detected": 146,
+   "n_true_detected": 70,
+   "n_false_containing": 135
+  },
+  "M2rep2": {
+   "n": 600,
+   "n_detected": 60,
+   "n_true_detected": 7,
+   "n_false_containing": 59
+  }
+ },
+ "meg_item1_null_fwer": {
+  "MNE|M1|20": {
+   "thr_own": 0.028238976560533046,
+   "n_exceed": 24,
+   "n_validation": 500,
+   "fwer": 0.048,
+   "ci95_cp": [
+    0.03099316879350539,
+    0.07058079625732981
+   ],
+   "WB_thr": 0.028238976560533046,
+   "WB_fwer_validation": {
+    "round": 1,
+    "n_exceed": 24,
+    "fwer": 0.048,
+    "ci95_clopper_pearson": [
+     0.03099316879350539,
+     0.07058079625732981
+    ],
+    "in_range_3_7": true,
+    "gated": true,
+    "gate_ci": [
+     0.02603654728359623,
+     0.07970879474885727
+    ],
+    "gate_pass": true
+   },
+   "threshold_used_in_outcomes": [
+    0.028238976560533046
+   ],
+   "gated": true
+  },
+  "MNE|M1rep2|20": {
+   "thr_own": 0.028570668864995236,
+   "n_exceed": 19,
+   "n_validation": 500,
+   "fwer": 0.038,
+   "ci95_cp": [
+    0.023030770806247606,
+    0.05870729046322855
+   ],
+   "WB_thr": 0.028570668864995236,
+   "WB_fwer_validation": {
+    "round": 1,
+    "n_exceed": 19,
+    "fwer": 0.038,
+    "ci95_clopper_pearson": [
+     0.023030770806247606,
+     0.05870729046322855
+    ],
+    "in_range_3_7": true,
+    "gated": false
+   },
+   "threshold_used_in_outcomes": [
+    0.028570668864995236
+   ],
+   "gated": false
+  },
+  "MNE|U1rep2|20": {
+   "thr_own": 0.21417989209294316,
+   "n_exceed": 39,
+   "n_validation": 500,
+   "fwer": 0.078,
+   "ci95_cp": [
+    0.05605117377556037,
+    0.10508772643006573
+   ],
+   "WB_thr": 0.21417989209294316,
+   "WB_fwer_validation": {
+    "round": 1,
+    "n_exceed": 39,
+    "fwer": 0.078,
+    "ci95_clopper_pearson": [
+     0.05605117377556037,
+     0.10508772643006573
+    ],
+    "in_range_3_7": false,
+    "gated": false
+   },
+   "threshold_used_in_outcomes": [
+    0.21417989209294316
+   ],
+   "gated": false
+  },
+  "MNE|M2rep2|20": {
+   "thr_own": 0.06016208399087189,
+   "n_exceed": 24,
+   "n_validation": 500,
+   "fwer": 0.048,
+   "ci95_cp": [
+    0.03099316879350539,
+    0.07058079625732981
+   ],
+   "WB_thr": 0.06016208399087189,
+   "WB_fwer_validation": {
+    "round": 1,
+    "n_exceed": 24,
+    "fwer": 0.048,
+    "ci95_clopper_pearson": [
+     0.03099316879350539,
+     0.07058079625732981
+    ],
+    "in_range_3_7": true,
+    "gated": false
+   },
+   "threshold_used_in_outcomes": [
+    0.06016208399087189
+   ],
+   "gated": false
+  },
+  "sensor|CN_true_group": {
+   "thr_own": 0.025044075468957247,
+   "n_exceed": 36,
+   "n_validation": 500,
+   "fwer": 0.072,
+   "ci95_cp": [
+    0.05093433312513291,
+    0.09828743733685696
+   ]
+  },
+  "sensor|U1ch_max": {
+   "thr_own": 0.027944678935301656,
+   "n_exceed": 24,
+   "n_validation": 500,
+   "fwer": 0.048,
+   "ci95_cp": [
+    0.03099316879350539,
+    0.07058079625732981
+   ]
+  }
+ },
+ "meg_item2_true_by_code": {
+  "uniform": {
+   "M1": 86,
+   "U1": 70
+  },
+  "heterogeneous": {
+   "M1": 90,
+   "U1": 72
+  },
+  "mixed": {
+   "M1": 85,
+   "U1": 43
+  },
+  "pure_pattern": {
+   "M1": 36,
+   "U1": 10
+  },
+  "all": {
+   "M1": 297,
+   "U1": 195
+  }
+ },
+ "meg_item3_levels": {
+  "E1": {
+   "M1": {
+    "n": 600,
+    "n_detected": 273,
+    "n_true_detected": 195,
+    "n_false_containing": 146
+   },
+   "U1": {
+    "n": 600,
+    "n_detected": 145,
+    "n_true_detected": 109,
+    "n_false_containing": 77
+   }
+  },
+  "E2": {
+   "M1": {
+    "n": 600,
+    "n_detected": 392,
+    "n_true_detected": 297,
+    "n_false_containing": 205
+   },
+   "U1": {
+    "n": 600,
+    "n_detected": 231,
+    "n_true_detected": 195,
+    "n_false_containing": 143
+   }
+  },
+  "E3": {
+   "M1": {
+    "n": 600,
+    "n_detected": 481,
+    "n_true_detected": 378,
+    "n_false_containing": 292
+   },
+   "U1": {
+    "n": 600,
+    "n_detected": 396,
+    "n_true_detected": 369,
+    "n_false_containing": 261
+   }
+  },
+  "S2": {
+   "M1": {
+    "n": 600,
+    "n_detected": 505,
+    "n_true_detected": 418,
+    "n_false_containing": 237
+   },
+   "U1": {
+    "n": 600,
+    "n_detected": 163,
+    "n_true_detected": 120,
+    "n_false_containing": 63
+   }
+  }
+ },
+ "meg_item4a_sd_median_detected_mm": {
+  "U1": {
+   "median": 14.48,
+   "n": 231,
+   "DN": 14.4806
+  },
+  "U2": {
+   "median": 16.05,
+   "n": 408,
+   "DN": 16.0541
+  },
+  "U3": {
+   "median": 16.06,
+   "n": 235,
+   "DN": 16.0564
+  },
+  "M1": {
+   "median": 17.74,
+   "n": 392,
+   "DN": 17.7386
+  },
+  "M2": {
+   "median": 29.0,
+   "n": 146,
+   "DN": 28.9962
+  },
+  "M2e": {
+   "median": 16.5,
+   "n": 199,
+   "DN": 16.4956
+  },
+  "M2d": {
+   "median": 16.74,
+   "n": 194,
+   "DN": 16.744
+  }
+ },
+ "meg_item4b_extent_IFG15_mixed": {
+  "U1": {
+   "own_median_detected": 7.0,
+   "n_detected": 25,
+   "CS": 7.0
+  },
+  "M1": {
+   "own_median_detected": 177.0,
+   "n_detected": 25,
+   "CS": 177.0
+  },
+  "M2": {
+   "own_median_detected": 55.0,
+   "n_detected": 18,
+   "CS": 55.0
+  }
+ },
+ "meg_item4b_extent_mixed_all6cells": {
+  "U1": {
+   "own_median_detected": 3.0,
+   "n_detected": 53
+  },
+  "M2": {
+   "own_median_detected": 17.0,
+   "n_detected": 36
+  }
+ },
+ "meg_item5_fc_diff": {
+  "all|M2e-U1": {
+   "n_pairs": 600,
+   "mean": -0.0667,
+   "ci95_check_seed20261208": [
+    -0.1067,
+    -0.0267
+   ],
+   "DN_mean": -0.0667,
+   "DN_ci95": [
+    -0.1067,
+    -0.0267
+   ],
+   "DN_path": "G2_DIGEST_NUMBERS.json:meg_E2_paired.all.M2e-U1.fc_diff_mean/fc_diff_ci"
+  },
+  "all|M2d-U1": {
+   "n_pairs": 600,
+   "mean": -0.09,
+   "ci95_check_seed20261208": [
+    -0.1283,
+    -0.0517
+   ],
+   "DN_mean": -0.09,
+   "DN_ci95": [
+    -0.1283,
+    -0.0517
+   ],
+   "DN_path": "G2_DIGEST_NUMBERS.json:meg_E2_paired.all.M2d-U1.fc_diff_mean/fc_diff_ci"
+  },
+  "mixed|M2e-U1": {
+   "n_pairs": 150,
+   "mean": -0.06,
+   "ci95_check_seed20261208": [
+    -0.1467,
+    0.0267
+   ],
+   "DN_mean": -0.06,
+   "DN_ci95": [
+    -0.1467,
+    0.0267
+   ],
+   "DN_path": "G2_DIGEST_NUMBERS.json:meg_E2_paired.mixed.M2e-U1.fc_diff_mean/fc_diff_ci"
+  },
+  "mixed|M2d-U1": {
+   "n_pairs": 150,
+   "mean": -0.1,
+   "ci95_check_seed20261208": [
+    -0.18,
+    -0.02
+   ],
+   "DN_mean": -0.1,
+   "DN_ci95": [
+    -0.18,
+    -0.02
+   ],
+   "DN_path": "G2_DIGEST_NUMBERS.json:meg_E2_paired.mixed.M2d-U1.fc_diff_mean/fc_diff_ci"
+  }
+ },
+ "meg_item6_sensor": {
+  "S2|pure_pattern|sensor|U1ch_max": {
+   "own_n_detected": 15,
+   "n": 150,
+   "WB_sum_of_cells": 15
+  },
+  "S2|pure_pattern|sensor|CN_true_group": {
+   "own_n_detected": 29,
+   "n": 150,
+   "WB_sum_of_cells": 29
+  },
+  "E2|all|sensor|U1ch_max": {
+   "own_n_detected": 150,
+   "n": 600,
+   "WB_sum_of_cells": 150
+  },
+  "E2|all|sensor|CN_true_group": {
+   "own_n_detected": 168,
+   "n": 600,
+   "WB_sum_of_cells": 168
+  }
+ },
+ "meg_item6_sensor_WB_validation": {
+  "sensor|U1ch_max": {
+   "n_exceed": 24,
+   "n_validation": 500,
+   "fwer": 0.048,
+   "ci95_clopper_pearson": [
+    0.03099316879350539,
+    0.07058079625732981
+   ]
+  },
+  "sensor|CN_true_group": {
+   "n_exceed": 36,
+   "n_validation": 500,
+   "fwer": 0.072,
+   "ci95_clopper_pearson": [
+    0.05093433312513291,
+    0.09828743733685696
+   ]
+  }
+ },
+ "eeg_item1_rep2": {
+  "M1": {
+   "n": 600,
+   "n_detected": 338,
+   "n_true_detected": 109,
+   "n_false_containing": 326
+  },
+  "M1rep2": {
+   "n": 600,
+   "n_detected": 87,
+   "n_true_detected": 22,
+   "n_false_containing": 78
+  },
+  "U1": {
+   "n": 600,
+   "n_detected": 229,
+   "n_true_detected": 157,
+   "n_false_containing": 211
+  },
+  "U1rep2": {
+   "n": 600,
+   "n_detected": 57,
+   "n_true_detected": 7,
+   "n_false_containing": 51
+  },
+  "M2": {
+   "n": 600,
+   "n_detected": 158,
+   "n_true_detected": 63,
+   "n_false_containing": 151
+  },
+  "M2rep2": {
+   "n": 600,
+   "n_detected": 30,
+   "n_true_detected": 3,
+   "n_false_containing": 29
+  }
+ },
+ "eeg_item1_null_fwer": {
+  "MNE|M1|20": {
+   "thr_own": 0.038647770881652825,
+   "n_exceed": 28,
+   "n_validation": 500,
+   "fwer": 0.056,
+   "ci95_cp": [
+    0.03753044447502217,
+    0.0799213006043601
+   ],
+   "WB_thr": 0.038647770881652825,
+   "WB_fwer_validation": {
+    "round": 1,
+    "n_exceed": 28,
+    "fwer": 0.056,
+    "ci95_clopper_pearson": [
+     0.03753044447502217,
+     0.0799213006043601
+    ],
+    "in_range_3_7": true,
+    "gated": true,
+    "gate_ci": [
+     0.0320243752338396,
+     0.0895195746926555
+    ],
+    "gate_pass": true
+   },
+   "threshold_used_in_outcomes": [
+    0.038647770881652825
+   ],
+   "gated": true
+  },
+  "MNE|M1rep2|20": {
+   "thr_own": 0.03781361375004053,
+   "n_exceed": 30,
+   "n_validation": 500,
+   "fwer": 0.06,
+   "ci95_cp": [
+    0.0408441817627769,
+    0.08454855370760009
+   ],
+   "WB_thr": 0.03781361375004053,
+   "WB_fwer_validation": {
+    "round": 1,
+    "n_exceed": 30,
+    "fwer": 0.06,
+    "ci95_clopper_pearson": [
+     0.0408441817627769,
+     0.08454855370760009
+    ],
+    "in_range_3_7": true,
+    "gated": false
+   },
+   "threshold_used_in_outcomes": [
+    0.03781361375004053
+   ],
+   "gated": false
+  },
+  "MNE|U1rep2|20": {
+   "thr_own": 0.2916032776236533,
+   "n_exceed": 47,
+   "n_validation": 500,
+   "fwer": 0.094,
+   "ci95_cp": [
+    0.06988623391878118,
+    0.1230376078895607
+   ],
+   "WB_thr": 0.2916032776236533,
+   "WB_fwer_validation": {
+    "round": 1,
+    "n_exceed": 47,
+    "fwer": 0.094,
+    "ci95_clopper_pearson": [
+     0.06988623391878118,
+     0.1230376078895607
+    ],
+    "in_range_3_7": false,
+    "gated": false
+   },
+   "threshold_used_in_outcomes": [
+    0.2916032776236533
+   ],
+   "gated": false
+  },
+  "MNE|M2rep2|20": {
+   "thr_own": 0.080428222194314,
+   "n_exceed": 20,
+   "n_validation": 500,
+   "fwer": 0.04,
+   "ci95_cp": [
+    0.0246013120855454,
+    0.06110260938824469
+   ],
+   "WB_thr": 0.080428222194314,
+   "WB_fwer_validation": {
+    "round": 1,
+    "n_exceed": 20,
+    "fwer": 0.04,
+    "ci95_clopper_pearson": [
+     0.0246013120855454,
+     0.06110260938824469
+    ],
+    "in_range_3_7": true,
+    "gated": false
+   },
+   "threshold_used_in_outcomes": [
+    0.080428222194314
+   ],
+   "gated": false
+  },
+  "sensor|CN_true_group": {
+   "thr_own": 0.036523787188343704,
+   "n_exceed": 26,
+   "n_validation": 500,
+   "fwer": 0.052,
+   "ci95_cp": [
+    0.034245698082767936,
+    0.07526637103062216
+   ]
+  },
+  "sensor|U1ch_max": {
+   "thr_own": 0.0344294382165924,
+   "n_exceed": 20,
+   "n_validation": 500,
+   "fwer": 0.04,
+   "ci95_cp": [
+    0.0246013120855454,
+    0.06110260938824469
+   ]
+  }
+ },
+ "eeg_item2_true_by_code": {
+  "uniform": {
+   "M1": 42,
+   "U1": 71
+  },
+  "heterogeneous": {
+   "M1": 41,
+   "U1": 58
+  },
+  "mixed": {
+   "M1": 25,
+   "U1": 26
+  },
+  "pure_pattern": {
+   "M1": 1,
+   "U1": 2
+  },
+  "all": {
+   "M1": 109,
+   "U1": 157
+  }
+ },
+ "eeg_item3_levels": {
+  "E1": {
+   "M1": {
+    "n": 600,
+    "n_detected": 228,
+    "n_true_detected": 87,
+    "n_false_containing": 208
+   },
+   "U1": {
+    "n": 600,
+    "n_detected": 151,
+    "n_true_detected": 89,
+    "n_false_containing": 131
+   }
+  },
+  "E2": {
+   "M1": {
+    "n": 600,
+    "n_detected": 338,
+    "n_true_detected": 109,
+    "n_false_containing": 326
+   },
+   "U1": {
+    "n": 600,
+    "n_detected": 229,
+    "n_true_detected": 157,
+    "n_false_containing": 211
+   }
+  },
+  "E3": {
+   "M1": {
+    "n": 600,
+    "n_detected": 429,
+    "n_true_detected": 148,
+    "n_false_containing": 412
+   },
+   "U1": {
+    "n": 600,
+    "n_detected": 355,
+    "n_true_detected": 299,
+    "n_false_containing": 344
+   }
+  },
+  "S2": {
+   "M1": {
+    "n": 600,
+    "n_detected": 465,
+    "n_true_detected": 176,
+    "n_false_containing": 412
+   },
+   "U1": {
+    "n": 600,
+    "n_detected": 246,
+    "n_true_detected": 110,
+    "n_false_containing": 211
+   }
+  }
+ },
+ "eeg_item4a_sd_median_detected_mm": {
+  "U1": {
+   "median": 20.31,
+   "n": 229,
+   "DN": 20.3138
+  },
+  "U2": {
+   "median": 24.44,
+   "n": 387,
+   "DN": 24.4398
+  },
+  "U3": {
+   "median": 23.2,
+   "n": 229,
+   "DN": 23.1986
+  },
+  "M1": {
+   "median": 24.54,
+   "n": 338,
+   "DN": 24.5425
+  },
+  "M2": {
+   "median": 37.33,
+   "n": 158,
+   "DN": 37.3305
+  },
+  "M2e": {
+   "median": 23.76,
+   "n": 163,
+   "DN": 23.7593
+  },
+  "M2d": {
+   "median": 24.79,
+   "n": 180,
+   "DN": 24.7937
+  }
+ },
+ "eeg_item4b_extent_IFG15_mixed": {
+  "U1": {
+   "own_median_detected": 6.5,
+   "n_detected": 22,
+   "CS": 6.5
+  },
+  "M1": {
+   "own_median_detected": 116.5,
+   "n_detected": 24,
+   "CS": 116.5
+  },
+  "M2": {
+   "own_median_detected": 25.5,
+   "n_detected": 18,
+   "CS": 25.5
+  }
+ },
+ "eeg_item4b_extent_mixed_all6cells": {
+  "U1": {
+   "own_median_detected": 3.0,
+   "n_detected": 42
+  },
+  "M2": {
+   "own_median_detected": 26.0,
+   "n_detected": 29
+  }
+ },
+ "eeg_item5_fc_diff": {
+  "all|M2e-U1": {
+   "n_pairs": 600,
+   "mean": -0.125,
+   "ci95_check_seed20261208": [
+    -0.1683,
+    -0.0817
+   ],
+   "DN_mean": -0.125,
+   "DN_ci95": [
+    -0.1683,
+    -0.0833
+   ],
+   "DN_path": "G2_DIGEST_NUMBERS.json:eeg_E2_paired.all.M2e-U1.fc_diff_mean/fc_diff_ci"
+  },
+  "all|M2d-U1": {
+   "n_pairs": 600,
+   "mean": -0.11,
+   "ci95_check_seed20261208": [
+    -0.1533,
+    -0.065
+   ],
+   "DN_mean": -0.11,
+   "DN_ci95": [
+    -0.1533,
+    -0.0667
+   ],
+   "DN_path": "G2_DIGEST_NUMBERS.json:eeg_E2_paired.all.M2d-U1.fc_diff_mean/fc_diff_ci"
+  },
+  "mixed|M2e-U1": {
+   "n_pairs": 150,
+   "mean": -0.0733,
+   "ci95_check_seed20261208": [
+    -0.16,
+    0.0133
+   ],
+   "DN_mean": -0.0733,
+   "DN_ci95": [
+    -0.16,
+    0.0133
+   ],
+   "DN_path": "G2_DIGEST_NUMBERS.json:eeg_E2_paired.mixed.M2e-U1.fc_diff_mean/fc_diff_ci"
+  },
+  "mixed|M2d-U1": {
+   "n_pairs": 150,
+   "mean": -0.0867,
+   "ci95_check_seed20261208": [
+    -0.1733,
+    0.0
+   ],
+   "DN_mean": -0.0867,
+   "DN_ci95": [
+    -0.1733,
+    0.0
+   ],
+   "DN_path": "G2_DIGEST_NUMBERS.json:eeg_E2_paired.mixed.M2d-U1.fc_diff_mean/fc_diff_ci"
+  }
+ },
+ "eeg_item6_sensor": {
+  "S2|pure_pattern|sensor|U1ch_max": {
+   "own_n_detected": 13,
+   "n": 150,
+   "WB_sum_of_cells": 13
+  },
+  "S2|pure_pattern|sensor|CN_true_group": {
+   "own_n_detected": 31,
+   "n": 150,
+   "WB_sum_of_cells": 31
+  },
+  "E2|all|sensor|U1ch_max": {
+   "own_n_detected": 112,
+   "n": 600,
+   "WB_sum_of_cells": 112
+  },
+  "E2|all|sensor|CN_true_group": {
+   "own_n_detected": 118,
+   "n": 600,
+   "WB_sum_of_cells": 118
+  }
+ },
+ "eeg_item6_sensor_WB_validation": {
+  "sensor|U1ch_max": {
+   "n_exceed": 20,
+   "n_validation": 500,
+   "fwer": 0.04,
+   "ci95_clopper_pearson": [
+    0.0246013120855454,
+    0.06110260938824469
+   ]
+  },
+  "sensor|CN_true_group": {
+   "n_exceed": 26,
+   "n_validation": 500,
+   "fwer": 0.052,
+   "ci95_clopper_pearson": [
+    0.034245698082767936,
+    0.07526637103062216
+   ]
+  }
+ },
+ "meg_CS_sums": {
+  "E2|M1|all": {
+   "n_cells": 24,
+   "n": 600,
+   "n_detected": 392,
+   "n_true": 297
+  },
+  "E2|M1|uniform": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 121,
+   "n_true": 86
+  },
+  "E2|M1|heterogeneous": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 119,
+   "n_true": 90
+  },
+  "E2|M1|mixed": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 105,
+   "n_true": 85
+  },
+  "E2|M1|pure_pattern": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 47,
+   "n_true": 36
+  },
+  "E2|M1rep2|all": {
+   "n_cells": 24,
+   "n": 600,
+   "n_detected": 92,
+   "n_true": 40
+  },
+  "E2|M1rep2|uniform": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 39,
+   "n_true": 20
+  },
+  "E2|M1rep2|heterogeneous": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 28,
+   "n_true": 14
+  },
+  "E2|M1rep2|mixed": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 19,
+   "n_true": 5
+  },
+  "E2|M1rep2|pure_pattern": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 6,
+   "n_true": 1
+  },
+  "E2|U1|all": {
+   "n_cells": 24,
+   "n": 600,
+   "n_detected": 231,
+   "n_true": 195
+  },
+  "E2|U1|uniform": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 79,
+   "n_true": 70
+  },
+  "E2|U1|heterogeneous": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 82,
+   "n_true": 72
+  },
+  "E2|U1|mixed": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 53,
+   "n_true": 43
+  },
+  "E2|U1|pure_pattern": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 17,
+   "n_true": 10
+  },
+  "E2|U1rep2|all": {
+   "n_cells": 24,
+   "n": 600,
+   "n_detected": 41,
+   "n_true": 4
+  },
+  "E2|U1rep2|uniform": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 14,
+   "n_true": 2
+  },
+  "E2|U1rep2|heterogeneous": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 10,
+   "n_true": 2
+  },
+  "E2|U1rep2|mixed": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 5,
+   "n_true": 0
+  },
+  "E2|U1rep2|pure_pattern": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 12,
+   "n_true": 0
+  },
+  "S2|M1|all": {
+   "n_cells": 24,
+   "n": 600,
+   "n_detected": 505,
+   "n_true": 418
+  },
+  "S2|M1|uniform": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 127,
+   "n_true": 104
+  },
+  "S2|M1|heterogeneous": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 125,
+   "n_true": 95
+  },
+  "S2|M1|mixed": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 123,
+   "n_true": 107
+  },
+  "S2|M1|pure_pattern": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 130,
+   "n_true": 112
+  },
+  "S2|M1rep2|all": {
+   "n_cells": 24,
+   "n": 600,
+   "n_detected": 41,
+   "n_true": 12
+  },
+  "S2|M1rep2|uniform": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 10,
+   "n_true": 1
+  },
+  "S2|M1rep2|heterogeneous": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 10,
+   "n_true": 3
+  },
+  "S2|M1rep2|mixed": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 11,
+   "n_true": 4
+  },
+  "S2|M1rep2|pure_pattern": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 10,
+   "n_true": 4
+  },
+  "S2|U1|all": {
+   "n_cells": 24,
+   "n": 600,
+   "n_detected": 163,
+   "n_true": 120
+  },
+  "S2|U1|uniform": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 49,
+   "n_true": 37
+  },
+  "S2|U1|heterogeneous": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 46,
+   "n_true": 32
+  },
+  "S2|U1|mixed": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 34,
+   "n_true": 29
+  },
+  "S2|U1|pure_pattern": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 34,
+   "n_true": 22
+  },
+  "S2|U1rep2|all": {
+   "n_cells": 24,
+   "n": 600,
+   "n_detected": 36,
+   "n_true": 2
+  },
+  "S2|U1rep2|uniform": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 9,
+   "n_true": 0
+  },
+  "S2|U1rep2|heterogeneous": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 8,
+   "n_true": 1
+  },
+  "S2|U1rep2|mixed": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 12,
+   "n_true": 1
+  },
+  "S2|U1rep2|pure_pattern": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 7,
+   "n_true": 0
+  }
+ },
+ "eeg_CS_sums": {
+  "E2|M1|all": {
+   "n_cells": 24,
+   "n": 600,
+   "n_detected": 338,
+   "n_true": 109
+  },
+  "E2|M1|uniform": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 128,
+   "n_true": 42
+  },
+  "E2|M1|heterogeneous": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 116,
+   "n_true": 41
+  },
+  "E2|M1|mixed": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 81,
+   "n_true": 25
+  },
+  "E2|M1|pure_pattern": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 13,
+   "n_true": 1
+  },
+  "E2|M1rep2|all": {
+   "n_cells": 24,
+   "n": 600,
+   "n_detected": 87,
+   "n_true": 22
+  },
+  "E2|M1rep2|uniform": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 34,
+   "n_true": 14
+  },
+  "E2|M1rep2|heterogeneous": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 26,
+   "n_true": 7
+  },
+  "E2|M1rep2|mixed": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 16,
+   "n_true": 1
+  },
+  "E2|M1rep2|pure_pattern": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 11,
+   "n_true": 0
+  },
+  "E2|U1|all": {
+   "n_cells": 24,
+   "n": 600,
+   "n_detected": 229,
+   "n_true": 157
+  },
+  "E2|U1|uniform": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 99,
+   "n_true": 71
+  },
+  "E2|U1|heterogeneous": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 82,
+   "n_true": 58
+  },
+  "E2|U1|mixed": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 42,
+   "n_true": 26
+  },
+  "E2|U1|pure_pattern": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 6,
+   "n_true": 2
+  },
+  "E2|U1rep2|all": {
+   "n_cells": 24,
+   "n": 600,
+   "n_detected": 57,
+   "n_true": 7
+  },
+  "E2|U1rep2|uniform": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 20,
+   "n_true": 4
+  },
+  "E2|U1rep2|heterogeneous": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 11,
+   "n_true": 1
+  },
+  "E2|U1rep2|mixed": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 12,
+   "n_true": 2
+  },
+  "E2|U1rep2|pure_pattern": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 14,
+   "n_true": 0
+  },
+  "S2|M1|all": {
+   "n_cells": 24,
+   "n": 600,
+   "n_detected": 465,
+   "n_true": 176
+  },
+  "S2|M1|uniform": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 117,
+   "n_true": 47
+  },
+  "S2|M1|heterogeneous": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 118,
+   "n_true": 42
+  },
+  "S2|M1|mixed": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 114,
+   "n_true": 38
+  },
+  "S2|M1|pure_pattern": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 116,
+   "n_true": 49
+  },
+  "S2|M1rep2|all": {
+   "n_cells": 24,
+   "n": 600,
+   "n_detected": 89,
+   "n_true": 10
+  },
+  "S2|M1rep2|uniform": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 24,
+   "n_true": 2
+  },
+  "S2|M1rep2|heterogeneous": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 25,
+   "n_true": 3
+  },
+  "S2|M1rep2|mixed": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 22,
+   "n_true": 3
+  },
+  "S2|M1rep2|pure_pattern": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 18,
+   "n_true": 2
+  },
+  "S2|U1|all": {
+   "n_cells": 24,
+   "n": 600,
+   "n_detected": 246,
+   "n_true": 110
+  },
+  "S2|U1|uniform": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 70,
+   "n_true": 33
+  },
+  "S2|U1|heterogeneous": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 68,
+   "n_true": 32
+  },
+  "S2|U1|mixed": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 68,
+   "n_true": 29
+  },
+  "S2|U1|pure_pattern": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 40,
+   "n_true": 16
+  },
+  "S2|U1rep2|all": {
+   "n_cells": 24,
+   "n": 600,
+   "n_detected": 57,
+   "n_true": 3
+  },
+  "S2|U1rep2|uniform": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 18,
+   "n_true": 1
+  },
+  "S2|U1rep2|heterogeneous": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 16,
+   "n_true": 0
+  },
+  "S2|U1rep2|mixed": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 10,
+   "n_true": 1
+  },
+  "S2|U1rep2|pure_pattern": {
+   "n_cells": 6,
+   "n": 150,
+   "n_detected": 13,
+   "n_true": 1
+  }
+ },
+ "definitions": {
+  "sd": "config outcomes.sd: sqrt(sum_v w_v ||r_v - c||^2 / sum_v w_v), w_v = group statistic at suprathreshold v, c = centroid of the morphed patch union, Euclidean on fsaverage white. Spread around the TRUE patch centroid in mm: grows with both map width and displacement, false clusters included.",
+  "extent": "groupb_metrics: |S| = number of suprathreshold vertices (of 5124), all clusters; size only, no location.",
+  "S2": "config amplitude.convention_secondary: fixed whitened single-trial sensor SNR at the middle level only (per subject scaled to the modality target)",
+  "rep2": "config grid tag: 2-rep variant = first 2 of the 8 repetitions of the same trials; rep2 keys are not gate keys (thresholds_<mod>.json gate_keys)"
+ },
+ "register": [
+  {
+   "item": 1,
+   "claim": "MEG M1 392->92 all, 297->40 true (of 600)",
+   "value": [
+    392,
+    92,
+    297,
+    40
+   ],
+   "path": "PANEL_FACTCHECK.json:meg_item1_rep2.{M1,M1rep2}.{n_detected,n_true_detected}",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "item": 1,
+   "claim": "EEG M1 338->87 all, 109->22 true",
+   "value": [
+    338,
+    87,
+    109,
+    22
+   ],
+   "path": "PANEL_FACTCHECK.json:eeg_item1_rep2.{M1,M1rep2}.{n_detected,n_true_detected}",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "item": 1,
+   "claim": "M1rep2 realised FWER (not given by panel)",
+   "value": {
+    "meg": "19/500=3.8% [2.3,5.9]",
+    "eeg": "30/500=6.0% [4.1,8.5]"
+   },
+   "path": "PANEL_FACTCHECK.json:<mod>_item1_null_fwer.MNE|M1rep2|20",
+   "verdict": "NEW"
+  },
+  {
+   "item": 1,
+   "claim": "U1rep2 FWER 7.8% MEG, 9.4% EEG",
+   "value": {
+    "meg": "39/500 [5.6,10.5]",
+    "eeg": "47/500 [7.0,12.3]"
+   },
+   "path": "PANEL_FACTCHECK.json:<mod>_item1_null_fwer.MNE|U1rep2|20",
+   "verdict": "CONFIRMED (not gated; CI excludes 5%)"
+  },
+  {
+   "item": 2,
+   "claim": "MEG true M1/U1 by code 86/70, 90/72, 85/43, 36/10",
+   "value": [
+    [
+     86,
+     70
+    ],
+    [
+     90,
+     72
+    ],
+    [
+     85,
+     43
+    ],
+    [
+     36,
+     10
+    ]
+   ],
+   "path": "PANEL_FACTCHECK.json:meg_item2_true_by_code",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "item": 2,
+   "claim": "EEG true U1 157 vs M1 109",
+   "value": [
+    157,
+    109
+   ],
+   "path": "PANEL_FACTCHECK.json:eeg_item2_true_by_code.all",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "item": 3,
+   "claim": "EEG M1 led at fixed sensor SNR (176 vs 110)",
+   "value": {
+    "true": [
+     176,
+     110
+    ],
+    "all_detections": [
+     465,
+     246
+    ],
+    "fc": [
+     412,
+     211
+    ],
+    "n": 600
+   },
+   "path": "PANEL_FACTCHECK.json:eeg_item3_levels.S2.{M1,U1}.n_true_detected; = G2_DIGEST_NUMBERS.json:eeg_levels_det_true.S2",
+   "verdict": "CONFIRMED as TRUE detections at level S2"
+  },
+  {
+   "item": "4a",
+   "claim": "MEG SD median M2 29.0 vs 14.5-17.7",
+   "value": "M2 29.0 (n=146); U1 14.5, U2 16.1, U3 16.1, M1 17.7, M2e 16.5, M2d 16.7",
+   "path": "PANEL_FACTCHECK.json:meg_item4a_sd_median_detected_mm",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "item": "4b",
+   "claim": "MEG IFG-15 mixed extent M1 177, M2 55, U1 7; HQ U1 3 vs M2 17",
+   "value": "177 (n=25), 55 (n=18), 7 (n=25); 3 (n=53) vs 17 (n=36)",
+   "path": "PANEL_FACTCHECK.json:meg_item4b_extent_IFG15_mixed / meg_item4b_extent_mixed_all6cells; CS dvb9.extent_detected_median; HQ secondary_companions.dvb9_overlap.<m>.extent_median_detected",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "item": 5,
+   "claim": "all codes: M2d-U1 -.067 [-.107,-.027], M2e-U1 -.090 [-.128,-.052]",
+   "value": {
+    "M2e-U1": "-.067 [-.107,-.027]",
+    "M2d-U1": "-.090 [-.128,-.052]"
+   },
+   "path": "PANEL_FACTCHECK.json:meg_item5_fc_diff.all|<m>-U1",
+   "verdict": "CORRECTED if attributed in that order: labels are swapped (MEG)"
+  },
+  {
+   "item": 5,
+   "claim": "mixed: -.10 [-.18,-.02]",
+   "value": {
+    "M2d-U1": "-.100 [-.180,-.020]",
+    "M2e-U1": "-.060 [-.147,.027]"
+   },
+   "path": "PANEL_FACTCHECK.json:meg_item5_fc_diff.mixed|<m>-U1",
+   "verdict": "CONFIRMED for M2d-U1 only"
+  },
+  {
+   "item": 6,
+   "claim": "MEG sensor CN_true_group FWER 7.2%",
+   "value": "36/500 [5.1,9.8]",
+   "path": "PANEL_FACTCHECK.json:meg_item1_null_fwer.sensor|CN_true_group",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "item": 6,
+   "claim": "EEG S2 pure_pattern CN 31 vs U1ch_max 13 of 150; FWER 5.2/4.0%",
+   "value": {
+    "detections": [
+     31,
+     13
+    ],
+    "fwer": [
+     "26/500",
+     "20/500"
+    ]
+   },
+   "path": "PANEL_FACTCHECK.json:eeg_item6_sensor.S2|pure_pattern|*; eeg_item1_null_fwer.sensor|*",
+   "verdict": "CONFIRMED"
+  }
+ ]
+}

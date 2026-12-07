@@ -1,0 +1,82 @@
+{
+ "figure": "FigS6",
+ "outputs": {
+  "FigS6.pdf": "578c870767ef398ce467b60e3da14ec8",
+  "FigS6.png": "04030b82f95053d4d3a1391a9aa8be4b"
+ },
+ "size_mm": [
+  180.0,
+  72.0
+ ],
+ "png_dpi": 300,
+ "pdf_raster_dpi_for_rasterized_layers": 600,
+ "pattern_codes": {
+  "S6": "M"
+ },
+ "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/figures/code/figS6.py",
+ "script_md5": "1cd9c2302b6a319dce2456293719945d",
+ "figlib": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/figures/code/figlib.py",
+ "figlib_md5": "fff5103bb0c9bad2f5ee51f4c9494c40",
+ "inputs_md5": {
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/figures/inputs/config_A.json": "5eebb3218cffed1983852cb74da36159",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/group/fusion_meg_eeg.npz": "4616a2bd06b9a34f3f107296fde0017e",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/group/group_fusion.json": "cc305f046b243cb7af6b948d9c8ed313"
+ },
+ "key_ledger": [
+  {
+   "panel": "S6",
+   "shown_as": "0.05",
+   "value": 0.05,
+   "file": "figures/inputs/config_A.json",
+   "field": "stats/alpha/value",
+   "derivation": "manuscript cfg token {{cfg:stats/alpha/value}} (source local_integrity/config_A.json, copy in figures/inputs)"
+  },
+  {
+   "panel": "S6",
+   "shown_as": "cluster 144 cells, p = 2/64",
+   "value": [
+    144,
+    0.03125
+   ],
+   "file": "real/results/group/group_fusion.json",
+   "field": "partial/clusters[sig]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "S6",
+   "shown_as": "cluster 163 cells, p = 2/64",
+   "value": [
+    163,
+    0.03125
+   ],
+   "file": "real/results/group/group_fusion.json",
+   "field": "plain/clusters[sig]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "S6",
+   "shown_as": "±0.14",
+   "value": 0.14876244646683814,
+   "file": "real/results/group/fusion_meg_eeg.npz",
+   "field": "max |partial__mean, plain__mean| (colour limit); end ticks truncated to 2 significant digits"
+  }
+ ],
+ "n_annotated_numbers": 4,
+ "layout_checks": {
+  "text_overlaps": [],
+  "outside_figure": [],
+  "text_below_min_pt": [],
+  "mathtext_scripts": [],
+  "lines_below_min_pt": []
+ },
+ "notes": [],
+ "started": "2026-12-06T23:36:04+0800",
+ "finished": "2026-12-06T23:36:05+0800",
+ "host": "Mac-Studio.local",
+ "python": "3.13.9",
+ "numpy": "2.3.3",
+ "matplotlib": "3.10.6",
+ "thread_caps": {
+  "OMP_NUM_THREADS": "4",
+  "OPENBLAS_NUM_THREADS": "4",
+  "VECLIB_MAXIMUM_THREADS": "4"
+ }
+}

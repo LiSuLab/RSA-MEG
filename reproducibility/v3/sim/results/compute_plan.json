@@ -1,0 +1,56 @@
+{
+ "R": 25,
+ "dspm_only_hq1_primary": false,
+ "rep2": true,
+ "drop_IFG_5mm": false,
+ "q2_radii": [
+  10.0,
+  15.0,
+  20.0,
+  25.0,
+  35.0
+ ],
+ "eeg_arms_mne_only": true,
+ "q2_covs": {
+  "meg": [
+   "shrunk",
+   "isotropic",
+   "empirical"
+  ],
+  "eeg": [
+   "shrunk",
+   "isotropic",
+   "empirical"
+  ]
+ },
+ "cuts_applied": [],
+ "projected_wall_h": 28.203815862897244,
+ "within_budget": true,
+ "budget_h": 36.0,
+ "note": "rep2 (2-repetition variant) is included unless removed by the spec 3.9 cut order; arms are MNE only by spec 3.7, so cut 6 is a no-op; empirical covariance kept only where reproducible (spec 3.8)",
+ "provenance": {
+  "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/code/timing.py",
+  "script_md5": "52d6eefab66ffde4c32166033795bb63",
+  "simlib_md5": {
+   "api.py": "795e09d08ad63aedccd1b2dd0c254a2f",
+   "common.py": "bde09ef4a0fc6182db09020e9be67e32",
+   "generator.py": "06c292dc5eb61b02553cc8345073a6d0",
+   "geometry.py": "d6fa1492e4aba8f125c48dcadbadeec4",
+   "methods.py": "85b05b76bf03c0b97fb02904fa756937",
+   "stats.py": "755aae524128a2ed6960d58988b8b87c"
+  },
+  "config_md5": "7b1b72eb40c85c6149c917b68e05850a",
+  "inputs_md5": {
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/timing_measured.json": "34e0cb924a6c54b3de00cb61184255fa",
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/empirical_cov_build.json": "eec30f3748a80e8eeaff8274f369b6a2"
+  },
+  "start_utc": "2026-12-04T15:58:01+00:00",
+  "end_utc": "2026-12-04T15:58:01+00:00",
+  "host": "Mac-Studio.local",
+  "n_workers": 1,
+  "python": "3.13.9",
+  "numpy": "2.3.3",
+  "mne": "1.10.2",
+  "scipy": "1.16.2"
+ }
+}

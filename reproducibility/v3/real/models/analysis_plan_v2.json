@@ -1,0 +1,416 @@
+{
+  "version": 2,
+  "created_note": "plan v1 = the values in force in config_real.json at the G1 re-freeze (2026-12-04T14:11:30Z); moved into the frozen file unchanged (DV-C9) | plan v2 (2026-12-04T19:25:46.517766Z): PI decision D8, theory models C and D added under theory_models (DV-C12, DV-C12a); every plan v1 entry unchanged",
+  "rank_statistic": {
+    "name": "partial_spearman",
+    "definition": "covariate ranks (average ties) regressed out of the data ranks and the model ranks; Pearson r of the residuals",
+    "ties": "average"
+  },
+  "covariates": [
+    "COV_prevA1",
+    "COV_nextA1",
+    "COV_donset",
+    "COV_dduration",
+    "COV_sibilant"
+  ],
+  "models": {
+    "A1": {
+      "role": "primary",
+      "neural_distances": [
+        "crossnobis",
+        "correlation"
+      ],
+      "window_ms": [
+        50,
+        200
+      ],
+      "regression_features": "A1_features_z",
+      "sensitivity_statistics": [],
+      "window_note": "H1 window"
+    },
+    "B1": {
+      "role": "primary",
+      "neural_distances": [
+        "crossnobis",
+        "correlation"
+      ],
+      "window_ms": [
+        100,
+        250
+      ],
+      "regression_features": "B1_onehot",
+      "sensitivity_statistics": [
+        "kendall_tau_a"
+      ],
+      "window_note": "H2 window"
+    },
+    "A2": {
+      "role": "secondary",
+      "neural_distances": [
+        "crossnobis",
+        "correlation"
+      ],
+      "window_ms": [
+        50,
+        200
+      ],
+      "regression_features": null,
+      "sensitivity_statistics": [],
+      "window_note": "H1 window (acoustic control)"
+    },
+    "V2_M1": {
+      "role": "exploratory",
+      "neural_distances": [
+        "crossnobis",
+        "correlation"
+      ],
+      "window_ms": [
+        50,
+        250
+      ],
+      "regression_features": null,
+      "sensitivity_statistics": [],
+      "window_note": "C4 window (exploratory maps); time courses use every window"
+    },
+    "V2_M2": {
+      "role": "exploratory",
+      "neural_distances": [
+        "crossnobis",
+        "correlation"
+      ],
+      "window_ms": [
+        50,
+        250
+      ],
+      "regression_features": null,
+      "sensitivity_statistics": [],
+      "window_note": "C4 window (exploratory maps); time courses use every window"
+    },
+    "V2_M3": {
+      "role": "exploratory",
+      "neural_distances": [
+        "crossnobis",
+        "correlation"
+      ],
+      "window_ms": [
+        50,
+        250
+      ],
+      "regression_features": null,
+      "sensitivity_statistics": [],
+      "window_note": "C4 window (exploratory maps); time courses use every window"
+    },
+    "V2_legacy32": {
+      "role": "exploratory",
+      "neural_distances": [
+        "crossnobis",
+        "correlation"
+      ],
+      "window_ms": [
+        50,
+        250
+      ],
+      "regression_features": null,
+      "sensitivity_statistics": [],
+      "window_note": "C4 window (exploratory maps); time courses use every window"
+    },
+    "EXP_place": {
+      "role": "exploratory",
+      "neural_distances": [
+        "crossnobis",
+        "correlation"
+      ],
+      "window_ms": [
+        50,
+        250
+      ],
+      "regression_features": null,
+      "sensitivity_statistics": [],
+      "window_note": "C4 window (exploratory maps); time courses use every window"
+    },
+    "EXP_voicing": {
+      "role": "exploratory",
+      "neural_distances": [
+        "crossnobis",
+        "correlation"
+      ],
+      "window_ms": [
+        50,
+        250
+      ],
+      "regression_features": null,
+      "sensitivity_statistics": [],
+      "window_note": "C4 window (exploratory maps); time courses use every window"
+    }
+  },
+  "mutual_partialling": {
+    "A1": [
+      "B1",
+      "A2"
+    ],
+    "B1": [
+      "A1",
+      "A2"
+    ],
+    "A2": [
+      "A1",
+      "B1"
+    ]
+  },
+  "hypotheses": {
+    "H1": {
+      "model": "A1",
+      "window_ms": [
+        50,
+        200
+      ],
+      "sensor": "grad",
+      "distance": "crossnobis",
+      "version": "olc",
+      "rule": "mean partial rho over the windows whose full span lies inside the range"
+    },
+    "H2": {
+      "model": "B1",
+      "window_ms": [
+        100,
+        250
+      ],
+      "sensor": "grad",
+      "distance": "crossnobis",
+      "version": "olc",
+      "rule": "mean partial rho over the windows whose full span lies inside the range"
+    }
+  },
+  "alpha": 0.025,
+  "test": "one-sided exact sign-flip (all 2^N)",
+  "decoding": {
+    "classes": {
+      "name": "manner",
+      "npz_key": "manner_labels",
+      "hypothesis": "H2",
+      "model": "B1"
+    },
+    "continuous": {
+      "name": "a1pc",
+      "npz_key": "A1_pcs3",
+      "hypothesis": "H1",
+      "model": "A1"
+    }
+  },
+  "c4": {
+    "models": [
+      "A1",
+      "B1"
+    ],
+    "contrasts": [
+      [
+        "A1",
+        "B1"
+      ]
+    ],
+    "window_ms": [
+      50,
+      250
+    ]
+  },
+  "c8": {
+    "models": [
+      "A1",
+      "B1"
+    ]
+  },
+  "searchlight": {
+    "both_distances": [
+      "A1",
+      "B1",
+      "A2"
+    ],
+    "crossnobis_only": [
+      "V2_M1",
+      "V2_M2",
+      "V2_M3",
+      "V2_legacy32"
+    ]
+  },
+  "eeg_estimation": [
+    [
+      "A1",
+      "H1"
+    ],
+    [
+      "B1",
+      "H2"
+    ],
+    [
+      "A2",
+      "H1"
+    ]
+  ],
+  "eeg_source_estimation": [
+    [
+      "A1",
+      "H1"
+    ],
+    [
+      "B1",
+      "H2"
+    ],
+    [
+      "V2_legacy32",
+      "H1"
+    ]
+  ],
+  "display_models": [
+    "A1",
+    "B1",
+    "A2"
+  ],
+  "sensor_searchlight_models": [
+    "A1",
+    "B1"
+  ],
+  "group_rdm_peak_model": "A1",
+  "theory_models": {
+    "decision": "PI decision D8 (2026-12-04); DEVIATIONS DV-C12, DV-C12a",
+    "role": "theory models in the main analysis alongside A1/B1/A2; no confirmatory hypothesis: H1/H2, alpha, the primary family and every plan v1 entry are unchanged; A1/B1/A2 are not partialled out of C or D (PI specification)",
+    "statistic": "analysis_plan.rank_statistic per participant and window on the saved per-participant data RDMs; covariates = analysis_plan.covariates + the model's extra_covariates",
+    "windows": "every analysis window (config windows: -200..600 ms, 50 ms wide, 25 ms step)",
+    "test": "two-sided 1-D cluster mass over windows, exhaustive sign-flip (config cluster), as for the A1/B1/A2 time courses",
+    "data": {
+      "sensor": {
+        "meg_sensor": [
+          "grad",
+          "mag"
+        ],
+        "eeg_sensor": [
+          "eeg"
+        ],
+        "versions": [
+          "olc",
+          "unc"
+        ],
+        "distances": [
+          "crossnobis",
+          "correlation"
+        ],
+        "eeg_label": "descriptive (as for A1/B1/A2)"
+      },
+      "meg_source_rois": {
+        "cohort": "meg_source",
+        "rois": [
+          "HG",
+          "STG"
+        ],
+        "versions": [
+          "olc",
+          "unc"
+        ],
+        "distances": [
+          "crossnobis",
+          "correlation"
+        ]
+      }
+    },
+    "models": {
+      "C": {
+        "family": "C",
+        "label": "HuBERT-base English (facebook/hubert-base-ls960 @ dba3bb02), hidden states 0-12",
+        "rdms": [
+          "C_L00",
+          "C_L01",
+          "C_L02",
+          "C_L03",
+          "C_L04",
+          "C_L05",
+          "C_L06",
+          "C_L07",
+          "C_L08",
+          "C_L09",
+          "C_L10",
+          "C_L11",
+          "C_L12"
+        ],
+        "extra_covariates": [],
+        "features": "C_hubert_layers",
+        "definition": "M-COMP section 2 E2 (d8_extract_hubert.py): audio onset-8 s .. onset+4 s, 16 kHz, segment normalised; all 13 hidden states; mean of the frames starting in [onset, onset+200 ms); z-score; correlation distance",
+        "files": {
+          "pytorch_model.bin": {
+            "bytes": 377569754,
+            "sha256": "062249fffb353eab67547a2fbc129f7c31a2f459faf641b19e8fb007cc5c48ad",
+            "md5": "74df4f01a0f1326e3f6c23819c64868c"
+          },
+          "config.json": {
+            "bytes": 1385,
+            "sha256": "56be398848bbd9cbc720172b0d45b2f01cac7652f2968f0f31f5faf9f2986acc",
+            "md5": "50338b802a4ebd561c852e3839ff9c60"
+          },
+          "preprocessor_config.json": {
+            "bytes": 213,
+            "sha256": "4a93853b74278b7c769d07f5a861e5d12ceb5db2bced5620d335f87238cb9e86",
+            "md5": "32af96ecde5ddcb7ce323cf431971f9a"
+          }
+        },
+        "revision": "dba3bb02fda4248b6e082697eee756de8fe8aa8a",
+        "features_file_md5": "da3d07d95a53135714e458a60e04e3c0",
+        "layer_latency": {
+          "sensor": "grad",
+          "version": "olc",
+          "distance": "crossnobis",
+          "peak": "window centre of the maximum group-mean partial rho among the windows starting at or after 0 ms",
+          "statistic": "Spearman(layer index 0-12, peak latency)",
+          "ci": "95% percentile, participant bootstrap",
+          "n_boot": 10000,
+          "seed": 20261300,
+          "best_layer_selection": false
+        },
+        "searchlight": "later C-only MEG source pass, after G2 stage 2/3"
+      },
+      "D_q14": {
+        "family": "D",
+        "label": "Qwen2.5-14B (base), layer 31 of 48",
+        "rdms": [
+          "D_q14"
+        ],
+        "extra_covariates": [
+          "D_q14_prev",
+          "D_q14_next",
+          "D_q14_dsurp",
+          "SAMEWORD"
+        ],
+        "features": "D_q14_state_z",
+        "definition": "M-COMP section 2 E1 (mcomp_extract_nets.py port, d8_extract_llm.py): one causal fp32 CPU forward pass over the 1,396 MFA speech words joined by spaces (no punctuated transcript exists); hidden_states[31] (index 0 = embeddings, L = output of decoder layer L) at the target's last sub-token; z-score per dimension; correlation distance. Covariates: the same construction at the previous / next narrative word, |delta surprisal| (sum of -log2 p over the target's sub-tokens) and SAMEWORD",
+        "model_path": "/Users/Codes/Machine_Intelligence/Syntax oscillation/models/Qwen/Qwen2.5-14B",
+        "layer": 31,
+        "n_layers": 48,
+        "bos_prepended": false,
+        "text_md5": "20c75649e21f8a5eb759ff99851a40ea",
+        "features_file_md5": "90e1235dbcf5d5a49c6157f6a7651984",
+        "searchlight": "later D-only MEG source pass (C4 style, MEG source N=9), after G2 stage 2/3",
+        "c8": "C8 model set A1 + D_q14 (D_q14 replaces B1 if the budget is tight)"
+      },
+      "D_g12": {
+        "family": "D",
+        "label": "Gemma-4-12B (gemma4_unified; text input only), layer 31 of 48",
+        "rdms": [
+          "D_g12"
+        ],
+        "extra_covariates": [
+          "D_g12_prev",
+          "D_g12_next",
+          "D_g12_dsurp",
+          "SAMEWORD"
+        ],
+        "features": "D_g12_state_z",
+        "definition": "M-COMP section 2 E1 (mcomp_extract_nets.py port, d8_extract_llm.py): one causal fp32 CPU forward pass over the 1,396 MFA speech words joined by spaces (no punctuated transcript exists); hidden_states[31] (index 0 = embeddings, L = output of decoder layer L) at the target's last sub-token; z-score per dimension; correlation distance. Covariates: the same construction at the previous / next narrative word, |delta surprisal| (sum of -log2 p over the target's sub-tokens) and SAMEWORD",
+        "model_path": "/Users/Codes/Machine_Intelligence/Syntax oscillation/models/gemma/gemma-4-12B",
+        "layer": 31,
+        "n_layers": 48,
+        "bos_prepended": true,
+        "text_md5": "20c75649e21f8a5eb759ff99851a40ea",
+        "features_file_md5": "a8f9c8bcfa78007bc4377bd22bf6368e",
+        "searchlight": "later D-only MEG source pass (C4 style, MEG source N=9), after G2 stage 2/3",
+        "c8": null
+      }
+    }
+  }
+}

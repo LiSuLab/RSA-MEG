@@ -1,0 +1,672 @@
+{
+ "figure": "Fig2",
+ "pattern_codes": {
+  "a": "S",
+  "b": "C",
+  "c": "D",
+  "d": "A"
+ },
+ "panels": {
+  "a": {
+   "plotted": "Generator schematic (design parameters only, not data): conditions and model, sites and patches, four encoding codes, two-source and misspecification arms, amplitude conventions.",
+   "source": "run files: sim/code/sim_config.json (md5 asserted = models.json config_md5), sim/results/models.json (w_true, w_indep, misspec_rdm_spearman_rho_achieved; DV-B8), compute_plan.json, snr_levels.json; layout redrawn from W-A make_figs.py:fig2a (config_A.json used for glyph layout only)",
+   "note": "glyph colours are deterministic illustrations, labelled in the figure"
+  },
+  "b": {
+   "plotted": "Four-way outcome per realisation (only true / true + false / only false / none) for the seven methods, stacked per method; colour = method, fill style = outcome.",
+   "metric_definitions": {
+    "true detection": "only true + true + false (SYNTHESIS F1)",
+    "outcome": "suprathreshold clusters at the null-calibrated group threshold: a cluster is true when its peak lies inside the truth region (point-spread half-maximum region plus source patch), any other cluster false",
+    "truth rule (run config)": "cluster peak inside the group truth region = {v: mean_s PSFenv_s(v) >= 0.5 max} union the morphed patch, PSFenv_s = sqrt(sum_j w_j R_s[:, j]^2) over the inverse sources nearest to the generation patch (w_j = multiplicity), R_s = K_s G_s (operator's own forward), per kernel"
+   },
+   "conditions": "MNE inverse, middle source energy (E2), 20-mm searchlight, max-statistic thresholds; each code pools the 6 site x radius cells (HG, IFG, STG x 5 and 15 mm) x 25 realisations",
+   "n": {
+    "MEG per code": 150,
+    "EEG per code": 150
+   },
+   "rows": "MEG main row; EEG inset row (same layout, shorter axis)",
+   "counts": {
+    "meg": {
+     "uniform": {
+      "U1": {
+       "n_realisations": 150,
+       "n_only_true": 30,
+       "n_true_plus_false": 40,
+       "n_only_false": 9,
+       "n_none": 71
+      },
+      "U2": {
+       "n_realisations": 150,
+       "n_only_true": 32,
+       "n_true_plus_false": 91,
+       "n_only_false": 2,
+       "n_none": 25
+      },
+      "U3": {
+       "n_realisations": 150,
+       "n_only_true": 53,
+       "n_true_plus_false": 20,
+       "n_only_false": 6,
+       "n_none": 71
+      },
+      "M1": {
+       "n_realisations": 150,
+       "n_only_true": 55,
+       "n_true_plus_false": 31,
+       "n_only_false": 35,
+       "n_none": 29
+      },
+      "M2": {
+       "n_realisations": 150,
+       "n_only_true": 6,
+       "n_true_plus_false": 26,
+       "n_only_false": 19,
+       "n_none": 99
+      },
+      "M2d": {
+       "n_realisations": 150,
+       "n_only_true": 46,
+       "n_true_plus_false": 14,
+       "n_only_false": 13,
+       "n_none": 77
+      },
+      "M2e": {
+       "n_realisations": 150,
+       "n_only_true": 42,
+       "n_true_plus_false": 13,
+       "n_only_false": 19,
+       "n_none": 76
+      }
+     },
+     "heterogeneous": {
+      "U1": {
+       "n_realisations": 150,
+       "n_only_true": 32,
+       "n_true_plus_false": 40,
+       "n_only_false": 10,
+       "n_none": 68
+      },
+      "U2": {
+       "n_realisations": 150,
+       "n_only_true": 23,
+       "n_true_plus_false": 92,
+       "n_only_false": 2,
+       "n_none": 33
+      },
+      "U3": {
+       "n_realisations": 150,
+       "n_only_true": 51,
+       "n_true_plus_false": 19,
+       "n_only_false": 9,
+       "n_none": 71
+      },
+      "M1": {
+       "n_realisations": 150,
+       "n_only_true": 48,
+       "n_true_plus_false": 42,
+       "n_only_false": 29,
+       "n_none": 31
+      },
+      "M2": {
+       "n_realisations": 150,
+       "n_only_true": 4,
+       "n_true_plus_false": 16,
+       "n_only_false": 26,
+       "n_none": 104
+      },
+      "M2d": {
+       "n_realisations": 150,
+       "n_only_true": 30,
+       "n_true_plus_false": 15,
+       "n_only_false": 16,
+       "n_none": 89
+      },
+      "M2e": {
+       "n_realisations": 150,
+       "n_only_true": 31,
+       "n_true_plus_false": 11,
+       "n_only_false": 22,
+       "n_none": 86
+      }
+     },
+     "mixed": {
+      "U1": {
+       "n_realisations": 150,
+       "n_only_true": 18,
+       "n_true_plus_false": 25,
+       "n_only_false": 10,
+       "n_none": 97
+      },
+      "U2": {
+       "n_realisations": 150,
+       "n_only_true": 45,
+       "n_true_plus_false": 62,
+       "n_only_false": 7,
+       "n_none": 36
+      },
+      "U3": {
+       "n_realisations": 150,
+       "n_only_true": 37,
+       "n_true_plus_false": 6,
+       "n_only_false": 16,
+       "n_none": 91
+      },
+      "M1": {
+       "n_realisations": 150,
+       "n_only_true": 57,
+       "n_true_plus_false": 28,
+       "n_only_false": 20,
+       "n_none": 45
+      },
+      "M2": {
+       "n_realisations": 150,
+       "n_only_true": 1,
+       "n_true_plus_false": 16,
+       "n_only_false": 19,
+       "n_none": 114
+      },
+      "M2d": {
+       "n_realisations": 150,
+       "n_only_true": 23,
+       "n_true_plus_false": 6,
+       "n_only_false": 14,
+       "n_none": 107
+      },
+      "M2e": {
+       "n_realisations": 150,
+       "n_only_true": 19,
+       "n_true_plus_false": 6,
+       "n_only_false": 20,
+       "n_none": 105
+      }
+     },
+     "pure_pattern": {
+      "U1": {
+       "n_realisations": 150,
+       "n_only_true": 8,
+       "n_true_plus_false": 2,
+       "n_only_false": 7,
+       "n_none": 133
+      },
+      "U2": {
+       "n_realisations": 150,
+       "n_only_true": 36,
+       "n_true_plus_false": 13,
+       "n_only_false": 3,
+       "n_none": 98
+      },
+      "U3": {
+       "n_realisations": 150,
+       "n_only_true": 7,
+       "n_true_plus_false": 2,
+       "n_only_false": 9,
+       "n_none": 132
+      },
+      "M1": {
+       "n_realisations": 150,
+       "n_only_true": 27,
+       "n_true_plus_false": 9,
+       "n_only_false": 11,
+       "n_none": 103
+      },
+      "M2": {
+       "n_realisations": 150,
+       "n_only_true": 0,
+       "n_true_plus_false": 1,
+       "n_only_false": 12,
+       "n_none": 137
+      },
+      "M2d": {
+       "n_realisations": 150,
+       "n_only_true": 6,
+       "n_true_plus_false": 2,
+       "n_only_false": 9,
+       "n_none": 133
+      },
+      "M2e": {
+       "n_realisations": 150,
+       "n_only_true": 4,
+       "n_true_plus_false": 2,
+       "n_only_false": 10,
+       "n_none": 134
+      }
+     }
+    },
+    "eeg": {
+     "uniform": {
+      "U1": {
+       "n_realisations": 150,
+       "n_only_true": 4,
+       "n_true_plus_false": 67,
+       "n_only_false": 28,
+       "n_none": 51
+      },
+      "U2": {
+       "n_realisations": 150,
+       "n_only_true": 4,
+       "n_true_plus_false": 122,
+       "n_only_false": 12,
+       "n_none": 12
+      },
+      "U3": {
+       "n_realisations": 150,
+       "n_only_true": 14,
+       "n_true_plus_false": 36,
+       "n_only_false": 42,
+       "n_none": 58
+      },
+      "M1": {
+       "n_realisations": 150,
+       "n_only_true": 0,
+       "n_true_plus_false": 42,
+       "n_only_false": 86,
+       "n_none": 22
+      },
+      "M2": {
+       "n_realisations": 150,
+       "n_only_true": 5,
+       "n_true_plus_false": 26,
+       "n_only_false": 40,
+       "n_none": 79
+      },
+      "M2d": {
+       "n_realisations": 150,
+       "n_only_true": 13,
+       "n_true_plus_false": 19,
+       "n_only_false": 43,
+       "n_none": 75
+      },
+      "M2e": {
+       "n_realisations": 150,
+       "n_only_true": 12,
+       "n_true_plus_false": 24,
+       "n_only_false": 34,
+       "n_none": 80
+      }
+     },
+     "heterogeneous": {
+      "U1": {
+       "n_realisations": 150,
+       "n_only_true": 7,
+       "n_true_plus_false": 51,
+       "n_only_false": 24,
+       "n_none": 68
+      },
+      "U2": {
+       "n_realisations": 150,
+       "n_only_true": 4,
+       "n_true_plus_false": 113,
+       "n_only_false": 16,
+       "n_none": 17
+      },
+      "U3": {
+       "n_realisations": 150,
+       "n_only_true": 16,
+       "n_true_plus_false": 28,
+       "n_only_false": 37,
+       "n_none": 69
+      },
+      "M1": {
+       "n_realisations": 150,
+       "n_only_true": 4,
+       "n_true_plus_false": 37,
+       "n_only_false": 75,
+       "n_none": 34
+      },
+      "M2": {
+       "n_realisations": 150,
+       "n_only_true": 2,
+       "n_true_plus_false": 20,
+       "n_only_false": 29,
+       "n_none": 99
+      },
+      "M2d": {
+       "n_realisations": 150,
+       "n_only_true": 15,
+       "n_true_plus_false": 11,
+       "n_only_false": 32,
+       "n_none": 92
+      },
+      "M2e": {
+       "n_realisations": 150,
+       "n_only_true": 10,
+       "n_true_plus_false": 12,
+       "n_only_false": 29,
+       "n_none": 99
+      }
+     },
+     "mixed": {
+      "U1": {
+       "n_realisations": 150,
+       "n_only_true": 5,
+       "n_true_plus_false": 21,
+       "n_only_false": 16,
+       "n_none": 108
+      },
+      "U2": {
+       "n_realisations": 150,
+       "n_only_true": 3,
+       "n_true_plus_false": 67,
+       "n_only_false": 35,
+       "n_none": 45
+      },
+      "U3": {
+       "n_realisations": 150,
+       "n_only_true": 13,
+       "n_true_plus_false": 12,
+       "n_only_false": 23,
+       "n_none": 102
+      },
+      "M1": {
+       "n_realisations": 150,
+       "n_only_true": 7,
+       "n_true_plus_false": 18,
+       "n_only_false": 56,
+       "n_none": 69
+      },
+      "M2": {
+       "n_realisations": 150,
+       "n_only_true": 0,
+       "n_true_plus_false": 10,
+       "n_only_false": 19,
+       "n_none": 121
+      },
+      "M2d": {
+       "n_realisations": 150,
+       "n_only_true": 7,
+       "n_true_plus_false": 5,
+       "n_only_false": 19,
+       "n_none": 119
+      },
+      "M2e": {
+       "n_realisations": 150,
+       "n_only_true": 4,
+       "n_true_plus_false": 4,
+       "n_only_false": 22,
+       "n_none": 120
+      }
+     },
+     "pure_pattern": {
+      "U1": {
+       "n_realisations": 150,
+       "n_only_true": 2,
+       "n_true_plus_false": 0,
+       "n_only_false": 4,
+       "n_none": 144
+      },
+      "U2": {
+       "n_realisations": 150,
+       "n_only_true": 0,
+       "n_true_plus_false": 0,
+       "n_only_false": 11,
+       "n_none": 139
+      },
+      "U3": {
+       "n_realisations": 150,
+       "n_only_true": 0,
+       "n_true_plus_false": 0,
+       "n_only_false": 8,
+       "n_none": 142
+      },
+      "M1": {
+       "n_realisations": 150,
+       "n_only_true": 1,
+       "n_true_plus_false": 0,
+       "n_only_false": 12,
+       "n_none": 137
+      },
+      "M2": {
+       "n_realisations": 150,
+       "n_only_true": 0,
+       "n_true_plus_false": 0,
+       "n_only_false": 7,
+       "n_none": 143
+      },
+      "M2d": {
+       "n_realisations": 150,
+       "n_only_true": 0,
+       "n_true_plus_false": 0,
+       "n_only_false": 16,
+       "n_none": 134
+      },
+      "M2e": {
+       "n_realisations": 150,
+       "n_only_true": 1,
+       "n_true_plus_false": 0,
+       "n_only_false": 11,
+       "n_none": 138
+      }
+     }
+    }
+   },
+   "checks": "true-detection sums equal PANEL_FACTCHECK item2 (M1, U1 per code) and G2_DIGEST meg/eeg_levels_det_true.E2 (all seven methods)"
+  },
+  "c": {
+   "plotted": "Per-realisation paired difference in geodesic peak localisation error (method minus variance map U1), for correlation RSA (M1), full-normalisation crossnobis (M2), diagonal (M2d) and unnormalised (M2e) crossnobis; one dot per realisation in which both maps detected with an ipsilateral peak.",
+   "metric_definitions": {
+    "peak error": "geodesic distance (fsaverage white) from the map's peak vertex to the nearest patch vertex; contralateral peaks censored (excluded here)",
+    "difference": "method minus U1 on the same realisation; > 0 = method peak farther"
+   },
+   "conditions": "MEG, MNE, middle source energy (E2), all 4 codes and 6 patches, 20-mm searchlight",
+   "encodings": {
+    "filled dots": "IFG_15 realisations",
+    "black ring": "the 19 same-hemisphere H_Q1 pairs (M2 minus U1, mixed code), drawn in the M2-U1 column only; ring edge 1 pt, as in the key",
+    "black line + bar": "median and 95% CI (G2_DIGEST, bootstrap over pairs)"
+   },
+   "pair_counts": {
+    "M1": 209,
+    "M2": 95,
+    "M2d": 134,
+    "M2e": 136
+   },
+   "medians_mm": {
+    "M1": 0.0,
+    "M2": 13.5714,
+    "M2d": 0.0,
+    "M2e": 0.0
+   },
+   "ci95_mm": {
+    "M1": [
+     0.0,
+     0.0
+    ],
+    "M2": [
+     7.8811,
+     17.3075
+    ],
+    "M2d": [
+     0.0,
+     0.0
+    ],
+    "M2e": [
+     0.0,
+     0.0
+    ]
+   },
+   "computed_check": {
+    "M1": {
+     "n_pairs": 209,
+     "median_mm": 0.0,
+     "n_H_Q1_ringed": 0,
+     "n_IFG15_pairs": 75,
+     "dn_ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "M2": {
+     "n_pairs": 95,
+     "median_mm": 13.571365356445312,
+     "n_H_Q1_ringed": 19,
+     "n_IFG15_pairs": 61,
+     "dn_ci": [
+      7.8811,
+      17.3075
+     ]
+    },
+    "M2d": {
+     "n_pairs": 134,
+     "median_mm": 0.0,
+     "n_H_Q1_ringed": 0,
+     "n_IFG15_pairs": 71,
+     "dn_ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "M2e": {
+     "n_pairs": 136,
+     "median_mm": 0.0,
+     "n_H_Q1_ringed": 0,
+     "n_IFG15_pairs": 70,
+     "dn_ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "h_q1": {
+    "verdict": "Reversed",
+    "p_a_U1_less": 0.0004305138852218818,
+    "p_method": "one-sided Wilcoxon signed-rank; asymptotic normal approximation (scipy method='auto', zeros or ties with n = 21 > 13; 3 zeros, 2 tie groups); zero differences dropped (zero_method='wilcox', 3 of 21, n = 18); tie-corrected variance; no continuity correction (correction=False); scipy 1.16.2",
+    "median_diff_mm_ipsilateral": 11.377836227416992,
+    "n_ipsilateral_pairs": 19,
+    "n_both_detect": 21,
+    "n_zero_diff": 3
+   },
+   "legend_sentence_values": {
+    "dice_mean_det": {
+     "M1": 0.4153,
+     "U1": 0.1535,
+     "U3": 0.3807
+    },
+    "precision_median_det": {
+     "M1": 0.5714,
+     "U1": 0.75,
+     "U3": 0.75
+    },
+    "source": "G2_DIGEST meg_E2_by_code_method.all.<m>.{dice_mean_det,precision_median_det} (DV-B9, added after the pilot)"
+   },
+   "n_axis_texts": "n under each column = G2_DIGEST meg_E2_paired.all.<m>-U1.n_both_ipsi (recomputed here from fig2c_ple_meg.json and asserted equal)"
+  },
+  "d": {
+   "plotted": "Left-hemisphere lateral views (fsaverage inflated) of each method's group statistic map in the selected realisation (the one whose M2 peak error equals the cell median; fig2d_maps_meg.json rule) divided by that method's null-calibrated threshold (fig2d_maps_meg.npz '<cell>|selected|<method>' / fig2d_maps_meg.json cells/<cell>/thresholds/<method>, asserted equal to thresholds_meg.json).",
+   "selection_rule": "the realisation whose M2 geodesic PLE equals the cell median (lower median if R even; ties -> lowest r)",
+   "n_suprathreshold_vertices": {
+    "HG_15|uniform|E2|U1": 11,
+    "HG_15|uniform|E2|M1": 185,
+    "HG_15|uniform|E2|M2": 0,
+    "HG_15|uniform|E2|M2d": 43,
+    "HG_15|pure_pattern|E2|U1": 0,
+    "HG_15|pure_pattern|E2|M1": 0,
+    "HG_15|pure_pattern|E2|M2": 0,
+    "HG_15|pure_pattern|E2|M2d": 0,
+    "STG_15|uniform|E2|U1": 1,
+    "STG_15|uniform|E2|M1": 54,
+    "STG_15|uniform|E2|M2": 0,
+    "STG_15|uniform|E2|M2d": 0,
+    "STG_15|pure_pattern|E2|U1": 0,
+    "STG_15|pure_pattern|E2|M1": 1,
+    "STG_15|pure_pattern|E2|M2": 0,
+    "STG_15|pure_pattern|E2|M2d": 5
+   },
+   "conditions": "HG-15 and STG-15 only, pure pattern and uniform codes, MEG, MNE, middle source energy (E2), as exported (fig2d_maps_meg.json cells); IFG-15 has no exported map; methods U1, M1, M2, M2d (the other exported methods are not shown, per FIGURE_PLAN_FINAL)",
+   "encodings": {
+    "black outline": "truth region as stored in fig2d_maps_meg.npz '<cell>|truth' (group point-spread half-maximum region united with the morphed patch; sim_config outcomes/truth). This is the only point-spread information shown; no PSF map is drawn or computed.",
+    "white dashed outline": "ratio >= 1 (suprathreshold vertices of that realisation's map)",
+    "grey": "faces with fewer than 2 vertices with a value > 0 (see rendering)",
+    "grey row-label lines (M2 peak error)": "geodesic peak-location error of M2 in the selected realisation (the realisation at the cell's lower-median M2 peak error; fig2d_maps_meg.json cells/<cell>/selected_M2_ple_geo_mm); a peak in the right hemisphere is labelled 'contralateral' (stored as a sentinel distance, never printed)"
+   },
+   "colour_scale": {
+    "maps": [
+     0,
+     2.066287492509161
+    ],
+    "vmax_rule": "maximum ratio over all 16 method maps shown (data-derived)"
+   },
+   "n": "one realisation per cell (selected from 25); thresholds per method in fig2d_maps_meg.json",
+   "per_cell": {
+    "HG_15|uniform|E2": {
+     "selected_r": 20,
+     "n_realisations": 25,
+     "selected_M2_ple_geo_mm_shown_as": "69 mm",
+     "thresholds": {
+      "U1": 0.033679658174514765,
+      "F": 1.2655897736549377,
+      "U3": 0.01673195837065577,
+      "M1": 0.028238976560533046,
+      "M2": 0.06026792731136083,
+      "M2e": 0.062092476338148114,
+      "M2d": 0.06217140555381775
+     }
+    },
+    "HG_15|pure_pattern|E2": {
+     "selected_r": 0,
+     "n_realisations": 25,
+     "selected_M2_ple_geo_mm_shown_as": "contralateral",
+     "thresholds": {
+      "U1": 0.033679658174514765,
+      "F": 1.2655897736549377,
+      "U3": 0.01673195837065577,
+      "M1": 0.028238976560533046,
+      "M2": 0.06026792731136083,
+      "M2e": 0.062092476338148114,
+      "M2d": 0.06217140555381775
+     }
+    },
+    "STG_15|uniform|E2": {
+     "selected_r": 22,
+     "n_realisations": 25,
+     "selected_M2_ple_geo_mm_shown_as": "99 mm",
+     "thresholds": {
+      "U1": 0.033679658174514765,
+      "F": 1.2655897736549377,
+      "U3": 0.01673195837065577,
+      "M1": 0.028238976560533046,
+      "M2": 0.06026792731136083,
+      "M2e": 0.062092476338148114,
+      "M2d": 0.06217140555381775
+     }
+    },
+    "STG_15|pure_pattern|E2": {
+     "selected_r": 8,
+     "n_realisations": 25,
+     "selected_M2_ple_geo_mm_shown_as": "83 mm",
+     "thresholds": {
+      "U1": 0.033679658174514765,
+      "F": 1.2655897736549377,
+      "U3": 0.01673195837065577,
+      "M1": 0.028238976560533046,
+      "M2": 0.06026792731136083,
+      "M2e": 0.062092476338148114,
+      "M2d": 0.06217140555381775
+     }
+    }
+   },
+   "rendering": "flat per-face colour: a face is coloured when at least 2 of its 3 vertices are shown, with the mean of those shown vertices (the same rule that defines which faces an outline encloses), otherwise background grey; no interpolation; rasterised at 600 dpi inside the PDF",
+   "point_spread_source": "fig2d_maps_meg.npz '<cell>|truth' (stored v3 file; also holds '<cell>|psfmean', not drawn)"
+  }
+ },
+ "source_files": [
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/corrected_MEG_anatomical_geometry_v1/fsaverage-ico4-src.fif",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/lh.inflated",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/lh.sulc",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/rh.inflated",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/rh.sulc",
+  "figures/inputs/config_A.json",
+  "sim/code/sim_config.json",
+  "sim/qc/ssim_g3/G2_DIGEST_NUMBERS.json",
+  "sim/qc/ssim_g3/PANEL_FACTCHECK.json",
+  "sim/results/B0_inventory.json",
+  "sim/results/H_Q1_verdict.json",
+  "sim/results/cell_summary_eeg.json",
+  "sim/results/cell_summary_meg.json",
+  "sim/results/compute_plan.json",
+  "sim/results/fig2c_ple_meg.json",
+  "sim/results/fig2d_maps_meg.json",
+  "sim/results/fig2d_maps_meg.npz",
+  "sim/results/models.json",
+  "sim/results/snr_levels.json",
+  "sim/results/thresholds_meg.json"
+ ]
+}

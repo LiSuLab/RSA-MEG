@@ -1,0 +1,420 @@
+{
+  "meta": {
+    "subject": "E17",
+    "version": "olc",
+    "windows": [
+      [
+        -200,
+        -150
+      ],
+      [
+        -175,
+        -125
+      ],
+      [
+        -150,
+        -100
+      ],
+      [
+        -125,
+        -75
+      ],
+      [
+        -100,
+        -50
+      ],
+      [
+        -75,
+        -25
+      ],
+      [
+        -50,
+        0
+      ],
+      [
+        -25,
+        25
+      ],
+      [
+        0,
+        50
+      ],
+      [
+        25,
+        75
+      ],
+      [
+        50,
+        100
+      ],
+      [
+        75,
+        125
+      ],
+      [
+        100,
+        150
+      ],
+      [
+        125,
+        175
+      ],
+      [
+        150,
+        200
+      ],
+      [
+        175,
+        225
+      ],
+      [
+        200,
+        250
+      ],
+      [
+        225,
+        275
+      ],
+      [
+        250,
+        300
+      ],
+      [
+        275,
+        325
+      ],
+      [
+        300,
+        350
+      ],
+      [
+        325,
+        375
+      ],
+      [
+        350,
+        400
+      ],
+      [
+        375,
+        425
+      ],
+      [
+        400,
+        450
+      ],
+      [
+        425,
+        475
+      ],
+      [
+        450,
+        500
+      ],
+      [
+        475,
+        525
+      ],
+      [
+        500,
+        550
+      ],
+      [
+        525,
+        575
+      ],
+      [
+        550,
+        600
+      ]
+    ],
+    "radius_mm": 20.0,
+    "n_centres": 5124,
+    "theory_models": {
+      "C": {
+        "rdms": [
+          "C_L00",
+          "C_L01",
+          "C_L02",
+          "C_L03",
+          "C_L04",
+          "C_L05",
+          "C_L06",
+          "C_L07",
+          "C_L08",
+          "C_L09",
+          "C_L10",
+          "C_L11",
+          "C_L12"
+        ],
+        "extra_covariates": []
+      },
+      "D_q14": {
+        "rdms": [
+          "D_q14"
+        ],
+        "extra_covariates": [
+          "D_q14_prev",
+          "D_q14_next",
+          "D_q14_dsurp",
+          "SAMEWORD"
+        ]
+      },
+      "D_g12": {
+        "rdms": [
+          "D_g12"
+        ],
+        "extra_covariates": [
+          "D_g12_prev",
+          "D_g12_next",
+          "D_g12_dsurp",
+          "SAMEWORD"
+        ]
+      }
+    },
+    "qc_models": null,
+    "seconds": 490.94637799263,
+    "analysis_plan": {
+      "file": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/models/MODELS_FROZEN.json",
+      "md5": "8e6b0dd8611b5b3a7487f624fdc151c5",
+      "analysis_plan_frozen_utc": "2026-12-04T19:25:46.517766Z",
+      "version": 2
+    }
+  },
+  "provenance": {
+    "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/code/theory_source.py",
+    "script_md5": "3584721cdd80692eff1ee8debaa9d3a1",
+    "code_md5": {
+      "baselines.py": "05289576468e535bb294bd46966f128a",
+      "build_models.py": "1a3673bb35ea6ed278f326cbaf15b72c",
+      "c0_d7_ir075.py": "818896fe29aa3f35c345b3beca5dc4c3",
+      "c0_inventory.py": "6e17e01b5738bd7b6f01c17a76fa8b6e",
+      "c8_leakage.py": "421fcc84c547dbd65fc0901bdba69ea3",
+      "c8_wb.py": "88be498b93fa54075143cc263d2cc1f2",
+      "c8_wb_group.py": "d8db6d56c17f6a97085e561b7a3e52f9",
+      "c8_wb_seeds.py": "faf2979a17666fbc018abfe820382082",
+      "common.py": "c6beaa74709794360acfbb9cbee4a1eb",
+      "common_metric.py": "f35ef5070a4bd882b5ad01ca479740ad",
+      "d8_extract_hubert.py": "9901d930e63e83b8305d7f2eaa36fac3",
+      "d8_extract_llm.py": "67955a610528fe566f8757a511a9957a",
+      "d8_freeze_v2.py": "f3bb107b039e0bc4faa71c943d154875",
+      "eeg_iso_diagnostic.py": "bd24eb86650be7534498704308982d3c",
+      "epochs_v3.py": "a97bd0a00c095dd140cc35090e515f43",
+      "example_participant.py": "4abab0cee76f85ac01a00c5689981f3f",
+      "freeze_plan.py": "3102928bb795a7605ea9d39f5d034162",
+      "geometry.py": "9765d0ad5a98b893774be72e2ffed4c3",
+      "group_extras.py": "c4f4cd309558d1dfcd1abafe5bdbbcf1",
+      "group_real.py": "676790b99590f69c70875f6b7b127af0",
+      "model_layer.py": "f6eba7ef44bcda450d6d2bf917d8d4b3",
+      "overlap.py": "694685c050a39a2003592f9bebaacc27",
+      "projection.py": "3c50b3739ad26a0e903a8ee63cf411d5",
+      "qc_source_anatomy.py": "536011a278e70f5b7e9f01b97b85bb45",
+      "rsa_core.py": "e193ed4ad15f2086153ae3098a60cc9d",
+      "run_source.py": "8ceccdfcc54499ba79b52ebc23e22b99",
+      "run_subject.py": "337ee1a40a35a135d7e6609df9a6307d",
+      "sensor_extras.py": "425f2c536b7b550d65f2223d99b10cf7",
+      "smoke_test.py": "d10de7d6e6aecce76ae6ab37bbd292c2",
+      "stats_real.py": "f66d62ff0ae1321855430f4cea7a1f09",
+      "theory_c4.py": "9d73db136dabbd01e02432069ce4a406",
+      "theory_models.py": "e2e3b64a3cbf9f3bdd1c1d64c24257bf",
+      "theory_source.py": "3584721cdd80692eff1ee8debaa9d3a1",
+      "thsl_qc_compare.py": "822851b660757e46fb1b32cbaf58d461",
+      "config_real.json": "ad25cbae673449f00eaec46337415577"
+    },
+    "input_md5": {
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/cache/E17_megsrc_meta.npz": "62d222677d93947119f7b9a4b972958f",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/cache/E17_megsrc_olc.npy": "2db763579bf7913f33c564d6d76f351c",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/models/MODELS_FROZEN.json": "8e6b0dd8611b5b3a7487f624fdc151c5",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/models/models_frozen_v2.npz": "df8709c5b21a8166a01625319945e423"
+    },
+    "start_utc": "2026-12-04T19:59:27.351200Z",
+    "end_utc": "2026-12-04T20:07:44.637122Z",
+    "host": "Mac-Studio.local",
+    "n_workers": 1,
+    "python": "3.13.9",
+    "numpy": "2.3.3",
+    "pid": 77278,
+    "meta": {
+      "subject": "E17",
+      "version": "olc",
+      "windows": [
+        [
+          -200,
+          -150
+        ],
+        [
+          -175,
+          -125
+        ],
+        [
+          -150,
+          -100
+        ],
+        [
+          -125,
+          -75
+        ],
+        [
+          -100,
+          -50
+        ],
+        [
+          -75,
+          -25
+        ],
+        [
+          -50,
+          0
+        ],
+        [
+          -25,
+          25
+        ],
+        [
+          0,
+          50
+        ],
+        [
+          25,
+          75
+        ],
+        [
+          50,
+          100
+        ],
+        [
+          75,
+          125
+        ],
+        [
+          100,
+          150
+        ],
+        [
+          125,
+          175
+        ],
+        [
+          150,
+          200
+        ],
+        [
+          175,
+          225
+        ],
+        [
+          200,
+          250
+        ],
+        [
+          225,
+          275
+        ],
+        [
+          250,
+          300
+        ],
+        [
+          275,
+          325
+        ],
+        [
+          300,
+          350
+        ],
+        [
+          325,
+          375
+        ],
+        [
+          350,
+          400
+        ],
+        [
+          375,
+          425
+        ],
+        [
+          400,
+          450
+        ],
+        [
+          425,
+          475
+        ],
+        [
+          450,
+          500
+        ],
+        [
+          475,
+          525
+        ],
+        [
+          500,
+          550
+        ],
+        [
+          525,
+          575
+        ],
+        [
+          550,
+          600
+        ]
+      ],
+      "radius_mm": 20.0,
+      "n_centres": 5124,
+      "theory_models": {
+        "C": {
+          "rdms": [
+            "C_L00",
+            "C_L01",
+            "C_L02",
+            "C_L03",
+            "C_L04",
+            "C_L05",
+            "C_L06",
+            "C_L07",
+            "C_L08",
+            "C_L09",
+            "C_L10",
+            "C_L11",
+            "C_L12"
+          ],
+          "extra_covariates": []
+        },
+        "D_q14": {
+          "rdms": [
+            "D_q14"
+          ],
+          "extra_covariates": [
+            "D_q14_prev",
+            "D_q14_next",
+            "D_q14_dsurp",
+            "SAMEWORD"
+          ]
+        },
+        "D_g12": {
+          "rdms": [
+            "D_g12"
+          ],
+          "extra_covariates": [
+            "D_g12_prev",
+            "D_g12_next",
+            "D_g12_dsurp",
+            "SAMEWORD"
+          ]
+        }
+      },
+      "qc_models": null,
+      "seconds": 490.94637799263,
+      "analysis_plan": {
+        "file": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/models/MODELS_FROZEN.json",
+        "md5": "8e6b0dd8611b5b3a7487f624fdc151c5",
+        "analysis_plan_frozen_utc": "2026-12-04T19:25:46.517766Z",
+        "version": 2
+      }
+    }
+  }
+}

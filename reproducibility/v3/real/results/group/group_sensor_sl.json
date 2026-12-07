@@ -1,0 +1,477 @@
+{
+  "grad/A1/H1": {
+    "clusters": [
+      {
+        "sign": "positive",
+        "n_nodes": 58,
+        "nodes": [
+          36,
+          37,
+          40,
+          41,
+          42,
+          43,
+          46,
+          47,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          78,
+          79,
+          80,
+          81,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          106,
+          107,
+          166,
+          167,
+          182,
+          183,
+          196,
+          197,
+          202,
+          203
+        ],
+        "mass": 187.98574621453315,
+        "p_fwer": 0.00634765625
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 18,
+        "nodes": [
+          12,
+          13,
+          14,
+          15,
+          24,
+          25,
+          30,
+          31,
+          108,
+          109,
+          110,
+          111,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123
+        ],
+        "mass": 50.110827088725394,
+        "p_fwer": 0.0869140625
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          18,
+          19
+        ],
+        "mass": 6.2077603986340755,
+        "p_fwer": 0.5009765625
+      }
+    ],
+    "threshold_t": 2.200985160082949,
+    "n": 12,
+    "n_signs": 4096,
+    "kind": "exhaustive",
+    "subjects": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E9",
+      "E10",
+      "E11",
+      "E13",
+      "E14",
+      "E15",
+      "E17",
+      "E18"
+    ],
+    "n_channels": 204,
+    "radius_mm": 40.0,
+    "window_ms": [
+      50,
+      200
+    ],
+    "role": "Option B data display",
+    "test": "two-sided exhaustive sign-flip cluster mass over sensors (adjacency = 40 mm neighbourhood)"
+  },
+  "grad/B1/H2": {
+    "clusters": [
+      {
+        "sign": "negative",
+        "n_nodes": 4,
+        "nodes": [
+          192,
+          193,
+          194,
+          195
+        ],
+        "mass": -10.725932980377284,
+        "p_fwer": 0.4765625
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 2,
+        "nodes": [
+          120,
+          121
+        ],
+        "mass": -5.507434112363567,
+        "p_fwer": 0.76953125
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 2,
+        "nodes": [
+          166,
+          167
+        ],
+        "mass": -5.418538466943067,
+        "p_fwer": 0.78173828125
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 2,
+        "nodes": [
+          128,
+          129
+        ],
+        "mass": -4.723413600291037,
+        "p_fwer": 0.8974609375
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          48,
+          49
+        ],
+        "mass": 4.4919099798675015,
+        "p_fwer": 0.93798828125
+      }
+    ],
+    "threshold_t": 2.200985160082949,
+    "n": 12,
+    "n_signs": 4096,
+    "kind": "exhaustive",
+    "subjects": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E9",
+      "E10",
+      "E11",
+      "E13",
+      "E14",
+      "E15",
+      "E17",
+      "E18"
+    ],
+    "n_channels": 204,
+    "radius_mm": 40.0,
+    "window_ms": [
+      100,
+      250
+    ],
+    "role": "Option B data display",
+    "test": "two-sided exhaustive sign-flip cluster mass over sensors (adjacency = 40 mm neighbourhood)"
+  },
+  "eeg/A1/H1": {
+    "clusters": [
+      {
+        "sign": "positive",
+        "n_nodes": 7,
+        "nodes": [
+          0,
+          41,
+          42,
+          52,
+          53,
+          54,
+          61
+        ],
+        "mass": 20.85665773650296,
+        "p_fwer": 0.0703125
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          34,
+          35
+        ],
+        "mass": 6.021557395603455,
+        "p_fwer": 0.3671875
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          25,
+          26
+        ],
+        "mass": 5.047488656202114,
+        "p_fwer": 0.4765625
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          56
+        ],
+        "mass": 3.512600878416144,
+        "p_fwer": 0.5859375
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          29
+        ],
+        "mass": 2.5799597888469044,
+        "p_fwer": 0.7578125
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          49
+        ],
+        "mass": 2.6015623055443364,
+        "p_fwer": 0.7578125
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          32
+        ],
+        "mass": 2.4962220129043016,
+        "p_fwer": 0.7890625
+      }
+    ],
+    "threshold_t": 2.3646242515927844,
+    "n": 8,
+    "n_signs": 256,
+    "kind": "exhaustive",
+    "subjects": [
+      "E1",
+      "E6",
+      "E7",
+      "E9",
+      "E10",
+      "E11",
+      "E13",
+      "E18"
+    ],
+    "n_channels": 64,
+    "radius_mm": 40.0,
+    "window_ms": [
+      50,
+      200
+    ],
+    "role": "Option B data display; EEG descriptive",
+    "test": "two-sided exhaustive sign-flip cluster mass over sensors (adjacency = 40 mm neighbourhood)"
+  },
+  "eeg/B1/H2": {
+    "clusters": [
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          53
+        ],
+        "mass": 2.6808712908423433,
+        "p_fwer": 0.7890625
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          14
+        ],
+        "mass": 2.404235195062855,
+        "p_fwer": 0.875
+      }
+    ],
+    "threshold_t": 2.3646242515927844,
+    "n": 8,
+    "n_signs": 256,
+    "kind": "exhaustive",
+    "subjects": [
+      "E1",
+      "E6",
+      "E7",
+      "E9",
+      "E10",
+      "E11",
+      "E13",
+      "E18"
+    ],
+    "n_channels": 64,
+    "radius_mm": 40.0,
+    "window_ms": [
+      100,
+      250
+    ],
+    "role": "Option B data display; EEG descriptive",
+    "test": "two-sided exhaustive sign-flip cluster mass over sensors (adjacency = 40 mm neighbourhood)"
+  },
+  "provenance": {
+    "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/code/group_real.py",
+    "script_md5": "676790b99590f69c70875f6b7b127af0",
+    "code_md5": {
+      "baselines.py": "05289576468e535bb294bd46966f128a",
+      "build_models.py": "1a3673bb35ea6ed278f326cbaf15b72c",
+      "c0_d7_ir075.py": "818896fe29aa3f35c345b3beca5dc4c3",
+      "c0_inventory.py": "6e17e01b5738bd7b6f01c17a76fa8b6e",
+      "c8_leakage.py": "421fcc84c547dbd65fc0901bdba69ea3",
+      "c8_wb.py": "88be498b93fa54075143cc263d2cc1f2",
+      "c8_wb_group.py": "d8db6d56c17f6a97085e561b7a3e52f9",
+      "c8_wb_seeds.py": "faf2979a17666fbc018abfe820382082",
+      "common.py": "c6beaa74709794360acfbb9cbee4a1eb",
+      "common_metric.py": "f35ef5070a4bd882b5ad01ca479740ad",
+      "d8_extract_hubert.py": "9901d930e63e83b8305d7f2eaa36fac3",
+      "d8_extract_llm.py": "67955a610528fe566f8757a511a9957a",
+      "d8_freeze_v2.py": "f3bb107b039e0bc4faa71c943d154875",
+      "eeg_iso_diagnostic.py": "bd24eb86650be7534498704308982d3c",
+      "epochs_v3.py": "a97bd0a00c095dd140cc35090e515f43",
+      "example_participant.py": "4abab0cee76f85ac01a00c5689981f3f",
+      "freeze_plan.py": "3102928bb795a7605ea9d39f5d034162",
+      "geometry.py": "9765d0ad5a98b893774be72e2ffed4c3",
+      "group_extras.py": "c4f4cd309558d1dfcd1abafe5bdbbcf1",
+      "group_real.py": "676790b99590f69c70875f6b7b127af0",
+      "model_layer.py": "f6eba7ef44bcda450d6d2bf917d8d4b3",
+      "overlap.py": "694685c050a39a2003592f9bebaacc27",
+      "projection.py": "3c50b3739ad26a0e903a8ee63cf411d5",
+      "qc_source_anatomy.py": "536011a278e70f5b7e9f01b97b85bb45",
+      "rsa_core.py": "e193ed4ad15f2086153ae3098a60cc9d",
+      "run_source.py": "8ceccdfcc54499ba79b52ebc23e22b99",
+      "run_subject.py": "337ee1a40a35a135d7e6609df9a6307d",
+      "sensor_extras.py": "425f2c536b7b550d65f2223d99b10cf7",
+      "smoke_test.py": "d10de7d6e6aecce76ae6ab37bbd292c2",
+      "stats_real.py": "f66d62ff0ae1321855430f4cea7a1f09",
+      "theory_c4.py": "9d73db136dabbd01e02432069ce4a406",
+      "theory_models.py": "e2e3b64a3cbf9f3bdd1c1d64c24257bf",
+      "theory_source.py": "3584721cdd80692eff1ee8debaa9d3a1",
+      "thsl_qc_compare.py": "822851b660757e46fb1b32cbaf58d461",
+      "config_real.json": "ad25cbae673449f00eaec46337415577"
+    },
+    "input_md5": {
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/models/models_frozen.npz": "eee04df1ca4133af09970ff5f33f54fb",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/models/pinned/MODELS_FROZEN_plan_v1.json": "3b0a17559bfaa8a08696f86be1504351",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E10_commonmetric_eeg.npz": "e2c773a63e3429ce9613cd400756d78b",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E10_commonmetric_grad.npz": "e28e85e0d144232fb22407dd5180f6fe",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E10_eegsource.npz": "7791137fca36f98a81e83be9353e146c",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E10_megsource.npz": "7c0adfdc64479d5459e8be9c7ff78704",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E10_sensor.npz": "1d1cece2fdbe32d0e8f3fe8e6f887ad0",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E10_sensorextras.npz": "903adf60390e97a0e9679238c874f5dc",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E11_commonmetric_eeg.npz": "711cb1c0a6073b52b5a8bbc3de3f619b",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E11_commonmetric_grad.npz": "9a62ff128d32cf3d1d1780718ea8e662",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E11_eegsource.npz": "a3c1a431f6fe52377ca61d67f1928ed7",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E11_sensor.npz": "4960f4505c3b14e45406a298da8a4585",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E11_sensorextras.npz": "49a848d559ddb3441244062bb9875649",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E13_commonmetric_eeg.npz": "abdf2d05f947a1e5162cd2e3f85f0b6b",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E13_commonmetric_grad.npz": "be5c253765f630069ef1b6a418cd570c",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E13_sensor.npz": "3db49730bac6b247524f917150dc93da",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E13_sensorextras.npz": "38e80e05b6fb04e01e4b41a3a729be43",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E14_commonmetric_grad.npz": "0ba560713e992005e1082436c5007027",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E14_megsource.npz": "26abef825a20a74b8199a474e4bc1b66",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E14_sensor.npz": "01ad2979f239b39e84bf2183ea105fee",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E14_sensorextras.npz": "5e03cfd15eafca4b6809a89e2823d3a7",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E15_commonmetric_grad.npz": "c6cd35ce860eb2d69525d10e927527b0",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E15_megsource.npz": "c39e1a9bf45e227a54a07abf93c9abdf",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E15_sensor.npz": "60e7063e730d9dd816699b2a4e531520",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E15_sensorextras.npz": "a539493ca09035a3d01dab64343a8097",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E17_commonmetric_grad.npz": "715a4e4bbd8aaaff142e3eda3809d3ac",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E17_megsource.npz": "c02a46c49bb56c42dd863204c04ecab1",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E17_sensor.npz": "c7a2a992a9a363e1311195f5fe42ae8a",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E17_sensorextras.npz": "940d8f4fa57a70fa2738575c84901aab",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E18_commonmetric_eeg.npz": "3da7fc5588f9d51984e5d4e3e0330276",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E18_commonmetric_grad.npz": "ce6cafc0aec983725a2f206080884474",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E18_eegsource.npz": "24f365311e472a177903627016f4cbb2",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E18_megsource.npz": "7f4a4ac46ccb2d20760d68615f8fd95d",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E18_sensor.npz": "dd06ea708870a964459eb671ec42c749",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E18_sensorextras.npz": "8ef20eaf9322ed6f8050c0913207c4dd",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E1_commonmetric_eeg.npz": "cf2a899a10a157c55acd9d7934646261",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E1_commonmetric_grad.npz": "7ecf15ccb8366df9306621ead192aeeb",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E1_sensor.npz": "f228c0025fe0c18fb649946d11b7725c",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E1_sensorextras.npz": "930e9aff9701920d62836f79aa48da06",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E2_commonmetric_grad.npz": "fe331fb7e9020229068f97fbe9528fc6",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E2_megsource.npz": "4d4a5499e90cde822c31f3673a7fc76e",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E2_sensor.npz": "8af7ca53f1fe8e2989b172b8d5c5f7b2",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E2_sensorextras.npz": "c54c193e7f8366f4410e910b7a402356",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E3_commonmetric_grad.npz": "52ee751956aef90a60cd46763cf63861",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E3_megsource.npz": "18d14fa7900fd1ed7dfe7507bfc14a6e",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E3_sensor.npz": "c8ee05e2bb5a0cda2f7709331f08df5c",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E3_sensorextras.npz": "1310d0d3e55365861d32ab05cc43b516",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E4_commonmetric_grad.npz": "c6e2b527e0dd293c25ea109807b88630",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E4_megsource.npz": "7772d1760c06d51277cee84dd006581b",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E4_sensor.npz": "032781a4587e80de05a09b5dadfb99cd",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E4_sensorextras.npz": "fe4ee3a727a9aae16a028133e704a134",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E6_commonmetric_eeg.npz": "7fed72d7962d0161caaa0fa6cd6ab5f2",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E6_eegsource.npz": "366061790905004306dc0431b7e136db",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E6_sensor.npz": "876358104f78ba92647c34b8a241d950",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E6_sensorextras.npz": "60db2c37ea88d6316664093d35a24e21",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E7_commonmetric_eeg.npz": "70f5fbefff57d84f0a73ccc9ad8a2a9f",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E7_sensor.npz": "f95b0d212d71af3f753e2525d0bee12c",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E7_sensorextras.npz": "1ca24dcc17e948f7362722fb554228b4",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_commonmetric_eeg.npz": "1a670bbeea6a54c08f5fc12554adffaf",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_commonmetric_eeg_SMOKE.npz": "a6ac221358e910c86208ec2d693bd4e4",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_commonmetric_grad.npz": "edca7d75e0a6e3f48ab8445aa6aa5a8d",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_commonmetric_grad_SMOKE.npz": "ac8ec8d708c694e1b337ffbe07f91532",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_eegsource.npz": "112a7d4f88770b1720ccc35af5209b9d",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_eegsource_SMOKE.npz": "3191c774f3cada1eb58cd4f6f122d9a2",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_megsource.npz": "80e34f55cb92fca28c6ade0c9214d3be",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_megsource_SMOKE.npz": "2150f99e18ee6609f792c5b7e6035144",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_sensor.npz": "155fc0f5f12ffcd272564317f59b435f",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_sensor_SMOKE.npz": "32980e4aed96ba89cd67ec3e9f941652",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_sensorextras.npz": "6f3cb0e0e834d39b173d1f60dbcb97a7",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_sensorextras_SMOKE.npz": "aae2e3c8e2821db06f3acbeea2a39157"
+    },
+    "start_utc": "2026-12-04T19:45:11.379597Z",
+    "end_utc": "2026-12-04T19:45:13.165673Z",
+    "host": "Mac-Studio.local",
+    "n_workers": 1,
+    "python": "3.13.9",
+    "numpy": "2.3.3",
+    "pid": 73199
+  }
+}

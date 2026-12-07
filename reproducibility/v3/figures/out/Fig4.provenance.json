@@ -1,0 +1,190 @@
+{
+ "figure": "Fig4",
+ "outputs": {
+  "Fig4.pdf": "ecc545b3ef3b1fe836e717a14c1e917e",
+  "Fig4.png": "fbb41d700f9994edb5c488a8efd33dcf"
+ },
+ "size_mm": [
+  180.0,
+  138.0
+ ],
+ "png_dpi": 300,
+ "pdf_raster_dpi_for_rasterized_layers": 600,
+ "pattern_codes": {
+  "a": "L",
+  "b": "D",
+  "c": "I",
+  "d": "A"
+ },
+ "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/figures/code/fig4.py",
+ "script_md5": "2ddb9f75565e98216d70b4c655ac7a78",
+ "figlib": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/figures/code/figlib.py",
+ "figlib_md5": "fff5103bb0c9bad2f5ee51f4c9494c40",
+ "inputs_md5": {
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/group/group_sensor.json": "33ec88c8de83fcd31ae4216fe7405789",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/group/group_source.json": "ad5baed91ca31ca57690a9c818b89279",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/C0_inventory.json": "2a3bc135301a56074f02bac9dcc7bfe0",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/figures/inputs/config_A.json": "5eebb3218cffed1983852cb74da36159",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/group/sensor_searchlight_and_topo.npz": "8658a8b99a1f3eb5594d3a7b5b3ecd61",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/group/group_sensor_sl.json": "58ae8a59627586eb55e3ade88da6cd36"
+ },
+ "key_ledger": [
+  {
+   "panel": "a",
+   "shown_as": "0.05",
+   "value": 0.05,
+   "file": "figures/inputs/config_A.json",
+   "field": "stats/alpha/value",
+   "derivation": "manuscript cfg token {{cfg:stats/alpha/value}} (source local_integrity/config_A.json, copy in figures/inputs)"
+  },
+  {
+   "panel": "b",
+   "shown_as": "p = 1/4,096",
+   "value": 0.000244140625,
+   "file": "real/results/group/group_sensor.json",
+   "field": "hypotheses/H1/olc/crossnobis/p_one_sided"
+  },
+  {
+   "panel": "b",
+   "shown_as": "12/12",
+   "value": [
+    12,
+    12
+   ],
+   "file": "real/results/group/group_sensor.json",
+   "field": "hypotheses/H1/olc/crossnobis/per_subject (count > 0)"
+  },
+  {
+   "panel": "b",
+   "shown_as": "p = 0.00098",
+   "value": 0.0009765625,
+   "file": "real/results/group/group_sensor.json",
+   "field": "hypotheses/H1/olc/correlation/p_one_sided"
+  },
+  {
+   "panel": "b",
+   "shown_as": "11/12",
+   "value": [
+    11,
+    12
+   ],
+   "file": "real/results/group/group_sensor.json",
+   "field": "hypotheses/H1/olc/correlation/per_subject (count > 0)"
+  },
+  {
+   "panel": "b",
+   "shown_as": "p = 0.83",
+   "value": 0.829833984375,
+   "file": "real/results/group/group_sensor.json",
+   "field": "hypotheses/H2/olc/crossnobis/p_one_sided"
+  },
+  {
+   "panel": "b",
+   "shown_as": "3/12",
+   "value": [
+    3,
+    12
+   ],
+   "file": "real/results/group/group_sensor.json",
+   "field": "hypotheses/H2/olc/crossnobis/per_subject (count > 0)"
+  },
+  {
+   "panel": "b",
+   "shown_as": "p = 1/4,096",
+   "value": 0.000244140625,
+   "file": "real/results/group/group_sensor.json",
+   "field": "hypotheses/H2/olc/correlation/p_one_sided"
+  },
+  {
+   "panel": "b",
+   "shown_as": "12/12",
+   "value": [
+    12,
+    12
+   ],
+   "file": "real/results/group/group_sensor.json",
+   "field": "hypotheses/H2/olc/correlation/per_subject (count > 0)"
+  },
+  {
+   "panel": "c",
+   "shown_as": "7–8",
+   "value": [
+    7,
+    8
+   ],
+   "file": "real/results/C0_inventory.json",
+   "field": "members/<repetition_curve H1/k8 subjects>/v3_single_playback/reps_per_word_meg/{min,max}"
+  },
+  {
+   "panel": "c",
+   "shown_as": "95% CI",
+   "value": 0.95,
+   "file": "figures/inputs/config_A.json",
+   "field": "stats/ci_level/value",
+   "derivation": "manuscript cfg token {{cfg:stats/ci_level/value}}"
+  },
+  {
+   "panel": "c",
+   "shown_as": "0.025",
+   "value": 0.025,
+   "file": "real/results/group/group_sensor.json",
+   "field": "hypotheses/H1/olc/crossnobis/alpha"
+  },
+  {
+   "panel": "c",
+   "shown_as": "draws",
+   "value": 20,
+   "file": "real/results/group/group_sensor.json",
+   "field": "repetition_curve/H1/k2/n_draws (caption fact)"
+  },
+  {
+   "panel": "d",
+   "shown_as": "0.05",
+   "value": 0.05,
+   "file": "figures/inputs/config_A.json",
+   "field": "stats/alpha/value",
+   "derivation": "manuscript cfg token {{cfg:stats/alpha/value}} (source local_integrity/config_A.json, copy in figures/inputs)"
+  },
+  {
+   "panel": "d",
+   "shown_as": "−0.038/0/0.038",
+   "value": 0.03858702629804611,
+   "file": "real/results/group/sensor_searchlight_and_topo.npz",
+   "field": "ssl__grad__A1_H1__mean: colour limit = max |mean|; end ticks truncated to 2 significant digits"
+  },
+  {
+   "panel": "d",
+   "shown_as": "58",
+   "value": 58,
+   "file": "real/results/group/group_sensor_sl.json",
+   "field": "grad/A1/H1/clusters[*]/n_nodes"
+  },
+  {
+   "panel": "d",
+   "shown_as": "p = 0.0063",
+   "value": 0.00634765625,
+   "file": "real/results/group/group_sensor_sl.json",
+   "field": "grad/A1/H1/clusters[*]/p_fwer"
+  }
+ ],
+ "n_annotated_numbers": 17,
+ "layout_checks": {
+  "text_overlaps": [],
+  "outside_figure": [],
+  "text_below_min_pt": [],
+  "mathtext_scripts": [],
+  "lines_below_min_pt": []
+ },
+ "notes": [],
+ "started": "2026-12-06T23:34:44+0800",
+ "finished": "2026-12-06T23:34:45+0800",
+ "host": "Mac-Studio.local",
+ "python": "3.13.9",
+ "numpy": "2.3.3",
+ "matplotlib": "3.10.6",
+ "thread_caps": {
+  "OMP_NUM_THREADS": "4",
+  "OPENBLAS_NUM_THREADS": "4",
+  "VECLIB_MAXIMUM_THREADS": "4"
+ }
+}

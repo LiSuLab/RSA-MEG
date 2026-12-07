@@ -1,0 +1,59 @@
+{
+ "frozen_utc": "2026-12-04T16:00:48+00:00",
+ "reason": "DV-B11a (orchestrator decision): stop-rule round-2 nulls restricted to the round-1 failing gate keys (maxima only); config fwer_stop_rule / round2_null_content; run_sim keys_only, evaluate thresholds_round2, g2_run_all --round2-failed; dry run on pilot nulls passed; no G2 data exist",
+ "config_md5": "7b1b72eb40c85c6149c917b68e05850a",
+ "code_md5": {
+  "run_sim.py": "c45a39f3d17ccfd04412739366584cd9",
+  "simlib/common.py": "bde09ef4a0fc6182db09020e9be67e32",
+  "simlib/generator.py": "06c292dc5eb61b02553cc8345073a6d0",
+  "simlib/methods.py": "85b05b76bf03c0b97fb02904fa756937",
+  "simlib/stats.py": "755aae524128a2ed6960d58988b8b87c",
+  "simlib/geometry.py": "d6fa1492e4aba8f125c48dcadbadeec4",
+  "simlib/api.py": "795e09d08ad63aedccd1b2dd0c254a2f",
+  "run_job.sh": "95df95feeba346d8ecd57f1912ee91cc",
+  "g2_run_all.sh": "affac9c384b1190658eb0ec734dbb5c1"
+ },
+ "eval_code_md5_at_freeze_not_checked": {
+  "evaluate.py": "a20aeb5378db07cae4b29f01348a3024",
+  "hq1_verdict.py": "705f6d08dbf9ba7f7d0227de90642b5d",
+  "q2_pareto.py": "f47c76f2d8a2d02196eb1c1925144baa",
+  "g2_evaluate.sh": "0688e0cc119439373268be3e6aec088e"
+ },
+ "inputs_md5": {
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/snr_levels.json": "ccb5e7ddbec3a77b73ea2e16df77d416",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/models.json": "a40f2985b50a3fd398d1ab52b310dec7",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/compute_plan.json": "a137fbcbb4050fc1bdfa9e5917edccc1",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/B0_inventory.json": "1758f19b991baed57fce957a7a63720e",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/group.npz": "6dee3daad52940974027d2fe4f75e7a9",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/fsbase.npz": "dfb114d57ba7e25054540c66f7e1e47b",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/hm_E1_meg.npz": "fdf1b9fa74358e3d8e8b3e524c7a5558",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/hm_E2_meg.npz": "c7f4f2cc7c19bebad9250b792c06ab82",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/hm_E3_meg.npz": "da0a10c6a606c82efb6217801d9b7f82",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/hm_E4_meg.npz": "5dcb8c1c52cf64c4c34d427cf3cfedb0",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/hm_E5_meg.npz": "7e1da1b1af01f623c316bf949a105fe4",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/hm_E9_meg.npz": "eb89c620d2e164a8292e32977d73e227",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/hm_E10_meg.npz": "1e96dec27bf0ba4e4dc19715f29781f8",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/hm_E14_meg.npz": "ac6ac45c8495f9f2ecfcd664cfe44299",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/hm_E15_meg.npz": "6ebf0650800c5b925503266e83c4fc9b",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/hm_E17_meg.npz": "901558cbeef829ee6fcbfd97929e7991",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/hm_E18_meg.npz": "69746913ff02965a19624d5313ce8bf8",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/hm_E1_eeg.npz": "4d69a1b5e9c2a0a4939542db689c7f9d",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/hm_E6_eeg.npz": "84e666d5ab9a1d537160dcd0cba617fe",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/hm_E9_eeg.npz": "47cf4bd7eec59144ab2d7d3b965e33a2",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/hm_E10_eeg.npz": "cf2571b1ef03726732b4bc6e4e4f4a9b",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/hm_E11_eeg.npz": "bbc660560539950f6117ba69db0ceba3",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/hm_E18_eeg.npz": "26dd199f7f19a986d11f4cad39cf62e6"
+ },
+ "history": [
+  {
+   "frozen_utc": "2026-12-04T15:49:11+00:00",
+   "config_md5": "6a07cda9408544013063e8810e09f399",
+   "reason": "G1 round 2 (A1-A6, DV-B8..B11)"
+  },
+  {
+   "frozen_utc": "2026-12-04T15:49:26+00:00",
+   "config_md5": "6a07cda9408544013063e8810e09f399",
+   "reason": "models.json regenerated under the final config md5 6a07cda9 (only the FWER gate-rule text changed since 8b5943fc; weights identical); no G2 data exist"
+  }
+ ]
+}

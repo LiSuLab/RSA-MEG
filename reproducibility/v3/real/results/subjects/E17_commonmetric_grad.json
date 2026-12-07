@@ -1,0 +1,199 @@
+{
+  "meta": {
+    "subject": "E17",
+    "type": "grad",
+    "methods": [
+      "u1_H1",
+      "u1_H2",
+      "F_H1",
+      "F_H2",
+      "regr_A1_H1",
+      "regr_B1_H2",
+      "gfp_A1_H1",
+      "gfp_B1_H2",
+      "rsa_crossnobis_A1_H1",
+      "rsa_crossnobis_B1_H2",
+      "rsa_correlation_A1_H1",
+      "rsa_correlation_B1_H2",
+      "decoding_a1pc_H1",
+      "decoding_manner_H2"
+    ],
+    "n_perm": 1000,
+    "seed": 20261231,
+    "permutation": "per-playback word-type block relabelling of the epochs that preserves the observed presence mask (DV-C13; same permutations for every method)",
+    "permutation_scheme": "DV-C13",
+    "n_rejected_cells": 14,
+    "windows": {
+      "H1": [
+        50,
+        200
+      ],
+      "H2": [
+        100,
+        250
+      ]
+    },
+    "analysis_plan": {
+      "file": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/models/pinned/MODELS_FROZEN_plan_v1.json",
+      "md5": "3b0a17559bfaa8a08696f86be1504351",
+      "analysis_plan_frozen_utc": "2026-12-04T15:46:44.577777Z",
+      "version": 1
+    },
+    "seconds_observed": 1.0171771049499512,
+    "seconds_per_perm": 0.9985136241912842,
+    "z": {
+      "u1_H1": 6.180865285459685,
+      "u1_H2": 6.809675961587075,
+      "F_H1": 6.19135103634886,
+      "F_H2": 7.14108774410297,
+      "regr_A1_H1": 0.5371016186800763,
+      "regr_B1_H2": -0.18650544605540126,
+      "gfp_A1_H1": -1.2717815119638802,
+      "gfp_B1_H2": -0.3305497723919576,
+      "rsa_crossnobis_A1_H1": 0.35030669547078547,
+      "rsa_crossnobis_B1_H2": -0.6464683584139136,
+      "rsa_correlation_A1_H1": 0.14656547304854603,
+      "rsa_correlation_B1_H2": -0.06518717453016472,
+      "decoding_a1pc_H1": 0.3750771237865744,
+      "decoding_manner_H2": -0.7157608630623415
+    },
+    "observed": {
+      "u1_H1": 0.028843980414671733,
+      "u1_H2": 0.030056122466769808,
+      "F_H1": 1.21912269152562,
+      "F_H2": 1.2397254811672958,
+      "regr_A1_H1": -0.02614730749403965,
+      "regr_B1_H2": -0.057524139635748886,
+      "gfp_A1_H1": -0.040057478906026074,
+      "gfp_B1_H2": -0.003997322661542504,
+      "rsa_crossnobis_A1_H1": 0.005593346712632013,
+      "rsa_crossnobis_B1_H2": -0.01754492216162499,
+      "rsa_correlation_A1_H1": 0.004153613821448375,
+      "rsa_correlation_B1_H2": 0.0015338517013063272,
+      "decoding_a1pc_H1": -0.03203016609866065,
+      "decoding_manner_H2": -0.040692640692640704
+    }
+  },
+  "provenance": {
+    "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/code/common_metric.py",
+    "script_md5": "f35ef5070a4bd882b5ad01ca479740ad",
+    "code_md5": {
+      "baselines.py": "05289576468e535bb294bd46966f128a",
+      "build_models.py": "1a3673bb35ea6ed278f326cbaf15b72c",
+      "c0_d7_ir075.py": "818896fe29aa3f35c345b3beca5dc4c3",
+      "c0_inventory.py": "6e17e01b5738bd7b6f01c17a76fa8b6e",
+      "c8_leakage.py": "421fcc84c547dbd65fc0901bdba69ea3",
+      "common.py": "c6beaa74709794360acfbb9cbee4a1eb",
+      "common_metric.py": "f35ef5070a4bd882b5ad01ca479740ad",
+      "d8_extract_hubert.py": "9901d930e63e83b8305d7f2eaa36fac3",
+      "d8_extract_llm.py": "67955a610528fe566f8757a511a9957a",
+      "d8_freeze_v2.py": "f3bb107b039e0bc4faa71c943d154875",
+      "eeg_iso_diagnostic.py": "bd24eb86650be7534498704308982d3c",
+      "epochs_v3.py": "a97bd0a00c095dd140cc35090e515f43",
+      "example_participant.py": "4abab0cee76f85ac01a00c5689981f3f",
+      "freeze_plan.py": "3102928bb795a7605ea9d39f5d034162",
+      "geometry.py": "9765d0ad5a98b893774be72e2ffed4c3",
+      "group_extras.py": "c4f4cd309558d1dfcd1abafe5bdbbcf1",
+      "group_real.py": "676790b99590f69c70875f6b7b127af0",
+      "model_layer.py": "f6eba7ef44bcda450d6d2bf917d8d4b3",
+      "overlap.py": "694685c050a39a2003592f9bebaacc27",
+      "projection.py": "3c50b3739ad26a0e903a8ee63cf411d5",
+      "qc_source_anatomy.py": "536011a278e70f5b7e9f01b97b85bb45",
+      "rsa_core.py": "e193ed4ad15f2086153ae3098a60cc9d",
+      "run_source.py": "8ceccdfcc54499ba79b52ebc23e22b99",
+      "run_subject.py": "337ee1a40a35a135d7e6609df9a6307d",
+      "sensor_extras.py": "425f2c536b7b550d65f2223d99b10cf7",
+      "smoke_test.py": "d10de7d6e6aecce76ae6ab37bbd292c2",
+      "stats_real.py": "f66d62ff0ae1321855430f4cea7a1f09",
+      "theory_models.py": "e2e3b64a3cbf9f3bdd1c1d64c24257bf",
+      "config_real.json": "ad25cbae673449f00eaec46337415577"
+    },
+    "input_md5": {
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/cache/E17_epochs.npz": "080300f1618afbae6fdd943060baefe3",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/models/models_frozen.npz": "eee04df1ca4133af09970ff5f33f54fb",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/models/pinned/MODELS_FROZEN_plan_v1.json": "3b0a17559bfaa8a08696f86be1504351"
+    },
+    "start_utc": "2026-12-04T18:44:23.908750Z",
+    "end_utc": "2026-12-04T19:01:04.991498Z",
+    "host": "Mac-Studio.local",
+    "n_workers": 1,
+    "python": "3.13.9",
+    "numpy": "2.3.3",
+    "pid": 56616,
+    "meta": {
+      "subject": "E17",
+      "type": "grad",
+      "methods": [
+        "u1_H1",
+        "u1_H2",
+        "F_H1",
+        "F_H2",
+        "regr_A1_H1",
+        "regr_B1_H2",
+        "gfp_A1_H1",
+        "gfp_B1_H2",
+        "rsa_crossnobis_A1_H1",
+        "rsa_crossnobis_B1_H2",
+        "rsa_correlation_A1_H1",
+        "rsa_correlation_B1_H2",
+        "decoding_a1pc_H1",
+        "decoding_manner_H2"
+      ],
+      "n_perm": 1000,
+      "seed": 20261231,
+      "permutation": "per-playback word-type block relabelling of the epochs that preserves the observed presence mask (DV-C13; same permutations for every method)",
+      "permutation_scheme": "DV-C13",
+      "n_rejected_cells": 14,
+      "windows": {
+        "H1": [
+          50,
+          200
+        ],
+        "H2": [
+          100,
+          250
+        ]
+      },
+      "analysis_plan": {
+        "file": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/models/pinned/MODELS_FROZEN_plan_v1.json",
+        "md5": "3b0a17559bfaa8a08696f86be1504351",
+        "analysis_plan_frozen_utc": "2026-12-04T15:46:44.577777Z",
+        "version": 1
+      },
+      "seconds_observed": 1.0171771049499512,
+      "seconds_per_perm": 0.9985136241912842,
+      "z": {
+        "u1_H1": 6.180865285459685,
+        "u1_H2": 6.809675961587075,
+        "F_H1": 6.19135103634886,
+        "F_H2": 7.14108774410297,
+        "regr_A1_H1": 0.5371016186800763,
+        "regr_B1_H2": -0.18650544605540126,
+        "gfp_A1_H1": -1.2717815119638802,
+        "gfp_B1_H2": -0.3305497723919576,
+        "rsa_crossnobis_A1_H1": 0.35030669547078547,
+        "rsa_crossnobis_B1_H2": -0.6464683584139136,
+        "rsa_correlation_A1_H1": 0.14656547304854603,
+        "rsa_correlation_B1_H2": -0.06518717453016472,
+        "decoding_a1pc_H1": 0.3750771237865744,
+        "decoding_manner_H2": -0.7157608630623415
+      },
+      "observed": {
+        "u1_H1": 0.028843980414671733,
+        "u1_H2": 0.030056122466769808,
+        "F_H1": 1.21912269152562,
+        "F_H2": 1.2397254811672958,
+        "regr_A1_H1": -0.02614730749403965,
+        "regr_B1_H2": -0.057524139635748886,
+        "gfp_A1_H1": -0.040057478906026074,
+        "gfp_B1_H2": -0.003997322661542504,
+        "rsa_crossnobis_A1_H1": 0.005593346712632013,
+        "rsa_crossnobis_B1_H2": -0.01754492216162499,
+        "rsa_correlation_A1_H1": 0.004153613821448375,
+        "rsa_correlation_B1_H2": 0.0015338517013063272,
+        "decoding_a1pc_H1": -0.03203016609866065,
+        "decoding_manner_H2": -0.040692640692640704
+      }
+    }
+  }
+}

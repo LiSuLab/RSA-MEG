@@ -1,0 +1,262 @@
+{
+ "_description": "W-A analysis parameters and layout constants. Plotting/table scripts read every non-layout constant from here (spec R1). Each entry cites its origin.",
+ "stats": {
+  "cluster_forming_threshold_abs_t": {
+   "value": 2.0,
+   "origin": "v2_05 sign_flip_cluster_1d default t_thresh=2.0 (l.84); kept so v3 two-sided re-tests are comparable with the stored v2 one-sided clusters"
+  },
+  "max_exhaustive_sign_vectors": {
+   "value": 10000,
+   "origin": "spec R6: all 2^N combinations when 2^N <= 10,000"
+  },
+  "n_random_sign_vectors": {
+   "value": 10000,
+   "origin": "only used if 2^N > 10,000 (never the case for N <= 13)"
+  },
+  "alpha": {
+   "value": 0.05,
+   "origin": "conventional two-sided alpha used by v2 and spec"
+  },
+  "ci_level": {
+   "value": 0.95,
+   "origin": "spec 4.4: 95% CIs"
+  },
+  "mde_power": {
+   "value": 0.8,
+   "origin": "conventional power for the minimum detectable effect (spec 4.4 asks for an MDE, level not stated)"
+  }
+ },
+ "layout": {
+  "double_column_width_mm": 174,
+  "mm_per_inch": 25.4,
+  "font_family": [
+   "Arial",
+   "Helvetica",
+   "DejaVu Sans"
+  ],
+  "font_size_pt": {
+   "small": 7,
+   "normal": 8,
+   "title": 9
+  },
+  "dpi_png": 300,
+  "okabe_ito": {
+   "black": "#000000",
+   "orange": "#E69F00",
+   "sky_blue": "#56B4E9",
+   "bluish_green": "#009E73",
+   "yellow": "#F0E442",
+   "blue": "#0072B2",
+   "vermillion": "#D55E00",
+   "reddish_purple": "#CC79A7"
+  },
+  "method_colours": {
+   "univariate": "#D55E00",
+   "same_neighbourhood_univariate": "#E69F00",
+   "rsa_correlation": "#56B4E9",
+   "rsa_crossnobis": "#0072B2",
+   "decoding": "#009E73",
+   "gfp_rdm": "#CC79A7"
+  },
+  "line_width_pt": 0.8,
+  "same_word_dot_colour": "#FFFFFF",
+  "fig1a_height_mm": 84,
+  "fig2a_height_mm": 88,
+  "figS1_height_mm": 60,
+  "sequential_cmap": "cividis",
+  "diverging_cmap_ends": [
+   "#0072B2",
+   "#FFFFFF",
+   "#D55E00"
+  ],
+  "box_fill_alpha": 0.12,
+  "same_word_dot_edge": "#000000",
+  "same_word_dot_size_pt2": 4,
+  "family_line_colour": "#FFFFFF",
+  "family_line_width_pt": 0.6,
+  "percentile_ticks": [
+   0,
+   25,
+   50,
+   75,
+   100
+  ],
+  "neutral_colours": {
+   "stream_real_data": "#000000",
+   "stream_simulation": "#666666",
+   "generator_box_edge": "#000000",
+   "question_badge_fill": "#F0E442",
+   "question_badge_edge": "#000000",
+   "figure_title": "#000000",
+   "_origin": "REVIEW_A_G3 FIX-13: schematic streams, boxes, badges and titles use colours that are not in method_colours, so that each method colour keeps one meaning across the paper; Okabe-Ito yellow is the only palette colour not assigned to a method."
+  }
+ },
+ "schematic": {
+  "_description": "Design parameters quoted from the frozen spec, used only as text in the schematic figures (Fig 1a, Fig 2a). Not results.",
+  "n_conditions": {
+   "value": 64,
+   "origin": "V3_EXECUTION_SPEC.md 3.2"
+  },
+  "n_repetitions_main": {
+   "value": 8,
+   "origin": "V3_EXECUTION_SPEC.md 3.2"
+  },
+  "feature_dim": {
+   "value": 8,
+   "origin": "V3_EXECUTION_SPEC.md 3.2 (f_c in R^8, drawn once from N(0, I))"
+  },
+  "sites": {
+   "value": [
+    "HG",
+    "lateral STG",
+    "IFG"
+   ],
+   "origin": "V3_EXECUTION_SPEC.md 3.2"
+  },
+  "patch_radii_mm": {
+   "value": [
+    5,
+    15
+   ],
+   "origin": "V3_EXECUTION_SPEC.md 3.2"
+  },
+  "hetero_gain_mean": {
+   "value": 1,
+   "origin": "V3_EXECUTION_SPEC.md 3.2 a_v ~ |N(1, 0.5^2)|"
+  },
+  "hetero_gain_sd": {
+   "value": 0.5,
+   "origin": "V3_EXECUTION_SPEC.md 3.2 a_v ~ |N(1, 0.5^2)|"
+  },
+  "mixed_weights": {
+   "value": [
+    0.5,
+    0.5
+   ],
+   "origin": "V3_EXECUTION_SPEC.md 3.2 mixed = 0.5 uniform + 0.5 pattern, energy-matched"
+  },
+  "n_background_dipoles": {
+   "value": 500,
+   "origin": "V3_EXECUTION_SPEC.md 3.2"
+  },
+  "transform_jitter": {
+   "value": {
+    "translation_mm": 4,
+    "rotation_deg": 2
+   },
+   "origin": "V3_EXECUTION_SPEC.md 3.2"
+  },
+  "n_energy_levels": {
+   "value": 3,
+   "origin": "V3_EXECUTION_SPEC.md 3.2 primary amplitude convention"
+  },
+  "two_source_weak_energy_ratio": {
+   "value": 0.5,
+   "origin": "V3_EXECUTION_SPEC.md 3.7"
+  },
+  "misspec_weights": {
+   "value": {
+    "true": 0.6,
+    "independent": 0.8
+   },
+   "origin": "V3_EXECUTION_SPEC.md 3.7"
+  },
+  "misspec_target_rho": {
+   "value": 0.5,
+   "origin": "V3_EXECUTION_SPEC.md 3.7 (achieved rho is reported, not assumed)"
+  },
+  "searchlight_radius_mm": {
+   "value": 20,
+   "origin": "V3_EXECUTION_SPEC.md 3.3"
+  },
+  "n_realisations": {
+   "value": 25,
+   "origin": "V3_EXECUTION_SPEC.md 3.2"
+  },
+  "n_null_groups": {
+   "value": 500,
+   "origin": "V3_EXECUTION_SPEC.md 3.4 (plus 500 validation groups)"
+  },
+  "fwer_validation_bounds": {
+   "value": [
+    0.03,
+    0.07
+   ],
+   "origin": "V3_EXECUTION_SPEC.md 3.4"
+  },
+  "q2_radii_mm": {
+   "value": [
+    10,
+    15,
+    20,
+    25,
+    35
+   ],
+   "origin": "V3_EXECUTION_SPEC.md 3.8"
+  },
+  "epoch_ms": {
+   "value": [
+    -200,
+    600
+   ],
+   "origin": "V3_EXECUTION_SPEC.md 4.3"
+  },
+  "cohort_n": {
+   "value": {
+    "MEG sensor": 12,
+    "MEG source": 9,
+    "EEG sensor": 8,
+    "EEG source": 5
+   },
+   "origin": "V3_EXECUTION_SPEC.md D4"
+  },
+  "glyph": {
+   "value": {
+    "n_sources_drawn": 9,
+    "n_conditions_drawn": 3,
+    "pattern_cycles": [
+     1,
+     2,
+     3
+    ],
+    "pattern_phase_frac": [
+     0.0,
+     0.25,
+     0.6
+    ],
+    "condition_drive": [
+     1.0,
+     -0.6,
+     0.3
+    ]
+   },
+   "origin": "layout only: deterministic illustrative glyph intensities for Fig 2a (no random numbers, not data)"
+  },
+  "n_listenings": {
+   "value": null,
+   "status": "pending W-C C0 (repetitions per word per participant actually analysed)",
+   "origin": "REVIEW_A_G3 FIX-6: the earlier value 8 described the dataset design (plan RSA_MEEG_修改方案_20261204.md §4), not the analysed runs (v2 analysed 2-4 runs per participant, v2_05 l.281-290). Fig 1a shows a placeholder until C0 reports the count."
+  },
+  "rsa_window": {
+   "value": {
+    "width_ms": 50,
+    "step_ms": 25
+   },
+   "origin": "V3_EXECUTION_SPEC.md 4.4"
+  },
+  "h1_window_ms": {
+   "value": [
+    50,
+    200
+   ],
+   "origin": "V3_EXECUTION_SPEC.md 4.4 H1 (A1 at MEG gradiometers)"
+  },
+  "h2_window_ms": {
+   "value": [
+    100,
+    250
+   ],
+   "origin": "V3_EXECUTION_SPEC.md 4.4 H2 (B1 at MEG gradiometers)"
+  }
+ }
+}

@@ -1,0 +1,889 @@
+{
+ "figure": "Fig5",
+ "pattern_codes": {
+  "a": "L",
+  "b": "D",
+  "c": "M"
+ },
+ "panels": {
+  "a": {
+   "plotted": "Gradiometer time courses (overlap-corrected, 50-ms windows plotted at their centres) of each method's group-mean evidence +/- 1 SEM across listeners: RSA partial rho with crossnobis and correlation distance, feature (encoding) regression r minus its permutation-null mean, decoding score minus null (A1: ridge r on A1 PCs; B1: manner balanced accuracy minus chance minus null), and the GFP-RDM partial rho; top row A1 (H1 window shaded), bottom row B1 (H2 window shaded). Right: model-free U1 (split-half covariance, mean +/- SEM) and mean per-channel F (descriptive, no SEM, no test).",
+   "n": 12,
+   "encodings": {
+    "colour": "method (one colour per method; M2 green, M1 blue, U2 violet, decoding red, GFP grey, U1 orange, F dark grey)",
+    "bars": "two-sided sign-flip cluster-mass clusters with FWER p < 0.05; one bar per cluster (spans that touch or overlap are split at the midpoint with a gap); filled = positive, open = negative"
+   },
+   "note": "each facet has its own y-axis (different units)",
+   "per_facet": {
+    "H1|rsa_cn": {
+     "source": "group_sensor.json:time_courses_meg/olc/grad/prho_crossnobis_A1",
+     "n": 12,
+     "n_signs": 4096,
+     "clusters_drawn": [
+      {
+       "index": 0,
+       "sign": "positive",
+       "start_ms": 100,
+       "end_ms": 275,
+       "drawn_from_ms": 100,
+       "drawn_to_ms": 275,
+       "p_fwer": 0.00244140625,
+       "style": "filled bar"
+      }
+     ],
+     "role": null
+    },
+    "H1|rsa_corr": {
+     "source": "group_sensor.json:time_courses_meg/olc/grad/prho_correlation_A1",
+     "n": 12,
+     "n_signs": 4096,
+     "clusters_drawn": [
+      {
+       "index": 0,
+       "sign": "positive",
+       "start_ms": 100,
+       "end_ms": 300,
+       "drawn_from_ms": 100,
+       "drawn_to_ms": 286.3414634146341,
+       "p_fwer": 0.00244140625,
+       "style": "filled bar"
+      },
+      {
+       "index": 1,
+       "sign": "positive",
+       "start_ms": 300,
+       "end_ms": 400,
+       "drawn_from_ms": 313.6585365853659,
+       "drawn_to_ms": 400,
+       "p_fwer": 0.01904296875,
+       "style": "filled bar"
+      }
+     ],
+     "role": null
+    },
+    "H1|regr": {
+     "source": "group_sensor.json:baselines_and_decoding/grad/regr_A1_r_minus_null",
+     "n": 12,
+     "n_signs": 4096,
+     "clusters_drawn": [
+      {
+       "index": 1,
+       "sign": "positive",
+       "start_ms": 50,
+       "end_ms": 300,
+       "drawn_from_ms": 50,
+       "drawn_to_ms": 300,
+       "p_fwer": 0.00048828125,
+       "style": "filled bar"
+      }
+     ],
+     "role": "primary decoding statistic: observed minus the participant permutation-null mean (empirical chance)"
+    },
+    "H1|dec": {
+     "source": "group_sensor.json:baselines_and_decoding/grad/a1pc_ridge_r_minus_null",
+     "n": 12,
+     "n_signs": 4096,
+     "clusters_drawn": [
+      {
+       "index": 0,
+       "sign": "positive",
+       "start_ms": 75,
+       "end_ms": 250,
+       "drawn_from_ms": 75,
+       "drawn_to_ms": 250,
+       "p_fwer": 0.00048828125,
+       "style": "filled bar"
+      }
+     ],
+     "role": "primary decoding statistic: observed minus the participant permutation-null mean (empirical chance)"
+    },
+    "H1|gfp": {
+     "source": "group_sensor.json:baselines_and_decoding/grad/gfp_prho_A1",
+     "n": 12,
+     "n_signs": 4096,
+     "clusters_drawn": [],
+     "role": null
+    },
+    "H2|rsa_cn": {
+     "source": "group_sensor.json:time_courses_meg/olc/grad/prho_crossnobis_B1",
+     "n": 12,
+     "n_signs": 4096,
+     "clusters_drawn": [],
+     "role": null
+    },
+    "H2|rsa_corr": {
+     "source": "group_sensor.json:time_courses_meg/olc/grad/prho_correlation_B1",
+     "n": 12,
+     "n_signs": 4096,
+     "clusters_drawn": [
+      {
+       "index": 0,
+       "sign": "positive",
+       "start_ms": 125,
+       "end_ms": 225,
+       "drawn_from_ms": 125,
+       "drawn_to_ms": 225,
+       "p_fwer": 0.0048828125,
+       "style": "filled bar"
+      },
+      {
+       "index": 2,
+       "sign": "positive",
+       "start_ms": 525,
+       "end_ms": 600,
+       "drawn_from_ms": 525,
+       "drawn_to_ms": 600,
+       "p_fwer": 0.04638671875,
+       "style": "filled bar"
+      }
+     ],
+     "role": null
+    },
+    "H2|regr": {
+     "source": "group_sensor.json:baselines_and_decoding/grad/regr_B1_r_minus_null",
+     "n": 12,
+     "n_signs": 4096,
+     "clusters_drawn": [
+      {
+       "index": 0,
+       "sign": "positive",
+       "start_ms": 125,
+       "end_ms": 200,
+       "drawn_from_ms": 125,
+       "drawn_to_ms": 200,
+       "p_fwer": 0.041015625,
+       "style": "filled bar"
+      }
+     ],
+     "role": "primary decoding statistic: observed minus the participant permutation-null mean (empirical chance)"
+    },
+    "H2|dec": {
+     "source": "group_sensor.json:baselines_and_decoding/grad/manner_bacc_minus_chance_minus_null",
+     "n": 12,
+     "n_signs": 4096,
+     "clusters_drawn": [
+      {
+       "index": 4,
+       "sign": "negative",
+       "start_ms": 275,
+       "end_ms": 350,
+       "drawn_from_ms": 275,
+       "drawn_to_ms": 350,
+       "p_fwer": 0.01953125,
+       "style": "open bar"
+      }
+     ],
+     "role": "primary decoding statistic: observed minus the participant permutation-null mean (empirical chance)"
+    },
+    "H2|gfp": {
+     "source": "group_sensor.json:baselines_and_decoding/grad/gfp_prho_B1",
+     "n": 12,
+     "n_signs": 4096,
+     "clusters_drawn": [],
+     "role": null
+    },
+    "grad/u1_real": {
+     "source": "group_sensor.json:baselines_and_decoding/grad/u1_real",
+     "clusters_drawn": [
+      {
+       "index": 0,
+       "sign": "positive",
+       "start_ms": -200,
+       "end_ms": 600,
+       "drawn_from_ms": -200,
+       "drawn_to_ms": 600,
+       "p_fwer": 0.00048828125,
+       "style": "filled bar"
+      }
+     ],
+     "descriptive": false
+    },
+    "grad/anova_F": {
+     "source": "group_sensor.json:baselines_and_decoding/grad/anova_F",
+     "clusters_drawn": [],
+     "descriptive": true
+    }
+   }
+  },
+  "b": {
+   "plotted": "Each listener's z score per method (rows) on a common permutation scale: z = (observed - null mean) / null SD, the null built from the same per-playback word-type block relabelling for every method (DV-C7/DV-C13); thick vertical bar = mean over listeners. Columns: covariate set, gradiometers, EEG. Model rows share one z axis; model-free U1 and F sit in a separate facet with their own z axis.",
+   "n": {
+    "grad": 12,
+    "eeg": 8
+   },
+   "subjects": {
+    "grad": [
+     "E1",
+     "E2",
+     "E3",
+     "E4",
+     "E9",
+     "E10",
+     "E11",
+     "E13",
+     "E14",
+     "E15",
+     "E17",
+     "E18"
+    ],
+    "eeg": [
+     "E1",
+     "E6",
+     "E7",
+     "E9",
+     "E10",
+     "E11",
+     "E13",
+     "E18"
+    ]
+   },
+   "n_perm": {
+    "grad": 1000,
+    "eeg": 1000
+   },
+   "role": "Fig 3b common metric (descriptive); z = (obs - null mean) / null SD per participant",
+   "permutation": "per-playback word-type block relabelling of the epochs; the same permutations for every method (DV-C7)",
+   "z_means": {
+    "grad": {
+     "rsa_crossnobis_A1_H1": {
+      "z_mean": 0.8262900200826121,
+      "n": 12,
+      "n_positive": 12,
+      "covariates": "5 RDMs"
+     },
+     "rsa_crossnobis_B1_H2": {
+      "z_mean": -0.21695382941006544,
+      "n": 12,
+      "n_positive": 3,
+      "covariates": "5 RDMs"
+     },
+     "rsa_correlation_A1_H1": {
+      "z_mean": 1.0807293501754562,
+      "n": 12,
+      "n_positive": 11,
+      "covariates": "5 RDMs"
+     },
+     "rsa_correlation_B1_H2": {
+      "z_mean": 1.2172296692257498,
+      "n": 12,
+      "n_positive": 11,
+      "covariates": "5 RDMs"
+     },
+     "regr_A1_H1": {
+      "z_mean": 1.4793213035388018,
+      "n": 12,
+      "n_positive": 12,
+      "covariates": "none"
+     },
+     "regr_B1_H2": {
+      "z_mean": 0.8478594828838283,
+      "n": 12,
+      "n_positive": 9,
+      "covariates": "none"
+     },
+     "decoding_a1pc_H1": {
+      "z_mean": 1.1982742845773087,
+      "n": 12,
+      "n_positive": 12,
+      "covariates": "none"
+     },
+     "decoding_manner_H2": {
+      "z_mean": 0.068915200926374,
+      "n": 12,
+      "n_positive": 7,
+      "covariates": "none"
+     },
+     "gfp_A1_H1": {
+      "z_mean": 0.1453687404178884,
+      "n": 12,
+      "n_positive": 7,
+      "covariates": "5 RDMs"
+     },
+     "gfp_B1_H2": {
+      "z_mean": -0.208136076647529,
+      "n": 12,
+      "n_positive": 4,
+      "covariates": "5 RDMs"
+     },
+     "u1_H1": {
+      "z_mean": 15.07662016559147,
+      "n": 12,
+      "n_positive": 12,
+      "covariates": "none"
+     },
+     "u1_H2": {
+      "z_mean": 15.16311537981636,
+      "n": 12,
+      "n_positive": 12,
+      "covariates": "none"
+     },
+     "F_H1": {
+      "z_mean": 15.248118107069365,
+      "n": 12,
+      "n_positive": 12,
+      "covariates": "none"
+     },
+     "F_H2": {
+      "z_mean": 15.34324706607923,
+      "n": 12,
+      "n_positive": 12,
+      "covariates": "none"
+     }
+    },
+    "eeg": {
+     "rsa_crossnobis_A1_H1": {
+      "z_mean": 0.6455222781700533,
+      "n": 8,
+      "n_positive": 6,
+      "covariates": "5 RDMs"
+     },
+     "rsa_crossnobis_B1_H2": {
+      "z_mean": 0.060051947554790076,
+      "n": 8,
+      "n_positive": 5,
+      "covariates": "5 RDMs"
+     },
+     "rsa_correlation_A1_H1": {
+      "z_mean": 0.32565491794849755,
+      "n": 8,
+      "n_positive": 5,
+      "covariates": "5 RDMs"
+     },
+     "rsa_correlation_B1_H2": {
+      "z_mean": 0.9842978776136218,
+      "n": 8,
+      "n_positive": 6,
+      "covariates": "5 RDMs"
+     },
+     "regr_A1_H1": {
+      "z_mean": 0.12071233132467724,
+      "n": 8,
+      "n_positive": 4,
+      "covariates": "none"
+     },
+     "regr_B1_H2": {
+      "z_mean": 1.3022890148546824,
+      "n": 8,
+      "n_positive": 6,
+      "covariates": "none"
+     },
+     "decoding_a1pc_H1": {
+      "z_mean": 0.8615478587384615,
+      "n": 8,
+      "n_positive": 6,
+      "covariates": "none"
+     },
+     "decoding_manner_H2": {
+      "z_mean": 0.8176381388326213,
+      "n": 8,
+      "n_positive": 6,
+      "covariates": "none"
+     },
+     "gfp_A1_H1": {
+      "z_mean": 0.11606158805070566,
+      "n": 8,
+      "n_positive": 4,
+      "covariates": "5 RDMs"
+     },
+     "gfp_B1_H2": {
+      "z_mean": 0.5891711832770847,
+      "n": 8,
+      "n_positive": 7,
+      "covariates": "5 RDMs"
+     },
+     "u1_H1": {
+      "z_mean": 5.413019221745533,
+      "n": 8,
+      "n_positive": 8,
+      "covariates": "none"
+     },
+     "u1_H2": {
+      "z_mean": 5.948824664734022,
+      "n": 8,
+      "n_positive": 8,
+      "covariates": "none"
+     },
+     "F_H1": {
+      "z_mean": 5.611698851398436,
+      "n": 8,
+      "n_positive": 8,
+      "covariates": "none"
+     },
+     "F_H2": {
+      "z_mean": 6.085471060159943,
+      "n": 8,
+      "n_positive": 8,
+      "covariates": "none"
+     }
+    }
+   },
+   "covariate_set_column": {
+    "RSA (both distances) and GFP-RDM": "the frozen covariate RDMs (partial Spearman rho; MODELS_FROZEN.json analysis_plan/covariates)",
+    "feature regression, decoding": "none",
+    "U1, F": "none (model-free)"
+   },
+   "descriptive": "gradiometers and EEG both descriptive (group_fig3b.json role)"
+  },
+  "c": {
+   "plotted": "Group-mean partial rho (gradiometers, overlap-corrected) of each HuBERT-base hidden layer (rows 0-12) per window, for crossnobis (top) and correlation (bottom) distance; the strip above each matrix is the A1 model on the same colour scale.",
+   "model": "HuBERT-base English (facebook/hubert-base-ls960 @ dba3bb02), hidden states 0-12",
+   "colour_limit": 0.051242743158610625,
+   "encodings": {
+    "black rectangles": "two-sided sign-flip cluster-mass clusters with FWER p < 0.05 for that layer (or A1)",
+    "colour": "diverging, centred at 0"
+   },
+   "clusters": {
+    "crossnobis": [
+     {
+      "layer": "C_L00",
+      "sign": "positive",
+      "start_ms": 250,
+      "end_ms": 400,
+      "p_fwer": 0.00244140625
+     },
+     {
+      "layer": "C_L01",
+      "sign": "positive",
+      "start_ms": 250,
+      "end_ms": 400,
+      "p_fwer": 0.00244140625
+     },
+     {
+      "layer": "C_L02",
+      "sign": "positive",
+      "start_ms": 250,
+      "end_ms": 375,
+      "p_fwer": 0.01220703125
+     },
+     {
+      "layer": "C_L03",
+      "sign": "positive",
+      "start_ms": 475,
+      "end_ms": 575,
+      "p_fwer": 0.0283203125
+     },
+     {
+      "layer": "C_L04",
+      "sign": "positive",
+      "start_ms": 75,
+      "end_ms": 175,
+      "p_fwer": 0.0048828125
+     },
+     {
+      "layer": "C_L04",
+      "sign": "positive",
+      "start_ms": 450,
+      "end_ms": 575,
+      "p_fwer": 0.01220703125
+     },
+     {
+      "layer": "C_L05",
+      "sign": "positive",
+      "start_ms": 75,
+      "end_ms": 175,
+      "p_fwer": 0.00830078125
+     },
+     {
+      "layer": "C_L05",
+      "sign": "positive",
+      "start_ms": 275,
+      "end_ms": 375,
+      "p_fwer": 0.01318359375
+     },
+     {
+      "layer": "C_L07",
+      "sign": "positive",
+      "start_ms": 75,
+      "end_ms": 200,
+      "p_fwer": 0.02685546875
+     },
+     {
+      "layer": "C_L07",
+      "sign": "positive",
+      "start_ms": 225,
+      "end_ms": 350,
+      "p_fwer": 0.02001953125
+     },
+     {
+      "layer": "C_L08",
+      "sign": "positive",
+      "start_ms": 75,
+      "end_ms": 200,
+      "p_fwer": 0.00244140625
+     },
+     {
+      "layer": "C_L08",
+      "sign": "positive",
+      "start_ms": 250,
+      "end_ms": 400,
+      "p_fwer": 0.00244140625
+     },
+     {
+      "layer": "C_L09",
+      "sign": "positive",
+      "start_ms": 250,
+      "end_ms": 350,
+      "p_fwer": 0.02587890625
+     },
+     {
+      "layer": "C_L09",
+      "sign": "positive",
+      "start_ms": 450,
+      "end_ms": 550,
+      "p_fwer": 0.044921875
+     },
+     {
+      "layer": "C_L10",
+      "sign": "positive",
+      "start_ms": 75,
+      "end_ms": 175,
+      "p_fwer": 0.03369140625
+     },
+     {
+      "layer": "C_L10",
+      "sign": "positive",
+      "start_ms": 250,
+      "end_ms": 350,
+      "p_fwer": 0.00390625
+     },
+     {
+      "layer": "C_L11",
+      "sign": "positive",
+      "start_ms": 250,
+      "end_ms": 350,
+      "p_fwer": 0.0048828125
+     },
+     {
+      "layer": "C_L12",
+      "sign": "positive",
+      "start_ms": 225,
+      "end_ms": 325,
+      "p_fwer": 0.033203125
+     }
+    ],
+    "correlation": [
+     {
+      "layer": "C_L00",
+      "sign": "positive",
+      "start_ms": 200,
+      "end_ms": 375,
+      "p_fwer": 0.00048828125
+     },
+     {
+      "layer": "C_L01",
+      "sign": "positive",
+      "start_ms": 100,
+      "end_ms": 200,
+      "p_fwer": 0.04931640625
+     },
+     {
+      "layer": "C_L01",
+      "sign": "positive",
+      "start_ms": 200,
+      "end_ms": 600,
+      "p_fwer": 0.00048828125
+     },
+     {
+      "layer": "C_L02",
+      "sign": "positive",
+      "start_ms": 150,
+      "end_ms": 375,
+      "p_fwer": 0.00048828125
+     },
+     {
+      "layer": "C_L02",
+      "sign": "positive",
+      "start_ms": 425,
+      "end_ms": 600,
+      "p_fwer": 0.0029296875
+     },
+     {
+      "layer": "C_L03",
+      "sign": "positive",
+      "start_ms": 475,
+      "end_ms": 600,
+      "p_fwer": 0.0009765625
+     },
+     {
+      "layer": "C_L04",
+      "sign": "positive",
+      "start_ms": 250,
+      "end_ms": 400,
+      "p_fwer": 0.017578125
+     },
+     {
+      "layer": "C_L04",
+      "sign": "positive",
+      "start_ms": 425,
+      "end_ms": 600,
+      "p_fwer": 0.00048828125
+     },
+     {
+      "layer": "C_L05",
+      "sign": "positive",
+      "start_ms": 75,
+      "end_ms": 175,
+      "p_fwer": 0.04541015625
+     },
+     {
+      "layer": "C_L05",
+      "sign": "positive",
+      "start_ms": 250,
+      "end_ms": 375,
+      "p_fwer": 0.03466796875
+     },
+     {
+      "layer": "C_L05",
+      "sign": "positive",
+      "start_ms": 425,
+      "end_ms": 600,
+      "p_fwer": 0.00146484375
+     },
+     {
+      "layer": "C_L06",
+      "sign": "positive",
+      "start_ms": 225,
+      "end_ms": 350,
+      "p_fwer": 0.0146484375
+     },
+     {
+      "layer": "C_L06",
+      "sign": "positive",
+      "start_ms": 475,
+      "end_ms": 600,
+      "p_fwer": 0.0087890625
+     },
+     {
+      "layer": "C_L07",
+      "sign": "positive",
+      "start_ms": 75,
+      "end_ms": 200,
+      "p_fwer": 0.015625
+     },
+     {
+      "layer": "C_L07",
+      "sign": "positive",
+      "start_ms": 425,
+      "end_ms": 550,
+      "p_fwer": 0.017578125
+     },
+     {
+      "layer": "C_L08",
+      "sign": "positive",
+      "start_ms": 50,
+      "end_ms": 175,
+      "p_fwer": 0.0048828125
+     },
+     {
+      "layer": "C_L08",
+      "sign": "positive",
+      "start_ms": 275,
+      "end_ms": 375,
+      "p_fwer": 0.0458984375
+     },
+     {
+      "layer": "C_L09",
+      "sign": "positive",
+      "start_ms": 425,
+      "end_ms": 550,
+      "p_fwer": 0.00927734375
+     },
+     {
+      "layer": "C_L10",
+      "sign": "positive",
+      "start_ms": 75,
+      "end_ms": 200,
+      "p_fwer": 0.01220703125
+     },
+     {
+      "layer": "C_L10",
+      "sign": "positive",
+      "start_ms": 250,
+      "end_ms": 350,
+      "p_fwer": 0.02294921875
+     },
+     {
+      "layer": "C_L10",
+      "sign": "positive",
+      "start_ms": 475,
+      "end_ms": 575,
+      "p_fwer": 0.01513671875
+     },
+     {
+      "layer": "C_L11",
+      "sign": "positive",
+      "start_ms": 100,
+      "end_ms": 225,
+      "p_fwer": 0.02685546875
+     },
+     {
+      "layer": "C_L11",
+      "sign": "positive",
+      "start_ms": 225,
+      "end_ms": 350,
+      "p_fwer": 0.02392578125
+     },
+     {
+      "layer": "C_L11",
+      "sign": "positive",
+      "start_ms": 425,
+      "end_ms": 575,
+      "p_fwer": 0.0048828125
+     },
+     {
+      "layer": "C_L12",
+      "sign": "positive",
+      "start_ms": 225,
+      "end_ms": 350,
+      "p_fwer": 0.00048828125
+     },
+     {
+      "layer": "C_L12",
+      "sign": "positive",
+      "start_ms": 475,
+      "end_ms": 575,
+      "p_fwer": 0.0322265625
+     },
+     {
+      "layer": "C_L12",
+      "sign": "negative",
+      "start_ms": -125,
+      "end_ms": -25,
+      "p_fwer": 0.0068359375
+     }
+    ]
+   },
+   "layer_latency": {
+    "spearman_layer_vs_peak_latency": -0.6237530190091276,
+    "peak_latency_ms": [
+     325.0,
+     350.0,
+     350.0,
+     550.0,
+     550.0,
+     550.0,
+     550.0,
+     275.0,
+     125.0,
+     300.0,
+     300.0,
+     275.0,
+     275.0
+    ],
+    "ci95": [
+     -0.6585715082642861,
+     0.24375507749873057
+    ],
+    "n_boot": 10000,
+    "n_boot_defined": 9999,
+    "seed": 20261300,
+    "n": 12,
+    "peak_search_windows_ms": [
+     [
+      0,
+      50
+     ],
+     [
+      25,
+      75
+     ],
+     [
+      50,
+      100
+     ],
+     [
+      75,
+      125
+     ],
+     [
+      100,
+      150
+     ],
+     [
+      125,
+      175
+     ],
+     [
+      150,
+      200
+     ],
+     [
+      175,
+      225
+     ],
+     [
+      200,
+      250
+     ],
+     [
+      225,
+      275
+     ],
+     [
+      250,
+      300
+     ],
+     [
+      275,
+      325
+     ],
+     [
+      300,
+      350
+     ],
+     [
+      325,
+      375
+     ],
+     [
+      350,
+      400
+     ],
+     [
+      375,
+      425
+     ],
+     [
+      400,
+      450
+     ],
+     [
+      425,
+      475
+     ],
+     [
+      450,
+      500
+     ],
+     [
+      475,
+      525
+     ],
+     [
+      500,
+      550
+     ],
+     [
+      525,
+      575
+     ],
+     [
+      550,
+      600
+     ]
+    ],
+    "sensor": "grad",
+    "version": "olc",
+    "distance": "crossnobis"
+   }
+  }
+ },
+ "source_files": [
+  "figures/inputs/config_A.json",
+  "real/models/MODELS_FROZEN.json",
+  "real/models/analysis_plan_v1.json",
+  "real/results/group/group_fig3b.json",
+  "real/results/group/group_sensor.json",
+  "real/results/group/group_theory_models.json"
+ ]
+}

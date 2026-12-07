@@ -1,0 +1,4682 @@
+{
+ "description": "Supplementary Table S1 (SYNTHESIS_METHODS_v3 section 7C), built by build_table_s1.py from registered files; each cell lists its text and its sources (file relative to v3/, path of keys or row indices).",
+ "columns": [
+  {
+   "key": "runs",
+   "label": "Acquired runs"
+  },
+  {
+   "key": "valid_playbacks",
+   "label": "Valid playbacks (per run)"
+  },
+  {
+   "key": "sensor_epochs",
+   "label": "Sensor screen: retained epochs per run (joint rejection)"
+  },
+  {
+   "key": "sensor_complete",
+   "label": "Sensor screen: complete 64-word runs"
+  },
+  {
+   "key": "meg_complete",
+   "label": "MEG thresholds: complete 64-word runs"
+  },
+  {
+   "key": "meg_bg",
+   "label": "MEG background per run (s)"
+  },
+  {
+   "key": "meg_verified",
+   "label": "Verified complete runs with ≥ 20 s MEG background"
+  },
+  {
+   "key": "eeg_bg",
+   "label": "EEG background per run (s)"
+  },
+  {
+   "key": "bem",
+   "label": "BEM nesting check (inner-skull vertices outside the outer skull: ico4 / full resolution)"
+  },
+  {
+   "key": "audit",
+   "label": "Saved-operator audit"
+  },
+  {
+   "key": "cohorts",
+   "label": "Story analyses"
+  },
+  {
+   "key": "sim_head",
+   "label": "Simulation head model"
+  },
+  {
+   "key": "reps_min",
+   "label": "v3 repetitions per word, minimum (sensor)"
+  },
+  {
+   "key": "source_pb",
+   "label": "v3 MEG source playbacks"
+  }
+ ],
+ "rows": [
+  {
+   "participant": "E1",
+   "story_cohort": true,
+   "cells": {
+    "runs": {
+     "text": "2",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/0/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/3/run"
+      }
+     ]
+    },
+    "valid_playbacks": {
+     "text": "4 (2/2)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E1/n_valid_playbacks"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E1/runs/run1/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E1/runs/run2/included_repeat_indices"
+      }
+     ]
+    },
+    "sensor_epochs": {
+     "text": "127/126",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/0/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/3/retained_epochs"
+      }
+     ]
+    },
+    "sensor_complete": {
+     "text": "2",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_all20_mask_diagnostic_rows/0/complete_acquired_run_folds"
+      }
+     ]
+    },
+    "meg_complete": {
+     "text": "2",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/2/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/5/complete64"
+      }
+     ]
+    },
+    "meg_bg": {
+     "text": "14/36",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/0/original_MEG_background_seconds_by_raw_run"
+      }
+     ]
+    },
+    "meg_verified": {
+     "text": "run2",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/0/original_verified_64condition_ge20s_run_ids"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_preproc_settings.json",
+       "path": "common/1"
+      }
+     ]
+    },
+    "eeg_bg": {
+     "text": "run1 10, run2 34",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/cohort_md_facts.json",
+       "path": "E1_eeg_background_seconds/run1"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_md_facts.json",
+       "path": "E1_eeg_background_seconds/run2"
+      }
+     ]
+    },
+    "bem": {
+     "text": "own model failed (7 / 29); atlas-based model passed",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "0/bem_valid"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "0/bem_status_note"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "0/ico4_inner_in_outer_skull_outside_vertices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "0/dense_inner_in_outer_skull_outside_vertices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/E1_bem_nesting_diagnostic.json",
+       "path": "results/2/outside_count"
+      },
+      {
+       "file": "results_remote/cohort_upstream/E1_bem_nesting_diagnostic.json",
+       "path": "results/0/outside_count"
+      }
+     ]
+    },
+    "audit": {
+     "text": "not reached",
+     "sources": []
+    },
+    "cohorts": {
+     "text": "MEG sensor, EEG sensor",
+     "sources": [
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "meg_subjects"
+      },
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "eeg_subjects"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "summary/meg_source_listeners"
+      },
+      {
+       "file": "results_remote/real/group/group_source.json",
+       "path": "eeg_source_estimation/shrunk/HG/A1/subjects"
+      }
+     ]
+    },
+    "sim_head": {
+     "text": "MEG, EEG",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_HM.json",
+       "path": "per_head"
+      }
+     ]
+    },
+    "reps_min": {
+     "text": "MEG 4, EEG 3",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_REPS.json",
+       "path": "members/E1/reps_per_word_meg/min"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_REPS.json",
+       "path": "members/E1/reps_per_word_eeg/min"
+      }
+     ]
+    },
+    "source_pb": {
+     "text": "—",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "members/E1/source_playbacks"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "participant": "E2",
+   "story_cohort": true,
+   "cells": {
+    "runs": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/6/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/9/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/12/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/15/run"
+      }
+     ]
+    },
+    "valid_playbacks": {
+     "text": "8 (2/2/2/2)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E2/n_valid_playbacks"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E2/runs/run1/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E2/runs/run2/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E2/runs/run3/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E2/runs/run4/included_repeat_indices"
+      }
+     ]
+    },
+    "sensor_epochs": {
+     "text": "5/1/0/0",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/6/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/9/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/12/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/15/retained_epochs"
+      }
+     ]
+    },
+    "sensor_complete": {
+     "text": "0",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_all20_mask_diagnostic_rows/3/complete_acquired_run_folds"
+      }
+     ]
+    },
+    "meg_complete": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/8/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/11/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/14/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/17/complete64"
+      }
+     ]
+    },
+    "meg_bg": {
+     "text": "58/24/32/9",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/1/original_MEG_background_seconds_by_raw_run"
+      }
+     ]
+    },
+    "meg_verified": {
+     "text": "run1, run2, run3",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/1/original_verified_64condition_ge20s_run_ids"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_preproc_settings.json",
+       "path": "common/1"
+      }
+     ]
+    },
+    "eeg_bg": {
+     "text": "—",
+     "sources": []
+    },
+    "bem": {
+     "text": "passed (0 / 0)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "1/bem_valid"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "1/bem_status_note"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "1/ico4_inner_in_outer_skull_outside_vertices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "1/dense_inner_in_outer_skull_outside_vertices"
+      }
+     ]
+    },
+    "audit": {
+     "text": "passed, 3 runs (max residual 1.1 × 10⁻⁷)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/operator_audits/E2_run1_nominal_saved_binary_gain_audit_actual_v1.json",
+       "path": "saved_gain_inverse_diagnostics"
+      },
+      {
+       "file": "results_remote/cohort_upstream/operator_audits/E2_run2_nominal_saved_binary_gain_audit_actual_v1.json",
+       "path": "saved_gain_inverse_diagnostics"
+      },
+      {
+       "file": "results_remote/cohort_upstream/operator_audits/E2_run3_nominal_saved_binary_gain_audit_actual_v1.json",
+       "path": "saved_gain_inverse_diagnostics"
+      }
+     ]
+    },
+    "cohorts": {
+     "text": "MEG sensor, MEG source",
+     "sources": [
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "meg_subjects"
+      },
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "eeg_subjects"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "summary/meg_source_listeners"
+      },
+      {
+       "file": "results_remote/real/group/group_source.json",
+       "path": "eeg_source_estimation/shrunk/HG/A1/subjects"
+      }
+     ]
+    },
+    "sim_head": {
+     "text": "MEG",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_HM.json",
+       "path": "per_head"
+      }
+     ]
+    },
+    "reps_min": {
+     "text": "MEG 7",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_REPS.json",
+       "path": "members/E2/reps_per_word_meg/min"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_REPS.json",
+       "path": "members/E2/reps_per_word_eeg/min"
+      }
+     ]
+    },
+    "source_pb": {
+     "text": "6",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "members/E2/source_playbacks"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "participant": "E3",
+   "story_cohort": true,
+   "cells": {
+    "runs": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/18/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/21/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/24/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/27/run"
+      }
+     ]
+    },
+    "valid_playbacks": {
+     "text": "8 (2/2/2/2)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E3/n_valid_playbacks"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E3/runs/run1/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E3/runs/run2/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E3/runs/run3/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E3/runs/run4/included_repeat_indices"
+      }
+     ]
+    },
+    "sensor_epochs": {
+     "text": "22/16/26/39",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/18/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/21/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/24/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/27/retained_epochs"
+      }
+     ]
+    },
+    "sensor_complete": {
+     "text": "0",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_all20_mask_diagnostic_rows/6/complete_acquired_run_folds"
+      }
+     ]
+    },
+    "meg_complete": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/20/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/23/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/26/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/29/complete64"
+      }
+     ]
+    },
+    "meg_bg": {
+     "text": "18/25/22/15",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/2/original_MEG_background_seconds_by_raw_run"
+      }
+     ]
+    },
+    "meg_verified": {
+     "text": "run2, run3",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/2/original_verified_64condition_ge20s_run_ids"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_preproc_settings.json",
+       "path": "common/1"
+      }
+     ]
+    },
+    "eeg_bg": {
+     "text": "—",
+     "sources": []
+    },
+    "bem": {
+     "text": "passed (0 / 0)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "2/bem_valid"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "2/bem_status_note"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "2/ico4_inner_in_outer_skull_outside_vertices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "2/dense_inner_in_outer_skull_outside_vertices"
+      }
+     ]
+    },
+    "audit": {
+     "text": "passed, 2 runs (max residual 1.2 × 10⁻⁷)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/operator_audits/E3_run2_nominal_saved_binary_gain_audit_actual_v1.json",
+       "path": "saved_gain_inverse_diagnostics"
+      },
+      {
+       "file": "results_remote/cohort_upstream/operator_audits/E3_run3_nominal_saved_binary_gain_audit_actual_v1.json",
+       "path": "saved_gain_inverse_diagnostics"
+      }
+     ]
+    },
+    "cohorts": {
+     "text": "MEG sensor, MEG source",
+     "sources": [
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "meg_subjects"
+      },
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "eeg_subjects"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "summary/meg_source_listeners"
+      },
+      {
+       "file": "results_remote/real/group/group_source.json",
+       "path": "eeg_source_estimation/shrunk/HG/A1/subjects"
+      }
+     ]
+    },
+    "sim_head": {
+     "text": "MEG",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_HM.json",
+       "path": "per_head"
+      }
+     ]
+    },
+    "reps_min": {
+     "text": "MEG 8",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_REPS.json",
+       "path": "members/E3/reps_per_word_meg/min"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_REPS.json",
+       "path": "members/E3/reps_per_word_eeg/min"
+      }
+     ]
+    },
+    "source_pb": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "members/E3/source_playbacks"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "participant": "E4",
+   "story_cohort": true,
+   "cells": {
+    "runs": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/30/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/33/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/36/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/39/run"
+      }
+     ]
+    },
+    "valid_playbacks": {
+     "text": "8 (2/2/2/2)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E4/n_valid_playbacks"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E4/runs/run1/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E4/runs/run2/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E4/runs/run3/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E4/runs/run4/included_repeat_indices"
+      }
+     ]
+    },
+    "sensor_epochs": {
+     "text": "0/13/32/12",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/30/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/33/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/36/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/39/retained_epochs"
+      }
+     ]
+    },
+    "sensor_complete": {
+     "text": "0",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_all20_mask_diagnostic_rows/9/complete_acquired_run_folds"
+      }
+     ]
+    },
+    "meg_complete": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/32/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/35/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/38/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/41/complete64"
+      }
+     ]
+    },
+    "meg_bg": {
+     "text": "37/16/25/7",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/3/original_MEG_background_seconds_by_raw_run"
+      }
+     ]
+    },
+    "meg_verified": {
+     "text": "run1, run3",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/3/original_verified_64condition_ge20s_run_ids"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_preproc_settings.json",
+       "path": "common/1"
+      }
+     ]
+    },
+    "eeg_bg": {
+     "text": "—",
+     "sources": []
+    },
+    "bem": {
+     "text": "passed (0 / 0)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "3/bem_valid"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "3/bem_status_note"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "3/ico4_inner_in_outer_skull_outside_vertices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "3/dense_inner_in_outer_skull_outside_vertices"
+      }
+     ]
+    },
+    "audit": {
+     "text": "passed, 2 runs (max residual 1.1 × 10⁻⁷)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/operator_audits/E4_run1_nominal_saved_binary_gain_audit_actual_v1.json",
+       "path": "saved_gain_inverse_diagnostics"
+      },
+      {
+       "file": "results_remote/cohort_upstream/operator_audits/E4_run3_nominal_saved_binary_gain_audit_actual_v1.json",
+       "path": "saved_gain_inverse_diagnostics"
+      }
+     ]
+    },
+    "cohorts": {
+     "text": "MEG sensor, MEG source",
+     "sources": [
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "meg_subjects"
+      },
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "eeg_subjects"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "summary/meg_source_listeners"
+      },
+      {
+       "file": "results_remote/real/group/group_source.json",
+       "path": "eeg_source_estimation/shrunk/HG/A1/subjects"
+      }
+     ]
+    },
+    "sim_head": {
+     "text": "MEG",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_HM.json",
+       "path": "per_head"
+      }
+     ]
+    },
+    "reps_min": {
+     "text": "MEG 7",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_REPS.json",
+       "path": "members/E4/reps_per_word_meg/min"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_REPS.json",
+       "path": "members/E4/reps_per_word_eeg/min"
+      }
+     ]
+    },
+    "source_pb": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "members/E4/source_playbacks"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "participant": "E5",
+   "story_cohort": false,
+   "cells": {
+    "runs": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/42/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/45/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/48/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/51/run"
+      }
+     ]
+    },
+    "valid_playbacks": {
+     "text": "8 (2/2/2/2)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E5/n_valid_playbacks"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E5/runs/run1/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E5/runs/run2/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E5/runs/run3/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E5/runs/run4/included_repeat_indices"
+      }
+     ]
+    },
+    "sensor_epochs": {
+     "text": "78/13/87/25",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/42/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/45/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/48/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/51/retained_epochs"
+      }
+     ]
+    },
+    "sensor_complete": {
+     "text": "0",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_all20_mask_diagnostic_rows/12/complete_acquired_run_folds"
+      }
+     ]
+    },
+    "meg_complete": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/44/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/47/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/50/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/53/complete64"
+      }
+     ]
+    },
+    "meg_bg": {
+     "text": "35/21/23/14",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/4/original_MEG_background_seconds_by_raw_run"
+      }
+     ]
+    },
+    "meg_verified": {
+     "text": "run1, run2, run3",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/4/original_verified_64condition_ge20s_run_ids"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_preproc_settings.json",
+       "path": "common/1"
+      }
+     ]
+    },
+    "eeg_bg": {
+     "text": "—",
+     "sources": []
+    },
+    "bem": {
+     "text": "passed (0 / 0)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "4/bem_valid"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "4/bem_status_note"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "4/ico4_inner_in_outer_skull_outside_vertices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "4/dense_inner_in_outer_skull_outside_vertices"
+      }
+     ]
+    },
+    "audit": {
+     "text": "run1: budget ratio 0.00291 against cap 0.001; held out",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/cohort_md_facts.json",
+       "path": "E5_run1_error_budget/source_covariance_error_budget_ratio"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_md_facts.json",
+       "path": "E5_run1_error_budget/fixed_cap"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_md_facts.json",
+       "path": "E5_run1_error_budget/outcome"
+      }
+     ]
+    },
+    "cohorts": {
+     "text": "—",
+     "sources": [
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "meg_subjects"
+      },
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "eeg_subjects"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "summary/meg_source_listeners"
+      },
+      {
+       "file": "results_remote/real/group/group_source.json",
+       "path": "eeg_source_estimation/shrunk/HG/A1/subjects"
+      }
+     ]
+    },
+    "sim_head": {
+     "text": "MEG",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_HM.json",
+       "path": "per_head"
+      }
+     ]
+    },
+    "reps_min": {
+     "text": "—",
+     "sources": []
+    },
+    "source_pb": {
+     "text": "—",
+     "sources": []
+    }
+   }
+  },
+  {
+   "participant": "E6",
+   "story_cohort": true,
+   "cells": {
+    "runs": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/54/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/57/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/60/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/63/run"
+      }
+     ]
+    },
+    "valid_playbacks": {
+     "text": "8 (2/2/2/2)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E6/n_valid_playbacks"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E6/runs/run1/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E6/runs/run2/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E6/runs/run3/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E6/runs/run4/included_repeat_indices"
+      }
+     ]
+    },
+    "sensor_epochs": {
+     "text": "120/110/120/107",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/54/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/57/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/60/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/63/retained_epochs"
+      }
+     ]
+    },
+    "sensor_complete": {
+     "text": "2",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_all20_mask_diagnostic_rows/15/complete_acquired_run_folds"
+      }
+     ]
+    },
+    "meg_complete": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/56/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/59/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/62/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/65/complete64"
+      }
+     ]
+    },
+    "meg_bg": {
+     "text": "75/0/17/17",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/5/original_MEG_background_seconds_by_raw_run"
+      }
+     ]
+    },
+    "meg_verified": {
+     "text": "run1",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/5/original_verified_64condition_ge20s_run_ids"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_preproc_settings.json",
+       "path": "common/1"
+      }
+     ]
+    },
+    "eeg_bg": {
+     "text": "run1 61 (training 20); run3 5 (training 76)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E6/run_records/0/target_background_seconds"
+      },
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E6/run_records/0/training_seconds"
+      },
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E6/run_records/1/target_background_seconds"
+      },
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E6/run_records/1/training_seconds"
+      }
+     ]
+    },
+    "bem": {
+     "text": "passed (0 / 0)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "5/bem_valid"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "5/bem_status_note"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "5/ico4_inner_in_outer_skull_outside_vertices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "5/dense_inner_in_outer_skull_outside_vertices"
+      }
+     ]
+    },
+    "audit": {
+     "text": "not reached",
+     "sources": []
+    },
+    "cohorts": {
+     "text": "EEG sensor, EEG source",
+     "sources": [
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "meg_subjects"
+      },
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "eeg_subjects"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "summary/meg_source_listeners"
+      },
+      {
+       "file": "results_remote/real/group/group_source.json",
+       "path": "eeg_source_estimation/shrunk/HG/A1/subjects"
+      }
+     ]
+    },
+    "sim_head": {
+     "text": "EEG",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_HM.json",
+       "path": "per_head"
+      }
+     ]
+    },
+    "reps_min": {
+     "text": "EEG 5",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_REPS.json",
+       "path": "members/E6/reps_per_word_meg/min"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_REPS.json",
+       "path": "members/E6/reps_per_word_eeg/min"
+      }
+     ]
+    },
+    "source_pb": {
+     "text": "—",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "members/E6/source_playbacks"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "participant": "E7",
+   "story_cohort": true,
+   "cells": {
+    "runs": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/66/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/69/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/72/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/75/run"
+      }
+     ]
+    },
+    "valid_playbacks": {
+     "text": "8 (2/2/2/2)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E7/n_valid_playbacks"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E7/runs/run1/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E7/runs/run2/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E7/runs/run3/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E7/runs/run4/included_repeat_indices"
+      }
+     ]
+    },
+    "sensor_epochs": {
+     "text": "123/117/110/117",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/66/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/69/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/72/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/75/retained_epochs"
+      }
+     ]
+    },
+    "sensor_complete": {
+     "text": "2",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_all20_mask_diagnostic_rows/18/complete_acquired_run_folds"
+      }
+     ]
+    },
+    "meg_complete": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/68/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/71/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/74/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/77/complete64"
+      }
+     ]
+    },
+    "meg_bg": {
+     "text": "55/17/11/8",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/6/original_MEG_background_seconds_by_raw_run"
+      }
+     ]
+    },
+    "meg_verified": {
+     "text": "run1",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/6/original_verified_64condition_ge20s_run_ids"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_preproc_settings.json",
+       "path": "common/1"
+      }
+     ]
+    },
+    "eeg_bg": {
+     "text": "—",
+     "sources": []
+    },
+    "bem": {
+     "text": "failed (14 / 49)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "6/bem_valid"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "6/bem_status_note"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "6/ico4_inner_in_outer_skull_outside_vertices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "6/dense_inner_in_outer_skull_outside_vertices"
+      }
+     ]
+    },
+    "audit": {
+     "text": "not reached",
+     "sources": []
+    },
+    "cohorts": {
+     "text": "EEG sensor",
+     "sources": [
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "meg_subjects"
+      },
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "eeg_subjects"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "summary/meg_source_listeners"
+      },
+      {
+       "file": "results_remote/real/group/group_source.json",
+       "path": "eeg_source_estimation/shrunk/HG/A1/subjects"
+      }
+     ]
+    },
+    "sim_head": {
+     "text": "—",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_HM.json",
+       "path": "per_head"
+      }
+     ]
+    },
+    "reps_min": {
+     "text": "EEG 5",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_REPS.json",
+       "path": "members/E7/reps_per_word_meg/min"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_REPS.json",
+       "path": "members/E7/reps_per_word_eeg/min"
+      }
+     ]
+    },
+    "source_pb": {
+     "text": "—",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "members/E7/source_playbacks"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "participant": "E8",
+   "story_cohort": false,
+   "cells": {
+    "runs": {
+     "text": "3",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/78/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/81/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/84/run"
+      }
+     ]
+    },
+    "valid_playbacks": {
+     "text": "6 (2/2/2)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E8/n_valid_playbacks"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E8/runs/run1/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E8/runs/run2/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E8/runs/run3/included_repeat_indices"
+      }
+     ]
+    },
+    "sensor_epochs": {
+     "text": "0/0/0",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/78/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/81/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/84/retained_epochs"
+      }
+     ]
+    },
+    "sensor_complete": {
+     "text": "0",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_all20_mask_diagnostic_rows/21/complete_acquired_run_folds"
+      }
+     ]
+    },
+    "meg_complete": {
+     "text": "3",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/80/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/83/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/86/complete64"
+      }
+     ]
+    },
+    "meg_bg": {
+     "text": "34/5/27",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/7/original_MEG_background_seconds_by_raw_run"
+      }
+     ]
+    },
+    "meg_verified": {
+     "text": "run1, run3",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/7/original_verified_64condition_ge20s_run_ids"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_preproc_settings.json",
+       "path": "common/1"
+      }
+     ]
+    },
+    "eeg_bg": {
+     "text": "—",
+     "sources": []
+    },
+    "bem": {
+     "text": "failed (3 / 9)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "7/bem_valid"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "7/bem_status_note"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "7/ico4_inner_in_outer_skull_outside_vertices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "7/dense_inner_in_outer_skull_outside_vertices"
+      }
+     ]
+    },
+    "audit": {
+     "text": "not reached",
+     "sources": []
+    },
+    "cohorts": {
+     "text": "—",
+     "sources": [
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "meg_subjects"
+      },
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "eeg_subjects"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "summary/meg_source_listeners"
+      },
+      {
+       "file": "results_remote/real/group/group_source.json",
+       "path": "eeg_source_estimation/shrunk/HG/A1/subjects"
+      }
+     ]
+    },
+    "sim_head": {
+     "text": "—",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_HM.json",
+       "path": "per_head"
+      }
+     ]
+    },
+    "reps_min": {
+     "text": "—",
+     "sources": []
+    },
+    "source_pb": {
+     "text": "—",
+     "sources": []
+    }
+   }
+  },
+  {
+   "participant": "E9",
+   "story_cohort": true,
+   "cells": {
+    "runs": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/87/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/90/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/93/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/96/run"
+      }
+     ]
+    },
+    "valid_playbacks": {
+     "text": "8 (2/2/2/2)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E9/n_valid_playbacks"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E9/runs/run1/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E9/runs/run2/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E9/runs/run3/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E9/runs/run4/included_repeat_indices"
+      }
+     ]
+    },
+    "sensor_epochs": {
+     "text": "122/124/125/124",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/87/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/90/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/93/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/96/retained_epochs"
+      }
+     ]
+    },
+    "sensor_complete": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_all20_mask_diagnostic_rows/24/complete_acquired_run_folds"
+      }
+     ]
+    },
+    "meg_complete": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/89/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/92/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/95/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/98/complete64"
+      }
+     ]
+    },
+    "meg_bg": {
+     "text": "47/14/23/17",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/8/original_MEG_background_seconds_by_raw_run"
+      }
+     ]
+    },
+    "meg_verified": {
+     "text": "run1, run3",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/8/original_verified_64condition_ge20s_run_ids"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_preproc_settings.json",
+       "path": "common/1"
+      }
+     ]
+    },
+    "eeg_bg": {
+     "text": "run1 8 (training 40); run2 16 (training 32); run3 18 (training 30); run4 6 (training 42)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E9/run_records/0/target_background_seconds"
+      },
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E9/run_records/0/training_seconds"
+      },
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E9/run_records/1/target_background_seconds"
+      },
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E9/run_records/1/training_seconds"
+      },
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E9/run_records/2/target_background_seconds"
+      },
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E9/run_records/2/training_seconds"
+      },
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E9/run_records/3/target_background_seconds"
+      },
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E9/run_records/3/training_seconds"
+      }
+     ]
+    },
+    "bem": {
+     "text": "passed (0 / 0)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "8/bem_valid"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "8/bem_status_note"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "8/ico4_inner_in_outer_skull_outside_vertices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "8/dense_inner_in_outer_skull_outside_vertices"
+      }
+     ]
+    },
+    "audit": {
+     "text": "passed, 2 runs (max residual 1.6 × 10⁻⁷)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/operator_audits/E9_run1_native_nominal_saved_binary_audit_actual_v1.json",
+       "path": "saved_gain_inverse_diagnostics"
+      },
+      {
+       "file": "results_remote/cohort_upstream/operator_audits/E9_run3_native_nominal_saved_binary_audit_actual_v1.json",
+       "path": "saved_gain_inverse_diagnostics"
+      }
+     ]
+    },
+    "cohorts": {
+     "text": "MEG sensor, EEG sensor, MEG source, EEG source",
+     "sources": [
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "meg_subjects"
+      },
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "eeg_subjects"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "summary/meg_source_listeners"
+      },
+      {
+       "file": "results_remote/real/group/group_source.json",
+       "path": "eeg_source_estimation/shrunk/HG/A1/subjects"
+      }
+     ]
+    },
+    "sim_head": {
+     "text": "MEG, EEG",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_HM.json",
+       "path": "per_head"
+      }
+     ]
+    },
+    "reps_min": {
+     "text": "MEG 7, EEG 6",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_REPS.json",
+       "path": "members/E9/reps_per_word_meg/min"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_REPS.json",
+       "path": "members/E9/reps_per_word_eeg/min"
+      }
+     ]
+    },
+    "source_pb": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "members/E9/source_playbacks"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "participant": "E10",
+   "story_cohort": true,
+   "cells": {
+    "runs": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/99/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/102/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/105/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/108/run"
+      }
+     ]
+    },
+    "valid_playbacks": {
+     "text": "8 (2/2/2/2)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E10/n_valid_playbacks"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E10/runs/run1/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E10/runs/run2/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E10/runs/run3/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E10/runs/run4/included_repeat_indices"
+      }
+     ]
+    },
+    "sensor_epochs": {
+     "text": "125/126/121/111",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/99/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/102/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/105/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/108/retained_epochs"
+      }
+     ]
+    },
+    "sensor_complete": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_all20_mask_diagnostic_rows/27/complete_acquired_run_folds"
+      }
+     ]
+    },
+    "meg_complete": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/101/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/104/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/107/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/110/complete64"
+      }
+     ]
+    },
+    "meg_bg": {
+     "text": "46/40/25/12",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/9/original_MEG_background_seconds_by_raw_run"
+      }
+     ]
+    },
+    "meg_verified": {
+     "text": "run1, run2, run3",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/9/original_verified_64condition_ge20s_run_ids"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_preproc_settings.json",
+       "path": "common/1"
+      }
+     ]
+    },
+    "eeg_bg": {
+     "text": "run1 41 (training 34); run2 34 (training 41)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E10/run_records/0/target_background_seconds"
+      },
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E10/run_records/0/training_seconds"
+      },
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E10/run_records/1/target_background_seconds"
+      },
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E10/run_records/1/training_seconds"
+      }
+     ]
+    },
+    "bem": {
+     "text": "passed (0 / 0)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "9/bem_valid"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "9/bem_status_note"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "9/ico4_inner_in_outer_skull_outside_vertices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "9/dense_inner_in_outer_skull_outside_vertices"
+      }
+     ]
+    },
+    "audit": {
+     "text": "passed, 3 runs (max residual 8.7 × 10⁻⁸)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/operator_audits/E10_run1_native_nominal_saved_binary_audit_actual_v1.json",
+       "path": "saved_gain_inverse_diagnostics"
+      },
+      {
+       "file": "results_remote/cohort_upstream/operator_audits/E10_run2_native_nominal_saved_binary_audit_actual_v1.json",
+       "path": "saved_gain_inverse_diagnostics"
+      },
+      {
+       "file": "results_remote/cohort_upstream/operator_audits/E10_run3_native_nominal_saved_binary_audit_actual_v1.json",
+       "path": "saved_gain_inverse_diagnostics"
+      }
+     ]
+    },
+    "cohorts": {
+     "text": "MEG sensor, EEG sensor, MEG source, EEG source",
+     "sources": [
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "meg_subjects"
+      },
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "eeg_subjects"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "summary/meg_source_listeners"
+      },
+      {
+       "file": "results_remote/real/group/group_source.json",
+       "path": "eeg_source_estimation/shrunk/HG/A1/subjects"
+      }
+     ]
+    },
+    "sim_head": {
+     "text": "MEG, EEG",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_HM.json",
+       "path": "per_head"
+      }
+     ]
+    },
+    "reps_min": {
+     "text": "MEG 8, EEG 6",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_REPS.json",
+       "path": "members/E10/reps_per_word_meg/min"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_REPS.json",
+       "path": "members/E10/reps_per_word_eeg/min"
+      }
+     ]
+    },
+    "source_pb": {
+     "text": "6",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "members/E10/source_playbacks"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "participant": "E11",
+   "story_cohort": true,
+   "cells": {
+    "runs": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/111/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/114/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/117/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/120/run"
+      }
+     ]
+    },
+    "valid_playbacks": {
+     "text": "8 (2/2/2/2)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E11/n_valid_playbacks"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E11/runs/run1/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E11/runs/run2/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E11/runs/run3/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E11/runs/run4/included_repeat_indices"
+      }
+     ]
+    },
+    "sensor_epochs": {
+     "text": "125/109/127/125",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/111/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/114/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/117/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/120/retained_epochs"
+      }
+     ]
+    },
+    "sensor_complete": {
+     "text": "3",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_all20_mask_diagnostic_rows/30/complete_acquired_run_folds"
+      }
+     ]
+    },
+    "meg_complete": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/113/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/116/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/119/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/122/complete64"
+      }
+     ]
+    },
+    "meg_bg": {
+     "text": "31/16/14/15",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/10/original_MEG_background_seconds_by_raw_run"
+      }
+     ]
+    },
+    "meg_verified": {
+     "text": "run1",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/10/original_verified_64condition_ge20s_run_ids"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_preproc_settings.json",
+       "path": "common/1"
+      }
+     ]
+    },
+    "eeg_bg": {
+     "text": "run1 28 (training 41); run2 14 (training 55); run3 13 (training 56); run4 14 (training 55)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E11/run_records/0/target_background_seconds"
+      },
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E11/run_records/0/training_seconds"
+      },
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E11/run_records/1/target_background_seconds"
+      },
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E11/run_records/1/training_seconds"
+      },
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E11/run_records/2/target_background_seconds"
+      },
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E11/run_records/2/training_seconds"
+      },
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E11/run_records/3/target_background_seconds"
+      },
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E11/run_records/3/training_seconds"
+      }
+     ]
+    },
+    "bem": {
+     "text": "passed (0 / 0)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "10/bem_valid"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "10/bem_status_note"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "10/ico4_inner_in_outer_skull_outside_vertices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "10/dense_inner_in_outer_skull_outside_vertices"
+      }
+     ]
+    },
+    "audit": {
+     "text": "not reached",
+     "sources": []
+    },
+    "cohorts": {
+     "text": "MEG sensor, EEG sensor, EEG source",
+     "sources": [
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "meg_subjects"
+      },
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "eeg_subjects"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "summary/meg_source_listeners"
+      },
+      {
+       "file": "results_remote/real/group/group_source.json",
+       "path": "eeg_source_estimation/shrunk/HG/A1/subjects"
+      }
+     ]
+    },
+    "sim_head": {
+     "text": "EEG",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_HM.json",
+       "path": "per_head"
+      }
+     ]
+    },
+    "reps_min": {
+     "text": "MEG 7, EEG 6",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_REPS.json",
+       "path": "members/E11/reps_per_word_meg/min"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_REPS.json",
+       "path": "members/E11/reps_per_word_eeg/min"
+      }
+     ]
+    },
+    "source_pb": {
+     "text": "—",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "members/E11/source_playbacks"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "participant": "E12",
+   "story_cohort": false,
+   "cells": {
+    "runs": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/123/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/126/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/129/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/132/run"
+      }
+     ]
+    },
+    "valid_playbacks": {
+     "text": "7 (1/2/2/2)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E12/n_valid_playbacks"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E12/runs/run1/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E12/runs/run2/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E12/runs/run3/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E12/runs/run4/included_repeat_indices"
+      }
+     ]
+    },
+    "sensor_epochs": {
+     "text": "62/113/109/117",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/123/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/126/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/129/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/132/retained_epochs"
+      }
+     ]
+    },
+    "sensor_complete": {
+     "text": "1",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_all20_mask_diagnostic_rows/33/complete_acquired_run_folds"
+      }
+     ]
+    },
+    "meg_complete": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/125/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/128/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/131/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/134/complete64"
+      }
+     ]
+    },
+    "meg_bg": {
+     "text": "54/14/31/16",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/11/original_MEG_background_seconds_by_raw_run"
+      }
+     ]
+    },
+    "meg_verified": {
+     "text": "run3",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/11/original_verified_64condition_ge20s_run_ids"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_preproc_settings.json",
+       "path": "common/1"
+      }
+     ]
+    },
+    "eeg_bg": {
+     "text": "—",
+     "sources": []
+    },
+    "bem": {
+     "text": "not built",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "11/bem_valid"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "11/bem_status_note"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "11/ico4_inner_in_outer_skull_outside_vertices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "11/dense_inner_in_outer_skull_outside_vertices"
+      }
+     ]
+    },
+    "audit": {
+     "text": "not reached",
+     "sources": []
+    },
+    "cohorts": {
+     "text": "—",
+     "sources": [
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "meg_subjects"
+      },
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "eeg_subjects"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "summary/meg_source_listeners"
+      },
+      {
+       "file": "results_remote/real/group/group_source.json",
+       "path": "eeg_source_estimation/shrunk/HG/A1/subjects"
+      }
+     ]
+    },
+    "sim_head": {
+     "text": "—",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_HM.json",
+       "path": "per_head"
+      }
+     ]
+    },
+    "reps_min": {
+     "text": "—",
+     "sources": []
+    },
+    "source_pb": {
+     "text": "—",
+     "sources": []
+    }
+   }
+  },
+  {
+   "participant": "E13",
+   "story_cohort": true,
+   "cells": {
+    "runs": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/135/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/138/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/141/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/144/run"
+      }
+     ]
+    },
+    "valid_playbacks": {
+     "text": "8 (2/2/2/2)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E13/n_valid_playbacks"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E13/runs/run1/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E13/runs/run2/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E13/runs/run3/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E13/runs/run4/included_repeat_indices"
+      }
+     ]
+    },
+    "sensor_epochs": {
+     "text": "125/126/123/122",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/135/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/138/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/141/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/144/retained_epochs"
+      }
+     ]
+    },
+    "sensor_complete": {
+     "text": "3",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_all20_mask_diagnostic_rows/36/complete_acquired_run_folds"
+      }
+     ]
+    },
+    "meg_complete": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/137/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/140/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/143/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/146/complete64"
+      }
+     ]
+    },
+    "meg_bg": {
+     "text": "34/24/38/22",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/12/original_MEG_background_seconds_by_raw_run"
+      }
+     ]
+    },
+    "meg_verified": {
+     "text": "run1, run2, run3, run4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/12/original_verified_64condition_ge20s_run_ids"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_preproc_settings.json",
+       "path": "common/1"
+      }
+     ]
+    },
+    "eeg_bg": {
+     "text": "—",
+     "sources": []
+    },
+    "bem": {
+     "text": "own and atlas-based models failed (atlas: 5 / 20)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "12/bem_valid"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "12/bem_status_note"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "12/ico4_inner_in_outer_skull_outside_vertices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "12/dense_inner_in_outer_skull_outside_vertices"
+      }
+     ]
+    },
+    "audit": {
+     "text": "not reached",
+     "sources": []
+    },
+    "cohorts": {
+     "text": "MEG sensor, EEG sensor",
+     "sources": [
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "meg_subjects"
+      },
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "eeg_subjects"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "summary/meg_source_listeners"
+      },
+      {
+       "file": "results_remote/real/group/group_source.json",
+       "path": "eeg_source_estimation/shrunk/HG/A1/subjects"
+      }
+     ]
+    },
+    "sim_head": {
+     "text": "—",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_HM.json",
+       "path": "per_head"
+      }
+     ]
+    },
+    "reps_min": {
+     "text": "MEG 7, EEG 6",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_REPS.json",
+       "path": "members/E13/reps_per_word_meg/min"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_REPS.json",
+       "path": "members/E13/reps_per_word_eeg/min"
+      }
+     ]
+    },
+    "source_pb": {
+     "text": "—",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "members/E13/source_playbacks"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "participant": "E14",
+   "story_cohort": true,
+   "cells": {
+    "runs": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/147/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/150/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/153/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/156/run"
+      }
+     ]
+    },
+    "valid_playbacks": {
+     "text": "8 (2/2/2/2)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E14/n_valid_playbacks"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E14/runs/run1/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E14/runs/run2/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E14/runs/run3/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E14/runs/run4/included_repeat_indices"
+      }
+     ]
+    },
+    "sensor_epochs": {
+     "text": "6/2/5/8",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/147/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/150/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/153/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/156/retained_epochs"
+      }
+     ]
+    },
+    "sensor_complete": {
+     "text": "0",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_all20_mask_diagnostic_rows/39/complete_acquired_run_folds"
+      }
+     ]
+    },
+    "meg_complete": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/149/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/152/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/155/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/158/complete64"
+      }
+     ]
+    },
+    "meg_bg": {
+     "text": "23/14/20/16",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/13/original_MEG_background_seconds_by_raw_run"
+      }
+     ]
+    },
+    "meg_verified": {
+     "text": "run1, run3",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/13/original_verified_64condition_ge20s_run_ids"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_preproc_settings.json",
+       "path": "common/1"
+      }
+     ]
+    },
+    "eeg_bg": {
+     "text": "—",
+     "sources": []
+    },
+    "bem": {
+     "text": "passed (0 / 3)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "13/bem_valid"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "13/bem_status_note"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "13/ico4_inner_in_outer_skull_outside_vertices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "13/dense_inner_in_outer_skull_outside_vertices"
+      }
+     ]
+    },
+    "audit": {
+     "text": "passed, 2 runs (max residual 8.7 × 10⁻⁸)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/operator_audits/E14_run1_native_nominal_saved_binary_audit_actual_v1.json",
+       "path": "saved_gain_inverse_diagnostics"
+      },
+      {
+       "file": "results_remote/cohort_upstream/operator_audits/E14_run3_native_nominal_saved_binary_audit_actual_v1.json",
+       "path": "saved_gain_inverse_diagnostics"
+      }
+     ]
+    },
+    "cohorts": {
+     "text": "MEG sensor, MEG source",
+     "sources": [
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "meg_subjects"
+      },
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "eeg_subjects"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "summary/meg_source_listeners"
+      },
+      {
+       "file": "results_remote/real/group/group_source.json",
+       "path": "eeg_source_estimation/shrunk/HG/A1/subjects"
+      }
+     ]
+    },
+    "sim_head": {
+     "text": "MEG",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_HM.json",
+       "path": "per_head"
+      }
+     ]
+    },
+    "reps_min": {
+     "text": "MEG 7",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_REPS.json",
+       "path": "members/E14/reps_per_word_meg/min"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_REPS.json",
+       "path": "members/E14/reps_per_word_eeg/min"
+      }
+     ]
+    },
+    "source_pb": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "members/E14/source_playbacks"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "participant": "E15",
+   "story_cohort": true,
+   "cells": {
+    "runs": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/159/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/162/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/165/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/168/run"
+      }
+     ]
+    },
+    "valid_playbacks": {
+     "text": "8 (2/2/2/2)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E15/n_valid_playbacks"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E15/runs/run1/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E15/runs/run2/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E15/runs/run3/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E15/runs/run4/included_repeat_indices"
+      }
+     ]
+    },
+    "sensor_epochs": {
+     "text": "0/0/0/0",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/159/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/162/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/165/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/168/retained_epochs"
+      }
+     ]
+    },
+    "sensor_complete": {
+     "text": "0",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_all20_mask_diagnostic_rows/42/complete_acquired_run_folds"
+      }
+     ]
+    },
+    "meg_complete": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/161/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/164/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/167/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/170/complete64"
+      }
+     ]
+    },
+    "meg_bg": {
+     "text": "21/16/23/16",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/14/original_MEG_background_seconds_by_raw_run"
+      }
+     ]
+    },
+    "meg_verified": {
+     "text": "run1, run3",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/14/original_verified_64condition_ge20s_run_ids"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_preproc_settings.json",
+       "path": "common/1"
+      }
+     ]
+    },
+    "eeg_bg": {
+     "text": "—",
+     "sources": []
+    },
+    "bem": {
+     "text": "passed (0 / 0)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "14/bem_valid"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "14/bem_status_note"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "14/ico4_inner_in_outer_skull_outside_vertices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "14/dense_inner_in_outer_skull_outside_vertices"
+      }
+     ]
+    },
+    "audit": {
+     "text": "passed, 2 runs (max residual 1.3 × 10⁻⁷)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/operator_audits/E15_run1_native_nominal_saved_binary_audit_actual_v1.json",
+       "path": "saved_gain_inverse_diagnostics"
+      },
+      {
+       "file": "results_remote/cohort_upstream/operator_audits/E15_run3_native_nominal_saved_binary_audit_actual_v1.json",
+       "path": "saved_gain_inverse_diagnostics"
+      }
+     ]
+    },
+    "cohorts": {
+     "text": "MEG sensor, MEG source",
+     "sources": [
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "meg_subjects"
+      },
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "eeg_subjects"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "summary/meg_source_listeners"
+      },
+      {
+       "file": "results_remote/real/group/group_source.json",
+       "path": "eeg_source_estimation/shrunk/HG/A1/subjects"
+      }
+     ]
+    },
+    "sim_head": {
+     "text": "MEG",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_HM.json",
+       "path": "per_head"
+      }
+     ]
+    },
+    "reps_min": {
+     "text": "MEG 7",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_REPS.json",
+       "path": "members/E15/reps_per_word_meg/min"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_REPS.json",
+       "path": "members/E15/reps_per_word_eeg/min"
+      }
+     ]
+    },
+    "source_pb": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "members/E15/source_playbacks"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "participant": "E16",
+   "story_cohort": false,
+   "cells": {
+    "runs": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/171/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/174/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/177/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/180/run"
+      }
+     ]
+    },
+    "valid_playbacks": {
+     "text": "8 (2/2/2/2)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E16/n_valid_playbacks"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E16/runs/run1/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E16/runs/run2/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E16/runs/run3/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E16/runs/run4/included_repeat_indices"
+      }
+     ]
+    },
+    "sensor_epochs": {
+     "text": "0/0/0/2",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/171/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/174/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/177/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/180/retained_epochs"
+      }
+     ]
+    },
+    "sensor_complete": {
+     "text": "0",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_all20_mask_diagnostic_rows/45/complete_acquired_run_folds"
+      }
+     ]
+    },
+    "meg_complete": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/173/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/176/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/179/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/182/complete64"
+      }
+     ]
+    },
+    "meg_bg": {
+     "text": "17/15/47/15",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/15/original_MEG_background_seconds_by_raw_run"
+      }
+     ]
+    },
+    "meg_verified": {
+     "text": "run3",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/15/original_verified_64condition_ge20s_run_ids"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_preproc_settings.json",
+       "path": "common/1"
+      }
+     ]
+    },
+    "eeg_bg": {
+     "text": "—",
+     "sources": []
+    },
+    "bem": {
+     "text": "not built",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "15/bem_valid"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "15/bem_status_note"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "15/ico4_inner_in_outer_skull_outside_vertices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "15/dense_inner_in_outer_skull_outside_vertices"
+      }
+     ]
+    },
+    "audit": {
+     "text": "not reached",
+     "sources": []
+    },
+    "cohorts": {
+     "text": "—",
+     "sources": [
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "meg_subjects"
+      },
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "eeg_subjects"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "summary/meg_source_listeners"
+      },
+      {
+       "file": "results_remote/real/group/group_source.json",
+       "path": "eeg_source_estimation/shrunk/HG/A1/subjects"
+      }
+     ]
+    },
+    "sim_head": {
+     "text": "—",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_HM.json",
+       "path": "per_head"
+      }
+     ]
+    },
+    "reps_min": {
+     "text": "—",
+     "sources": []
+    },
+    "source_pb": {
+     "text": "—",
+     "sources": []
+    }
+   }
+  },
+  {
+   "participant": "E17",
+   "story_cohort": true,
+   "cells": {
+    "runs": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/183/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/186/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/189/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/192/run"
+      }
+     ]
+    },
+    "valid_playbacks": {
+     "text": "8 (2/2/2/2)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E17/n_valid_playbacks"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E17/runs/run1/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E17/runs/run2/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E17/runs/run3/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E17/runs/run4/included_repeat_indices"
+      }
+     ]
+    },
+    "sensor_epochs": {
+     "text": "5/4/5/3",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/183/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/186/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/189/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/192/retained_epochs"
+      }
+     ]
+    },
+    "sensor_complete": {
+     "text": "0",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_all20_mask_diagnostic_rows/48/complete_acquired_run_folds"
+      }
+     ]
+    },
+    "meg_complete": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/185/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/188/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/191/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/194/complete64"
+      }
+     ]
+    },
+    "meg_bg": {
+     "text": "32/22/22/19",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/16/original_MEG_background_seconds_by_raw_run"
+      }
+     ]
+    },
+    "meg_verified": {
+     "text": "run1, run2, run3",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/16/original_verified_64condition_ge20s_run_ids"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_preproc_settings.json",
+       "path": "common/1"
+      }
+     ]
+    },
+    "eeg_bg": {
+     "text": "—",
+     "sources": []
+    },
+    "bem": {
+     "text": "passed (0 / 0)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "16/bem_valid"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "16/bem_status_note"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "16/ico4_inner_in_outer_skull_outside_vertices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "16/dense_inner_in_outer_skull_outside_vertices"
+      }
+     ]
+    },
+    "audit": {
+     "text": "passed, 3 runs (max residual 8.8 × 10⁻⁸)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/operator_audits/E17_run1_native_nominal_saved_binary_audit_actual_v1.json",
+       "path": "saved_gain_inverse_diagnostics"
+      },
+      {
+       "file": "results_remote/cohort_upstream/operator_audits/E17_run2_native_nominal_saved_binary_audit_actual_v1.json",
+       "path": "saved_gain_inverse_diagnostics"
+      },
+      {
+       "file": "results_remote/cohort_upstream/operator_audits/E17_run3_native_nominal_saved_binary_audit_actual_v1.json",
+       "path": "saved_gain_inverse_diagnostics"
+      }
+     ]
+    },
+    "cohorts": {
+     "text": "MEG sensor, MEG source",
+     "sources": [
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "meg_subjects"
+      },
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "eeg_subjects"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "summary/meg_source_listeners"
+      },
+      {
+       "file": "results_remote/real/group/group_source.json",
+       "path": "eeg_source_estimation/shrunk/HG/A1/subjects"
+      }
+     ]
+    },
+    "sim_head": {
+     "text": "MEG",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_HM.json",
+       "path": "per_head"
+      }
+     ]
+    },
+    "reps_min": {
+     "text": "MEG 7",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_REPS.json",
+       "path": "members/E17/reps_per_word_meg/min"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_REPS.json",
+       "path": "members/E17/reps_per_word_eeg/min"
+      }
+     ]
+    },
+    "source_pb": {
+     "text": "6",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "members/E17/source_playbacks"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "participant": "E18",
+   "story_cohort": true,
+   "cells": {
+    "runs": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/195/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/198/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/201/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/204/run"
+      }
+     ]
+    },
+    "valid_playbacks": {
+     "text": "8 (2/2/2/2)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E18/n_valid_playbacks"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E18/runs/run1/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E18/runs/run2/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E18/runs/run3/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E18/runs/run4/included_repeat_indices"
+      }
+     ]
+    },
+    "sensor_epochs": {
+     "text": "116/122/122/118",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/195/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/198/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/201/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/204/retained_epochs"
+      }
+     ]
+    },
+    "sensor_complete": {
+     "text": "3",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_all20_mask_diagnostic_rows/51/complete_acquired_run_folds"
+      }
+     ]
+    },
+    "meg_complete": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/197/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/200/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/203/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/206/complete64"
+      }
+     ]
+    },
+    "meg_bg": {
+     "text": "29/15/32/15",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/17/original_MEG_background_seconds_by_raw_run"
+      }
+     ]
+    },
+    "meg_verified": {
+     "text": "run1, run3",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/17/original_verified_64condition_ge20s_run_ids"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_preproc_settings.json",
+       "path": "common/1"
+      }
+     ]
+    },
+    "eeg_bg": {
+     "text": "run2 17 (training 74); run3 30 (training 61); run4 16 (training 75)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E18/run_records/0/target_background_seconds"
+      },
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E18/run_records/0/training_seconds"
+      },
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E18/run_records/1/target_background_seconds"
+      },
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E18/run_records/1/training_seconds"
+      },
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E18/run_records/2/target_background_seconds"
+      },
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_completed/E18/run_records/2/training_seconds"
+      }
+     ]
+    },
+    "bem": {
+     "text": "passed (0 / 0)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "17/bem_valid"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "17/bem_status_note"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "17/ico4_inner_in_outer_skull_outside_vertices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "17/dense_inner_in_outer_skull_outside_vertices"
+      }
+     ]
+    },
+    "audit": {
+     "text": "passed, 2 runs (max residual 1.0 × 10⁻⁷)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/operator_audits/E18_run1_native_nominal_saved_binary_audit_actual_v1.json",
+       "path": "saved_gain_inverse_diagnostics"
+      },
+      {
+       "file": "results_remote/cohort_upstream/operator_audits/E18_run3_native_nominal_saved_binary_audit_actual_v1.json",
+       "path": "saved_gain_inverse_diagnostics"
+      }
+     ]
+    },
+    "cohorts": {
+     "text": "MEG sensor, EEG sensor, MEG source, EEG source",
+     "sources": [
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "meg_subjects"
+      },
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "eeg_subjects"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "summary/meg_source_listeners"
+      },
+      {
+       "file": "results_remote/real/group/group_source.json",
+       "path": "eeg_source_estimation/shrunk/HG/A1/subjects"
+      }
+     ]
+    },
+    "sim_head": {
+     "text": "MEG, EEG",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_HM.json",
+       "path": "per_head"
+      }
+     ]
+    },
+    "reps_min": {
+     "text": "MEG 7, EEG 5",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_REPS.json",
+       "path": "members/E18/reps_per_word_meg/min"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_REPS.json",
+       "path": "members/E18/reps_per_word_eeg/min"
+      }
+     ]
+    },
+    "source_pb": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "members/E18/source_playbacks"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "participant": "E19",
+   "story_cohort": false,
+   "cells": {
+    "runs": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/207/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/210/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/213/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/216/run"
+      }
+     ]
+    },
+    "valid_playbacks": {
+     "text": "8 (2/2/2/2)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E19/n_valid_playbacks"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E19/runs/run1/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E19/runs/run2/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E19/runs/run3/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E19/runs/run4/included_repeat_indices"
+      }
+     ]
+    },
+    "sensor_epochs": {
+     "text": "73/84/40/85",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/207/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/210/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/213/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/216/retained_epochs"
+      }
+     ]
+    },
+    "sensor_complete": {
+     "text": "1",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_all20_mask_diagnostic_rows/54/complete_acquired_run_folds"
+      }
+     ]
+    },
+    "meg_complete": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/209/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/212/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/215/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/218/complete64"
+      }
+     ]
+    },
+    "meg_bg": {
+     "text": "0/0/6/5",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/18/original_MEG_background_seconds_by_raw_run"
+      }
+     ]
+    },
+    "meg_verified": {
+     "text": "none",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/18/original_verified_64condition_ge20s_run_ids"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_preproc_settings.json",
+       "path": "common/1"
+      }
+     ]
+    },
+    "eeg_bg": {
+     "text": "—",
+     "sources": []
+    },
+    "bem": {
+     "text": "not built",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "18/bem_valid"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "18/bem_status_note"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "18/ico4_inner_in_outer_skull_outside_vertices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "18/dense_inner_in_outer_skull_outside_vertices"
+      }
+     ]
+    },
+    "audit": {
+     "text": "not reached",
+     "sources": []
+    },
+    "cohorts": {
+     "text": "—",
+     "sources": [
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "meg_subjects"
+      },
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "eeg_subjects"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "summary/meg_source_listeners"
+      },
+      {
+       "file": "results_remote/real/group/group_source.json",
+       "path": "eeg_source_estimation/shrunk/HG/A1/subjects"
+      }
+     ]
+    },
+    "sim_head": {
+     "text": "—",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_HM.json",
+       "path": "per_head"
+      }
+     ]
+    },
+    "reps_min": {
+     "text": "—",
+     "sources": []
+    },
+    "source_pb": {
+     "text": "—",
+     "sources": []
+    }
+   }
+  },
+  {
+   "participant": "E20",
+   "story_cohort": false,
+   "cells": {
+    "runs": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/219/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/222/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/225/run"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/228/run"
+      }
+     ]
+    },
+    "valid_playbacks": {
+     "text": "8 (2/2/2/2)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E20/n_valid_playbacks"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E20/runs/run1/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E20/runs/run2/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E20/runs/run3/included_repeat_indices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_playbacks.json",
+       "path": "per_subject/E20/runs/run4/included_repeat_indices"
+      }
+     ]
+    },
+    "sensor_epochs": {
+     "text": "2/3/3/5",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/219/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/222/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/225/retained_epochs"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/228/retained_epochs"
+      }
+     ]
+    },
+    "sensor_complete": {
+     "text": "0",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "EEG_all20_mask_diagnostic_rows/57/complete_acquired_run_folds"
+      }
+     ]
+    },
+    "meg_complete": {
+     "text": "4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/221/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/224/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/227/complete64"
+      },
+      {
+       "file": "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json",
+       "path": "run_rows/230/complete64"
+      }
+     ]
+    },
+    "meg_bg": {
+     "text": "26/20/45/21",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/19/original_MEG_background_seconds_by_raw_run"
+      }
+     ]
+    },
+    "meg_verified": {
+     "text": "run1, run2, run3, run4",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/participant_inclusion_documentary.json",
+       "path": "MEG_records_exact/19/original_verified_64condition_ge20s_run_ids"
+      },
+      {
+       "file": "results_remote/cohort_upstream/cohort_preproc_settings.json",
+       "path": "common/1"
+      }
+     ]
+    },
+    "eeg_bg": {
+     "text": "—",
+     "sources": []
+    },
+    "bem": {
+     "text": "failed (1 / 8)",
+     "sources": [
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "19/bem_valid"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "19/bem_status_note"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "19/ico4_inner_in_outer_skull_outside_vertices"
+      },
+      {
+       "file": "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv",
+       "path": "19/dense_inner_in_outer_skull_outside_vertices"
+      }
+     ]
+    },
+    "audit": {
+     "text": "not reached",
+     "sources": []
+    },
+    "cohorts": {
+     "text": "—",
+     "sources": [
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "meg_subjects"
+      },
+      {
+       "file": "results_remote/real/group/group_sensor.json",
+       "path": "eeg_subjects"
+      },
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_COHORT.json",
+       "path": "summary/meg_source_listeners"
+      },
+      {
+       "file": "results_remote/real/group/group_source.json",
+       "path": "eeg_source_estimation/shrunk/HG/A1/subjects"
+      }
+     ]
+    },
+    "sim_head": {
+     "text": "—",
+     "sources": [
+      {
+       "file": "results_remote/sim_qc/METHODS_FACTS_HM.json",
+       "path": "per_head"
+      }
+     ]
+    },
+    "reps_min": {
+     "text": "—",
+     "sources": []
+    },
+    "source_pb": {
+     "text": "—",
+     "sources": []
+    }
+   }
+  }
+ ],
+ "checks": [
+  {
+   "claim": "20 participants in full20 run_rows",
+   "pass": true
+  },
+  {
+   "claim": "background minimum identical in all configs",
+   "pass": true
+  },
+  {
+   "claim": "HM per_head keys = B0 virtual groups",
+   "pass": true
+  },
+  {
+   "claim": "story cohort = union of the screens",
+   "pass": true
+  },
+  {
+   "claim": "E1: run count agrees with cohort_playbacks",
+   "pass": true
+  },
+  {
+   "claim": "E1: valid playbacks = sum over runs",
+   "pass": true
+  },
+  {
+   "claim": "E1: shared complete runs agree",
+   "pass": true
+  },
+  {
+   "claim": "E1: MEG_only retained epochs = PID historical epochs",
+   "pass": true
+  },
+  {
+   "claim": "E1 note: repaired with atlas watershed",
+   "pass": true
+  },
+  {
+   "claim": "E2: run count agrees with cohort_playbacks",
+   "pass": true
+  },
+  {
+   "claim": "E2: valid playbacks = sum over runs",
+   "pass": true
+  },
+  {
+   "claim": "E2: shared complete runs agree",
+   "pass": true
+  },
+  {
+   "claim": "E2: MEG_only retained epochs = PID historical epochs",
+   "pass": true
+  },
+  {
+   "claim": "E3: run count agrees with cohort_playbacks",
+   "pass": true
+  },
+  {
+   "claim": "E3: valid playbacks = sum over runs",
+   "pass": true
+  },
+  {
+   "claim": "E3: shared complete runs agree",
+   "pass": true
+  },
+  {
+   "claim": "E3: MEG_only retained epochs = PID historical epochs",
+   "pass": true
+  },
+  {
+   "claim": "E4: run count agrees with cohort_playbacks",
+   "pass": true
+  },
+  {
+   "claim": "E4: valid playbacks = sum over runs",
+   "pass": true
+  },
+  {
+   "claim": "E4: shared complete runs agree",
+   "pass": true
+  },
+  {
+   "claim": "E4: MEG_only retained epochs = PID historical epochs",
+   "pass": true
+  },
+  {
+   "claim": "E5: run count agrees with cohort_playbacks",
+   "pass": true
+  },
+  {
+   "claim": "E5: valid playbacks = sum over runs",
+   "pass": true
+  },
+  {
+   "claim": "E5: shared complete runs agree",
+   "pass": true
+  },
+  {
+   "claim": "E5: MEG_only retained epochs = PID historical epochs",
+   "pass": true
+  },
+  {
+   "claim": "E6: run count agrees with cohort_playbacks",
+   "pass": true
+  },
+  {
+   "claim": "E6: valid playbacks = sum over runs",
+   "pass": true
+  },
+  {
+   "claim": "E6: shared complete runs agree",
+   "pass": true
+  },
+  {
+   "claim": "E6: MEG_only retained epochs = PID historical epochs",
+   "pass": true
+  },
+  {
+   "claim": "E7: run count agrees with cohort_playbacks",
+   "pass": true
+  },
+  {
+   "claim": "E7: valid playbacks = sum over runs",
+   "pass": true
+  },
+  {
+   "claim": "E7: shared complete runs agree",
+   "pass": true
+  },
+  {
+   "claim": "E7: MEG_only retained epochs = PID historical epochs",
+   "pass": true
+  },
+  {
+   "claim": "E8: run count agrees with cohort_playbacks",
+   "pass": true
+  },
+  {
+   "claim": "E8: valid playbacks = sum over runs",
+   "pass": true
+  },
+  {
+   "claim": "E8: shared complete runs agree",
+   "pass": true
+  },
+  {
+   "claim": "E8: MEG_only retained epochs = PID historical epochs",
+   "pass": true
+  },
+  {
+   "claim": "E9: run count agrees with cohort_playbacks",
+   "pass": true
+  },
+  {
+   "claim": "E9: valid playbacks = sum over runs",
+   "pass": true
+  },
+  {
+   "claim": "E9: shared complete runs agree",
+   "pass": true
+  },
+  {
+   "claim": "E9: MEG_only retained epochs = PID historical epochs",
+   "pass": true
+  },
+  {
+   "claim": "E10: run count agrees with cohort_playbacks",
+   "pass": true
+  },
+  {
+   "claim": "E10: valid playbacks = sum over runs",
+   "pass": true
+  },
+  {
+   "claim": "E10: shared complete runs agree",
+   "pass": true
+  },
+  {
+   "claim": "E10: MEG_only retained epochs = PID historical epochs",
+   "pass": true
+  },
+  {
+   "claim": "E11: run count agrees with cohort_playbacks",
+   "pass": true
+  },
+  {
+   "claim": "E11: valid playbacks = sum over runs",
+   "pass": true
+  },
+  {
+   "claim": "E11: shared complete runs agree",
+   "pass": true
+  },
+  {
+   "claim": "E11: MEG_only retained epochs = PID historical epochs",
+   "pass": true
+  },
+  {
+   "claim": "E12: run count agrees with cohort_playbacks",
+   "pass": true
+  },
+  {
+   "claim": "E12: valid playbacks = sum over runs",
+   "pass": true
+  },
+  {
+   "claim": "E12: shared complete runs agree",
+   "pass": true
+  },
+  {
+   "claim": "E12: MEG_only retained epochs = PID historical epochs",
+   "pass": true
+  },
+  {
+   "claim": "E13: run count agrees with cohort_playbacks",
+   "pass": true
+  },
+  {
+   "claim": "E13: valid playbacks = sum over runs",
+   "pass": true
+  },
+  {
+   "claim": "E13: shared complete runs agree",
+   "pass": true
+  },
+  {
+   "claim": "E13: MEG_only retained epochs = PID historical epochs",
+   "pass": true
+  },
+  {
+   "claim": "E14: run count agrees with cohort_playbacks",
+   "pass": true
+  },
+  {
+   "claim": "E14: valid playbacks = sum over runs",
+   "pass": true
+  },
+  {
+   "claim": "E14: shared complete runs agree",
+   "pass": true
+  },
+  {
+   "claim": "E14: MEG_only retained epochs = PID historical epochs",
+   "pass": true
+  },
+  {
+   "claim": "E15: run count agrees with cohort_playbacks",
+   "pass": true
+  },
+  {
+   "claim": "E15: valid playbacks = sum over runs",
+   "pass": true
+  },
+  {
+   "claim": "E15: shared complete runs agree",
+   "pass": true
+  },
+  {
+   "claim": "E15: MEG_only retained epochs = PID historical epochs",
+   "pass": true
+  },
+  {
+   "claim": "E16: run count agrees with cohort_playbacks",
+   "pass": true
+  },
+  {
+   "claim": "E16: valid playbacks = sum over runs",
+   "pass": true
+  },
+  {
+   "claim": "E16: shared complete runs agree",
+   "pass": true
+  },
+  {
+   "claim": "E16: MEG_only retained epochs = PID historical epochs",
+   "pass": true
+  },
+  {
+   "claim": "E17: run count agrees with cohort_playbacks",
+   "pass": true
+  },
+  {
+   "claim": "E17: valid playbacks = sum over runs",
+   "pass": true
+  },
+  {
+   "claim": "E17: shared complete runs agree",
+   "pass": true
+  },
+  {
+   "claim": "E17: MEG_only retained epochs = PID historical epochs",
+   "pass": true
+  },
+  {
+   "claim": "E18: run count agrees with cohort_playbacks",
+   "pass": true
+  },
+  {
+   "claim": "E18: valid playbacks = sum over runs",
+   "pass": true
+  },
+  {
+   "claim": "E18: shared complete runs agree",
+   "pass": true
+  },
+  {
+   "claim": "E18: MEG_only retained epochs = PID historical epochs",
+   "pass": true
+  },
+  {
+   "claim": "E19: run count agrees with cohort_playbacks",
+   "pass": true
+  },
+  {
+   "claim": "E19: valid playbacks = sum over runs",
+   "pass": true
+  },
+  {
+   "claim": "E19: shared complete runs agree",
+   "pass": true
+  },
+  {
+   "claim": "E19: MEG_only retained epochs = PID historical epochs",
+   "pass": true
+  },
+  {
+   "claim": "E20: run count agrees with cohort_playbacks",
+   "pass": true
+  },
+  {
+   "claim": "E20: valid playbacks = sum over runs",
+   "pass": true
+  },
+  {
+   "claim": "E20: shared complete runs agree",
+   "pass": true
+  },
+  {
+   "claim": "E20: MEG_only retained epochs = PID historical epochs",
+   "pass": true
+  }
+ ],
+ "checks_all_pass": true,
+ "inputs_md5": {
+  "local_integrity/config_A.json": "5eebb3218cffed1983852cb74da36159",
+  "results_remote/cohort_upstream/E1_bem_nesting_diagnostic.json": "e7c1b38373ebbfb17476680c7dc4f6d6",
+  "results_remote/cohort_upstream/cohort_md_facts.json": "8dee267c8c7b14c02ee49d646b2e5fdd",
+  "results_remote/cohort_upstream/cohort_playbacks.json": "5d7d482236678839c391b917fde93dc4",
+  "results_remote/cohort_upstream/cohort_preproc_settings.json": "0d433bc62dcaa3674bc6272b434eff43",
+  "results_remote/cohort_upstream/full20_modality_diagnostic_readonly_summary.json": "c630f318dfb221963569f394c1d57393",
+  "results_remote/cohort_upstream/operator_audits/E10_run1_native_nominal_saved_binary_audit_actual_v1.json": "f0f9c628a74da0dc2df89f5453772d02",
+  "results_remote/cohort_upstream/operator_audits/E10_run2_native_nominal_saved_binary_audit_actual_v1.json": "b9ea90ecff1c76e273376c0507c49539",
+  "results_remote/cohort_upstream/operator_audits/E10_run3_native_nominal_saved_binary_audit_actual_v1.json": "0e1015cae8f2f76f36233e2b1c37f551",
+  "results_remote/cohort_upstream/operator_audits/E14_run1_native_nominal_saved_binary_audit_actual_v1.json": "bb5020ad818cedcb613269eda8a9592c",
+  "results_remote/cohort_upstream/operator_audits/E14_run3_native_nominal_saved_binary_audit_actual_v1.json": "474d710cf6fe1a3920c7ba645d341f87",
+  "results_remote/cohort_upstream/operator_audits/E15_run1_native_nominal_saved_binary_audit_actual_v1.json": "fffd1980d05337475db2c1d3395a3848",
+  "results_remote/cohort_upstream/operator_audits/E15_run3_native_nominal_saved_binary_audit_actual_v1.json": "f04aee55467795ac655029490041fa0f",
+  "results_remote/cohort_upstream/operator_audits/E17_run1_native_nominal_saved_binary_audit_actual_v1.json": "0a00f7376f1421a64c6709ea19a16ead",
+  "results_remote/cohort_upstream/operator_audits/E17_run2_native_nominal_saved_binary_audit_actual_v1.json": "ea7e7d3b71807e13446da0276fcdf80f",
+  "results_remote/cohort_upstream/operator_audits/E17_run3_native_nominal_saved_binary_audit_actual_v1.json": "d1936c43b362798a8011099a4cd16119",
+  "results_remote/cohort_upstream/operator_audits/E18_run1_native_nominal_saved_binary_audit_actual_v1.json": "93bcbb7b1150b128a4786b715000e037",
+  "results_remote/cohort_upstream/operator_audits/E18_run3_native_nominal_saved_binary_audit_actual_v1.json": "df56381971359fa7c78d1471da00f08b",
+  "results_remote/cohort_upstream/operator_audits/E2_run1_nominal_saved_binary_gain_audit_actual_v1.json": "5a24bfefbfa6cf38591dcd534ad2dffd",
+  "results_remote/cohort_upstream/operator_audits/E2_run2_nominal_saved_binary_gain_audit_actual_v1.json": "c753361466b47f6c1397ddda57549c73",
+  "results_remote/cohort_upstream/operator_audits/E2_run3_nominal_saved_binary_gain_audit_actual_v1.json": "0ed8a3fca344507a90109eb5f2279d70",
+  "results_remote/cohort_upstream/operator_audits/E3_run2_nominal_saved_binary_gain_audit_actual_v1.json": "a61c272fbc9b51a34023d3e27b464709",
+  "results_remote/cohort_upstream/operator_audits/E3_run3_nominal_saved_binary_gain_audit_actual_v1.json": "76d25e25acead54431dd034cfdbd3b01",
+  "results_remote/cohort_upstream/operator_audits/E4_run1_nominal_saved_binary_gain_audit_actual_v1.json": "a9f9e03871b7bd7dc21fe588ce79c998",
+  "results_remote/cohort_upstream/operator_audits/E4_run3_nominal_saved_binary_gain_audit_actual_v1.json": "0ab139faf1a29445f7dad1f89f3e93f6",
+  "results_remote/cohort_upstream/operator_audits/E9_run1_native_nominal_saved_binary_audit_actual_v1.json": "c8fd38133b6c1aab4a0580cfb00a195c",
+  "results_remote/cohort_upstream/operator_audits/E9_run3_native_nominal_saved_binary_audit_actual_v1.json": "e452da94dab80eefe4c2a9a4e55ab933",
+  "results_remote/cohort_upstream/participant_inclusion_documentary.json": "40440145285bc131f62ca8ffaeee7dfa",
+  "results_remote/cohort_upstream/stage1_cohort_operators_manifest.csv": "fed0112b8eed37a9f013f65e2bce8e73",
+  "results_remote/real/group/group_sensor.json": "33ec88c8de83fcd31ae4216fe7405789",
+  "results_remote/real/group/group_source.json": "ad5baed91ca31ca57690a9c818b89279",
+  "results_remote/sim/B0_inventory.json": "1758f19b991baed57fce957a7a63720e",
+  "results_remote/sim_qc/METHODS_FACTS_COHORT.json": "a8a4b8318930f9cdcdc94815587e0c3f",
+  "results_remote/sim_qc/METHODS_FACTS_EXTRA.json": "3a892eb04f7b46f133b72292d51e1d5b",
+  "results_remote/sim_qc/METHODS_FACTS_HM.json": "a02e2b2c427ba2c27463455b617200fc",
+  "results_remote/sim_qc/METHODS_FACTS_REPS.json": "b2e41803948ba078d49c496020b2ccef"
+ },
+ "script": "manuscript/methods/build_table_s1.py",
+ "script_md5": "4631430b90d88d3a1c9fec1311a80970"
+}

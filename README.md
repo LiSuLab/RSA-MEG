@@ -67,6 +67,13 @@ python3 reproducibility/scripts/v2_10_render_v5_style_supplementary_figures.py
 
 ---
 
+## Reproducibility files (v3)
+
+[`reproducibility/v3/`](reproducibility/v3/) holds the code, frozen models and result files behind the numbers and figures of the v3 manuscript, with its own `SHA256SUMS.txt` (the root `SHA256SUMS.txt` does not cover this folder) and `STAGING_MANIFEST.json`.
+Its [README](reproducibility/v3/README.md) gives the environment, the data source (Kymata Soto Language Dataset, https://doi.org/10.17605/OSF.IO/QDZGH) and how to re-run each pipeline and figure. Licence: LGPL-3.0-only.
+
+---
+
 ## Architecture Overview
 
 | Module | MATLAB (`+rsa_meeg` / `+rsa`) | Python (`rsa_meeg`) | Core Capabilities |

@@ -1,0 +1,337 @@
+{
+ "figure": "FigS7",
+ "outputs": {
+  "FigS7.pdf": "3535ca1a0a2a64d5b84651ef1377274b",
+  "FigS7.png": "0124b277f3beb1897963bc74dff8897f"
+ },
+ "size_mm": [
+  180.0,
+  130.0
+ ],
+ "png_dpi": 300,
+ "pdf_raster_dpi_for_rasterized_layers": 600,
+ "pattern_codes": {
+  "S7": "A"
+ },
+ "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/figures/code/figS7.py",
+ "script_md5": "ac4edf0a1de408ce24cb046fcded8b10",
+ "figlib": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/figures/code/figlib.py",
+ "figlib_md5": "fff5103bb0c9bad2f5ee51f4c9494c40",
+ "inputs_md5": {
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/figures/inputs/config_A.json": "5eebb3218cffed1983852cb74da36159",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/corrected_MEG_anatomical_geometry_v1/fsaverage-ico4-src.fif": "888792b7d44a7d48b408b46c25ae90ee",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/lh.inflated": "95df985980d7eefa009ac104589ee3c5",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/lh.sulc": "d51f208d75e1aba12cea6229f2a65ec0",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/rh.inflated": "bb4d58289aefcdf8d017e45e531c4807",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/rh.sulc": "21663124fe6860dfde882d7cd717bd7b",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/group/theory_c4_maps.npz": "f8c816533aaadb0c14bc091b79ef2099",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/group/group_theory_c4.json": "ab772dd2c90d206339488fe4490b87f6"
+ },
+ "key_ledger": [
+  {
+   "panel": "S7",
+   "shown_as": "0.05",
+   "value": 0.05,
+   "file": "figures/inputs/config_A.json",
+   "field": "stats/alpha/value",
+   "derivation": "manuscript cfg token {{cfg:stats/alpha/value}} (source local_integrity/config_A.json, copy in figures/inputs)"
+  },
+  {
+   "panel": "S7",
+   "shown_as": "1,173 vertices, p = 0.0078",
+   "value": [
+    1173,
+    0.0078125
+   ],
+   "file": "real/results/group/group_theory_c4.json",
+   "field": "crossnobis/C_L00/window_[50, 250]/clusters[largest significant]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "S7",
+   "shown_as": "largest 90 vertices, p = 0.41",
+   "value": [
+    90,
+    0.40625
+   ],
+   "file": "real/results/group/group_theory_c4.json",
+   "field": "correlation/C_L00/window_[50, 250]/clusters[largest]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "S7",
+   "shown_as": "1,060 vertices, p = 0.016",
+   "value": [
+    1060,
+    0.015625
+   ],
+   "file": "real/results/group/group_theory_c4.json",
+   "field": "crossnobis/C_L01/window_[50, 250]/clusters[largest significant]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "S7",
+   "shown_as": "largest 215 vertices, p = 0.055",
+   "value": [
+    215,
+    0.0546875
+   ],
+   "file": "real/results/group/group_theory_c4.json",
+   "field": "correlation/C_L01/window_[50, 250]/clusters[largest]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "S7",
+   "shown_as": "1,046 vertices, p = 0.023",
+   "value": [
+    1046,
+    0.0234375
+   ],
+   "file": "real/results/group/group_theory_c4.json",
+   "field": "crossnobis/C_L02/window_[50, 250]/clusters[largest significant]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "S7",
+   "shown_as": "largest 173 vertices, p = 0.10",
+   "value": [
+    173,
+    0.1015625
+   ],
+   "file": "real/results/group/group_theory_c4.json",
+   "field": "correlation/C_L02/window_[50, 250]/clusters[largest]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "S7",
+   "shown_as": "largest 594 vertices, p = 0.059",
+   "value": [
+    594,
+    0.05859375
+   ],
+   "file": "real/results/group/group_theory_c4.json",
+   "field": "crossnobis/C_L03/window_[50, 250]/clusters[largest]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "S7",
+   "shown_as": "largest 190 vertices, p = 0.098",
+   "value": [
+    190,
+    0.09765625
+   ],
+   "file": "real/results/group/group_theory_c4.json",
+   "field": "correlation/C_L03/window_[50, 250]/clusters[largest]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "S7",
+   "shown_as": "1,038 vertices, p = 0.035",
+   "value": [
+    1038,
+    0.03515625
+   ],
+   "file": "real/results/group/group_theory_c4.json",
+   "field": "crossnobis/C_L04/window_[50, 250]/clusters[largest significant]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "S7",
+   "shown_as": "249 vertices, p = 0.031",
+   "value": [
+    249,
+    0.03125
+   ],
+   "file": "real/results/group/group_theory_c4.json",
+   "field": "correlation/C_L04/window_[50, 250]/clusters[largest significant]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "S7",
+   "shown_as": "1,558 vertices, p = 0.016",
+   "value": [
+    1558,
+    0.015625
+   ],
+   "file": "real/results/group/group_theory_c4.json",
+   "field": "crossnobis/C_L05/window_[50, 250]/clusters[largest significant]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "S7",
+   "shown_as": "largest 143 vertices, p = 0.25",
+   "value": [
+    143,
+    0.25
+   ],
+   "file": "real/results/group/group_theory_c4.json",
+   "field": "correlation/C_L05/window_[50, 250]/clusters[largest]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "S7",
+   "shown_as": "973 vertices, p = 0.039",
+   "value": [
+    973,
+    0.0390625
+   ],
+   "file": "real/results/group/group_theory_c4.json",
+   "field": "crossnobis/C_L06/window_[50, 250]/clusters[largest significant]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "S7",
+   "shown_as": "largest 114 vertices, p = 0.23",
+   "value": [
+    114,
+    0.2265625
+   ],
+   "file": "real/results/group/group_theory_c4.json",
+   "field": "correlation/C_L06/window_[50, 250]/clusters[largest]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "S7",
+   "shown_as": "1,070 vertices, p = 0.039",
+   "value": [
+    1070,
+    0.0390625
+   ],
+   "file": "real/results/group/group_theory_c4.json",
+   "field": "crossnobis/C_L07/window_[50, 250]/clusters[largest significant]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "S7",
+   "shown_as": "largest 136 vertices, p = 0.094",
+   "value": [
+    136,
+    0.09375
+   ],
+   "file": "real/results/group/group_theory_c4.json",
+   "field": "correlation/C_L07/window_[50, 250]/clusters[largest]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "S7",
+   "shown_as": "1,716 vertices, p = 0.0078",
+   "value": [
+    1716,
+    0.0078125
+   ],
+   "file": "real/results/group/group_theory_c4.json",
+   "field": "crossnobis/C_L08/window_[50, 250]/clusters[largest significant]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "S7",
+   "shown_as": "346 vertices, p = 0.0078",
+   "value": [
+    346,
+    0.0078125
+   ],
+   "file": "real/results/group/group_theory_c4.json",
+   "field": "correlation/C_L08/window_[50, 250]/clusters[largest significant]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "S7",
+   "shown_as": "1,226 vertices, p = 0.035",
+   "value": [
+    1226,
+    0.03515625
+   ],
+   "file": "real/results/group/group_theory_c4.json",
+   "field": "crossnobis/C_L09/window_[50, 250]/clusters[largest significant]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "S7",
+   "shown_as": "393 vertices, p = 2/512",
+   "value": [
+    393,
+    0.00390625
+   ],
+   "file": "real/results/group/group_theory_c4.json",
+   "field": "correlation/C_L09/window_[50, 250]/clusters[largest significant]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "S7",
+   "shown_as": "1,121 vertices, p = 0.023",
+   "value": [
+    1121,
+    0.0234375
+   ],
+   "file": "real/results/group/group_theory_c4.json",
+   "field": "crossnobis/C_L10/window_[50, 250]/clusters[largest significant]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "S7",
+   "shown_as": "largest 113 vertices, p = 0.30",
+   "value": [
+    113,
+    0.296875
+   ],
+   "file": "real/results/group/group_theory_c4.json",
+   "field": "correlation/C_L10/window_[50, 250]/clusters[largest]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "S7",
+   "shown_as": "976 vertices, p = 0.012",
+   "value": [
+    976,
+    0.01171875
+   ],
+   "file": "real/results/group/group_theory_c4.json",
+   "field": "crossnobis/C_L11/window_[50, 250]/clusters[largest significant]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "S7",
+   "shown_as": "largest 114 vertices, p = 0.18",
+   "value": [
+    114,
+    0.17578125
+   ],
+   "file": "real/results/group/group_theory_c4.json",
+   "field": "correlation/C_L11/window_[50, 250]/clusters[largest]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "S7",
+   "shown_as": "largest 212 vertices, p = 0.24",
+   "value": [
+    212,
+    0.23828125
+   ],
+   "file": "real/results/group/group_theory_c4.json",
+   "field": "crossnobis/C_L12/window_[50, 250]/clusters[largest]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "S7",
+   "shown_as": "largest 74 vertices, p = 0.39",
+   "value": [
+    74,
+    0.38671875
+   ],
+   "file": "real/results/group/group_theory_c4.json",
+   "field": "correlation/C_L12/window_[50, 250]/clusters[largest]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "S7",
+   "shown_as": "−6/0/6",
+   "value": [
+    6.2897866479243865,
+    13.386278220772631
+   ],
+   "file": "real/results/group/theory_c4_maps.npz",
+   "field": "colour limit = 99th percentile of |t| over all supra-threshold vertices of the 26 maps (<distance>_C_Lxx_t); larger |t| shown at the end colour (maximum also recorded); ticks = floor"
+  }
+ ],
+ "n_annotated_numbers": 28,
+ "layout_checks": {
+  "text_overlaps": [],
+  "outside_figure": [],
+  "text_below_min_pt": [],
+  "mathtext_scripts": [],
+  "lines_below_min_pt": []
+ },
+ "notes": [],
+ "started": "2026-12-06T23:32:22+0800",
+ "finished": "2026-12-06T23:32:26+0800",
+ "host": "Mac-Studio.local",
+ "python": "3.13.9",
+ "numpy": "2.3.3",
+ "matplotlib": "3.10.6",
+ "thread_caps": {
+  "OMP_NUM_THREADS": "4",
+  "OPENBLAS_NUM_THREADS": "4",
+  "VECLIB_MAXIMUM_THREADS": "4"
+ },
+ "brain_fill_check": {
+  "outline_sets_inside_shown": 60,
+  "outlined_faces_checked": 27344,
+  "outlined_faces_unfilled": 0,
+  "outline_sets_not_inside_shown": 0,
+  "rule": "flat per-face colour: a face is coloured when at least 2 of its 3 vertices are shown, with the mean of those shown vertices (the same rule that defines which faces an outline encloses), otherwise background grey; no interpolation"
+ }
+}

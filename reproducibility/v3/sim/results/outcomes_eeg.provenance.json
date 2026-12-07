@@ -1,0 +1,33 @@
+{
+ "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/code/evaluate_groupB.py",
+ "script_md5": "cd757ca0957bcc3008b770101846f016",
+ "simlib_md5": {
+  "api.py": "795e09d08ad63aedccd1b2dd0c254a2f",
+  "common.py": "bde09ef4a0fc6182db09020e9be67e32",
+  "generator.py": "06c292dc5eb61b02553cc8345073a6d0",
+  "geometry.py": "d6fa1492e4aba8f125c48dcadbadeec4",
+  "methods.py": "85b05b76bf03c0b97fb02904fa756937",
+  "stats.py": "755aae524128a2ed6960d58988b8b87c"
+ },
+ "config_md5": "7b1b72eb40c85c6149c917b68e05850a",
+ "inputs_md5": {
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/thresholds_eeg.json": "8384565994ed9c74eb52e8b0f5fe609c",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/group.npz": "6dee3daad52940974027d2fe4f75e7a9"
+ },
+ "start_utc": "2026-12-05T20:15:47+00:00",
+ "end_utc": "2026-12-05T20:16:45+00:00",
+ "host": "Mac-Studio.local",
+ "n_workers": 1,
+ "python": "3.13.9",
+ "numpy": "2.3.3",
+ "mne": "1.10.2",
+ "scipy": "1.16.2",
+ "manifests_md5": {
+  "manifest_null_eeg.json": "39f32d2bfad76c58a1c32182b284f9f3",
+  "manifest_runs_eeg.json": "a19c037e784748025ab5503a476f156a"
+ },
+ "evaluate_py_md5": "a20aeb5378db07cae4b29f01348a3024",
+ "n_files": 2425,
+ "n_records": 80250,
+ "fwer_not_controlled": []
+}

@@ -1,0 +1,434 @@
+{
+ "model": "g12",
+ "label": "Gemma-4-12B (gemma4_unified; text input only)",
+ "path": "/Users/Codes/Machine_Intelligence/Syntax oscillation/models/gemma/gemma-4-12B",
+ "class_name": "Gemma4UnifiedForConditionalGeneration",
+ "files": {
+  "README.md": {
+   "bytes": 28340,
+   "sha256": "131e26f7f1fa69445dc4b0ab98a2251811f8c3128426bf09fcef6ac5ee16e7e4",
+   "mtime": 1793985959.992662
+  },
+  "config.json": {
+   "bytes": 4383,
+   "sha256": "14f38c5492ffc9cbcdf808647ca0c025bb5b9b4eb737526347134d500ace6098",
+   "mtime": 1793985961.8131547
+  },
+  "generation_config.json": {
+   "bytes": 233,
+   "sha256": "02b56bd11e1cd1e363e701a85a2fd7fbaa2992ec3358c1cd7cc44ead7208f505",
+   "mtime": 1793985963.825702
+  },
+  "gitattributes": {
+   "bytes": 1624,
+   "sha256": "484fac0cb8b057eefe1992c8b72ac6e7438c7d17bd60c0e278b401c2190f7e72",
+   "mtime": 1793985956.8474016
+  },
+  "model.safetensors": {
+   "bytes": 23919549408,
+   "sha256": "fe054ae05ff7f44318fd8ae90d58992531455c7ed31356704088f0f2d8c8009a",
+   "mtime": 1793987770.1289072
+  },
+  "processor_config.json": {
+   "bytes": 1382,
+   "sha256": "6b938e76555b3e9946890770e1abcd442a4718f34041a58e8139dc8ad34545c9",
+   "mtime": 1793985965.8580852
+  },
+  "tokenizer.json": {
+   "bytes": 32157657,
+   "sha256": "42cacba08980fc39bfe2c73cb8c4486b9d00f2f2671072c6cb9c45ee2c5cfaae",
+   "mtime": 1793985971.8768349
+  },
+  "tokenizer_config.json": {
+   "bytes": 888,
+   "sha256": "522a38334973725dba8f7c645195b19dda0c284f403f43273f77837679ba2eab",
+   "mtime": 1793985970.7869375
+  }
+ },
+ "n_params": 11959730176,
+ "loading_info": {
+  "missing_keys": [
+   0,
+   []
+  ],
+  "unexpected_keys": [
+   0,
+   []
+  ],
+  "mismatched_keys": [
+   0,
+   []
+  ],
+  "error_msgs": [
+   0,
+   []
+  ]
+ },
+ "dtype": "float32",
+ "bf16_note": "bf16 CPU matmul ~0.6 GFLOP/s vs fp32 ~258 GFLOP/s (DV-C12a)",
+ "device": "cpu",
+ "torch_threads": 1,
+ "torch": "2.13.0",
+ "transformers": "5.12.1",
+ "layer": 31,
+ "n_layers": 48,
+ "relative_depth": 0.6458333333333334,
+ "hidden_states_convention": "index 0 = embeddings (input of layers[0]); index L = output of decoder layer L (layers[L-1]); asserted by a forward hook",
+ "hook_max_abs_diff": 0.0,
+ "bos_prepended": true,
+ "token_index_shift": 1,
+ "text_source": "MFA speech words (data/stimuli/audio/mfa_word.txt), lower-case, joined by single spaces; no punctuated transcript exists",
+ "text_md5": "20c75649e21f8a5eb759ff99851a40ea",
+ "n_words": 1396,
+ "n_tokens": 1587,
+ "tokens_straddling_words": 0,
+ "target_words": [
+  "and",
+  "one",
+  "deserts",
+  "there's",
+  "discovering",
+  "i",
+  "that",
+  "drinks",
+  "chilled",
+  "speaking",
+  "involved",
+  "sounds",
+  "culinary",
+  "were",
+  "here",
+  "usually",
+  "so",
+  "things",
+  "these",
+  "healthy",
+  "that",
+  "it",
+  "to",
+  "from",
+  "least",
+  "orchids",
+  "and",
+  "food",
+  "pretty",
+  "or",
+  "ice",
+  "you",
+  "out",
+  "recorded",
+  "parlance",
+  "ground",
+  "of",
+  "lot",
+  "had",
+  "but",
+  "what",
+  "rather",
+  "saltpetre",
+  "any",
+  "so",
+  "india",
+  "so",
+  "neapolitan",
+  "really",
+  "frozen",
+  "they're",
+  "it's",
+  "with",
+  "in",
+  "really",
+  "which",
+  "people",
+  "start",
+  "other",
+  "and",
+  "from",
+  "circulating",
+  "from",
+  "put"
+ ],
+ "target_subtokens": [
+  [
+   "\u2581and"
+  ],
+  [
+   "\u2581one"
+  ],
+  [
+   "\u2581deserts"
+  ],
+  [
+   "\u2581there",
+   "'",
+   "s"
+  ],
+  [
+   "\u2581discovering"
+  ],
+  [
+   "\u2581i"
+  ],
+  [
+   "\u2581that"
+  ],
+  [
+   "\u2581drinks"
+  ],
+  [
+   "\u2581chilled"
+  ],
+  [
+   "\u2581speaking"
+  ],
+  [
+   "\u2581involved"
+  ],
+  [
+   "\u2581sounds"
+  ],
+  [
+   "\u2581culinary"
+  ],
+  [
+   "\u2581were"
+  ],
+  [
+   "\u2581here"
+  ],
+  [
+   "\u2581usually"
+  ],
+  [
+   "\u2581so"
+  ],
+  [
+   "\u2581things"
+  ],
+  [
+   "\u2581these"
+  ],
+  [
+   "\u2581healthy"
+  ],
+  [
+   "\u2581that"
+  ],
+  [
+   "\u2581it"
+  ],
+  [
+   "\u2581to"
+  ],
+  [
+   "\u2581from"
+  ],
+  [
+   "\u2581least"
+  ],
+  [
+   "\u2581orchids"
+  ],
+  [
+   "\u2581and"
+  ],
+  [
+   "\u2581food"
+  ],
+  [
+   "\u2581pretty"
+  ],
+  [
+   "\u2581or"
+  ],
+  [
+   "\u2581ice"
+  ],
+  [
+   "\u2581you"
+  ],
+  [
+   "\u2581out"
+  ],
+  [
+   "\u2581recorded"
+  ],
+  [
+   "\u2581parl",
+   "ance"
+  ],
+  [
+   "\u2581ground"
+  ],
+  [
+   "\u2581of"
+  ],
+  [
+   "\u2581lot"
+  ],
+  [
+   "\u2581had"
+  ],
+  [
+   "\u2581but"
+  ],
+  [
+   "\u2581what"
+  ],
+  [
+   "\u2581rather"
+  ],
+  [
+   "\u2581salt",
+   "pet",
+   "re"
+  ],
+  [
+   "\u2581any"
+  ],
+  [
+   "\u2581so"
+  ],
+  [
+   "\u2581india"
+  ],
+  [
+   "\u2581so"
+  ],
+  [
+   "\u2581ne",
+   "apolitan"
+  ],
+  [
+   "\u2581really"
+  ],
+  [
+   "\u2581frozen"
+  ],
+  [
+   "\u2581they",
+   "'",
+   "re"
+  ],
+  [
+   "\u2581it",
+   "'",
+   "s"
+  ],
+  [
+   "\u2581with"
+  ],
+  [
+   "\u2581in"
+  ],
+  [
+   "\u2581really"
+  ],
+  [
+   "\u2581which"
+  ],
+  [
+   "\u2581people"
+  ],
+  [
+   "\u2581start"
+  ],
+  [
+   "\u2581other"
+  ],
+  [
+   "\u2581and"
+  ],
+  [
+   "\u2581from"
+  ],
+  [
+   "\u2581circulating"
+  ],
+  [
+   "\u2581from"
+  ],
+  [
+   "\u2581put"
+  ]
+ ],
+ "surprisal_bits": [
+  1.88,
+  2.907,
+  8.307,
+  5.766,
+  5.605,
+  4.145,
+  1.399,
+  2.646,
+  4.984,
+  1.885,
+  3.973,
+  15.722,
+  13.662,
+  2.067,
+  2.763,
+  5.98,
+  3.11,
+  3.945,
+  1.62,
+  16.259,
+  2.324,
+  0.354,
+  8.179,
+  2.044,
+  1.893,
+  1.416,
+  2.193,
+  9.115,
+  10.323,
+  2.737,
+  0.332,
+  5.981,
+  1.084,
+  6.987,
+  10.238,
+  0.074,
+  0.009,
+  3.496,
+  0.295,
+  5.061,
+  2.105,
+  4.36,
+  7.38,
+  12.953,
+  1.822,
+  4.448,
+  2.626,
+  9.745,
+  5.292,
+  2.507,
+  9.393,
+  6.891,
+  1.328,
+  1.11,
+  5.372,
+  6.008,
+  6.911,
+  6.342,
+  2.157,
+  1.746,
+  2.655,
+  3.415,
+  0.555,
+  2.688
+ ],
+ "qc": {
+  "spearman_surprisal_vs_mcomp_qwen25_7b": 0.9089285714285714
+ },
+ "seconds": {
+  "load": 4.7068328857421875,
+  "forward": 117.1424012184143,
+  "total": 143.44489097595215
+ },
+ "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/code/d8_extract_llm.py",
+ "script_md5": "67955a610528fe566f8757a511a9957a",
+ "neural_data_read": false,
+ "output": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/models/d8/D_g12_features.npz",
+ "output_md5": "a8f9c8bcfa78007bc4377bd22bf6368e"
+}

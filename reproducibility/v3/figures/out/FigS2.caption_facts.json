@@ -1,0 +1,42 @@
+{
+ "figure": "FigS2",
+ "pattern_codes": {
+  "S2": "A"
+ },
+ "panels": {
+  "S2": {
+   "plotted": "Each listener's whole-cortex RSA searchlight map for model A1 (crossnobis distance; partial Spearman rho with the frozen covariates, averaged over the analysis windows fully inside 50–250 ms; DESIGN_REAL C4 map), morphed to fsaverage ico4; left and right lateral views; no threshold.",
+   "source": "real/results/group/C4_maps.npz:crossnobis_A1_per_participant (subjects from crossnobis_A1_subjects); window from group_c4.json key 'crossnobis/A1/window_[50, 250]'",
+   "n": 9,
+   "subjects": [
+    "E2",
+    "E3",
+    "E4",
+    "E9",
+    "E10",
+    "E14",
+    "E15",
+    "E17",
+    "E18"
+   ],
+   "colour_scale": {
+    "limits": [
+     -0.13188491761684418,
+     0.13188491761684418
+    ],
+    "rule": "max |value| over all listeners"
+   },
+   "check": "mean over listeners equals C4_maps.npz crossnobis_A1_mean (asserted)",
+   "rendering": "flat per-face colour: a face is coloured when at least 2 of its 3 vertices are shown, with the mean of those shown vertices (the same rule that defines which faces an outline encloses), otherwise background grey; no interpolation; rasterised at 600 dpi inside the PDF"
+  }
+ },
+ "source_files": [
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/corrected_MEG_anatomical_geometry_v1/fsaverage-ico4-src.fif",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/lh.inflated",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/lh.sulc",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/rh.inflated",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/rh.sulc",
+  "real/results/group/C4_maps.npz",
+  "real/results/group/group_c4.json"
+ ]
+}

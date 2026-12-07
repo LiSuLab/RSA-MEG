@@ -1,0 +1,48 @@
+{
+ "frozen_utc": "2026-12-04T14:29:39+00:00",
+ "frozen_before_any_main_run": true,
+ "Q_nAm": {
+  "E1": 2.0163481219614003,
+  "E2": 2.5241791291126994,
+  "E3": 3.3904899545769767
+ },
+ "target_rates": {
+  "E1": 0.25,
+  "E2": 0.5,
+  "E3": 0.8
+ },
+ "mean_curve_at_frozen_Q": {
+  "E1": 0.25000001936585303,
+  "E2": 0.5000000012524481,
+  "E3": 0.7999999804194414
+ },
+ "S2_snr_db": {
+  "meg": -31.3047818072959,
+  "eeg": -28.72618573242451
+ },
+ "S2_definition": "per-subject common scale so that the single-trial whitened SNR equals the modality target; target = median SNR of mixed HG-15 at Q_E2 over head models x 200 draws",
+ "source": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/pilot_calibration.json",
+ "provenance": {
+  "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/code/pilot_calibrate.py",
+  "script_md5": "d284adafd7b0827f807aa7ddac76680f",
+  "simlib_md5": {
+   "common.py": "c9054b23ff5b31e0f4d72ab431e14256",
+   "generator.py": "ec9672ef3a1e1d85b43a34ec3a26c6b4",
+   "geometry.py": "d6fa1492e4aba8f125c48dcadbadeec4",
+   "methods.py": "e4596d6e19c7e4ef29d1db298193e628",
+   "stats.py": "755aae524128a2ed6960d58988b8b87c"
+  },
+  "config_md5": "07886967b14b2d6fd7b6bc78a8d42ae4",
+  "inputs_md5": {
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/results/pilot_calibration.json": "b3841fd8afb952181ba83d1458c0b798"
+  },
+  "start_utc": "2026-12-04T14:29:37+00:00",
+  "end_utc": "2026-12-04T14:29:39+00:00",
+  "host": "Mac-Studio.local",
+  "n_workers": 1,
+  "python": "3.13.9",
+  "numpy": "2.3.3",
+  "mne": "1.10.2",
+  "scipy": "1.16.2"
+ }
+}

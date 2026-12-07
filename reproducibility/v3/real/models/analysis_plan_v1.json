@@ -1,0 +1,273 @@
+{
+ "version": 1,
+ "created_note": "plan v1 = the values in force in config_real.json at the G1 re-freeze (2026-12-04T14:11:30Z); moved into the frozen file unchanged (DV-C9)",
+ "rank_statistic": {
+  "name": "partial_spearman",
+  "definition": "covariate ranks (average ties) regressed out of the data ranks and the model ranks; Pearson r of the residuals",
+  "ties": "average"
+ },
+ "covariates": [
+  "COV_prevA1",
+  "COV_nextA1",
+  "COV_donset",
+  "COV_dduration",
+  "COV_sibilant"
+ ],
+ "models": {
+  "A1": {
+   "role": "primary",
+   "neural_distances": [
+    "crossnobis",
+    "correlation"
+   ],
+   "window_ms": [
+    50,
+    200
+   ],
+   "regression_features": "A1_features_z",
+   "sensitivity_statistics": [],
+   "window_note": "H1 window"
+  },
+  "B1": {
+   "role": "primary",
+   "neural_distances": [
+    "crossnobis",
+    "correlation"
+   ],
+   "window_ms": [
+    100,
+    250
+   ],
+   "regression_features": "B1_onehot",
+   "sensitivity_statistics": [
+    "kendall_tau_a"
+   ],
+   "window_note": "H2 window"
+  },
+  "A2": {
+   "role": "secondary",
+   "neural_distances": [
+    "crossnobis",
+    "correlation"
+   ],
+   "window_ms": [
+    50,
+    200
+   ],
+   "regression_features": null,
+   "sensitivity_statistics": [],
+   "window_note": "H1 window (acoustic control)"
+  },
+  "V2_M1": {
+   "role": "exploratory",
+   "neural_distances": [
+    "crossnobis",
+    "correlation"
+   ],
+   "window_ms": [
+    50,
+    250
+   ],
+   "regression_features": null,
+   "sensitivity_statistics": [],
+   "window_note": "C4 window (exploratory maps); time courses use every window"
+  },
+  "V2_M2": {
+   "role": "exploratory",
+   "neural_distances": [
+    "crossnobis",
+    "correlation"
+   ],
+   "window_ms": [
+    50,
+    250
+   ],
+   "regression_features": null,
+   "sensitivity_statistics": [],
+   "window_note": "C4 window (exploratory maps); time courses use every window"
+  },
+  "V2_M3": {
+   "role": "exploratory",
+   "neural_distances": [
+    "crossnobis",
+    "correlation"
+   ],
+   "window_ms": [
+    50,
+    250
+   ],
+   "regression_features": null,
+   "sensitivity_statistics": [],
+   "window_note": "C4 window (exploratory maps); time courses use every window"
+  },
+  "V2_legacy32": {
+   "role": "exploratory",
+   "neural_distances": [
+    "crossnobis",
+    "correlation"
+   ],
+   "window_ms": [
+    50,
+    250
+   ],
+   "regression_features": null,
+   "sensitivity_statistics": [],
+   "window_note": "C4 window (exploratory maps); time courses use every window"
+  },
+  "EXP_place": {
+   "role": "exploratory",
+   "neural_distances": [
+    "crossnobis",
+    "correlation"
+   ],
+   "window_ms": [
+    50,
+    250
+   ],
+   "regression_features": null,
+   "sensitivity_statistics": [],
+   "window_note": "C4 window (exploratory maps); time courses use every window"
+  },
+  "EXP_voicing": {
+   "role": "exploratory",
+   "neural_distances": [
+    "crossnobis",
+    "correlation"
+   ],
+   "window_ms": [
+    50,
+    250
+   ],
+   "regression_features": null,
+   "sensitivity_statistics": [],
+   "window_note": "C4 window (exploratory maps); time courses use every window"
+  }
+ },
+ "mutual_partialling": {
+  "A1": [
+   "B1",
+   "A2"
+  ],
+  "B1": [
+   "A1",
+   "A2"
+  ],
+  "A2": [
+   "A1",
+   "B1"
+  ]
+ },
+ "hypotheses": {
+  "H1": {
+   "model": "A1",
+   "window_ms": [
+    50,
+    200
+   ],
+   "sensor": "grad",
+   "distance": "crossnobis",
+   "version": "olc",
+   "rule": "mean partial rho over the windows whose full span lies inside the range"
+  },
+  "H2": {
+   "model": "B1",
+   "window_ms": [
+    100,
+    250
+   ],
+   "sensor": "grad",
+   "distance": "crossnobis",
+   "version": "olc",
+   "rule": "mean partial rho over the windows whose full span lies inside the range"
+  }
+ },
+ "alpha": 0.025,
+ "test": "one-sided exact sign-flip (all 2^N)",
+ "decoding": {
+  "classes": {
+   "name": "manner",
+   "npz_key": "manner_labels",
+   "hypothesis": "H2",
+   "model": "B1"
+  },
+  "continuous": {
+   "name": "a1pc",
+   "npz_key": "A1_pcs3",
+   "hypothesis": "H1",
+   "model": "A1"
+  }
+ },
+ "c4": {
+  "models": [
+   "A1",
+   "B1"
+  ],
+  "contrasts": [
+   [
+    "A1",
+    "B1"
+   ]
+  ],
+  "window_ms": [
+   50,
+   250
+  ]
+ },
+ "c8": {
+  "models": [
+   "A1",
+   "B1"
+  ]
+ },
+ "searchlight": {
+  "both_distances": [
+   "A1",
+   "B1",
+   "A2"
+  ],
+  "crossnobis_only": [
+   "V2_M1",
+   "V2_M2",
+   "V2_M3",
+   "V2_legacy32"
+  ]
+ },
+ "eeg_estimation": [
+  [
+   "A1",
+   "H1"
+  ],
+  [
+   "B1",
+   "H2"
+  ],
+  [
+   "A2",
+   "H1"
+  ]
+ ],
+ "eeg_source_estimation": [
+  [
+   "A1",
+   "H1"
+  ],
+  [
+   "B1",
+   "H2"
+  ],
+  [
+   "V2_legacy32",
+   "H1"
+  ]
+ ],
+ "display_models": [
+  "A1",
+  "B1",
+  "A2"
+ ],
+ "sensor_searchlight_models": [
+  "A1",
+  "B1"
+ ],
+ "group_rdm_peak_model": "A1"
+}

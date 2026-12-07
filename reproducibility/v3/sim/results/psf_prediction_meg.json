@@ -1,0 +1,227 @@
+{
+ "modality": "meg",
+ "definition": "per patch x kernel: PLE (geodesic, Euclidean) of the argmax of the noise-free mean PSF map psfmean, and the PSF-weighted SD over its half-max region (FIX-B8)",
+ "entries": {
+  "MNE|HG_15": {
+   "peak_vertex": 2241,
+   "ple_geo_mm": 0.0,
+   "ple_eu_mm": 0.0,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 19.001815414743838,
+   "n_halfmax_vertices": 204
+  },
+  "MNE|HG_5": {
+   "peak_vertex": 270,
+   "ple_geo_mm": 0.0,
+   "ple_eu_mm": 0.0,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 19.56792977656824,
+   "n_halfmax_vertices": 207
+  },
+  "MNE|IFG_15": {
+   "peak_vertex": 2219,
+   "ple_geo_mm": 0.0,
+   "ple_eu_mm": 0.0,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 15.961545836064543,
+   "n_halfmax_vertices": 94
+  },
+  "MNE|IFG_5": {
+   "peak_vertex": 2219,
+   "ple_geo_mm": 5.743180751800537,
+   "ple_eu_mm": 5.202723503112793,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 14.399394045724504,
+   "n_halfmax_vertices": 85
+  },
+  "MNE|STG_15": {
+   "peak_vertex": 2288,
+   "ple_geo_mm": 0.0,
+   "ple_eu_mm": 0.0,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 15.504034414991159,
+   "n_halfmax_vertices": 123
+  },
+  "MNE|STG_5": {
+   "peak_vertex": 2288,
+   "ple_geo_mm": 0.0,
+   "ple_eu_mm": 0.0,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 14.312509418299186,
+   "n_halfmax_vertices": 75
+  },
+  "MNE_emp|HG_15": {
+   "peak_vertex": 2241,
+   "ple_geo_mm": 0.0,
+   "ple_eu_mm": 0.0,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 19.315475534867353,
+   "n_halfmax_vertices": 213
+  },
+  "MNE_emp|HG_5": {
+   "peak_vertex": 270,
+   "ple_geo_mm": 0.0,
+   "ple_eu_mm": 0.0,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 19.999125587358797,
+   "n_halfmax_vertices": 215
+  },
+  "MNE_emp|IFG_15": {
+   "peak_vertex": 2219,
+   "ple_geo_mm": 0.0,
+   "ple_eu_mm": 0.0,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 16.168160040551015,
+   "n_halfmax_vertices": 101
+  },
+  "MNE_emp|IFG_5": {
+   "peak_vertex": 2219,
+   "ple_geo_mm": 5.743180751800537,
+   "ple_eu_mm": 5.202723503112793,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 14.530704311978987,
+   "n_halfmax_vertices": 90
+  },
+  "MNE_emp|STG_15": {
+   "peak_vertex": 2288,
+   "ple_geo_mm": 0.0,
+   "ple_eu_mm": 0.0,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 15.693365386517447,
+   "n_halfmax_vertices": 123
+  },
+  "MNE_emp|STG_5": {
+   "peak_vertex": 1170,
+   "ple_geo_mm": 0.0,
+   "ple_eu_mm": 0.0,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 14.43086153843905,
+   "n_halfmax_vertices": 76
+  },
+  "MNE_iso|HG_15": {
+   "peak_vertex": 2241,
+   "ple_geo_mm": 0.0,
+   "ple_eu_mm": 0.0,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 19.87806145320992,
+   "n_halfmax_vertices": 237
+  },
+  "MNE_iso|HG_5": {
+   "peak_vertex": 1639,
+   "ple_geo_mm": 0.0,
+   "ple_eu_mm": 0.0,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 20.84976767976487,
+   "n_halfmax_vertices": 230
+  },
+  "MNE_iso|IFG_15": {
+   "peak_vertex": 2219,
+   "ple_geo_mm": 0.0,
+   "ple_eu_mm": 0.0,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 16.166002441824748,
+   "n_halfmax_vertices": 115
+  },
+  "MNE_iso|IFG_5": {
+   "peak_vertex": 2219,
+   "ple_geo_mm": 5.743180751800537,
+   "ple_eu_mm": 5.202723503112793,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 14.764928430260278,
+   "n_halfmax_vertices": 103
+  },
+  "MNE_iso|STG_15": {
+   "peak_vertex": 2241,
+   "ple_geo_mm": 0.0,
+   "ple_eu_mm": 0.0,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 17.11858813487619,
+   "n_halfmax_vertices": 150
+  },
+  "MNE_iso|STG_5": {
+   "peak_vertex": 1170,
+   "ple_geo_mm": 0.0,
+   "ple_eu_mm": 0.0,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 15.706834885312672,
+   "n_halfmax_vertices": 91
+  },
+  "dSPM|HG_15": {
+   "peak_vertex": 1172,
+   "ple_geo_mm": 0.0,
+   "ple_eu_mm": 0.0,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 16.88070303603393,
+   "n_halfmax_vertices": 183
+  },
+  "dSPM|HG_5": {
+   "peak_vertex": 1639,
+   "ple_geo_mm": 0.0,
+   "ple_eu_mm": 0.0,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 15.49862924112286,
+   "n_halfmax_vertices": 128
+  },
+  "dSPM|IFG_15": {
+   "peak_vertex": 2211,
+   "ple_geo_mm": 0.0,
+   "ple_eu_mm": 0.0,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 17.210590680008302,
+   "n_halfmax_vertices": 171
+  },
+  "dSPM|IFG_5": {
+   "peak_vertex": 2211,
+   "ple_geo_mm": 0.0,
+   "ple_eu_mm": 0.0,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 17.43938357369049,
+   "n_halfmax_vertices": 158
+  },
+  "dSPM|STG_15": {
+   "peak_vertex": 2240,
+   "ple_geo_mm": 0.0,
+   "ple_eu_mm": 0.0,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 19.301692884568407,
+   "n_halfmax_vertices": 164
+  },
+  "dSPM|STG_5": {
+   "peak_vertex": 2241,
+   "ple_geo_mm": 3.5753397941589355,
+   "ple_eu_mm": 3.5389492511749268,
+   "peak_contralateral": false,
+   "sd_halfmax_mm": 19.263904690324672,
+   "n_halfmax_vertices": 113
+  }
+ },
+ "provenance": {
+  "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/code/evaluate_groupB.py",
+  "script_md5": "cd757ca0957bcc3008b770101846f016",
+  "simlib_md5": {
+   "api.py": "795e09d08ad63aedccd1b2dd0c254a2f",
+   "common.py": "bde09ef4a0fc6182db09020e9be67e32",
+   "generator.py": "06c292dc5eb61b02553cc8345073a6d0",
+   "geometry.py": "d6fa1492e4aba8f125c48dcadbadeec4",
+   "methods.py": "85b05b76bf03c0b97fb02904fa756937",
+   "stats.py": "755aae524128a2ed6960d58988b8b87c"
+  },
+  "config_md5": "7b1b72eb40c85c6149c917b68e05850a",
+  "inputs_md5": {
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/cache/group.npz": "6dee3daad52940974027d2fe4f75e7a9"
+  },
+  "start_utc": "2026-12-05T20:15:35+00:00",
+  "end_utc": "2026-12-05T20:15:35+00:00",
+  "host": "Mac-Studio.local",
+  "n_workers": 1,
+  "python": "3.13.9",
+  "numpy": "2.3.3",
+  "mne": "1.10.2",
+  "scipy": "1.16.2",
+  "manifests_md5": {
+   "manifest_null_meg.json": "8126f367f0355cd79ec2c0ebf76ce90c",
+   "manifest_runs_meg.json": "df57e039417b85a48e7439d9106b4ed6"
+  },
+  "evaluate_py_md5": "a20aeb5378db07cae4b29f01348a3024"
+ }
+}

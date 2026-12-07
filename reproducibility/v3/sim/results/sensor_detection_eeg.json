@@ -1,0 +1,1033 @@
+{
+ "modality": "eeg",
+ "thresholds": {
+  "sensor|U1ch_max": 0.0344294382165924,
+  "sensor|CN_true_group": 0.036523787188343704
+ },
+ "quantile": 0.95,
+ "n_calibration": 500,
+ "n_validation": 500,
+ "validation": {
+  "sensor|U1ch_max": {
+   "n_exceed": 20,
+   "n_validation": 500,
+   "fwer": 0.04,
+   "ci95_clopper_pearson": [
+    0.0246013120855454,
+    0.06110260938824469
+   ]
+  },
+  "sensor|CN_true_group": {
+   "n_exceed": 26,
+   "n_validation": 500,
+   "fwer": 0.052,
+   "ci95_clopper_pearson": [
+    0.034245698082767936,
+    0.07526637103062216
+   ]
+  }
+ },
+ "cells": {
+  "eeg_uniform_HG_5_E1|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 1,
+   "detection_rate": 0.04
+  },
+  "eeg_uniform_HG_5_E1|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_uniform_HG_5_E2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_uniform_HG_5_E2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_uniform_HG_5_E3|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_uniform_HG_5_E3|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 4,
+   "detection_rate": 0.16
+  },
+  "eeg_uniform_HG_5_S2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 4,
+   "detection_rate": 0.16
+  },
+  "eeg_uniform_HG_5_S2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_uniform_HG_15_E1|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 5,
+   "detection_rate": 0.2
+  },
+  "eeg_uniform_HG_15_E1|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 5,
+   "detection_rate": 0.2
+  },
+  "eeg_uniform_HG_15_E2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 10,
+   "detection_rate": 0.4
+  },
+  "eeg_uniform_HG_15_E2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 10,
+   "detection_rate": 0.4
+  },
+  "eeg_uniform_HG_15_E3|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 23,
+   "detection_rate": 0.92
+  },
+  "eeg_uniform_HG_15_E3|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 20,
+   "detection_rate": 0.8
+  },
+  "eeg_uniform_HG_15_S2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 4,
+   "detection_rate": 0.16
+  },
+  "eeg_uniform_HG_15_S2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_uniform_STG_5_E1|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_uniform_STG_5_E1|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 4,
+   "detection_rate": 0.16
+  },
+  "eeg_uniform_STG_5_E2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 4,
+   "detection_rate": 0.16
+  },
+  "eeg_uniform_STG_5_E2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 6,
+   "detection_rate": 0.24
+  },
+  "eeg_uniform_STG_5_E3|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 12,
+   "detection_rate": 0.48
+  },
+  "eeg_uniform_STG_5_E3|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 12,
+   "detection_rate": 0.48
+  },
+  "eeg_uniform_STG_5_S2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_uniform_STG_5_S2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_uniform_STG_15_E1|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 6,
+   "detection_rate": 0.24
+  },
+  "eeg_uniform_STG_15_E1|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_uniform_STG_15_E2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 12,
+   "detection_rate": 0.48
+  },
+  "eeg_uniform_STG_15_E2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 13,
+   "detection_rate": 0.52
+  },
+  "eeg_uniform_STG_15_E3|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 24,
+   "detection_rate": 0.96
+  },
+  "eeg_uniform_STG_15_E3|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 18,
+   "detection_rate": 0.72
+  },
+  "eeg_uniform_STG_15_S2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 10,
+   "detection_rate": 0.4
+  },
+  "eeg_uniform_STG_15_S2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 4,
+   "detection_rate": 0.16
+  },
+  "eeg_uniform_IFG_5_E1|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_uniform_IFG_5_E1|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 6,
+   "detection_rate": 0.24
+  },
+  "eeg_uniform_IFG_5_E2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 1,
+   "detection_rate": 0.04
+  },
+  "eeg_uniform_IFG_5_E2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 8,
+   "detection_rate": 0.32
+  },
+  "eeg_uniform_IFG_5_E3|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_uniform_IFG_5_E3|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 6,
+   "detection_rate": 0.24
+  },
+  "eeg_uniform_IFG_5_S2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 1,
+   "detection_rate": 0.04
+  },
+  "eeg_uniform_IFG_5_S2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_uniform_IFG_15_E1|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 10,
+   "detection_rate": 0.4
+  },
+  "eeg_uniform_IFG_15_E1|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 13,
+   "detection_rate": 0.52
+  },
+  "eeg_uniform_IFG_15_E2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 18,
+   "detection_rate": 0.72
+  },
+  "eeg_uniform_IFG_15_E2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 12,
+   "detection_rate": 0.48
+  },
+  "eeg_uniform_IFG_15_E3|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 25,
+   "detection_rate": 1.0
+  },
+  "eeg_uniform_IFG_15_E3|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 23,
+   "detection_rate": 0.92
+  },
+  "eeg_uniform_IFG_15_S2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_uniform_IFG_15_S2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 6,
+   "detection_rate": 0.24
+  },
+  "eeg_heterogeneous_HG_5_E1|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_heterogeneous_HG_5_E1|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_heterogeneous_HG_5_E2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 1,
+   "detection_rate": 0.04
+  },
+  "eeg_heterogeneous_HG_5_E2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 4,
+   "detection_rate": 0.16
+  },
+  "eeg_heterogeneous_HG_5_E3|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 4,
+   "detection_rate": 0.16
+  },
+  "eeg_heterogeneous_HG_5_E3|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_heterogeneous_HG_5_S2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 1,
+   "detection_rate": 0.04
+  },
+  "eeg_heterogeneous_HG_5_S2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_heterogeneous_HG_15_E1|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 1,
+   "detection_rate": 0.04
+  },
+  "eeg_heterogeneous_HG_15_E1|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_heterogeneous_HG_15_E2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 8,
+   "detection_rate": 0.32
+  },
+  "eeg_heterogeneous_HG_15_E2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 9,
+   "detection_rate": 0.36
+  },
+  "eeg_heterogeneous_HG_15_E3|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 22,
+   "detection_rate": 0.88
+  },
+  "eeg_heterogeneous_HG_15_E3|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 16,
+   "detection_rate": 0.64
+  },
+  "eeg_heterogeneous_HG_15_S2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_heterogeneous_HG_15_S2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_heterogeneous_STG_5_E1|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_heterogeneous_STG_5_E1|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 4,
+   "detection_rate": 0.16
+  },
+  "eeg_heterogeneous_STG_5_E2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_heterogeneous_STG_5_E2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 6,
+   "detection_rate": 0.24
+  },
+  "eeg_heterogeneous_STG_5_E3|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 6,
+   "detection_rate": 0.24
+  },
+  "eeg_heterogeneous_STG_5_E3|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 14,
+   "detection_rate": 0.56
+  },
+  "eeg_heterogeneous_STG_5_S2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 5,
+   "detection_rate": 0.2
+  },
+  "eeg_heterogeneous_STG_5_S2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 4,
+   "detection_rate": 0.16
+  },
+  "eeg_heterogeneous_STG_15_E1|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 1,
+   "detection_rate": 0.04
+  },
+  "eeg_heterogeneous_STG_15_E1|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 4,
+   "detection_rate": 0.16
+  },
+  "eeg_heterogeneous_STG_15_E2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 6,
+   "detection_rate": 0.24
+  },
+  "eeg_heterogeneous_STG_15_E2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 4,
+   "detection_rate": 0.16
+  },
+  "eeg_heterogeneous_STG_15_E3|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 15,
+   "detection_rate": 0.6
+  },
+  "eeg_heterogeneous_STG_15_E3|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 10,
+   "detection_rate": 0.4
+  },
+  "eeg_heterogeneous_STG_15_S2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 6,
+   "detection_rate": 0.24
+  },
+  "eeg_heterogeneous_STG_15_S2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_heterogeneous_IFG_5_E1|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 1,
+   "detection_rate": 0.04
+  },
+  "eeg_heterogeneous_IFG_5_E1|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_heterogeneous_IFG_5_E2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_heterogeneous_IFG_5_E2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_heterogeneous_IFG_5_E3|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 5,
+   "detection_rate": 0.2
+  },
+  "eeg_heterogeneous_IFG_5_E3|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 6,
+   "detection_rate": 0.24
+  },
+  "eeg_heterogeneous_IFG_5_S2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 0,
+   "detection_rate": 0.0
+  },
+  "eeg_heterogeneous_IFG_5_S2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_heterogeneous_IFG_15_E1|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 11,
+   "detection_rate": 0.44
+  },
+  "eeg_heterogeneous_IFG_15_E1|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 9,
+   "detection_rate": 0.36
+  },
+  "eeg_heterogeneous_IFG_15_E2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 18,
+   "detection_rate": 0.72
+  },
+  "eeg_heterogeneous_IFG_15_E2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 9,
+   "detection_rate": 0.36
+  },
+  "eeg_heterogeneous_IFG_15_E3|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 25,
+   "detection_rate": 1.0
+  },
+  "eeg_heterogeneous_IFG_15_E3|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 21,
+   "detection_rate": 0.84
+  },
+  "eeg_heterogeneous_IFG_15_S2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_heterogeneous_IFG_15_S2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 6,
+   "detection_rate": 0.24
+  },
+  "eeg_mixed_HG_5_E1|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_mixed_HG_5_E1|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 5,
+   "detection_rate": 0.2
+  },
+  "eeg_mixed_HG_5_E2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_mixed_HG_5_E2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 1,
+   "detection_rate": 0.04
+  },
+  "eeg_mixed_HG_5_E3|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 1,
+   "detection_rate": 0.04
+  },
+  "eeg_mixed_HG_5_E3|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_mixed_HG_5_S2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_mixed_HG_5_S2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 1,
+   "detection_rate": 0.04
+  },
+  "eeg_mixed_HG_15_E1|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_mixed_HG_15_E1|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 1,
+   "detection_rate": 0.04
+  },
+  "eeg_mixed_HG_15_E2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 4,
+   "detection_rate": 0.16
+  },
+  "eeg_mixed_HG_15_E2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_mixed_HG_15_E3|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 13,
+   "detection_rate": 0.52
+  },
+  "eeg_mixed_HG_15_E3|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 10,
+   "detection_rate": 0.4
+  },
+  "eeg_mixed_HG_15_S2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 5,
+   "detection_rate": 0.2
+  },
+  "eeg_mixed_HG_15_S2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 5,
+   "detection_rate": 0.2
+  },
+  "eeg_mixed_STG_5_E1|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 0,
+   "detection_rate": 0.0
+  },
+  "eeg_mixed_STG_5_E1|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_mixed_STG_5_E2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 1,
+   "detection_rate": 0.04
+  },
+  "eeg_mixed_STG_5_E2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_mixed_STG_5_E3|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_mixed_STG_5_E3|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 7,
+   "detection_rate": 0.28
+  },
+  "eeg_mixed_STG_5_S2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 4,
+   "detection_rate": 0.16
+  },
+  "eeg_mixed_STG_5_S2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 9,
+   "detection_rate": 0.36
+  },
+  "eeg_mixed_STG_15_E1|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 1,
+   "detection_rate": 0.04
+  },
+  "eeg_mixed_STG_15_E1|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 5,
+   "detection_rate": 0.2
+  },
+  "eeg_mixed_STG_15_E2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_mixed_STG_15_E2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_mixed_STG_15_E3|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 6,
+   "detection_rate": 0.24
+  },
+  "eeg_mixed_STG_15_E3|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 9,
+   "detection_rate": 0.36
+  },
+  "eeg_mixed_STG_15_S2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 5,
+   "detection_rate": 0.2
+  },
+  "eeg_mixed_STG_15_S2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_mixed_IFG_5_E1|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 0,
+   "detection_rate": 0.0
+  },
+  "eeg_mixed_IFG_5_E1|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 1,
+   "detection_rate": 0.04
+  },
+  "eeg_mixed_IFG_5_E2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_mixed_IFG_5_E2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_mixed_IFG_5_E3|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_mixed_IFG_5_E3|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 0,
+   "detection_rate": 0.0
+  },
+  "eeg_mixed_IFG_5_S2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 1,
+   "detection_rate": 0.04
+  },
+  "eeg_mixed_IFG_5_S2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 4,
+   "detection_rate": 0.16
+  },
+  "eeg_mixed_IFG_15_E1|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 6,
+   "detection_rate": 0.24
+  },
+  "eeg_mixed_IFG_15_E1|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 4,
+   "detection_rate": 0.16
+  },
+  "eeg_mixed_IFG_15_E2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 8,
+   "detection_rate": 0.32
+  },
+  "eeg_mixed_IFG_15_E2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 10,
+   "detection_rate": 0.4
+  },
+  "eeg_mixed_IFG_15_E3|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 18,
+   "detection_rate": 0.72
+  },
+  "eeg_mixed_IFG_15_E3|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 14,
+   "detection_rate": 0.56
+  },
+  "eeg_mixed_IFG_15_S2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_mixed_IFG_15_S2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 8,
+   "detection_rate": 0.32
+  },
+  "eeg_pure_pattern_HG_5_E1|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_pure_pattern_HG_5_E1|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_pure_pattern_HG_5_E2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 1,
+   "detection_rate": 0.04
+  },
+  "eeg_pure_pattern_HG_5_E2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 1,
+   "detection_rate": 0.04
+  },
+  "eeg_pure_pattern_HG_5_E3|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 1,
+   "detection_rate": 0.04
+  },
+  "eeg_pure_pattern_HG_5_E3|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_pure_pattern_HG_5_S2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_pure_pattern_HG_5_S2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_pure_pattern_HG_15_E1|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 1,
+   "detection_rate": 0.04
+  },
+  "eeg_pure_pattern_HG_15_E1|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_pure_pattern_HG_15_E2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_pure_pattern_HG_15_E2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_pure_pattern_HG_15_E3|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 1,
+   "detection_rate": 0.04
+  },
+  "eeg_pure_pattern_HG_15_E3|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_pure_pattern_HG_15_S2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 4,
+   "detection_rate": 0.16
+  },
+  "eeg_pure_pattern_HG_15_S2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 4,
+   "detection_rate": 0.16
+  },
+  "eeg_pure_pattern_STG_5_E1|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_pure_pattern_STG_5_E1|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 1,
+   "detection_rate": 0.04
+  },
+  "eeg_pure_pattern_STG_5_E2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 0,
+   "detection_rate": 0.0
+  },
+  "eeg_pure_pattern_STG_5_E2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_pure_pattern_STG_5_E3|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 1,
+   "detection_rate": 0.04
+  },
+  "eeg_pure_pattern_STG_5_E3|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 5,
+   "detection_rate": 0.2
+  },
+  "eeg_pure_pattern_STG_5_S2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_pure_pattern_STG_5_S2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 4,
+   "detection_rate": 0.16
+  },
+  "eeg_pure_pattern_STG_15_E1|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 1,
+   "detection_rate": 0.04
+  },
+  "eeg_pure_pattern_STG_15_E1|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_pure_pattern_STG_15_E2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 1,
+   "detection_rate": 0.04
+  },
+  "eeg_pure_pattern_STG_15_E2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_pure_pattern_STG_15_E3|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 0,
+   "detection_rate": 0.0
+  },
+  "eeg_pure_pattern_STG_15_E3|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_pure_pattern_STG_15_S2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 1,
+   "detection_rate": 0.04
+  },
+  "eeg_pure_pattern_STG_15_S2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 8,
+   "detection_rate": 0.32
+  },
+  "eeg_pure_pattern_IFG_5_E1|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 0,
+   "detection_rate": 0.0
+  },
+  "eeg_pure_pattern_IFG_5_E1|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 0,
+   "detection_rate": 0.0
+  },
+  "eeg_pure_pattern_IFG_5_E2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_pure_pattern_IFG_5_E2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 0,
+   "detection_rate": 0.0
+  },
+  "eeg_pure_pattern_IFG_5_E3|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 1,
+   "detection_rate": 0.04
+  },
+  "eeg_pure_pattern_IFG_5_E3|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_pure_pattern_IFG_5_S2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 0,
+   "detection_rate": 0.0
+  },
+  "eeg_pure_pattern_IFG_5_S2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 7,
+   "detection_rate": 0.28
+  },
+  "eeg_pure_pattern_IFG_15_E1|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 0,
+   "detection_rate": 0.0
+  },
+  "eeg_pure_pattern_IFG_15_E1|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 0,
+   "detection_rate": 0.0
+  },
+  "eeg_pure_pattern_IFG_15_E2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 1,
+   "detection_rate": 0.04
+  },
+  "eeg_pure_pattern_IFG_15_E2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_pure_pattern_IFG_15_E3|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 2,
+   "detection_rate": 0.08
+  },
+  "eeg_pure_pattern_IFG_15_E3|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_pure_pattern_IFG_15_S2|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 3,
+   "detection_rate": 0.12
+  },
+  "eeg_pure_pattern_IFG_15_S2|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 5,
+   "detection_rate": 0.2
+  },
+  "eeg_twosource|sensor|U1ch_max": {
+   "n": 25,
+   "n_detected": 15,
+   "detection_rate": 0.6
+  },
+  "eeg_twosource|sensor|CN_true_group": {
+   "n": 25,
+   "n_detected": 10,
+   "detection_rate": 0.4
+  }
+ },
+ "definition": "null-calibrated 95th-percentile thresholds of sensor|U1ch_max and sensor|CN_true_group per modality, same calibration / validation split; per-cell detection rate and n (FIX-B1)",
+ "provenance": {
+  "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/code/evaluate_groupB.py",
+  "script_md5": "cd757ca0957bcc3008b770101846f016",
+  "simlib_md5": {
+   "api.py": "795e09d08ad63aedccd1b2dd0c254a2f",
+   "common.py": "bde09ef4a0fc6182db09020e9be67e32",
+   "generator.py": "06c292dc5eb61b02553cc8345073a6d0",
+   "geometry.py": "d6fa1492e4aba8f125c48dcadbadeec4",
+   "methods.py": "85b05b76bf03c0b97fb02904fa756937",
+   "stats.py": "755aae524128a2ed6960d58988b8b87c"
+  },
+  "config_md5": "7b1b72eb40c85c6149c917b68e05850a",
+  "inputs_md5": {
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/null/eeg/n0000.npz": "69ae98b54c99e7386d72eff0b723f219",
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/null/eeg/n0500.npz": "e94d409608916de586792e85a7f6f126"
+  },
+  "start_utc": "2026-12-05T20:17:13+00:00",
+  "end_utc": "2026-12-05T20:17:14+00:00",
+  "host": "Mac-Studio.local",
+  "n_workers": 1,
+  "python": "3.13.9",
+  "numpy": "2.3.3",
+  "mne": "1.10.2",
+  "scipy": "1.16.2",
+  "manifests_md5": {
+   "manifest_null_eeg.json": "39f32d2bfad76c58a1c32182b284f9f3",
+   "manifest_runs_eeg.json": "a19c037e784748025ab5503a476f156a"
+  },
+  "evaluate_py_md5": "a20aeb5378db07cae4b29f01348a3024"
+ }
+}

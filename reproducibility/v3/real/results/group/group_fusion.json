@@ -1,0 +1,2062 @@
+{
+  "n": 6,
+  "subjects": [
+    "E1",
+    "E9",
+    "E10",
+    "E11",
+    "E13",
+    "E18"
+  ],
+  "label": "S6 MEG-EEG fusion, exploratory",
+  "statistic": "Pearson r of covariate-residualised ranks (= partial Spearman with the frozen covariates) between the MEG-grad RDM at t1 and the EEG RDM at t2; plain Spearman also saved",
+  "test": "two-sided exhaustive sign-flip cluster mass on the window x window grid (4-neighbour adjacency)",
+  "partial": {
+    "clusters": [
+      {
+        "sign": "positive",
+        "n_nodes": 144,
+        "mass": 673.0576108854382,
+        "p_fwer": 0.03125,
+        "nodes_meg_eeg_window": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            9,
+            5
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            10,
+            6
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            10,
+            8
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            10,
+            13
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            11,
+            18
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            12,
+            16
+          ],
+          [
+            12,
+            17
+          ],
+          [
+            12,
+            18
+          ],
+          [
+            12,
+            19
+          ],
+          [
+            13,
+            10
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            13,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            13,
+            16
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            13,
+            20
+          ],
+          [
+            14,
+            10
+          ],
+          [
+            14,
+            11
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            14,
+            13
+          ],
+          [
+            14,
+            14
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            14,
+            16
+          ],
+          [
+            14,
+            17
+          ],
+          [
+            14,
+            18
+          ],
+          [
+            14,
+            19
+          ],
+          [
+            14,
+            20
+          ],
+          [
+            15,
+            11
+          ],
+          [
+            15,
+            12
+          ],
+          [
+            15,
+            13
+          ],
+          [
+            15,
+            14
+          ],
+          [
+            15,
+            15
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            15,
+            17
+          ],
+          [
+            15,
+            18
+          ],
+          [
+            16,
+            12
+          ],
+          [
+            16,
+            13
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            16,
+            16
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            16,
+            18
+          ],
+          [
+            17,
+            12
+          ],
+          [
+            17,
+            16
+          ],
+          [
+            17,
+            17
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            17,
+            21
+          ],
+          [
+            18,
+            17
+          ],
+          [
+            18,
+            18
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            18,
+            20
+          ],
+          [
+            18,
+            21
+          ],
+          [
+            19,
+            18
+          ],
+          [
+            19,
+            19
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            19,
+            21
+          ],
+          [
+            19,
+            22
+          ],
+          [
+            20,
+            20
+          ],
+          [
+            20,
+            21
+          ],
+          [
+            20,
+            22
+          ],
+          [
+            21,
+            20
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            21,
+            22
+          ],
+          [
+            22,
+            19
+          ],
+          [
+            22,
+            20
+          ],
+          [
+            22,
+            21
+          ],
+          [
+            22,
+            22
+          ],
+          [
+            22,
+            23
+          ],
+          [
+            22,
+            24
+          ],
+          [
+            23,
+            19
+          ],
+          [
+            23,
+            20
+          ],
+          [
+            23,
+            21
+          ],
+          [
+            23,
+            22
+          ],
+          [
+            23,
+            23
+          ],
+          [
+            23,
+            24
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            24,
+            20
+          ],
+          [
+            24,
+            24
+          ],
+          [
+            24,
+            25
+          ],
+          [
+            24,
+            26
+          ],
+          [
+            25,
+            25
+          ],
+          [
+            25,
+            26
+          ],
+          [
+            26,
+            26
+          ]
+        ]
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 18,
+        "mass": 77.81764419856007,
+        "p_fwer": 0.09375,
+        "nodes_meg_eeg_window": [
+          [
+            27,
+            27
+          ],
+          [
+            27,
+            28
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            28,
+            24
+          ],
+          [
+            28,
+            25
+          ],
+          [
+            28,
+            26
+          ],
+          [
+            28,
+            27
+          ],
+          [
+            28,
+            28
+          ],
+          [
+            28,
+            29
+          ],
+          [
+            28,
+            30
+          ],
+          [
+            29,
+            24
+          ],
+          [
+            29,
+            27
+          ],
+          [
+            29,
+            28
+          ],
+          [
+            29,
+            29
+          ],
+          [
+            29,
+            30
+          ],
+          [
+            30,
+            28
+          ],
+          [
+            30,
+            29
+          ],
+          [
+            30,
+            30
+          ]
+        ]
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 9,
+        "mass": 34.070463796846134,
+        "p_fwer": 0.3125,
+        "nodes_meg_eeg_window": [
+          [
+            3,
+            22
+          ],
+          [
+            4,
+            21
+          ],
+          [
+            4,
+            22
+          ],
+          [
+            4,
+            23
+          ],
+          [
+            5,
+            21
+          ],
+          [
+            5,
+            22
+          ],
+          [
+            5,
+            23
+          ],
+          [
+            6,
+            21
+          ],
+          [
+            6,
+            22
+          ]
+        ]
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 6,
+        "mass": 25.353102934471327,
+        "p_fwer": 0.5,
+        "nodes_meg_eeg_window": [
+          [
+            5,
+            29
+          ],
+          [
+            6,
+            29
+          ],
+          [
+            6,
+            30
+          ],
+          [
+            7,
+            29
+          ],
+          [
+            7,
+            30
+          ],
+          [
+            8,
+            30
+          ]
+        ]
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "mass": 7.245215916467645,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            2,
+            12
+          ],
+          [
+            2,
+            13
+          ]
+        ]
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "mass": 2.6069737681192033,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            4,
+            18
+          ]
+        ]
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "mass": 2.596961544703342,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            6,
+            26
+          ]
+        ]
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "mass": 2.679311402507238,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            11,
+            15
+          ]
+        ]
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "mass": 5.515394871129532,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            12,
+            23
+          ],
+          [
+            12,
+            24
+          ]
+        ]
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "mass": 6.971131587814032,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            14,
+            28
+          ],
+          [
+            14,
+            29
+          ]
+        ]
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "mass": 5.798605235193808,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            18,
+            3
+          ],
+          [
+            18,
+            4
+          ]
+        ]
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "mass": 3.2312096445470337,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            19,
+            10
+          ]
+        ]
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "mass": 4.6365830222519495,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            20,
+            5
+          ]
+        ]
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "mass": 2.877679984562504,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            21,
+            12
+          ]
+        ]
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "mass": 9.126282915227247,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            25,
+            29
+          ],
+          [
+            25,
+            30
+          ]
+        ]
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "mass": 3.8581753199516915,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            28,
+            18
+          ]
+        ]
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "mass": -4.079535043934705,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            6,
+            16
+          ]
+        ]
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 3,
+        "mass": -10.127745292240316,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            9,
+            18
+          ],
+          [
+            9,
+            19
+          ],
+          [
+            10,
+            19
+          ]
+        ]
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "mass": -3.1146984936589064,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            16,
+            4
+          ]
+        ]
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 2,
+        "mass": -5.795889209410632,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            30,
+            0
+          ],
+          [
+            30,
+            1
+          ]
+        ]
+      }
+    ],
+    "threshold_t": 2.570581835636314,
+    "n": 6,
+    "n_signs": 64,
+    "kind": "exhaustive"
+  },
+  "plain": {
+    "clusters": [
+      {
+        "sign": "positive",
+        "n_nodes": 163,
+        "mass": 749.6578730834037,
+        "p_fwer": 0.03125,
+        "nodes_meg_eeg_window": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            9,
+            5
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            6
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            10,
+            13
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            11,
+            18
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            12,
+            15
+          ],
+          [
+            12,
+            16
+          ],
+          [
+            12,
+            17
+          ],
+          [
+            12,
+            18
+          ],
+          [
+            12,
+            19
+          ],
+          [
+            13,
+            9
+          ],
+          [
+            13,
+            10
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            13,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            13,
+            16
+          ],
+          [
+            13,
+            17
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            13,
+            20
+          ],
+          [
+            14,
+            9
+          ],
+          [
+            14,
+            10
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            14,
+            13
+          ],
+          [
+            14,
+            14
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            14,
+            16
+          ],
+          [
+            14,
+            17
+          ],
+          [
+            14,
+            18
+          ],
+          [
+            14,
+            19
+          ],
+          [
+            14,
+            20
+          ],
+          [
+            15,
+            12
+          ],
+          [
+            15,
+            13
+          ],
+          [
+            15,
+            14
+          ],
+          [
+            15,
+            15
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            15,
+            17
+          ],
+          [
+            15,
+            18
+          ],
+          [
+            16,
+            12
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            16,
+            16
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            16,
+            18
+          ],
+          [
+            17,
+            16
+          ],
+          [
+            17,
+            17
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            17,
+            21
+          ],
+          [
+            18,
+            17
+          ],
+          [
+            18,
+            18
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            18,
+            20
+          ],
+          [
+            18,
+            21
+          ],
+          [
+            19,
+            18
+          ],
+          [
+            19,
+            19
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            19,
+            21
+          ],
+          [
+            19,
+            22
+          ],
+          [
+            20,
+            20
+          ],
+          [
+            20,
+            21
+          ],
+          [
+            20,
+            22
+          ],
+          [
+            21,
+            20
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            21,
+            22
+          ],
+          [
+            22,
+            19
+          ],
+          [
+            22,
+            20
+          ],
+          [
+            22,
+            21
+          ],
+          [
+            22,
+            22
+          ],
+          [
+            22,
+            23
+          ],
+          [
+            22,
+            24
+          ],
+          [
+            23,
+            19
+          ],
+          [
+            23,
+            20
+          ],
+          [
+            23,
+            21
+          ],
+          [
+            23,
+            22
+          ],
+          [
+            23,
+            23
+          ],
+          [
+            23,
+            24
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            24,
+            20
+          ],
+          [
+            24,
+            24
+          ],
+          [
+            24,
+            25
+          ],
+          [
+            24,
+            26
+          ],
+          [
+            25,
+            25
+          ],
+          [
+            25,
+            26
+          ],
+          [
+            26,
+            26
+          ],
+          [
+            27,
+            26
+          ],
+          [
+            27,
+            27
+          ],
+          [
+            27,
+            28
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            28,
+            23
+          ],
+          [
+            28,
+            24
+          ],
+          [
+            28,
+            25
+          ],
+          [
+            28,
+            26
+          ],
+          [
+            28,
+            27
+          ],
+          [
+            28,
+            28
+          ],
+          [
+            28,
+            29
+          ],
+          [
+            28,
+            30
+          ],
+          [
+            29,
+            24
+          ],
+          [
+            29,
+            27
+          ],
+          [
+            29,
+            28
+          ],
+          [
+            29,
+            29
+          ],
+          [
+            29,
+            30
+          ],
+          [
+            30,
+            27
+          ],
+          [
+            30,
+            28
+          ],
+          [
+            30,
+            29
+          ],
+          [
+            30,
+            30
+          ]
+        ]
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 8,
+        "mass": 34.038542041616665,
+        "p_fwer": 0.28125,
+        "nodes_meg_eeg_window": [
+          [
+            3,
+            22
+          ],
+          [
+            4,
+            21
+          ],
+          [
+            4,
+            22
+          ],
+          [
+            4,
+            23
+          ],
+          [
+            5,
+            21
+          ],
+          [
+            5,
+            22
+          ],
+          [
+            5,
+            23
+          ],
+          [
+            6,
+            22
+          ]
+        ]
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 6,
+        "mass": 25.85311243032766,
+        "p_fwer": 0.5,
+        "nodes_meg_eeg_window": [
+          [
+            5,
+            29
+          ],
+          [
+            6,
+            29
+          ],
+          [
+            6,
+            30
+          ],
+          [
+            7,
+            29
+          ],
+          [
+            7,
+            30
+          ],
+          [
+            8,
+            30
+          ]
+        ]
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 3,
+        "mass": -11.267913418148531,
+        "p_fwer": 0.96875,
+        "nodes_meg_eeg_window": [
+          [
+            9,
+            18
+          ],
+          [
+            9,
+            19
+          ],
+          [
+            10,
+            19
+          ]
+        ]
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "mass": 7.050769526299758,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            2,
+            12
+          ],
+          [
+            2,
+            13
+          ]
+        ]
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "mass": 4.181062578866785,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            4,
+            18
+          ]
+        ]
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "mass": 5.363705413325942,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            12,
+            23
+          ],
+          [
+            12,
+            24
+          ]
+        ]
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "mass": 7.243651355595283,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            14,
+            28
+          ],
+          [
+            14,
+            29
+          ]
+        ]
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "mass": 3.2812603318673936,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            18,
+            3
+          ]
+        ]
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "mass": 2.714665467485235,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            19,
+            10
+          ]
+        ]
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "mass": 4.263694714999266,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            20,
+            5
+          ]
+        ]
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "mass": 2.8069125036058273,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            21,
+            12
+          ]
+        ]
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "mass": 2.6953600640694395,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            23,
+            27
+          ]
+        ]
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "mass": 8.647008128469881,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            25,
+            29
+          ],
+          [
+            25,
+            30
+          ]
+        ]
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 3,
+        "mass": 10.568616673139493,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            28,
+            17
+          ],
+          [
+            28,
+            18
+          ],
+          [
+            28,
+            19
+          ]
+        ]
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "mass": -3.6749865818994922,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            6,
+            16
+          ]
+        ]
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "mass": -2.8696374894281105,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            16,
+            4
+          ]
+        ]
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 2,
+        "mass": -5.674979022747775,
+        "p_fwer": 1.0,
+        "nodes_meg_eeg_window": [
+          [
+            30,
+            0
+          ],
+          [
+            30,
+            1
+          ]
+        ]
+      }
+    ],
+    "threshold_t": 2.570581835636314,
+    "n": 6,
+    "n_signs": 64,
+    "kind": "exhaustive"
+  },
+  "provenance": {
+    "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/code/group_real.py",
+    "script_md5": "676790b99590f69c70875f6b7b127af0",
+    "code_md5": {
+      "baselines.py": "05289576468e535bb294bd46966f128a",
+      "build_models.py": "1a3673bb35ea6ed278f326cbaf15b72c",
+      "c0_d7_ir075.py": "818896fe29aa3f35c345b3beca5dc4c3",
+      "c0_inventory.py": "6e17e01b5738bd7b6f01c17a76fa8b6e",
+      "c8_leakage.py": "421fcc84c547dbd65fc0901bdba69ea3",
+      "c8_wb.py": "88be498b93fa54075143cc263d2cc1f2",
+      "c8_wb_group.py": "d8db6d56c17f6a97085e561b7a3e52f9",
+      "c8_wb_seeds.py": "faf2979a17666fbc018abfe820382082",
+      "common.py": "c6beaa74709794360acfbb9cbee4a1eb",
+      "common_metric.py": "f35ef5070a4bd882b5ad01ca479740ad",
+      "d8_extract_hubert.py": "9901d930e63e83b8305d7f2eaa36fac3",
+      "d8_extract_llm.py": "67955a610528fe566f8757a511a9957a",
+      "d8_freeze_v2.py": "f3bb107b039e0bc4faa71c943d154875",
+      "eeg_iso_diagnostic.py": "bd24eb86650be7534498704308982d3c",
+      "epochs_v3.py": "a97bd0a00c095dd140cc35090e515f43",
+      "example_participant.py": "4abab0cee76f85ac01a00c5689981f3f",
+      "freeze_plan.py": "3102928bb795a7605ea9d39f5d034162",
+      "geometry.py": "9765d0ad5a98b893774be72e2ffed4c3",
+      "group_extras.py": "c4f4cd309558d1dfcd1abafe5bdbbcf1",
+      "group_real.py": "676790b99590f69c70875f6b7b127af0",
+      "model_layer.py": "f6eba7ef44bcda450d6d2bf917d8d4b3",
+      "overlap.py": "694685c050a39a2003592f9bebaacc27",
+      "projection.py": "3c50b3739ad26a0e903a8ee63cf411d5",
+      "qc_source_anatomy.py": "536011a278e70f5b7e9f01b97b85bb45",
+      "rsa_core.py": "e193ed4ad15f2086153ae3098a60cc9d",
+      "run_source.py": "8ceccdfcc54499ba79b52ebc23e22b99",
+      "run_subject.py": "337ee1a40a35a135d7e6609df9a6307d",
+      "sensor_extras.py": "425f2c536b7b550d65f2223d99b10cf7",
+      "smoke_test.py": "d10de7d6e6aecce76ae6ab37bbd292c2",
+      "stats_real.py": "f66d62ff0ae1321855430f4cea7a1f09",
+      "theory_c4.py": "9d73db136dabbd01e02432069ce4a406",
+      "theory_models.py": "e2e3b64a3cbf9f3bdd1c1d64c24257bf",
+      "theory_source.py": "3584721cdd80692eff1ee8debaa9d3a1",
+      "thsl_qc_compare.py": "822851b660757e46fb1b32cbaf58d461",
+      "config_real.json": "ad25cbae673449f00eaec46337415577"
+    },
+    "input_md5": {
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/models/models_frozen.npz": "eee04df1ca4133af09970ff5f33f54fb",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/models/pinned/MODELS_FROZEN_plan_v1.json": "3b0a17559bfaa8a08696f86be1504351",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E10_commonmetric_eeg.npz": "e2c773a63e3429ce9613cd400756d78b",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E10_commonmetric_grad.npz": "e28e85e0d144232fb22407dd5180f6fe",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E10_eegsource.npz": "7791137fca36f98a81e83be9353e146c",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E10_megsource.npz": "7c0adfdc64479d5459e8be9c7ff78704",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E10_sensor.npz": "1d1cece2fdbe32d0e8f3fe8e6f887ad0",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E10_sensorextras.npz": "903adf60390e97a0e9679238c874f5dc",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E11_commonmetric_eeg.npz": "711cb1c0a6073b52b5a8bbc3de3f619b",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E11_commonmetric_grad.npz": "9a62ff128d32cf3d1d1780718ea8e662",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E11_eegsource.npz": "a3c1a431f6fe52377ca61d67f1928ed7",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E11_sensor.npz": "4960f4505c3b14e45406a298da8a4585",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E11_sensorextras.npz": "49a848d559ddb3441244062bb9875649",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E13_commonmetric_eeg.npz": "abdf2d05f947a1e5162cd2e3f85f0b6b",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E13_commonmetric_grad.npz": "be5c253765f630069ef1b6a418cd570c",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E13_sensor.npz": "3db49730bac6b247524f917150dc93da",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E13_sensorextras.npz": "38e80e05b6fb04e01e4b41a3a729be43",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E14_commonmetric_grad.npz": "0ba560713e992005e1082436c5007027",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E14_megsource.npz": "26abef825a20a74b8199a474e4bc1b66",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E14_sensor.npz": "01ad2979f239b39e84bf2183ea105fee",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E14_sensorextras.npz": "5e03cfd15eafca4b6809a89e2823d3a7",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E15_commonmetric_grad.npz": "c6cd35ce860eb2d69525d10e927527b0",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E15_megsource.npz": "c39e1a9bf45e227a54a07abf93c9abdf",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E15_sensor.npz": "60e7063e730d9dd816699b2a4e531520",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E15_sensorextras.npz": "a539493ca09035a3d01dab64343a8097",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E17_commonmetric_grad.npz": "715a4e4bbd8aaaff142e3eda3809d3ac",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E17_megsource.npz": "c02a46c49bb56c42dd863204c04ecab1",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E17_sensor.npz": "c7a2a992a9a363e1311195f5fe42ae8a",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E17_sensorextras.npz": "940d8f4fa57a70fa2738575c84901aab",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E18_commonmetric_eeg.npz": "3da7fc5588f9d51984e5d4e3e0330276",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E18_commonmetric_grad.npz": "ce6cafc0aec983725a2f206080884474",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E18_eegsource.npz": "24f365311e472a177903627016f4cbb2",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E18_megsource.npz": "7f4a4ac46ccb2d20760d68615f8fd95d",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E18_sensor.npz": "dd06ea708870a964459eb671ec42c749",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E18_sensorextras.npz": "8ef20eaf9322ed6f8050c0913207c4dd",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E1_commonmetric_eeg.npz": "cf2a899a10a157c55acd9d7934646261",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E1_commonmetric_grad.npz": "7ecf15ccb8366df9306621ead192aeeb",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E1_sensor.npz": "f228c0025fe0c18fb649946d11b7725c",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E1_sensorextras.npz": "930e9aff9701920d62836f79aa48da06",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E2_commonmetric_grad.npz": "fe331fb7e9020229068f97fbe9528fc6",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E2_megsource.npz": "4d4a5499e90cde822c31f3673a7fc76e",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E2_sensor.npz": "8af7ca53f1fe8e2989b172b8d5c5f7b2",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E2_sensorextras.npz": "c54c193e7f8366f4410e910b7a402356",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E3_commonmetric_grad.npz": "52ee751956aef90a60cd46763cf63861",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E3_megsource.npz": "18d14fa7900fd1ed7dfe7507bfc14a6e",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E3_sensor.npz": "c8ee05e2bb5a0cda2f7709331f08df5c",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E3_sensorextras.npz": "1310d0d3e55365861d32ab05cc43b516",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E4_commonmetric_grad.npz": "c6e2b527e0dd293c25ea109807b88630",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E4_megsource.npz": "7772d1760c06d51277cee84dd006581b",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E4_sensor.npz": "032781a4587e80de05a09b5dadfb99cd",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E4_sensorextras.npz": "fe4ee3a727a9aae16a028133e704a134",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E6_commonmetric_eeg.npz": "7fed72d7962d0161caaa0fa6cd6ab5f2",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E6_eegsource.npz": "366061790905004306dc0431b7e136db",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E6_sensor.npz": "876358104f78ba92647c34b8a241d950",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E6_sensorextras.npz": "60db2c37ea88d6316664093d35a24e21",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E7_commonmetric_eeg.npz": "70f5fbefff57d84f0a73ccc9ad8a2a9f",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E7_sensor.npz": "f95b0d212d71af3f753e2525d0bee12c",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E7_sensorextras.npz": "1ca24dcc17e948f7362722fb554228b4",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_commonmetric_eeg.npz": "1a670bbeea6a54c08f5fc12554adffaf",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_commonmetric_eeg_SMOKE.npz": "a6ac221358e910c86208ec2d693bd4e4",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_commonmetric_grad.npz": "edca7d75e0a6e3f48ab8445aa6aa5a8d",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_commonmetric_grad_SMOKE.npz": "ac8ec8d708c694e1b337ffbe07f91532",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_eegsource.npz": "112a7d4f88770b1720ccc35af5209b9d",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_eegsource_SMOKE.npz": "3191c774f3cada1eb58cd4f6f122d9a2",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_megsource.npz": "80e34f55cb92fca28c6ade0c9214d3be",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_megsource_SMOKE.npz": "2150f99e18ee6609f792c5b7e6035144",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_sensor.npz": "155fc0f5f12ffcd272564317f59b435f",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_sensor_SMOKE.npz": "32980e4aed96ba89cd67ec3e9f941652",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_sensorextras.npz": "6f3cb0e0e834d39b173d1f60dbcb97a7",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_sensorextras_SMOKE.npz": "aae2e3c8e2821db06f3acbeea2a39157"
+    },
+    "start_utc": "2026-12-04T19:45:15.173690Z",
+    "end_utc": "2026-12-04T19:45:15.967914Z",
+    "host": "Mac-Studio.local",
+    "n_workers": 1,
+    "python": "3.13.9",
+    "numpy": "2.3.3",
+    "pid": 73245
+  }
+}

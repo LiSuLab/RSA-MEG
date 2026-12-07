@@ -1,0 +1,175 @@
+{
+ "source": "real/results/C0_inventory.json",
+ "source_md5": "2a3bc135301a56074f02bac9dcc7bfe0",
+ "note": "read-only extraction: v3 single-playback repetitions per word (min/median/max over the 64 words) per listener and modality",
+ "members": {
+  "E1": {
+   "reps_per_word_meg": {
+    "min": 4,
+    "median": 4.0,
+    "max": 4
+   },
+   "reps_per_word_eeg": {
+    "min": 3,
+    "median": 4.0,
+    "max": 4
+   }
+  },
+  "E2": {
+   "reps_per_word_meg": {
+    "min": 7,
+    "median": 8.0,
+    "max": 8
+   },
+   "reps_per_word_eeg": {
+    "min": 0,
+    "median": 0.0,
+    "max": 1
+   }
+  },
+  "E3": {
+   "reps_per_word_meg": {
+    "min": 8,
+    "median": 8.0,
+    "max": 8
+   },
+   "reps_per_word_eeg": {
+    "min": 0,
+    "median": 1.0,
+    "max": 4
+   }
+  },
+  "E4": {
+   "reps_per_word_meg": {
+    "min": 7,
+    "median": 8.0,
+    "max": 8
+   },
+   "reps_per_word_eeg": {
+    "min": 0,
+    "median": 1.0,
+    "max": 3
+   }
+  },
+  "E6": {
+   "reps_per_word_meg": {
+    "min": 7,
+    "median": 8.0,
+    "max": 8
+   },
+   "reps_per_word_eeg": {
+    "min": 5,
+    "median": 7.0,
+    "max": 8
+   }
+  },
+  "E7": {
+   "reps_per_word_meg": {
+    "min": 5,
+    "median": 8.0,
+    "max": 8
+   },
+   "reps_per_word_eeg": {
+    "min": 5,
+    "median": 8.0,
+    "max": 8
+   }
+  },
+  "E9": {
+   "reps_per_word_meg": {
+    "min": 7,
+    "median": 8.0,
+    "max": 8
+   },
+   "reps_per_word_eeg": {
+    "min": 6,
+    "median": 8.0,
+    "max": 8
+   }
+  },
+  "E10": {
+   "reps_per_word_meg": {
+    "min": 8,
+    "median": 8.0,
+    "max": 8
+   },
+   "reps_per_word_eeg": {
+    "min": 6,
+    "median": 8.0,
+    "max": 8
+   }
+  },
+  "E11": {
+   "reps_per_word_meg": {
+    "min": 7,
+    "median": 8.0,
+    "max": 8
+   },
+   "reps_per_word_eeg": {
+    "min": 6,
+    "median": 8.0,
+    "max": 8
+   }
+  },
+  "E13": {
+   "reps_per_word_meg": {
+    "min": 7,
+    "median": 8.0,
+    "max": 8
+   },
+   "reps_per_word_eeg": {
+    "min": 6,
+    "median": 8.0,
+    "max": 8
+   }
+  },
+  "E14": {
+   "reps_per_word_meg": {
+    "min": 7,
+    "median": 8.0,
+    "max": 8
+   },
+   "reps_per_word_eeg": {
+    "min": 0,
+    "median": 0.0,
+    "max": 2
+   }
+  },
+  "E15": {
+   "reps_per_word_meg": {
+    "min": 7,
+    "median": 8.0,
+    "max": 8
+   },
+   "reps_per_word_eeg": {
+    "min": 0,
+    "median": 0.0,
+    "max": 0
+   }
+  },
+  "E17": {
+   "reps_per_word_meg": {
+    "min": 7,
+    "median": 8.0,
+    "max": 8
+   },
+   "reps_per_word_eeg": {
+    "min": 0,
+    "median": 0.0,
+    "max": 1
+   }
+  },
+  "E18": {
+   "reps_per_word_meg": {
+    "min": 7,
+    "median": 8.0,
+    "max": 8
+   },
+   "reps_per_word_eeg": {
+    "min": 5,
+    "median": 8.0,
+    "max": 8
+   }
+  }
+ }
+}

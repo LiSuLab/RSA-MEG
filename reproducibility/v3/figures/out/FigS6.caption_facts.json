@@ -1,0 +1,77 @@
+{
+ "figure": "FigS6",
+ "pattern_codes": {
+  "S6": "M"
+ },
+ "panels": {
+  "S6": {
+   "plotted": "MEG-EEG fusion (exploratory): for each listener with both recordings, the similarity between the MEG gradiometer RDM at one analysis window (y) and the EEG RDM at another window (x), averaged over listeners. Left: partial Spearman with the frozen covariates (Pearson r of covariate-residualised ranks); right: plain Spearman. Dashed line: same window.",
+   "statistic": "Pearson r of covariate-residualised ranks (= partial Spearman with the frozen covariates) between the MEG-grad RDM at t1 and the EEG RDM at t2; plain Spearman also saved",
+   "test": "two-sided exhaustive sign-flip cluster mass on the window x window grid (4-neighbour adjacency)",
+   "n": 6,
+   "subjects": [
+    "E1",
+    "E9",
+    "E10",
+    "E11",
+    "E13",
+    "E18"
+   ],
+   "windows_ms": [
+    [
+     -200.0,
+     -150.0
+    ],
+    [
+     550.0,
+     600.0
+    ]
+   ],
+   "window_step_ms": 25.0,
+   "outline": "cluster with two-sided sign-flip cluster-mass FWER p < 0.05 (cluster-forming t from group_fusion.json threshold_t)",
+   "clusters": {
+    "partial": {
+     "label": "partial Spearman (frozen covariates)",
+     "cluster_forming_t": 2.570581835636314,
+     "n": 6,
+     "n_signs": 64,
+     "significant_clusters": [
+      {
+       "sign": "positive",
+       "n_nodes": 144,
+       "p_fwer": 0.03125
+      }
+     ],
+     "all_clusters_n": 20
+    },
+    "plain": {
+     "label": "plain Spearman",
+     "cluster_forming_t": 2.570581835636314,
+     "n": 6,
+     "n_signs": 64,
+     "significant_clusters": [
+      {
+       "sign": "positive",
+       "n_nodes": 163,
+       "p_fwer": 0.03125
+      }
+     ],
+     "all_clusters_n": 18
+    }
+   },
+   "colour_scale": {
+    "limits": [
+     -0.14876244646683814,
+     0.14876244646683814
+    ],
+    "rule": "max |group mean| over both matrices"
+   },
+   "source": "real/results/group/fusion_meg_eeg.npz (<kind>__mean, window_ms); group_fusion.json (clusters)"
+  }
+ },
+ "source_files": [
+  "figures/inputs/config_A.json",
+  "real/results/group/fusion_meg_eeg.npz",
+  "real/results/group/group_fusion.json"
+ ]
+}

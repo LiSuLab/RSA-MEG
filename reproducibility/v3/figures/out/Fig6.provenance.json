@@ -1,0 +1,172 @@
+{
+ "figure": "Fig6",
+ "outputs": {
+  "Fig6.pdf": "d24b9064cd1475715f756aa7cdb3dde3",
+  "Fig6.png": "a300d41f92c7205e20e7f0c28a69c195"
+ },
+ "size_mm": [
+  180.0,
+  113.0
+ ],
+ "png_dpi": 300,
+ "pdf_raster_dpi_for_rasterized_layers": 600,
+ "pattern_codes": {
+  "a": "A",
+  "b": "I"
+ },
+ "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/figures/code/fig6.py",
+ "script_md5": "8a931fecbb25a20339011c28ac7ccd5f",
+ "figlib": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/figures/code/figlib.py",
+ "figlib_md5": "fff5103bb0c9bad2f5ee51f4c9494c40",
+ "inputs_md5": {
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/figures/inputs/config_A.json": "5eebb3218cffed1983852cb74da36159",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/corrected_MEG_anatomical_geometry_v1/fsaverage-ico4-src.fif": "888792b7d44a7d48b408b46c25ae90ee",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/lh.inflated": "95df985980d7eefa009ac104589ee3c5",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/lh.sulc": "d51f208d75e1aba12cea6229f2a65ec0",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/rh.inflated": "bb4d58289aefcdf8d017e45e531c4807",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/rh.sulc": "21663124fe6860dfde882d7cd717bd7b",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/group/C4_maps.npz": "58f75a3ef817e49bab02d2f93bfc161e",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/group/group_c4.json": "094215d61178993a018d832820627f88",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/group/srcregr_maps.npz": "248e71c3f97bf75bc08ebfc0247b7b4e",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/group/group_srcregr.json": "f0ececa25587823ab1af52910d39c7e2",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/group/group_ctf_maps.npz": "8f9a83e2d988219bd5e08ced3633a55c",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/group/group_c8_wb.json": "ce5b405b82a6dd6fbe87037a13a83430",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/code/config_real.json": "ad25cbae673449f00eaec46337415577"
+ },
+ "key_ledger": [
+  {
+   "panel": "a",
+   "shown_as": "0.05",
+   "value": 0.05,
+   "file": "figures/inputs/config_A.json",
+   "field": "stats/alpha/value",
+   "derivation": "manuscript cfg token {{cfg:stats/alpha/value}} (source local_integrity/config_A.json, copy in figures/inputs)"
+  },
+  {
+   "panel": "a",
+   "shown_as": "203; p = 0.25",
+   "value": [
+    203,
+    0.25390625
+   ],
+   "file": "real/results/group/group_c4.json",
+   "field": "crossnobis/A1/window_[50, 250]/clusters[largest]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "a",
+   "shown_as": "25; p = 0.035",
+   "value": [
+    25,
+    0.03515625
+   ],
+   "file": "real/results/group/group_srcregr.json",
+   "field": "A1/window_[50, 250]/clusters[sig]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "a",
+   "shown_as": "305; p = 0.11",
+   "value": [
+    305,
+    0.11328125
+   ],
+   "file": "real/results/group/group_c4.json",
+   "field": "crossnobis/B1/window_[50, 250]/clusters[largest]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "a",
+   "shown_as": "10; p = 0.71",
+   "value": [
+    10,
+    0.71484375
+   ],
+   "file": "real/results/group/group_srcregr.json",
+   "field": "B1/window_[50, 250]/clusters[largest]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "a",
+   "shown_as": "50; p = 0.48",
+   "value": [
+    50,
+    0.484375
+   ],
+   "file": "real/results/group/group_c4.json",
+   "field": "crossnobis/A1_minus_B1/window_[50, 250]/clusters[largest]/n_nodes, p_fwer"
+  },
+  {
+   "panel": "a",
+   "shown_as": "−0.045/0/0.045",
+   "value": 0.04541252180933952,
+   "file": "real/results/group/C4_maps.npz",
+   "field": "max |crossnobis_<A1, B1, A1_minus_B1>_mean| over the coloured vertices; colour limit = that maximum, end ticks truncated to 2 significant digits"
+  },
+  {
+   "panel": "a",
+   "shown_as": "−0.12/0/0.12",
+   "value": 0.12107642201913728,
+   "file": "real/results/group/srcregr_maps.npz",
+   "field": "max |<A1, B1>_mean| over the coloured vertices; colour limit = that maximum, end ticks truncated to 2 significant digits"
+  },
+  {
+   "panel": "a",
+   "shown_as": "4.1",
+   "value": 4.104570019990206,
+   "file": "real/results/group/group_ctf_maps.npz",
+   "field": "max over ROIs of <ROI>__vertexmean_energy__mean x 1000; end tick truncated to 2 significant digits"
+  },
+  {
+   "panel": "b",
+   "shown_as": "0.75",
+   "value": 0.7469,
+   "file": "real/results/group/group_c8_wb.json",
+   "field": "A1/H_early/p_best_bootstrap"
+  },
+  {
+   "panel": "b",
+   "shown_as": "0.16",
+   "value": 0.1644,
+   "file": "real/results/group/group_c8_wb.json",
+   "field": "A1/H_assoc/p_best_bootstrap"
+  },
+  {
+   "panel": "b",
+   "shown_as": "0.04",
+   "value": 0.0372,
+   "file": "real/results/group/group_c8_wb.json",
+   "field": "A1/H_lang/p_best_bootstrap"
+  },
+  {
+   "panel": "b",
+   "shown_as": "0.05",
+   "value": 0.0515,
+   "file": "real/results/group/group_c8_wb.json",
+   "field": "A1/H_distr/p_best_bootstrap"
+  }
+ ],
+ "n_annotated_numbers": 13,
+ "layout_checks": {
+  "text_overlaps": [],
+  "outside_figure": [],
+  "text_below_min_pt": [],
+  "mathtext_scripts": [],
+  "lines_below_min_pt": []
+ },
+ "notes": [],
+ "started": "2026-12-06T23:32:16+0800",
+ "finished": "2026-12-06T23:32:18+0800",
+ "host": "Mac-Studio.local",
+ "python": "3.13.9",
+ "numpy": "2.3.3",
+ "matplotlib": "3.10.6",
+ "thread_caps": {
+  "OMP_NUM_THREADS": "4",
+  "OPENBLAS_NUM_THREADS": "4",
+  "VECLIB_MAXIMUM_THREADS": "4"
+ },
+ "brain_fill_check": {
+  "outline_sets_inside_shown": 10,
+  "outlined_faces_checked": 1053,
+  "outlined_faces_unfilled": 0,
+  "outline_sets_not_inside_shown": 0,
+  "rule": "flat per-face colour: a face is coloured when at least 2 of its 3 vertices are shown, with the mean of those shown vertices (the same rule that defines which faces an outline encloses), otherwise background grey; no interpolation"
+ }
+}

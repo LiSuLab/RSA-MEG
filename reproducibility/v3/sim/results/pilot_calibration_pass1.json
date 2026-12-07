@@ -1,0 +1,217 @@
+{
+ "pilot_cell": {
+  "modality": "meg",
+  "inverse": "MNE",
+  "code": "mixed",
+  "site": "HG",
+  "radius_mm": 15.0
+ },
+ "pilot_thresholds": {
+  "U1": 0.03390518985688686,
+  "M2": 0.056771476007997985
+ },
+ "n_pilot_null": 200,
+ "threshold_quantile": 0.95,
+ "sweep": [
+  {
+   "Q_nAm": 2.0,
+   "n": 12,
+   "det_U1": 3,
+   "det_M2": 1,
+   "rate_U1": 0.25,
+   "rate_M2": 0.08333333333333333,
+   "rate_mean": 0.16666666666666666,
+   "snr_db_median": -33.27473318899302,
+   "snr_db_iqr": [
+    -34.48003489742267,
+    -31.71281268370636
+   ]
+  },
+  {
+   "Q_nAm": 3.0,
+   "n": 12,
+   "det_U1": 11,
+   "det_M2": 8,
+   "rate_U1": 0.9166666666666666,
+   "rate_M2": 0.6666666666666666,
+   "rate_mean": 0.7916666666666666,
+   "snr_db_median": -29.941499454466445,
+   "snr_db_iqr": [
+    -31.269330003692936,
+    -28.028707387995958
+   ]
+  },
+  {
+   "Q_nAm": 4.5,
+   "n": 12,
+   "det_U1": 12,
+   "det_M2": 11,
+   "rate_U1": 1.0,
+   "rate_M2": 0.9166666666666666,
+   "rate_mean": 0.9583333333333333,
+   "snr_db_median": -26.220757576652908,
+   "snr_db_iqr": [
+    -27.416632359762996,
+    -24.662645248165173
+   ]
+  },
+  {
+   "Q_nAm": 6.5,
+   "n": 12,
+   "det_U1": 12,
+   "det_M2": 12,
+   "rate_U1": 1.0,
+   "rate_M2": 1.0,
+   "rate_mean": 1.0,
+   "snr_db_median": -22.995442358781915,
+   "snr_db_iqr": [
+    -24.035257228234777,
+    -21.478664655400575
+   ]
+  },
+  {
+   "Q_nAm": 9.5,
+   "n": 12,
+   "det_U1": 12,
+   "det_M2": 12,
+   "rate_U1": 1.0,
+   "rate_M2": 1.0,
+   "rate_mean": 1.0,
+   "snr_db_median": -19.699346885289494,
+   "snr_db_iqr": [
+    -21.228697085572563,
+    -18.10197611501585
+   ]
+  },
+  {
+   "Q_nAm": 14.0,
+   "n": 12,
+   "det_U1": 12,
+   "det_M2": 12,
+   "rate_U1": 1.0,
+   "rate_M2": 1.0,
+   "rate_mean": 1.0,
+   "snr_db_median": -16.44220033115493,
+   "snr_db_iqr": [
+    -17.73818447825378,
+    -14.773076541365919
+   ]
+  },
+  {
+   "Q_nAm": 20.0,
+   "n": 12,
+   "det_U1": 12,
+   "det_M2": 12,
+   "rate_U1": 1.0,
+   "rate_M2": 1.0,
+   "rate_mean": 1.0,
+   "snr_db_median": -13.31188396247928,
+   "snr_db_iqr": [
+    -14.796204168863305,
+    -11.681914398840087
+   ]
+  },
+  {
+   "Q_nAm": 30.0,
+   "n": 12,
+   "det_U1": 12,
+   "det_M2": 12,
+   "rate_U1": 1.0,
+   "rate_M2": 1.0,
+   "rate_mean": 1.0,
+   "snr_db_median": -9.926027570420526,
+   "snr_db_iqr": [
+    -11.006272637630152,
+    -8.127901677662067
+   ]
+  }
+ ],
+ "logistic_fits": {
+  "U1": {
+   "a": -7.228486189141389,
+   "b_per_logQ": 8.82381679829811,
+   "converged": true
+  },
+  "M2": {
+   "a": -6.470349496550316,
+   "b_per_logQ": 6.298993905190185,
+   "converged": true
+  }
+ },
+ "mean_curve_at_frozen_Q": {
+  "E1": 0.2500000883386527,
+  "E2": 0.5000000092987614,
+  "E3": 0.8000000386555964
+ },
+ "Q_nAm": {
+  "E1": 2.116656272706925,
+  "E2": 2.474007406216459,
+  "E3": 3.1022356877113206
+ },
+ "target_rates": {
+  "E1": 0.25,
+  "E2": 0.5,
+  "E3": 0.8
+ },
+ "S2": {
+  "meg": {
+   "target_db": -31.479165329239486,
+   "per_subject_median_db": {
+    "E1": -31.851674993550027,
+    "E2": -31.692317552189373,
+    "E3": -36.85068188275173,
+    "E4": -30.76326450106881,
+    "E5": -29.840529168834617,
+    "E9": -33.567284195676955,
+    "E10": -26.697429027452475,
+    "E14": -26.299524754844278,
+    "E15": -32.850977511271694,
+    "E17": -32.61523083584066,
+    "E18": -30.006559618744845
+   }
+  },
+  "eeg": {
+   "target_db": -28.9005692543681,
+   "per_subject_median_db": {
+    "E1": -29.163896601564645,
+    "E6": -28.361766590395433,
+    "E9": -30.131560643649657,
+    "E10": -25.085186266599628,
+    "E11": -33.63054678530747,
+    "E18": -28.53091547128656
+   }
+  }
+ },
+ "provenance": {
+  "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/code/pilot_calibrate.py",
+  "script_md5": "dc292512a48fe1ee3e1a08d5f736692a",
+  "simlib_md5": {
+   "common.py": "c9054b23ff5b31e0f4d72ab431e14256",
+   "generator.py": "ec9672ef3a1e1d85b43a34ec3a26c6b4",
+   "geometry.py": "d6fa1492e4aba8f125c48dcadbadeec4",
+   "methods.py": "e4596d6e19c7e4ef29d1db298193e628",
+   "stats.py": "755aae524128a2ed6960d58988b8b87c"
+  },
+  "config_md5": "42861a888ece5984ed21fe5bf233f785",
+  "inputs_md5": {
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/pilot/null/meg/n0000.npz": "621179e71860d6417dea8c707a763e1f",
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/pilot/signal/pilot_meg_mixed_HG_15_Q14/r000.npz": "6b08aaccf4b6de631db1bbb6d7ea2158",
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/pilot/signal/pilot_meg_mixed_HG_15_Q2/r000.npz": "06376d31d6008b070c140016722d1482",
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/pilot/signal/pilot_meg_mixed_HG_15_Q20/r000.npz": "3bcdfcbffaea386cb6b9c3d6260de30d",
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/pilot/signal/pilot_meg_mixed_HG_15_Q3/r000.npz": "ef02ef52c4b3b06bfee43043bd99bfca",
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/pilot/signal/pilot_meg_mixed_HG_15_Q30/r000.npz": "97fbe83ed3ed2079e26bc45222fcb52e",
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/pilot/signal/pilot_meg_mixed_HG_15_Q4.5/r000.npz": "3971b6e0943dd1bb9679e84b7116ccf2",
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/pilot/signal/pilot_meg_mixed_HG_15_Q6.5/r000.npz": "8a3c9ff0d428f12600dfd160bb614b1c",
+   "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/pilot/signal/pilot_meg_mixed_HG_15_Q9.5/r000.npz": "d4ed1ffeb74dfad2a7b562f5bd3cbcb2"
+  },
+  "start_utc": "2026-12-04T14:26:15+00:00",
+  "end_utc": "2026-12-04T14:26:16+00:00",
+  "host": "Mac-Studio.local",
+  "n_workers": 1,
+  "python": "3.13.9",
+  "numpy": "2.3.3",
+  "mne": "1.10.2",
+  "scipy": "1.16.2",
+  "note": "pilot inputs: md5 listed for the first null file and r000 of every Q; all files under sim/pilot"
+ }
+}

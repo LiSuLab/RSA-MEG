@@ -1,0 +1,474 @@
+{
+ "model": "q14",
+ "label": "Qwen2.5-14B (base)",
+ "path": "/Users/Codes/Machine_Intelligence/Syntax oscillation/models/Qwen/Qwen2.5-14B",
+ "class_name": "Qwen2ForCausalLM",
+ "files": {
+  "README.md": {
+   "bytes": 3795,
+   "sha256": "e408f4734c24731ef86d48993c7747147cc578b1fbe50dec4bfdbae7e83147ec",
+   "mtime": 1772989934.4212852
+  },
+  "config.json": {
+   "bytes": 664,
+   "sha256": "fdb89460be9a6383451437cdf632a3e087522efa682265461f33507e7069f026",
+   "mtime": 1772988269.384101
+  },
+  "generation_config.json": {
+   "bytes": 138,
+   "sha256": "8c970692323e3ea0e9b8b0a4dca79388d31226e41f83c9fd6014804280ebf6e8",
+   "mtime": 1772989934.408563
+  },
+  "merges.txt": {
+   "bytes": 1671839,
+   "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+   "mtime": 1772986898.2590175
+  },
+  "model-00001-of-00008.safetensors": {
+   "bytes": 3885134104,
+   "sha256": "e015e2bc9a26b4e46d77913d8c667608ae7e48aa1eca04af5786c2408f4bc0fa",
+   "mtime": 1772991287.7094877
+  },
+  "model-00002-of-00008.safetensors": {
+   "bytes": 3995327992,
+   "sha256": "e7efa1adc8257218813dcb494bb2a3d5775fa268735ab39e5b8119e233c21462",
+   "mtime": 1772989934.3314507
+  },
+  "model-00003-of-00008.safetensors": {
+   "bytes": 3995328064,
+   "sha256": "68127c9bc4fab170f7aaf63d5c7ac9e182afd10b74a1c6bb8025afefc11447cb",
+   "mtime": 1772988268.113003
+  },
+  "model-00004-of-00008.safetensors": {
+   "bytes": 3995348776,
+   "sha256": "7250708a789da850ff40a4a5be335971dfa0d2bd7cba2e9905916dab06744d75",
+   "mtime": 1772990620.5926383
+  },
+  "model-00005-of-00008.safetensors": {
+   "bytes": 3979614448,
+   "sha256": "c2754167c1cbaf94b9af9c7eb646a2286a596f9ded5e2e3c4c5e6a4464352c9e",
+   "mtime": 1772987582.128723
+  },
+  "model-00006-of-00008.safetensors": {
+   "bytes": 3995328064,
+   "sha256": "7045cf78c68178b626546982d12b6e9c8e289f1bf1e65c42225ed13e07847180",
+   "mtime": 1745429124.0
+  },
+  "model-00007-of-00008.safetensors": {
+   "bytes": 3995328064,
+   "sha256": "4d870a72c656404ee7524163ba996bf55050fff252dfe639a90715a9e2c47dba",
+   "mtime": 1772989247.3642783
+  },
+  "model-00008-of-00008.safetensors": {
+   "bytes": 1698724408,
+   "sha256": "9b693615965d8548eab4d1dc6bb578aa063e8656e2b9d25125ad5b8c7f59565f",
+   "mtime": 1772988560.9250243
+  },
+  "model.safetensors.index.json": {
+   "bytes": 47472,
+   "sha256": "7b4b616a213f09ae889be05d1b135198589496e817d793e2605d5c5b1fe3ae5d",
+   "mtime": 1772989247.4425125
+  },
+  "tokenizer.json": {
+   "bytes": 7031645,
+   "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+   "mtime": 1772988269.3560169
+  },
+  "tokenizer_config.json": {
+   "bytes": 7228,
+   "sha256": "c91efca15ceff6e9ee9424db58a6f59cd41294e550a86cbd07e3c1fb500b34f9",
+   "mtime": 1772991287.7374809
+  },
+  "vocab.json": {
+   "bytes": 2776833,
+   "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+   "mtime": 1772986898.791244
+  }
+ },
+ "n_params": 14770033664,
+ "loading_info": {
+  "missing_keys": [
+   0,
+   []
+  ],
+  "unexpected_keys": [
+   0,
+   []
+  ],
+  "mismatched_keys": [
+   0,
+   []
+  ],
+  "error_msgs": [
+   0,
+   []
+  ]
+ },
+ "dtype": "float32",
+ "bf16_note": "bf16 CPU matmul ~0.6 GFLOP/s vs fp32 ~258 GFLOP/s (DV-C12a)",
+ "device": "cpu",
+ "torch_threads": 1,
+ "torch": "2.13.0",
+ "transformers": "5.12.1",
+ "layer": 31,
+ "n_layers": 48,
+ "relative_depth": 0.6458333333333334,
+ "hidden_states_convention": "index 0 = embeddings (input of layers[0]); index L = output of decoder layer L (layers[L-1]); asserted by a forward hook",
+ "hook_max_abs_diff": 0.0,
+ "bos_prepended": false,
+ "token_index_shift": 0,
+ "text_source": "MFA speech words (data/stimuli/audio/mfa_word.txt), lower-case, joined by single spaces; no punctuated transcript exists",
+ "text_md5": "20c75649e21f8a5eb759ff99851a40ea",
+ "n_words": 1396,
+ "n_tokens": 1572,
+ "tokens_straddling_words": 0,
+ "target_words": [
+  "and",
+  "one",
+  "deserts",
+  "there's",
+  "discovering",
+  "i",
+  "that",
+  "drinks",
+  "chilled",
+  "speaking",
+  "involved",
+  "sounds",
+  "culinary",
+  "were",
+  "here",
+  "usually",
+  "so",
+  "things",
+  "these",
+  "healthy",
+  "that",
+  "it",
+  "to",
+  "from",
+  "least",
+  "orchids",
+  "and",
+  "food",
+  "pretty",
+  "or",
+  "ice",
+  "you",
+  "out",
+  "recorded",
+  "parlance",
+  "ground",
+  "of",
+  "lot",
+  "had",
+  "but",
+  "what",
+  "rather",
+  "saltpetre",
+  "any",
+  "so",
+  "india",
+  "so",
+  "neapolitan",
+  "really",
+  "frozen",
+  "they're",
+  "it's",
+  "with",
+  "in",
+  "really",
+  "which",
+  "people",
+  "start",
+  "other",
+  "and",
+  "from",
+  "circulating",
+  "from",
+  "put"
+ ],
+ "target_subtokens": [
+  [
+   "\u0120and"
+  ],
+  [
+   "\u0120one"
+  ],
+  [
+   "\u0120des",
+   "erts"
+  ],
+  [
+   "\u0120there",
+   "'s"
+  ],
+  [
+   "\u0120discovering"
+  ],
+  [
+   "\u0120i"
+  ],
+  [
+   "\u0120that"
+  ],
+  [
+   "\u0120drinks"
+  ],
+  [
+   "\u0120chilled"
+  ],
+  [
+   "\u0120speaking"
+  ],
+  [
+   "\u0120involved"
+  ],
+  [
+   "\u0120sounds"
+  ],
+  [
+   "\u0120culinary"
+  ],
+  [
+   "\u0120were"
+  ],
+  [
+   "\u0120here"
+  ],
+  [
+   "\u0120usually"
+  ],
+  [
+   "\u0120so"
+  ],
+  [
+   "\u0120things"
+  ],
+  [
+   "\u0120these"
+  ],
+  [
+   "\u0120healthy"
+  ],
+  [
+   "\u0120that"
+  ],
+  [
+   "\u0120it"
+  ],
+  [
+   "\u0120to"
+  ],
+  [
+   "\u0120from"
+  ],
+  [
+   "\u0120least"
+  ],
+  [
+   "\u0120orch",
+   "ids"
+  ],
+  [
+   "\u0120and"
+  ],
+  [
+   "\u0120food"
+  ],
+  [
+   "\u0120pretty"
+  ],
+  [
+   "\u0120or"
+  ],
+  [
+   "\u0120ice"
+  ],
+  [
+   "\u0120you"
+  ],
+  [
+   "\u0120out"
+  ],
+  [
+   "\u0120recorded"
+  ],
+  [
+   "\u0120parl",
+   "ance"
+  ],
+  [
+   "\u0120ground"
+  ],
+  [
+   "\u0120of"
+  ],
+  [
+   "\u0120lot"
+  ],
+  [
+   "\u0120had"
+  ],
+  [
+   "\u0120but"
+  ],
+  [
+   "\u0120what"
+  ],
+  [
+   "\u0120rather"
+  ],
+  [
+   "\u0120sal",
+   "tp",
+   "etre"
+  ],
+  [
+   "\u0120any"
+  ],
+  [
+   "\u0120so"
+  ],
+  [
+   "\u0120india"
+  ],
+  [
+   "\u0120so"
+  ],
+  [
+   "\u0120ne",
+   "apol",
+   "itan"
+  ],
+  [
+   "\u0120really"
+  ],
+  [
+   "\u0120frozen"
+  ],
+  [
+   "\u0120they",
+   "'re"
+  ],
+  [
+   "\u0120it",
+   "'s"
+  ],
+  [
+   "\u0120with"
+  ],
+  [
+   "\u0120in"
+  ],
+  [
+   "\u0120really"
+  ],
+  [
+   "\u0120which"
+  ],
+  [
+   "\u0120people"
+  ],
+  [
+   "\u0120start"
+  ],
+  [
+   "\u0120other"
+  ],
+  [
+   "\u0120and"
+  ],
+  [
+   "\u0120from"
+  ],
+  [
+   "\u0120circulating"
+  ],
+  [
+   "\u0120from"
+  ],
+  [
+   "\u0120put"
+  ]
+ ],
+ "surprisal_bits": [
+  1.576,
+  1.984,
+  7.04,
+  6.576,
+  1.872,
+  3.654,
+  1.106,
+  2.913,
+  5.062,
+  2.9,
+  3.655,
+  18.104,
+  13.2,
+  1.677,
+  3.268,
+  6.366,
+  3.572,
+  2.408,
+  1.102,
+  17.36,
+  3.039,
+  0.603,
+  9.686,
+  1.586,
+  1.017,
+  0.417,
+  2.241,
+  7.297,
+  11.035,
+  2.38,
+  0.041,
+  5.12,
+  0.942,
+  5.892,
+  9.57,
+  0.089,
+  0.005,
+  2.15,
+  0.646,
+  4.896,
+  1.525,
+  3.335,
+  4.73,
+  10.627,
+  2.225,
+  6.639,
+  1.811,
+  10.776,
+  4.291,
+  4.372,
+  8.169,
+  7.829,
+  1.051,
+  0.718,
+  5.775,
+  5.276,
+  6.768,
+  6.506,
+  1.986,
+  1.498,
+  1.951,
+  5.091,
+  0.233,
+  1.587
+ ],
+ "qc": {
+  "spearman_surprisal_vs_mcomp_qwen25_7b": 0.9108974358974359
+ },
+ "seconds": {
+  "load": 5.830277919769287,
+  "forward": 129.0392780303955,
+  "total": 158.32059979438782
+ },
+ "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/code/d8_extract_llm.py",
+ "script_md5": "67955a610528fe566f8757a511a9957a",
+ "neural_data_read": false,
+ "output": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/models/d8/D_q14_features.npz",
+ "output_md5": "90e1235dbcf5d5a49c6157f6a7651984"
+}

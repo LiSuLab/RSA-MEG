@@ -1,0 +1,3490 @@
+{
+  "A1/window_[50, 250]": {
+    "clusters": [
+      {
+        "sign": "positive",
+        "n_nodes": 25,
+        "nodes": [
+          2598,
+          2651,
+          2916,
+          3009,
+          3010,
+          3011,
+          3153,
+          3156,
+          3157,
+          3396,
+          3547,
+          3548,
+          3872,
+          3881,
+          3882,
+          4089,
+          4350,
+          4564,
+          4565,
+          4566,
+          4970,
+          4971,
+          4979,
+          4980,
+          4983
+        ],
+        "mass": 87.1719194440197,
+        "p_fwer": 0.03515625
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 16,
+        "nodes": [
+          123,
+          270,
+          532,
+          533,
+          534,
+          685,
+          750,
+          1170,
+          1173,
+          1638,
+          1639,
+          1640,
+          2235,
+          2236,
+          2237,
+          2241
+        ],
+        "mass": 50.7484598319424,
+        "p_fwer": 0.171875
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 13,
+        "nodes": [
+          89,
+          90,
+          210,
+          449,
+          690,
+          986,
+          988,
+          1528,
+          1529,
+          1530,
+          2005,
+          2006,
+          2007
+        ],
+        "mass": 45.38083004647551,
+        "p_fwer": 0.22265625
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 12,
+        "nodes": [
+          2667,
+          3621,
+          3657,
+          3658,
+          3659,
+          3660,
+          3661,
+          3663,
+          4706,
+          4708,
+          4712,
+          4713
+        ],
+        "mass": 39.882014572094484,
+        "p_fwer": 0.32421875
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 10,
+        "nodes": [
+          2646,
+          2999,
+          3001,
+          3531,
+          3945,
+          4327,
+          4328,
+          4546,
+          4547,
+          4548
+        ],
+        "mass": 38.48304904971236,
+        "p_fwer": 0.359375
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 11,
+        "nodes": [
+          131,
+          154,
+          339,
+          552,
+          1376,
+          1380,
+          1760,
+          1762,
+          2294,
+          2485,
+          2486
+        ],
+        "mass": 31.971596955231966,
+        "p_fwer": 0.51953125
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 8,
+        "nodes": [
+          331,
+          332,
+          607,
+          1747,
+          1749,
+          2457,
+          2458,
+          2464
+        ],
+        "mass": 30.013573751993714,
+        "p_fwer": 0.578125
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 9,
+        "nodes": [
+          2636,
+          2984,
+          3506,
+          3507,
+          3508,
+          3685,
+          4510,
+          4739,
+          4740
+        ],
+        "mass": 27.615709631508345,
+        "p_fwer": 0.625
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 6,
+        "nodes": [
+          2581,
+          2798,
+          3278,
+          4136,
+          4137,
+          4396
+        ],
+        "mass": 26.588395151890854,
+        "p_fwer": 0.6484375
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 9,
+        "nodes": [
+          2693,
+          2902,
+          3381,
+          3382,
+          4323,
+          4324,
+          4542,
+          5047,
+          5053
+        ],
+        "mass": 26.448072839574888,
+        "p_fwer": 0.65234375
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 7,
+        "nodes": [
+          3150,
+          3870,
+          3981,
+          3982,
+          4965,
+          4967,
+          5098
+        ],
+        "mass": 20.78559587578047,
+        "p_fwer": 0.8828125
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 7,
+        "nodes": [
+          59,
+          395,
+          899,
+          900,
+          901,
+          1476,
+          1885
+        ],
+        "mass": 19.10595447088015,
+        "p_fwer": 0.93359375
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 6,
+        "nodes": [
+          76,
+          949,
+          1505,
+          1506,
+          2374,
+          2375
+        ],
+        "mass": 18.052107564321194,
+        "p_fwer": 0.9453125
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 5,
+        "nodes": [
+          1325,
+          2398,
+          2399,
+          2425,
+          2426
+        ],
+        "mass": 17.279938049834065,
+        "p_fwer": 0.94921875
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 6,
+        "nodes": [
+          357,
+          837,
+          839,
+          840,
+          841,
+          2010
+        ],
+        "mass": 16.093905772857024,
+        "p_fwer": 0.9609375
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 5,
+        "nodes": [
+          315,
+          1305,
+          1306,
+          1308,
+          2404
+        ],
+        "mass": 15.032867585141243,
+        "p_fwer": 0.96875
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 4,
+        "nodes": [
+          902,
+          903,
+          1478,
+          1479
+        ],
+        "mass": 13.754444070808528,
+        "p_fwer": 0.98046875
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 3,
+        "nodes": [
+          3145,
+          3858,
+          4950
+        ],
+        "mass": 12.902798625059361,
+        "p_fwer": 0.984375
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 4,
+        "nodes": [
+          3667,
+          3668,
+          4163,
+          4719
+        ],
+        "mass": 13.053732572219383,
+        "p_fwer": 0.984375
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 4,
+        "nodes": [
+          456,
+          997,
+          998,
+          999
+        ],
+        "mass": 11.784441017843754,
+        "p_fwer": 0.99609375
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 4,
+        "nodes": [
+          2677,
+          3676,
+          3677,
+          4168
+        ],
+        "mass": 11.799025280643423,
+        "p_fwer": 0.99609375
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 3,
+        "nodes": [
+          23,
+          795,
+          796
+        ],
+        "mass": 7.869577602025641,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          32
+        ],
+        "mass": 3.358502544872642,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          82,
+          965
+        ],
+        "mass": 6.052201732189898,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 3,
+        "nodes": [
+          92,
+          1033,
+          1533
+        ],
+        "mass": 10.418983880447447,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 3,
+        "nodes": [
+          93,
+          454,
+          2016
+        ],
+        "mass": 7.807618275399198,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          137
+        ],
+        "mass": 2.514376582994026,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          167,
+          1451
+        ],
+        "mass": 5.213276880094101,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          203
+        ],
+        "mass": 2.4935275755237116,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 3,
+        "nodes": [
+          219,
+          698,
+          1543
+        ],
+        "mass": 7.428714937802983,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          273,
+          1645
+        ],
+        "mass": 4.98158183851854,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          305
+        ],
+        "mass": 3.365831749169468,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          330
+        ],
+        "mass": 2.5472582103816404,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 3,
+        "nodes": [
+          348,
+          1399,
+          1778
+        ],
+        "mass": 8.073977804935334,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          373,
+          1827
+        ],
+        "mass": 5.914225798381768,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          380,
+          872
+        ],
+        "mass": 6.760331846553147,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 3,
+        "nodes": [
+          403,
+          1656,
+          1901
+        ],
+        "mass": 9.287535255884105,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          504
+        ],
+        "mass": 3.4463444232210234,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          551,
+          2292
+        ],
+        "mass": 7.733548821776353,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          568
+        ],
+        "mass": 3.2577548988535634,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          582,
+          2383
+        ],
+        "mass": 6.232765967599322,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          629,
+          2522
+        ],
+        "mass": 5.658865722369678,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          663
+        ],
+        "mass": 3.200999427968787,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          692,
+          694
+        ],
+        "mass": 5.447951210947747,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          760
+        ],
+        "mass": 3.3041869977487694,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          771
+        ],
+        "mass": 3.6401580760266565,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          873,
+          1461
+        ],
+        "mass": 5.5891720994241,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          884
+        ],
+        "mass": 3.0898256376694078,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          907,
+          909
+        ],
+        "mass": 6.593907908360023,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          935
+        ],
+        "mass": 2.325317392629837,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          1014
+        ],
+        "mass": 2.4239534053826444,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          1068
+        ],
+        "mass": 2.6328289370851095,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          1071
+        ],
+        "mass": 3.4636803037135393,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          1130
+        ],
+        "mass": 2.459052137834887,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          1166,
+          2230
+        ],
+        "mass": 5.7732229268361674,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 3,
+        "nodes": [
+          1187,
+          1189,
+          1649
+        ],
+        "mass": 9.516981372639476,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          1218
+        ],
+        "mass": 2.3549817352237405,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          1240
+        ],
+        "mass": 3.335914618598851,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          1314
+        ],
+        "mass": 3.261998520909289,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          1555
+        ],
+        "mass": 3.6955730915026277,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          1599
+        ],
+        "mass": 2.829823961293341,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          1632
+        ],
+        "mass": 2.9842357146078253,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          1700
+        ],
+        "mass": 2.4916152565926892,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          1765
+        ],
+        "mass": 4.218666558120644,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          1774
+        ],
+        "mass": 2.7897910542302586,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          1787
+        ],
+        "mass": 2.669258250004999,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          1816
+        ],
+        "mass": 2.440967648110605,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          1892
+        ],
+        "mass": 2.536277966987303,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          1964
+        ],
+        "mass": 2.3963007513954655,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2076
+        ],
+        "mass": 2.3176412996215645,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2219
+        ],
+        "mass": 2.483839519514879,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2299
+        ],
+        "mass": 2.674698089397415,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2346
+        ],
+        "mass": 2.596708613600394,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2348
+        ],
+        "mass": 3.4916788140654487,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2351
+        ],
+        "mass": 2.4382108181043747,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2364
+        ],
+        "mass": 4.751261847560738,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2376
+        ],
+        "mass": 2.5492639835682196,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2430
+        ],
+        "mass": 2.862305712475791,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2498
+        ],
+        "mass": 3.0502195953036786,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2512
+        ],
+        "mass": 2.339212010753645,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2545
+        ],
+        "mass": 2.8628967133069256,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 3,
+        "nodes": [
+          2585,
+          3356,
+          3357
+        ],
+        "mass": 8.248591293134279,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2594
+        ],
+        "mass": 2.737665993059893,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 3,
+        "nodes": [
+          2601,
+          3003,
+          4551
+        ],
+        "mass": 7.827904173023407,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2617
+        ],
+        "mass": 2.6620831576033552,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2625
+        ],
+        "mass": 2.885564664947638,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2640
+        ],
+        "mass": 2.5632860234514507,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2645
+        ],
+        "mass": 2.5717272879392086,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          2652,
+          4570
+        ],
+        "mass": 4.756467022221855,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 4,
+        "nodes": [
+          2668,
+          3350,
+          4268,
+          4269
+        ],
+        "mass": 11.694512392609942,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2713
+        ],
+        "mass": 2.8449743357488395,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2718
+        ],
+        "mass": 2.8473277828025356,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2720
+        ],
+        "mass": 3.502826920216741,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2721
+        ],
+        "mass": 2.48392245879275,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2736
+        ],
+        "mass": 2.480881787597505,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          2757,
+          4067
+        ],
+        "mass": 8.395905960022173,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2759
+        ],
+        "mass": 2.648864141441642,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 3,
+        "nodes": [
+          2812,
+          4421,
+          4422
+        ],
+        "mass": 8.581280967638044,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2842
+        ],
+        "mass": 2.6945862047490574,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2920
+        ],
+        "mass": 3.08116942783334,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2940
+        ],
+        "mass": 3.7124790564184655,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2963
+        ],
+        "mass": 2.918578703997699,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          2978,
+          4495
+        ],
+        "mass": 4.979859704455241,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2983
+        ],
+        "mass": 3.125232503465689,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 4,
+        "nodes": [
+          3015,
+          3709,
+          3710,
+          3711
+        ],
+        "mass": 10.577209605036467,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3018
+        ],
+        "mass": 3.1244931975284342,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3020
+        ],
+        "mass": 3.898549053230781,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3036
+        ],
+        "mass": 2.6797335631696706,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3055
+        ],
+        "mass": 2.3580818825118444,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3065
+        ],
+        "mass": 2.808473261701627,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          3083,
+          4766
+        ],
+        "mass": 4.828864583003748,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 3,
+        "nodes": [
+          3112,
+          4904,
+          4905
+        ],
+        "mass": 7.176690947070048,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          3119,
+          3792
+        ],
+        "mass": 6.377966595598352,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3124
+        ],
+        "mass": 2.6651361273827665,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3155
+        ],
+        "mass": 2.3273834756573564,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3179
+        ],
+        "mass": 3.7810249810774055,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3260
+        ],
+        "mass": 3.034675598867367,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3336
+        ],
+        "mass": 3.1793330026950573,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3427
+        ],
+        "mass": 2.4571428803778255,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          3442,
+          3444
+        ],
+        "mass": 6.1763021902574025,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3451
+        ],
+        "mass": 3.445039668571778,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3455
+        ],
+        "mass": 2.7716566987124507,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3465
+        ],
+        "mass": 2.5243868764951567,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 3,
+        "nodes": [
+          3514,
+          3703,
+          4763
+        ],
+        "mass": 8.134434117911685,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3550
+        ],
+        "mass": 3.158097830034525,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 4,
+        "nodes": [
+          3580,
+          3582,
+          4111,
+          4112
+        ],
+        "mass": 10.472407368842376,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 3,
+        "nodes": [
+          3740,
+          3741,
+          4811
+        ],
+        "mass": 8.235801107069294,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3797
+        ],
+        "mass": 3.382964917881941,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 3,
+        "nodes": [
+          3812,
+          3813,
+          3814
+        ],
+        "mass": 10.434967511758128,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3916
+        ],
+        "mass": 2.706143945613779,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3938
+        ],
+        "mass": 3.051303309406584,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3949
+        ],
+        "mass": 2.722312132846513,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4008
+        ],
+        "mass": 2.439765834075144,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          4046,
+          4047
+        ],
+        "mass": 5.721127099239618,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4050
+        ],
+        "mass": 2.376506364821529,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          4151,
+          4411
+        ],
+        "mass": 5.9603772144549865,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4161
+        ],
+        "mass": 2.3198036513716476,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          4178,
+          4180
+        ],
+        "mass": 5.605893284137265,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4236
+        ],
+        "mass": 2.5577017079393287,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4261
+        ],
+        "mass": 2.893368318562103,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4273
+        ],
+        "mass": 2.7220127584040865,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4333
+        ],
+        "mass": 2.7905559098251707,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4417
+        ],
+        "mass": 2.3370618946679396,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4428
+        ],
+        "mass": 2.5857441796675835,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          4498,
+          4499
+        ],
+        "mass": 5.4160031581235355,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4521
+        ],
+        "mass": 4.639382716518702,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4675
+        ],
+        "mass": 2.3778388125371257,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4692
+        ],
+        "mass": 3.6162656300962435,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4731
+        ],
+        "mass": 3.475821772558629,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4737
+        ],
+        "mass": 2.424818723100659,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4758
+        ],
+        "mass": 2.647629688794622,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          4830,
+          4831
+        ],
+        "mass": 5.961629545308741,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 3,
+        "nodes": [
+          4849,
+          4850,
+          4851
+        ],
+        "mass": 8.396110449805086,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4858
+        ],
+        "mass": 2.327945780090927,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4866
+        ],
+        "mass": 3.5878033718649927,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4936
+        ],
+        "mass": 3.27346358116039,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          5112
+        ],
+        "mass": 3.369768766749633,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          14
+        ],
+        "mass": -2.4623344824109887,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          149
+        ],
+        "mass": -3.46251708387789,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 2,
+        "nodes": [
+          206,
+          1524
+        ],
+        "mass": -5.307379224946401,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 2,
+        "nodes": [
+          230,
+          1566
+        ],
+        "mass": -4.985903645175977,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          297
+        ],
+        "mass": -3.169234167509798,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          327
+        ],
+        "mass": -3.244570383590051,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          466
+        ],
+        "mass": -2.5660684128514024,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          634
+        ],
+        "mass": -2.6961271332535595,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 2,
+        "nodes": [
+          739,
+          1618
+        ],
+        "mass": -6.181375151659556,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          1098
+        ],
+        "mass": -2.83129089719639,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          1343
+        ],
+        "mass": -3.497570352210658,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          1470
+        ],
+        "mass": -2.3855026167534303,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          1742
+        ],
+        "mass": -2.4750998985363744,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          1788
+        ],
+        "mass": -2.367083521922003,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 2,
+        "nodes": [
+          2150,
+          2151
+        ],
+        "mass": -4.842959978271521,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          2194
+        ],
+        "mass": -2.3087458788147077,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 2,
+        "nodes": [
+          2265,
+          2268
+        ],
+        "mass": -6.661103958113388,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          2333
+        ],
+        "mass": -3.5002322910364616,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          2604
+        ],
+        "mass": -2.491575434574932,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          2608
+        ],
+        "mass": -2.520412582850071,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          2631
+        ],
+        "mass": -2.3924625593587385,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          2775
+        ],
+        "mass": -2.9696524456005413,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          2924
+        ],
+        "mass": -2.453827102987569,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          3189
+        ],
+        "mass": -2.326190745808538,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          3314
+        ],
+        "mass": -2.643952986418238,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          3317
+        ],
+        "mass": -3.3775444067559226,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          3572
+        ],
+        "mass": -2.7067457947254994,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 2,
+        "nodes": [
+          3736,
+          3738
+        ],
+        "mass": -5.003984918639217,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          3786
+        ],
+        "mass": -2.4830982395909516,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          3889
+        ],
+        "mass": -2.6285988977663624,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          3933
+        ],
+        "mass": -2.4116690126162483,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          4042
+        ],
+        "mass": -2.403457562710582,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          4128
+        ],
+        "mass": -2.7416504811647493,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          4143
+        ],
+        "mass": -3.5574250120440034,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          4289
+        ],
+        "mass": -2.9659818851516238,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          4393
+        ],
+        "mass": -3.6725315645045766,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          4645
+        ],
+        "mass": -2.934044590660173,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          4747
+        ],
+        "mass": -2.661352144834375,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          4910
+        ],
+        "mass": -2.8620821992971015,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          5015
+        ],
+        "mass": -2.5430340085833514,
+        "p_fwer": 1.0
+      }
+    ],
+    "threshold_t": 2.306004135204166,
+    "n": 9,
+    "n_signs": 512,
+    "kind": "exhaustive",
+    "subjects": [
+      "E2",
+      "E3",
+      "E4",
+      "E9",
+      "E10",
+      "E14",
+      "E15",
+      "E17",
+      "E18"
+    ],
+    "n_vertices_tested": 4999,
+    "n_vertices_excluded_no_data": 125,
+    "label": "Fig 6a: source-level model-feature regression (univariate counterpart of the C4 searchlight)",
+    "statistic": "per participant: mean over the C4 windows of (cross-validated r minus the participant null-mean r); FIX-11, DEVIATIONS DV-C11",
+    "test": "two-sided exhaustive sign-flip spatial cluster mass on fsaverage ico4 adjacency, vertices with morphed data in every participant"
+  },
+  "B1/window_[50, 250]": {
+    "clusters": [
+      {
+        "sign": "negative",
+        "n_nodes": 9,
+        "nodes": [
+          2678,
+          2817,
+          2818,
+          3689,
+          3690,
+          3727,
+          4173,
+          4175,
+          4198
+        ],
+        "mass": -32.5635474801819,
+        "p_fwer": 0.60546875
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 10,
+        "nodes": [
+          463,
+          664,
+          666,
+          667,
+          1016,
+          1017,
+          2041,
+          2042,
+          2043,
+          2263
+        ],
+        "mass": -27.992912590258268,
+        "p_fwer": 0.71484375
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 7,
+        "nodes": [
+          99,
+          221,
+          1018,
+          1019,
+          2055,
+          2056,
+          2057
+        ],
+        "mass": -22.098657785425786,
+        "p_fwer": 0.87109375
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3
+        ],
+        "mass": 2.5835793281360004,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          32
+        ],
+        "mass": 2.5841989312167564,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          48,
+          1830
+        ],
+        "mass": 5.632401630836842,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          55
+        ],
+        "mass": 3.134255079774508,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          64
+        ],
+        "mass": 2.3331929608054933,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          92
+        ],
+        "mass": 2.348601595595367,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          120
+        ],
+        "mass": 2.5953808341415243,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          226,
+          1034
+        ],
+        "mass": 6.847692572260906,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          359
+        ],
+        "mass": 2.640720406198216,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          389,
+          1868
+        ],
+        "mass": 5.85374421217172,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 4,
+        "nodes": [
+          491,
+          937,
+          2119,
+          2120
+        ],
+        "mass": 10.550298918454954,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          531,
+          1213
+        ],
+        "mass": 4.896796227946747,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          775,
+          1904
+        ],
+        "mass": 5.282428543187846,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          865,
+          1835
+        ],
+        "mass": 5.430504105933936,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          901
+        ],
+        "mass": 2.9782921070250308,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          947
+        ],
+        "mass": 2.8405515324037958,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          1242
+        ],
+        "mass": 2.873118292989218,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          1304
+        ],
+        "mass": 2.307825462813079,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          1431,
+          2548
+        ],
+        "mass": 5.784953564580389,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          1464
+        ],
+        "mass": 2.345746832109291,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          1483
+        ],
+        "mass": 2.549540663556887,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          1666
+        ],
+        "mass": 2.5752665850997003,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          1688
+        ],
+        "mass": 2.515132566922898,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          1793
+        ],
+        "mass": 2.8698275114774368,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          1800
+        ],
+        "mass": 2.357556496034266,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          1853
+        ],
+        "mass": 2.456853987861327,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2005
+        ],
+        "mass": 2.3707632358745196,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2026
+        ],
+        "mass": 3.302089413660153,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2168
+        ],
+        "mass": 2.4512018621431935,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2241
+        ],
+        "mass": 4.142414087006305,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2248
+        ],
+        "mass": 2.445425438310811,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2404
+        ],
+        "mass": 2.578650152179889,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2416
+        ],
+        "mass": 3.0887792996395085,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2423
+        ],
+        "mass": 3.137333479320441,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          2578,
+          4613
+        ],
+        "mass": 6.631353562090714,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2595
+        ],
+        "mass": 2.3516545263908477,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          2703,
+          4946
+        ],
+        "mass": 5.605483503538221,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2756
+        ],
+        "mass": 2.9011600281581646,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          2833
+        ],
+        "mass": 2.3377117451509815,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          2971,
+          4477
+        ],
+        "mass": 6.046207072771416,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3038
+        ],
+        "mass": 3.0808628311338935,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          3111,
+          3797
+        ],
+        "mass": 5.175080945611148,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3238
+        ],
+        "mass": 3.1948458776033286,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          3249,
+          3250
+        ],
+        "mass": 6.580591583559825,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3361
+        ],
+        "mass": 3.1901489732985997,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3368
+        ],
+        "mass": 2.874101666860833,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3400
+        ],
+        "mass": 2.7651496528232293,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 3,
+        "nodes": [
+          3465,
+          3466,
+          3468
+        ],
+        "mass": 8.673607384070282,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3542
+        ],
+        "mass": 3.4750690293044824,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3706
+        ],
+        "mass": 2.454646360779445,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3780
+        ],
+        "mass": 2.3638437407327206,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 3,
+        "nodes": [
+          3803,
+          4884,
+          4885
+        ],
+        "mass": 7.602347449616024,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          3811,
+          3812
+        ],
+        "mass": 5.252744341125413,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3857
+        ],
+        "mass": 2.6228629041121985,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          3912
+        ],
+        "mass": 2.7080356115887034,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4081
+        ],
+        "mass": 2.3100525711217763,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4088
+        ],
+        "mass": 2.4756818693581324,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4163
+        ],
+        "mass": 3.0284270028607048,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4180
+        ],
+        "mass": 2.990388542114465,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4221
+        ],
+        "mass": 2.71827101158623,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4294
+        ],
+        "mass": 2.5418444213108673,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4546
+        ],
+        "mass": 2.4996163578445785,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          4562,
+          5051
+        ],
+        "mass": 6.759144070509284,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4565
+        ],
+        "mass": 2.5910058721252884,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4623
+        ],
+        "mass": 2.7526398872275486,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 2,
+        "nodes": [
+          4701,
+          4702
+        ],
+        "mass": 8.221382819436826,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4721
+        ],
+        "mass": 2.5067637159621974,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4811
+        ],
+        "mass": 2.455260605797534,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4859
+        ],
+        "mass": 2.7348784774163226,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4895
+        ],
+        "mass": 2.3539975615479896,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4952
+        ],
+        "mass": 3.091517871931071,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4957
+        ],
+        "mass": 2.803967846882255,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "positive",
+        "n_nodes": 1,
+        "nodes": [
+          4980
+        ],
+        "mass": 2.70217440060855,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          65
+        ],
+        "mass": -2.9665360536237873,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          196
+        ],
+        "mass": -2.7604884342580918,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 2,
+        "nodes": [
+          232,
+          1567
+        ],
+        "mass": -4.988213085855294,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          327
+        ],
+        "mass": -2.539066309515956,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 2,
+        "nodes": [
+          362,
+          1822
+        ],
+        "mass": -5.3597622092377915,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 3,
+        "nodes": [
+          381,
+          1589,
+          1849
+        ],
+        "mass": -8.374140863854056,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          517
+        ],
+        "mass": -2.489561077782473,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          824
+        ],
+        "mass": -3.168887769387883,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          854
+        ],
+        "mass": -3.57429227546172,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          892
+        ],
+        "mass": -2.4618400327207692,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          906
+        ],
+        "mass": -2.8639097297495453,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          933
+        ],
+        "mass": -2.5265315583532955,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          959
+        ],
+        "mass": -2.5272082230487123,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          1092
+        ],
+        "mass": -2.3156958097947187,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          1097
+        ],
+        "mass": -2.752237125224168,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 2,
+        "nodes": [
+          1136,
+          1620
+        ],
+        "mass": -7.657184628036919,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          1266
+        ],
+        "mass": -2.6086259234164757,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          1329
+        ],
+        "mass": -2.3333067724089864,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          1334
+        ],
+        "mass": -2.5506759374005705,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          1349
+        ],
+        "mass": -3.8089940608485944,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 3,
+        "nodes": [
+          1372,
+          2450,
+          2451
+        ],
+        "mass": -8.176831519690339,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          1393
+        ],
+        "mass": -2.712478231306933,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          1578
+        ],
+        "mass": -2.8925386810383364,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          1617
+        ],
+        "mass": -2.845906298389314,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          1717
+        ],
+        "mass": -3.531378501979733,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          1737
+        ],
+        "mass": -2.3388191087957546,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          1751
+        ],
+        "mass": -2.7391073723308565,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          1755
+        ],
+        "mass": -2.3983391861280787,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          1806
+        ],
+        "mass": -2.380797082508525,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          1875
+        ],
+        "mass": -2.3975748027305057,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          2135
+        ],
+        "mass": -2.563414871887671,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          2191
+        ],
+        "mass": -2.3491767329274444,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          2210
+        ],
+        "mass": -3.4074923640197063,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          2266
+        ],
+        "mass": -2.8195497855043876,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          2293
+        ],
+        "mass": -2.3621739128179464,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          2352
+        ],
+        "mass": -2.709545655660689,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          2477
+        ],
+        "mass": -2.802706452038834,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          2507
+        ],
+        "mass": -2.7701953813396827,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          2635
+        ],
+        "mass": -2.6564319414446027,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 3,
+        "nodes": [
+          2898,
+          3931,
+          5038
+        ],
+        "mass": -8.598293274647435,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 3,
+        "nodes": [
+          2955,
+          3455,
+          4440
+        ],
+        "mass": -9.190671447286046,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          2974
+        ],
+        "mass": -2.351895997781127,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          3014
+        ],
+        "mass": -2.824811910258242,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 2,
+        "nodes": [
+          3137,
+          4923
+        ],
+        "mass": -6.086296992453038,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          3256
+        ],
+        "mass": -2.8081710457030087,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          3258
+        ],
+        "mass": -3.9078753033452265,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          3299
+        ],
+        "mass": -2.4484631288277954,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          3345
+        ],
+        "mass": -2.6373499133892917,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          3559
+        ],
+        "mass": -2.3689816008824764,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          3928
+        ],
+        "mass": -2.388721003581029,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          3973
+        ],
+        "mass": -3.237930103412887,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          4137
+        ],
+        "mass": -3.916997655723936,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          4195
+        ],
+        "mass": -2.448877778970038,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          4315
+        ],
+        "mass": -2.6654116749012475,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          4321
+        ],
+        "mass": -4.299061765970228,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          4335
+        ],
+        "mass": -2.407070609590234,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          4349
+        ],
+        "mass": -2.6330766351646466,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          4552
+        ],
+        "mass": -2.4360946370590506,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          4690
+        ],
+        "mass": -2.4911784066446474,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          4791
+        ],
+        "mass": -2.6383970807510098,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          4864
+        ],
+        "mass": -2.348772916513908,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          4928
+        ],
+        "mass": -2.679656462384373,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          5015
+        ],
+        "mass": -2.3531647648450718,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          5029
+        ],
+        "mass": -3.256752737394551,
+        "p_fwer": 1.0
+      },
+      {
+        "sign": "negative",
+        "n_nodes": 1,
+        "nodes": [
+          5067
+        ],
+        "mass": -2.3369130612070195,
+        "p_fwer": 1.0
+      }
+    ],
+    "threshold_t": 2.306004135204166,
+    "n": 9,
+    "n_signs": 512,
+    "kind": "exhaustive",
+    "subjects": [
+      "E2",
+      "E3",
+      "E4",
+      "E9",
+      "E10",
+      "E14",
+      "E15",
+      "E17",
+      "E18"
+    ],
+    "n_vertices_tested": 4999,
+    "n_vertices_excluded_no_data": 125,
+    "label": "Fig 6a: source-level model-feature regression (univariate counterpart of the C4 searchlight)",
+    "statistic": "per participant: mean over the C4 windows of (cross-validated r minus the participant null-mean r); FIX-11, DEVIATIONS DV-C11",
+    "test": "two-sided exhaustive sign-flip spatial cluster mass on fsaverage ico4 adjacency, vertices with morphed data in every participant"
+  },
+  "provenance": {
+    "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/code/group_real.py",
+    "script_md5": "676790b99590f69c70875f6b7b127af0",
+    "code_md5": {
+      "baselines.py": "05289576468e535bb294bd46966f128a",
+      "build_models.py": "1a3673bb35ea6ed278f326cbaf15b72c",
+      "c0_d7_ir075.py": "818896fe29aa3f35c345b3beca5dc4c3",
+      "c0_inventory.py": "6e17e01b5738bd7b6f01c17a76fa8b6e",
+      "c8_leakage.py": "421fcc84c547dbd65fc0901bdba69ea3",
+      "c8_wb.py": "88be498b93fa54075143cc263d2cc1f2",
+      "c8_wb_group.py": "d8db6d56c17f6a97085e561b7a3e52f9",
+      "c8_wb_seeds.py": "faf2979a17666fbc018abfe820382082",
+      "common.py": "c6beaa74709794360acfbb9cbee4a1eb",
+      "common_metric.py": "f35ef5070a4bd882b5ad01ca479740ad",
+      "d8_extract_hubert.py": "9901d930e63e83b8305d7f2eaa36fac3",
+      "d8_extract_llm.py": "67955a610528fe566f8757a511a9957a",
+      "d8_freeze_v2.py": "f3bb107b039e0bc4faa71c943d154875",
+      "eeg_iso_diagnostic.py": "bd24eb86650be7534498704308982d3c",
+      "epochs_v3.py": "a97bd0a00c095dd140cc35090e515f43",
+      "example_participant.py": "4abab0cee76f85ac01a00c5689981f3f",
+      "freeze_plan.py": "3102928bb795a7605ea9d39f5d034162",
+      "geometry.py": "9765d0ad5a98b893774be72e2ffed4c3",
+      "group_extras.py": "c4f4cd309558d1dfcd1abafe5bdbbcf1",
+      "group_real.py": "676790b99590f69c70875f6b7b127af0",
+      "model_layer.py": "f6eba7ef44bcda450d6d2bf917d8d4b3",
+      "overlap.py": "694685c050a39a2003592f9bebaacc27",
+      "projection.py": "3c50b3739ad26a0e903a8ee63cf411d5",
+      "qc_source_anatomy.py": "536011a278e70f5b7e9f01b97b85bb45",
+      "rsa_core.py": "e193ed4ad15f2086153ae3098a60cc9d",
+      "run_source.py": "8ceccdfcc54499ba79b52ebc23e22b99",
+      "run_subject.py": "337ee1a40a35a135d7e6609df9a6307d",
+      "sensor_extras.py": "425f2c536b7b550d65f2223d99b10cf7",
+      "smoke_test.py": "d10de7d6e6aecce76ae6ab37bbd292c2",
+      "stats_real.py": "f66d62ff0ae1321855430f4cea7a1f09",
+      "theory_c4.py": "9d73db136dabbd01e02432069ce4a406",
+      "theory_models.py": "e2e3b64a3cbf9f3bdd1c1d64c24257bf",
+      "theory_source.py": "3584721cdd80692eff1ee8debaa9d3a1",
+      "thsl_qc_compare.py": "822851b660757e46fb1b32cbaf58d461",
+      "config_real.json": "ad25cbae673449f00eaec46337415577"
+    },
+    "input_md5": {
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/models/models_frozen.npz": "eee04df1ca4133af09970ff5f33f54fb",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/models/pinned/MODELS_FROZEN_plan_v1.json": "3b0a17559bfaa8a08696f86be1504351",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E10_commonmetric_eeg.npz": "e2c773a63e3429ce9613cd400756d78b",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E10_commonmetric_grad.npz": "e28e85e0d144232fb22407dd5180f6fe",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E10_eegsource.npz": "7791137fca36f98a81e83be9353e146c",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E10_megsource.npz": "7c0adfdc64479d5459e8be9c7ff78704",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E10_sensor.npz": "1d1cece2fdbe32d0e8f3fe8e6f887ad0",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E10_sensorextras.npz": "903adf60390e97a0e9679238c874f5dc",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E11_commonmetric_eeg.npz": "711cb1c0a6073b52b5a8bbc3de3f619b",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E11_commonmetric_grad.npz": "9a62ff128d32cf3d1d1780718ea8e662",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E11_eegsource.npz": "a3c1a431f6fe52377ca61d67f1928ed7",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E11_sensor.npz": "4960f4505c3b14e45406a298da8a4585",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E11_sensorextras.npz": "49a848d559ddb3441244062bb9875649",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E13_commonmetric_eeg.npz": "abdf2d05f947a1e5162cd2e3f85f0b6b",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E13_commonmetric_grad.npz": "be5c253765f630069ef1b6a418cd570c",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E13_sensor.npz": "3db49730bac6b247524f917150dc93da",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E13_sensorextras.npz": "38e80e05b6fb04e01e4b41a3a729be43",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E14_commonmetric_grad.npz": "0ba560713e992005e1082436c5007027",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E14_megsource.npz": "26abef825a20a74b8199a474e4bc1b66",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E14_sensor.npz": "01ad2979f239b39e84bf2183ea105fee",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E14_sensorextras.npz": "5e03cfd15eafca4b6809a89e2823d3a7",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E15_commonmetric_grad.npz": "c6cd35ce860eb2d69525d10e927527b0",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E15_megsource.npz": "c39e1a9bf45e227a54a07abf93c9abdf",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E15_sensor.npz": "60e7063e730d9dd816699b2a4e531520",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E15_sensorextras.npz": "a539493ca09035a3d01dab64343a8097",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E17_commonmetric_grad.npz": "715a4e4bbd8aaaff142e3eda3809d3ac",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E17_megsource.npz": "c02a46c49bb56c42dd863204c04ecab1",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E17_sensor.npz": "c7a2a992a9a363e1311195f5fe42ae8a",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E17_sensorextras.npz": "940d8f4fa57a70fa2738575c84901aab",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E18_commonmetric_eeg.npz": "3da7fc5588f9d51984e5d4e3e0330276",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E18_commonmetric_grad.npz": "ce6cafc0aec983725a2f206080884474",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E18_eegsource.npz": "24f365311e472a177903627016f4cbb2",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E18_megsource.npz": "7f4a4ac46ccb2d20760d68615f8fd95d",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E18_sensor.npz": "dd06ea708870a964459eb671ec42c749",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E18_sensorextras.npz": "8ef20eaf9322ed6f8050c0913207c4dd",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E1_commonmetric_eeg.npz": "cf2a899a10a157c55acd9d7934646261",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E1_commonmetric_grad.npz": "7ecf15ccb8366df9306621ead192aeeb",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E1_sensor.npz": "f228c0025fe0c18fb649946d11b7725c",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E1_sensorextras.npz": "930e9aff9701920d62836f79aa48da06",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E2_commonmetric_grad.npz": "fe331fb7e9020229068f97fbe9528fc6",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E2_megsource.npz": "4d4a5499e90cde822c31f3673a7fc76e",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E2_sensor.npz": "8af7ca53f1fe8e2989b172b8d5c5f7b2",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E2_sensorextras.npz": "c54c193e7f8366f4410e910b7a402356",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E3_commonmetric_grad.npz": "52ee751956aef90a60cd46763cf63861",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E3_megsource.npz": "18d14fa7900fd1ed7dfe7507bfc14a6e",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E3_sensor.npz": "c8ee05e2bb5a0cda2f7709331f08df5c",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E3_sensorextras.npz": "1310d0d3e55365861d32ab05cc43b516",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E4_commonmetric_grad.npz": "c6e2b527e0dd293c25ea109807b88630",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E4_megsource.npz": "7772d1760c06d51277cee84dd006581b",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E4_sensor.npz": "032781a4587e80de05a09b5dadfb99cd",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E4_sensorextras.npz": "fe4ee3a727a9aae16a028133e704a134",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E6_commonmetric_eeg.npz": "7fed72d7962d0161caaa0fa6cd6ab5f2",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E6_eegsource.npz": "366061790905004306dc0431b7e136db",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E6_sensor.npz": "876358104f78ba92647c34b8a241d950",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E6_sensorextras.npz": "60db2c37ea88d6316664093d35a24e21",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E7_commonmetric_eeg.npz": "70f5fbefff57d84f0a73ccc9ad8a2a9f",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E7_sensor.npz": "f95b0d212d71af3f753e2525d0bee12c",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E7_sensorextras.npz": "1ca24dcc17e948f7362722fb554228b4",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_commonmetric_eeg.npz": "1a670bbeea6a54c08f5fc12554adffaf",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_commonmetric_eeg_SMOKE.npz": "a6ac221358e910c86208ec2d693bd4e4",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_commonmetric_grad.npz": "edca7d75e0a6e3f48ab8445aa6aa5a8d",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_commonmetric_grad_SMOKE.npz": "ac8ec8d708c694e1b337ffbe07f91532",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_eegsource.npz": "112a7d4f88770b1720ccc35af5209b9d",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_eegsource_SMOKE.npz": "3191c774f3cada1eb58cd4f6f122d9a2",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_megsource.npz": "80e34f55cb92fca28c6ade0c9214d3be",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_megsource_SMOKE.npz": "2150f99e18ee6609f792c5b7e6035144",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_sensor.npz": "155fc0f5f12ffcd272564317f59b435f",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_sensor_SMOKE.npz": "32980e4aed96ba89cd67ec3e9f941652",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_sensorextras.npz": "6f3cb0e0e834d39b173d1f60dbcb97a7",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/results/subjects/E9_sensorextras_SMOKE.npz": "aae2e3c8e2821db06f3acbeea2a39157"
+    },
+    "start_utc": "2026-12-04T19:45:09.107238Z",
+    "end_utc": "2026-12-04T19:45:10.552217Z",
+    "host": "Mac-Studio.local",
+    "n_workers": 1,
+    "python": "3.13.9",
+    "numpy": "2.3.3",
+    "pid": 73175
+  }
+}

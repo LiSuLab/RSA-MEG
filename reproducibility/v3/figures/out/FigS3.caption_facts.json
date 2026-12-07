@@ -1,0 +1,875 @@
+{
+ "figure": "FigS3",
+ "pattern_codes": {
+  "S3": "Sc"
+ },
+ "panels": {
+  "S3": {
+   "plotted": "One small scatter per method (columns) and modality (rows); each point is one simulated patch. x: geodesic peak-location error of the noise-free mean point-spread map of that patch (MNE); y: the method's median geodesic peak-location error over its detected realisations with an ipsilateral peak (MNE, level E2, all four codes pooled). Grey line: y = x.",
+   "encodings": {
+    "column (and colour)": "method",
+    "marker shape": "site (HG, STG, IFG)",
+    "marker size": "patch radius (larger = 15 mm)",
+    "filled": "HG-15 and IFG-15; open: other patches",
+    "horizontal offset": "points that would overlap (closer than 1.3 mm on the page) are set side by side in steps of that size, alternating right and left (maximum offset 2.6 mm on the page, about 4.4 mm on the x axis; 12 points offset: MEG U1 IFG-15, MEG U2 IFG-15, MEG U2 HG-5, MEG U2 STG-5, MEG U2 STG-15, MEG U3 IFG-15, MEG U3 STG-5, MEG M1 IFG-15, MEG M1 STG-15, MEG M2 STG-15, MEG M2d IFG-15, MEG M2e IFG-15); HG-15 and IFG-15 are placed first; the offset of each point is listed (display_offset_mm)"
+   },
+   "radii_mm": [
+    "5",
+    "15"
+   ],
+   "per_modality": {
+    "meg": {
+     "U1": {
+      "points": [
+       {
+        "patch": "HG_5",
+        "x": 0.0,
+        "y": 83.5321,
+        "n_ple_ipsi": 4,
+        "n_detected": 8,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "HG_15",
+        "x": 0.0,
+        "y": 0.0,
+        "n_ple_ipsi": 60,
+        "n_detected": 61,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "STG_5",
+        "x": 0.0,
+        "y": 12.6055,
+        "n_ple_ipsi": 32,
+        "n_detected": 33,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "STG_15",
+        "x": 0.0,
+        "y": 23.4885,
+        "n_ple_ipsi": 13,
+        "n_detected": 16,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "IFG_5",
+        "x": 5.743180751800537,
+        "y": 5.5546,
+        "n_ple_ipsi": 33,
+        "n_detected": 35,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "IFG_15",
+        "x": 0.0,
+        "y": 0.0,
+        "n_ple_ipsi": 78,
+        "n_detected": 78,
+        "n": 100,
+        "display_offset_mm": 1.3
+       }
+      ],
+      "n_points_without_observed_value": 0
+     },
+     "U2": {
+      "points": [
+       {
+        "patch": "HG_5",
+        "x": 0.0,
+        "y": 6.3741,
+        "n_ple_ipsi": 17,
+        "n_detected": 20,
+        "n": 100,
+        "display_offset_mm": -1.3
+       },
+       {
+        "patch": "HG_15",
+        "x": 0.0,
+        "y": 0.0,
+        "n_ple_ipsi": 75,
+        "n_detected": 75,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "STG_5",
+        "x": 0.0,
+        "y": 5.1365,
+        "n_ple_ipsi": 86,
+        "n_detected": 87,
+        "n": 100,
+        "display_offset_mm": 2.6
+       },
+       {
+        "patch": "STG_15",
+        "x": 0.0,
+        "y": 0.0,
+        "n_ple_ipsi": 73,
+        "n_detected": 74,
+        "n": 100,
+        "display_offset_mm": -2.6
+       },
+       {
+        "patch": "IFG_5",
+        "x": 5.743180751800537,
+        "y": 5.2216,
+        "n_ple_ipsi": 68,
+        "n_detected": 70,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "IFG_15",
+        "x": 0.0,
+        "y": 0.0,
+        "n_ple_ipsi": 82,
+        "n_detected": 82,
+        "n": 100,
+        "display_offset_mm": 1.3
+       }
+      ],
+      "n_points_without_observed_value": 0
+     },
+     "U3": {
+      "points": [
+       {
+        "patch": "HG_5",
+        "x": 0.0,
+        "y": 87.2719,
+        "n_ple_ipsi": 4,
+        "n_detected": 7,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "HG_15",
+        "x": 0.0,
+        "y": 0.0,
+        "n_ple_ipsi": 61,
+        "n_detected": 62,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "STG_5",
+        "x": 0.0,
+        "y": 4.2611,
+        "n_ple_ipsi": 27,
+        "n_detected": 27,
+        "n": 100,
+        "display_offset_mm": -1.3
+       },
+       {
+        "patch": "STG_15",
+        "x": 0.0,
+        "y": 16.6226,
+        "n_ple_ipsi": 15,
+        "n_detected": 23,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "IFG_5",
+        "x": 5.743180751800537,
+        "y": 3.6148,
+        "n_ple_ipsi": 37,
+        "n_detected": 40,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "IFG_15",
+        "x": 0.0,
+        "y": 0.0,
+        "n_ple_ipsi": 75,
+        "n_detected": 76,
+        "n": 100,
+        "display_offset_mm": 1.3
+       }
+      ],
+      "n_points_without_observed_value": 0
+     },
+     "M1": {
+      "points": [
+       {
+        "patch": "HG_5",
+        "x": 0.0,
+        "y": 18.5263,
+        "n_ple_ipsi": 10,
+        "n_detected": 12,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "HG_15",
+        "x": 0.0,
+        "y": 0.0,
+        "n_ple_ipsi": 74,
+        "n_detected": 74,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "STG_5",
+        "x": 0.0,
+        "y": 8.2494,
+        "n_ple_ipsi": 84,
+        "n_detected": 84,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "STG_15",
+        "x": 0.0,
+        "y": 0.0,
+        "n_ple_ipsi": 71,
+        "n_detected": 72,
+        "n": 100,
+        "display_offset_mm": -1.3
+       },
+       {
+        "patch": "IFG_5",
+        "x": 5.743180751800537,
+        "y": 8.2467,
+        "n_ple_ipsi": 69,
+        "n_detected": 70,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "IFG_15",
+        "x": 0.0,
+        "y": 0.0,
+        "n_ple_ipsi": 79,
+        "n_detected": 80,
+        "n": 100,
+        "display_offset_mm": 1.3
+       }
+      ],
+      "n_points_without_observed_value": 0
+     },
+     "M2": {
+      "points": [
+       {
+        "patch": "HG_5",
+        "x": 0.0,
+        "y": 107.6203,
+        "n_ple_ipsi": 4,
+        "n_detected": 7,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "HG_15",
+        "x": 0.0,
+        "y": 77.5059,
+        "n_ple_ipsi": 24,
+        "n_detected": 27,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "STG_5",
+        "x": 0.0,
+        "y": 52.8132,
+        "n_ple_ipsi": 16,
+        "n_detected": 21,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "STG_15",
+        "x": 0.0,
+        "y": 57.4583,
+        "n_ple_ipsi": 9,
+        "n_detected": 11,
+        "n": 100,
+        "display_offset_mm": 1.3
+       },
+       {
+        "patch": "IFG_5",
+        "x": 5.743180751800537,
+        "y": 25.4815,
+        "n_ple_ipsi": 15,
+        "n_detected": 16,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "IFG_15",
+        "x": 0.0,
+        "y": 10.7304,
+        "n_ple_ipsi": 62,
+        "n_detected": 64,
+        "n": 100,
+        "display_offset_mm": 0.0
+       }
+      ],
+      "n_points_without_observed_value": 0
+     },
+     "M2d": {
+      "points": [
+       {
+        "patch": "HG_5",
+        "x": 0.0,
+        "y": 99.5126,
+        "n_ple_ipsi": 3,
+        "n_detected": 4,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "HG_15",
+        "x": 0.0,
+        "y": 0.0,
+        "n_ple_ipsi": 41,
+        "n_detected": 45,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "STG_5",
+        "x": 0.0,
+        "y": 9.0161,
+        "n_ple_ipsi": 20,
+        "n_detected": 21,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "STG_15",
+        "x": 0.0,
+        "y": 44.589,
+        "n_ple_ipsi": 15,
+        "n_detected": 16,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "IFG_5",
+        "x": 5.743180751800537,
+        "y": 4.4541,
+        "n_ple_ipsi": 32,
+        "n_detected": 33,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "IFG_15",
+        "x": 0.0,
+        "y": 0.0,
+        "n_ple_ipsi": 74,
+        "n_detected": 75,
+        "n": 100,
+        "display_offset_mm": 1.3
+       }
+      ],
+      "n_points_without_observed_value": 0
+     },
+     "M2e": {
+      "points": [
+       {
+        "patch": "HG_5",
+        "x": 0.0,
+        "y": 93.2023,
+        "n_ple_ipsi": 4,
+        "n_detected": 5,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "HG_15",
+        "x": 0.0,
+        "y": 0.0,
+        "n_ple_ipsi": 44,
+        "n_detected": 44,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "STG_5",
+        "x": 0.0,
+        "y": 16.134,
+        "n_ple_ipsi": 21,
+        "n_detected": 24,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "STG_15",
+        "x": 0.0,
+        "y": 34.0579,
+        "n_ple_ipsi": 15,
+        "n_detected": 19,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "IFG_5",
+        "x": 5.743180751800537,
+        "y": 8.0718,
+        "n_ple_ipsi": 31,
+        "n_detected": 33,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "IFG_15",
+        "x": 0.0,
+        "y": 0.0,
+        "n_ple_ipsi": 72,
+        "n_detected": 74,
+        "n": 100,
+        "display_offset_mm": 1.3
+       }
+      ],
+      "n_points_without_observed_value": 0
+     }
+    },
+    "eeg": {
+     "U1": {
+      "points": [
+       {
+        "patch": "HG_5",
+        "x": 25.117834091186523,
+        "y": 41.2388,
+        "n_ple_ipsi": 4,
+        "n_detected": 7,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "HG_15",
+        "x": 17.47796630859375,
+        "y": 5.4837,
+        "n_ple_ipsi": 57,
+        "n_detected": 58,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "STG_5",
+        "x": 4.430637836456299,
+        "y": 48.1517,
+        "n_ple_ipsi": 23,
+        "n_detected": 25,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "STG_15",
+        "x": 0.0,
+        "y": 15.4263,
+        "n_ple_ipsi": 46,
+        "n_detected": 48,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "IFG_5",
+        "x": 22.975393295288086,
+        "y": 25.2807,
+        "n_ple_ipsi": 17,
+        "n_detected": 18,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "IFG_15",
+        "x": 24.639848709106445,
+        "y": 0.0,
+        "n_ple_ipsi": 73,
+        "n_detected": 73,
+        "n": 100,
+        "display_offset_mm": 0.0
+       }
+      ],
+      "n_points_without_observed_value": 0
+     },
+     "U2": {
+      "points": [
+       {
+        "patch": "HG_5",
+        "x": 25.117834091186523,
+        "y": 19.7807,
+        "n_ple_ipsi": 29,
+        "n_detected": 35,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "HG_15",
+        "x": 17.47796630859375,
+        "y": 5.4837,
+        "n_ple_ipsi": 75,
+        "n_detected": 75,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "STG_5",
+        "x": 4.430637836456299,
+        "y": 36.1976,
+        "n_ple_ipsi": 71,
+        "n_detected": 72,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "STG_15",
+        "x": 0.0,
+        "y": 16.1271,
+        "n_ple_ipsi": 76,
+        "n_detected": 76,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "IFG_5",
+        "x": 22.975393295288086,
+        "y": 13.283,
+        "n_ple_ipsi": 54,
+        "n_detected": 54,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "IFG_15",
+        "x": 24.639848709106445,
+        "y": 0.0,
+        "n_ple_ipsi": 75,
+        "n_detected": 75,
+        "n": 100,
+        "display_offset_mm": 0.0
+       }
+      ],
+      "n_points_without_observed_value": 0
+     },
+     "U3": {
+      "points": [
+       {
+        "patch": "HG_5",
+        "x": 25.117834091186523,
+        "y": 20.5621,
+        "n_ple_ipsi": 6,
+        "n_detected": 8,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "HG_15",
+        "x": 17.47796630859375,
+        "y": 19.5236,
+        "n_ple_ipsi": 54,
+        "n_detected": 57,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "STG_5",
+        "x": 4.430637836456299,
+        "y": 49.8925,
+        "n_ple_ipsi": 26,
+        "n_detected": 29,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "STG_15",
+        "x": 0.0,
+        "y": 16.4095,
+        "n_ple_ipsi": 44,
+        "n_detected": 46,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "IFG_5",
+        "x": 22.975393295288086,
+        "y": 77.2616,
+        "n_ple_ipsi": 14,
+        "n_detected": 16,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "IFG_15",
+        "x": 24.639848709106445,
+        "y": 0.0,
+        "n_ple_ipsi": 71,
+        "n_detected": 73,
+        "n": 100,
+        "display_offset_mm": 0.0
+       }
+      ],
+      "n_points_without_observed_value": 0
+     },
+     "M1": {
+      "points": [
+       {
+        "patch": "HG_5",
+        "x": 25.117834091186523,
+        "y": 14.2353,
+        "n_ple_ipsi": 14,
+        "n_detected": 19,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "HG_15",
+        "x": 17.47796630859375,
+        "y": 4.4718,
+        "n_ple_ipsi": 64,
+        "n_detected": 65,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "STG_5",
+        "x": 4.430637836456299,
+        "y": 27.5705,
+        "n_ple_ipsi": 57,
+        "n_detected": 57,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "STG_15",
+        "x": 0.0,
+        "y": 22.8361,
+        "n_ple_ipsi": 70,
+        "n_detected": 72,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "IFG_5",
+        "x": 22.975393295288086,
+        "y": 23.5848,
+        "n_ple_ipsi": 47,
+        "n_detected": 49,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "IFG_15",
+        "x": 24.639848709106445,
+        "y": 0.0,
+        "n_ple_ipsi": 76,
+        "n_detected": 76,
+        "n": 100,
+        "display_offset_mm": 0.0
+       }
+      ],
+      "n_points_without_observed_value": 0
+     },
+     "M2": {
+      "points": [
+       {
+        "patch": "HG_5",
+        "x": 25.117834091186523,
+        "y": 73.4323,
+        "n_ple_ipsi": 6,
+        "n_detected": 9,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "HG_15",
+        "x": 17.47796630859375,
+        "y": 52.9022,
+        "n_ple_ipsi": 22,
+        "n_detected": 26,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "STG_5",
+        "x": 4.430637836456299,
+        "y": 71.9826,
+        "n_ple_ipsi": 19,
+        "n_detected": 26,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "STG_15",
+        "x": 0.0,
+        "y": 36.9827,
+        "n_ple_ipsi": 25,
+        "n_detected": 25,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "IFG_5",
+        "x": 22.975393295288086,
+        "y": 57.1728,
+        "n_ple_ipsi": 12,
+        "n_detected": 15,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "IFG_15",
+        "x": 24.639848709106445,
+        "y": 32.9219,
+        "n_ple_ipsi": 55,
+        "n_detected": 57,
+        "n": 100,
+        "display_offset_mm": 0.0
+       }
+      ],
+      "n_points_without_observed_value": 0
+     },
+     "M2d": {
+      "points": [
+       {
+        "patch": "HG_5",
+        "x": 25.117834091186523,
+        "y": 24.7205,
+        "n_ple_ipsi": 4,
+        "n_detected": 9,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "HG_15",
+        "x": 17.47796630859375,
+        "y": 13.7506,
+        "n_ple_ipsi": 28,
+        "n_detected": 33,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "STG_5",
+        "x": 4.430637836456299,
+        "y": 43.749,
+        "n_ple_ipsi": 21,
+        "n_detected": 26,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "STG_15",
+        "x": 0.0,
+        "y": 25.5696,
+        "n_ple_ipsi": 35,
+        "n_detected": 36,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "IFG_5",
+        "x": 22.975393295288086,
+        "y": 28.825,
+        "n_ple_ipsi": 18,
+        "n_detected": 19,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "IFG_15",
+        "x": 24.639848709106445,
+        "y": 3.7143,
+        "n_ple_ipsi": 53,
+        "n_detected": 57,
+        "n": 100,
+        "display_offset_mm": 0.0
+       }
+      ],
+      "n_points_without_observed_value": 0
+     },
+     "M2e": {
+      "points": [
+       {
+        "patch": "HG_5",
+        "x": 25.117834091186523,
+        "y": 81.7893,
+        "n_ple_ipsi": 2,
+        "n_detected": 6,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "HG_15",
+        "x": 17.47796630859375,
+        "y": 9.9411,
+        "n_ple_ipsi": 24,
+        "n_detected": 27,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "STG_5",
+        "x": 4.430637836456299,
+        "y": 41.5038,
+        "n_ple_ipsi": 19,
+        "n_detected": 22,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "STG_15",
+        "x": 0.0,
+        "y": 25.8832,
+        "n_ple_ipsi": 34,
+        "n_detected": 36,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "IFG_5",
+        "x": 22.975393295288086,
+        "y": 23.1807,
+        "n_ple_ipsi": 16,
+        "n_detected": 18,
+        "n": 100,
+        "display_offset_mm": 0.0
+       },
+       {
+        "patch": "IFG_15",
+        "x": 24.639848709106445,
+        "y": 4.5442,
+        "n_ple_ipsi": 50,
+        "n_detected": 54,
+        "n": 100,
+        "display_offset_mm": 0.0
+       }
+      ],
+      "n_points_without_observed_value": 0
+     }
+    }
+   },
+   "axis_limits_mm": {
+    "x": [
+     0,
+     30.0
+    ],
+    "y": [
+     0,
+     110.0
+    ]
+   },
+   "sources": {
+    "x": "sim/results/psf_prediction_<mod>.json entries['MNE|<patch>'].ple_geo_mm",
+    "y": "sim/qc/ssim_g3/G2_DIGEST_NUMBERS.json <mod>_E2_by_patch.<patch>.<method>.ple_geo_median_det_ipsi (n = n_ple_ipsi)"
+   },
+   "note": "Points with no detected ipsilateral realisation have no observed value and are not drawn (count per facet). Medians are unpaired; paired method differences are in Fig 2c."
+  }
+ },
+ "source_files": [
+  "sim/code/sim_config.json",
+  "sim/qc/ssim_g3/G2_DIGEST_NUMBERS.json",
+  "sim/results/psf_prediction_eeg.json",
+  "sim/results/psf_prediction_meg.json"
+ ]
+}

@@ -1,0 +1,431 @@
+{
+ "figure": "FigS7",
+ "pattern_codes": {
+  "S7": "A"
+ },
+ "panels": {
+  "S7": {
+   "plotted": "Group t maps of the C4 RSA searchlight for each HuBERT layer model (C_L00-C_L12), crossnobis and correlation distance, on the inflated fsaverage cortex (left and right lateral views). C4 map = mean partial rho over the analysis windows fully inside 50–250 ms (DESIGN_REAL C4). Surface faces with fewer than 2 vertices at or above the cluster-forming |t| are grey (see rendering).",
+   "text_under_each_pair": "size of the largest significant cluster and its p; where none is significant, the largest cluster and its p. Every significant cluster is outlined; further significant clusters are not annotated in the figure (the earlier '(+k)' suffix is removed) and are listed here",
+   "maps_with_more_than_one_significant_cluster": {
+    "crossnobis|C_L04": [
+     {
+      "sign": "positive",
+      "n_nodes": 1038,
+      "p_fwer": 0.03515625
+     },
+     {
+      "sign": "positive",
+      "n_nodes": 760,
+      "p_fwer": 0.04296875
+     }
+    ],
+    "crossnobis|C_L05": [
+     {
+      "sign": "positive",
+      "n_nodes": 1558,
+      "p_fwer": 0.015625
+     },
+     {
+      "sign": "positive",
+      "n_nodes": 1278,
+      "p_fwer": 0.01953125
+     }
+    ],
+    "crossnobis|C_L08": [
+     {
+      "sign": "positive",
+      "n_nodes": 1716,
+      "p_fwer": 0.0078125
+     },
+     {
+      "sign": "positive",
+      "n_nodes": 1027,
+      "p_fwer": 0.03515625
+     }
+    ],
+    "crossnobis|C_L11": [
+     {
+      "sign": "positive",
+      "n_nodes": 976,
+      "p_fwer": 0.01171875
+     },
+     {
+      "sign": "positive",
+      "n_nodes": 605,
+      "p_fwer": 0.03515625
+     }
+    ]
+   },
+   "test": "two-sided exhaustive sign-flip spatial cluster mass on fsaverage ico4 adjacency",
+   "layers_with_a_significant_cluster": {
+    "crossnobis": 11,
+    "correlation": 3
+   },
+   "maps": {
+    "crossnobis|C_L00": {
+     "key": "crossnobis/C_L00/window_[50, 250]",
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "n_significant_clusters": 1,
+     "significant_clusters": [
+      {
+       "sign": "positive",
+       "n_nodes": 1173,
+       "p_fwer": 0.0078125
+      }
+     ],
+     "annotation": "1,173 vertices, p = 0.0078"
+    },
+    "correlation|C_L00": {
+     "key": "correlation/C_L00/window_[50, 250]",
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "n_significant_clusters": 0,
+     "significant_clusters": [],
+     "annotation": "largest 90 vertices, p = 0.41"
+    },
+    "crossnobis|C_L01": {
+     "key": "crossnobis/C_L01/window_[50, 250]",
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "n_significant_clusters": 1,
+     "significant_clusters": [
+      {
+       "sign": "positive",
+       "n_nodes": 1060,
+       "p_fwer": 0.015625
+      }
+     ],
+     "annotation": "1,060 vertices, p = 0.016"
+    },
+    "correlation|C_L01": {
+     "key": "correlation/C_L01/window_[50, 250]",
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "n_significant_clusters": 0,
+     "significant_clusters": [],
+     "annotation": "largest 215 vertices, p = 0.055"
+    },
+    "crossnobis|C_L02": {
+     "key": "crossnobis/C_L02/window_[50, 250]",
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "n_significant_clusters": 1,
+     "significant_clusters": [
+      {
+       "sign": "positive",
+       "n_nodes": 1046,
+       "p_fwer": 0.0234375
+      }
+     ],
+     "annotation": "1,046 vertices, p = 0.023"
+    },
+    "correlation|C_L02": {
+     "key": "correlation/C_L02/window_[50, 250]",
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "n_significant_clusters": 0,
+     "significant_clusters": [],
+     "annotation": "largest 173 vertices, p = 0.10"
+    },
+    "crossnobis|C_L03": {
+     "key": "crossnobis/C_L03/window_[50, 250]",
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "n_significant_clusters": 0,
+     "significant_clusters": [],
+     "annotation": "largest 594 vertices, p = 0.059"
+    },
+    "correlation|C_L03": {
+     "key": "correlation/C_L03/window_[50, 250]",
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "n_significant_clusters": 0,
+     "significant_clusters": [],
+     "annotation": "largest 190 vertices, p = 0.098"
+    },
+    "crossnobis|C_L04": {
+     "key": "crossnobis/C_L04/window_[50, 250]",
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "n_significant_clusters": 2,
+     "significant_clusters": [
+      {
+       "sign": "positive",
+       "n_nodes": 1038,
+       "p_fwer": 0.03515625
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 760,
+       "p_fwer": 0.04296875
+      }
+     ],
+     "annotation": "1,038 vertices, p = 0.035"
+    },
+    "correlation|C_L04": {
+     "key": "correlation/C_L04/window_[50, 250]",
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "n_significant_clusters": 1,
+     "significant_clusters": [
+      {
+       "sign": "positive",
+       "n_nodes": 249,
+       "p_fwer": 0.03125
+      }
+     ],
+     "annotation": "249 vertices, p = 0.031"
+    },
+    "crossnobis|C_L05": {
+     "key": "crossnobis/C_L05/window_[50, 250]",
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "n_significant_clusters": 2,
+     "significant_clusters": [
+      {
+       "sign": "positive",
+       "n_nodes": 1558,
+       "p_fwer": 0.015625
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1278,
+       "p_fwer": 0.01953125
+      }
+     ],
+     "annotation": "1,558 vertices, p = 0.016"
+    },
+    "correlation|C_L05": {
+     "key": "correlation/C_L05/window_[50, 250]",
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "n_significant_clusters": 0,
+     "significant_clusters": [],
+     "annotation": "largest 143 vertices, p = 0.25"
+    },
+    "crossnobis|C_L06": {
+     "key": "crossnobis/C_L06/window_[50, 250]",
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "n_significant_clusters": 1,
+     "significant_clusters": [
+      {
+       "sign": "positive",
+       "n_nodes": 973,
+       "p_fwer": 0.0390625
+      }
+     ],
+     "annotation": "973 vertices, p = 0.039"
+    },
+    "correlation|C_L06": {
+     "key": "correlation/C_L06/window_[50, 250]",
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "n_significant_clusters": 0,
+     "significant_clusters": [],
+     "annotation": "largest 114 vertices, p = 0.23"
+    },
+    "crossnobis|C_L07": {
+     "key": "crossnobis/C_L07/window_[50, 250]",
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "n_significant_clusters": 1,
+     "significant_clusters": [
+      {
+       "sign": "positive",
+       "n_nodes": 1070,
+       "p_fwer": 0.0390625
+      }
+     ],
+     "annotation": "1,070 vertices, p = 0.039"
+    },
+    "correlation|C_L07": {
+     "key": "correlation/C_L07/window_[50, 250]",
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "n_significant_clusters": 0,
+     "significant_clusters": [],
+     "annotation": "largest 136 vertices, p = 0.094"
+    },
+    "crossnobis|C_L08": {
+     "key": "crossnobis/C_L08/window_[50, 250]",
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "n_significant_clusters": 2,
+     "significant_clusters": [
+      {
+       "sign": "positive",
+       "n_nodes": 1716,
+       "p_fwer": 0.0078125
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 1027,
+       "p_fwer": 0.03515625
+      }
+     ],
+     "annotation": "1,716 vertices, p = 0.0078"
+    },
+    "correlation|C_L08": {
+     "key": "correlation/C_L08/window_[50, 250]",
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "n_significant_clusters": 1,
+     "significant_clusters": [
+      {
+       "sign": "positive",
+       "n_nodes": 346,
+       "p_fwer": 0.0078125
+      }
+     ],
+     "annotation": "346 vertices, p = 0.0078"
+    },
+    "crossnobis|C_L09": {
+     "key": "crossnobis/C_L09/window_[50, 250]",
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "n_significant_clusters": 1,
+     "significant_clusters": [
+      {
+       "sign": "positive",
+       "n_nodes": 1226,
+       "p_fwer": 0.03515625
+      }
+     ],
+     "annotation": "1,226 vertices, p = 0.035"
+    },
+    "correlation|C_L09": {
+     "key": "correlation/C_L09/window_[50, 250]",
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "n_significant_clusters": 1,
+     "significant_clusters": [
+      {
+       "sign": "positive",
+       "n_nodes": 393,
+       "p_fwer": 0.00390625
+      }
+     ],
+     "annotation": "393 vertices, p = 2/512"
+    },
+    "crossnobis|C_L10": {
+     "key": "crossnobis/C_L10/window_[50, 250]",
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "n_significant_clusters": 1,
+     "significant_clusters": [
+      {
+       "sign": "positive",
+       "n_nodes": 1121,
+       "p_fwer": 0.0234375
+      }
+     ],
+     "annotation": "1,121 vertices, p = 0.023"
+    },
+    "correlation|C_L10": {
+     "key": "correlation/C_L10/window_[50, 250]",
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "n_significant_clusters": 0,
+     "significant_clusters": [],
+     "annotation": "largest 113 vertices, p = 0.30"
+    },
+    "crossnobis|C_L11": {
+     "key": "crossnobis/C_L11/window_[50, 250]",
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "n_significant_clusters": 2,
+     "significant_clusters": [
+      {
+       "sign": "positive",
+       "n_nodes": 976,
+       "p_fwer": 0.01171875
+      },
+      {
+       "sign": "positive",
+       "n_nodes": 605,
+       "p_fwer": 0.03515625
+      }
+     ],
+     "annotation": "976 vertices, p = 0.012"
+    },
+    "correlation|C_L11": {
+     "key": "correlation/C_L11/window_[50, 250]",
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "n_significant_clusters": 0,
+     "significant_clusters": [],
+     "annotation": "largest 114 vertices, p = 0.18"
+    },
+    "crossnobis|C_L12": {
+     "key": "crossnobis/C_L12/window_[50, 250]",
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "n_significant_clusters": 0,
+     "significant_clusters": [],
+     "annotation": "largest 212 vertices, p = 0.24"
+    },
+    "correlation|C_L12": {
+     "key": "correlation/C_L12/window_[50, 250]",
+     "cluster_forming_t": 2.306004135204166,
+     "n": 9,
+     "n_signs": 512,
+     "n_significant_clusters": 0,
+     "significant_clusters": [],
+     "annotation": "largest 74 vertices, p = 0.39"
+    }
+   },
+   "colour_scale": {
+    "t": [
+     -6.2897866479243865,
+     6.2897866479243865
+    ],
+    "max_abs_t": 13.386278220772631,
+    "rule": "99th percentile of supra-threshold |t|; beyond it the end colour"
+   },
+   "encodings": {
+    "solid outline": "cluster with two-sided sign-flip cluster-mass FWER p < 0.05",
+    "dashed outline": "where no cluster reaches that level: the largest cluster"
+   },
+   "source": "real/results/group/theory_c4_maps.npz (<distance>_C_Lxx_t); group_theory_c4.json (clusters)",
+   "rendering": "flat per-face colour: a face is coloured when at least 2 of its 3 vertices are shown, with the mean of those shown vertices (the same rule that defines which faces an outline encloses), otherwise background grey; no interpolation; rasterised at 600 dpi inside the PDF"
+  }
+ },
+ "source_files": [
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/analysis/corrected_MEG_anatomical_geometry_v1/fsaverage-ico4-src.fif",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/lh.inflated",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/lh.sulc",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/rh.inflated",
+  "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/software/8.2.0/subjects/fsaverage/surf/rh.sulc",
+  "figures/inputs/config_A.json",
+  "real/results/group/group_theory_c4.json",
+  "real/results/group/theory_c4_maps.npz"
+ ]
+}

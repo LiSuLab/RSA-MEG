@@ -1,5 +1,13 @@
 # Changelog
 
+## reproducibility/v3 — 2026-12-07
+
+### Added
+- `reproducibility/v3/`: simulation, story-data, figure and number-derivation code; the frozen models; and the result files behind the numbers and figures of the v3 manuscript. Each code, model and result file is byte-identical to the file that was run or read (the two simulation outcome tables are stored as `.gz`).
+- `reproducibility/v3/README.md`, `SHA256SUMS.txt` (sha256 of every other file in the folder) and `STAGING_MANIFEST.json` (source, md5 and reason for inclusion of every file except itself and `SHA256SUMS.txt`).
+- `sim/results/outcomes_meg.jsonl` and `outcomes_eeg.jsonl` are stored as deterministic `gzip -n -9` files; the README gives the sha256 of each original and each `.gz`.
+- The public third-party checkpoints (HuBERT-base, Qwen2.5-14B, Gemma-4-12B) are listed in the README by id and sha256 (HuBERT-base also by revision) and are not copied.
+
 ## 0.2.0-v2 — 2026-11-10
 
 - **Dual MATLAB (`+rsa_meeg` and `+rsa`) and Python (`python/rsa_meeg`) Toolbox Architecture**:

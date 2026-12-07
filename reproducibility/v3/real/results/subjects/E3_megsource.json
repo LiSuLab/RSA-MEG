@@ -1,0 +1,1196 @@
+{
+  "meta": {
+    "ctf": {
+      "HG": {
+        "per_run": {
+          "run2": {
+            "vertex_mean": 0.015002077239009811,
+            "vertex_median": 0.01455269086870423,
+            "roi_sum": 0.013128922248068855,
+            "n_roi_vertices": 26
+          },
+          "run3": {
+            "vertex_mean": 0.015015622935132554,
+            "vertex_median": 0.014659401654808928,
+            "roi_sum": 0.012735915164262408,
+            "n_roi_vertices": 26
+          }
+        },
+        "vertex_mean": 0.015008850087071183,
+        "roi_sum": 0.01293241870616563
+      },
+      "STG": {
+        "per_run": {
+          "run2": {
+            "vertex_mean": 0.24765386062377368,
+            "vertex_median": 0.2518993472826463,
+            "roi_sum": 0.18035106883309188,
+            "n_roi_vertices": 237
+          },
+          "run3": {
+            "vertex_mean": 0.24784234881708297,
+            "vertex_median": 0.2538572274507338,
+            "roi_sum": 0.18907853413748937,
+            "n_roi_vertices": 237
+          }
+        },
+        "vertex_mean": 0.24774810472042832,
+        "roi_sum": 0.18471480148529063
+      }
+    },
+    "ctf_profile": {
+      "HG": {
+        "per_run": {
+          "run2": {
+            "roi": {
+              "vertex_mean": 0.015002077239009811,
+              "roi_sum": 0.013128922248068855,
+              "vertex_share": 0.005075151278547726,
+              "n_vertices": 26
+            },
+            "roi_10mm": {
+              "vertex_mean": 0.1221401364146152,
+              "roi_sum": 0.109991196122326,
+              "vertex_share": 0.030255709545188365,
+              "n_vertices": 155
+            },
+            "roi_20mm": {
+              "vertex_mean": 0.4085561504903778,
+              "roi_sum": 0.40092661576571076,
+              "vertex_share": 0.11360530938902987,
+              "n_vertices": 582
+            },
+            "broad_auditory": {
+              "vertex_mean": 0.30366737398400434,
+              "roi_sum": 0.2637649103595958,
+              "vertex_share": 0.0628537966035526,
+              "n_vertices": 322
+            },
+            "contralateral": {
+              "vertex_mean": 0.03915254905559235,
+              "roi_sum": 0.06129750315218346,
+              "vertex_share": 0.5000300304809382,
+              "note": "share of CTF energy in the other hemisphere; ROI-summed: per-hemisphere part of the ROI, averaged"
+            },
+            "wording": "energy fraction of the MNE resolution matrix rows, assuming equal-variance independent sources; depends on source-space density; bilateral ROI"
+          },
+          "run3": {
+            "roi": {
+              "vertex_mean": 0.015015622935132554,
+              "roi_sum": 0.012735915164262408,
+              "vertex_share": 0.005075151278547726,
+              "n_vertices": 26
+            },
+            "roi_10mm": {
+              "vertex_mean": 0.12179017095901273,
+              "roi_sum": 0.1078760822309932,
+              "vertex_share": 0.030255709545188365,
+              "n_vertices": 155
+            },
+            "roi_20mm": {
+              "vertex_mean": 0.4096963519179322,
+              "roi_sum": 0.4009514725768998,
+              "vertex_share": 0.11360530938902987,
+              "n_vertices": 582
+            },
+            "broad_auditory": {
+              "vertex_mean": 0.3033608719234327,
+              "roi_sum": 0.26533113413327786,
+              "vertex_share": 0.0628537966035526,
+              "n_vertices": 322
+            },
+            "contralateral": {
+              "vertex_mean": 0.0402491341399516,
+              "roi_sum": 0.0633788418246615,
+              "vertex_share": 0.5000300304809382,
+              "note": "share of CTF energy in the other hemisphere; ROI-summed: per-hemisphere part of the ROI, averaged"
+            },
+            "wording": "energy fraction of the MNE resolution matrix rows, assuming equal-variance independent sources; depends on source-space density; bilateral ROI"
+          }
+        },
+        "mean_over_runs": {
+          "roi": {
+            "vertex_mean": 0.015008850087071183,
+            "roi_sum": 0.01293241870616563,
+            "vertex_share": 0.005075151278547726
+          },
+          "roi_10mm": {
+            "vertex_mean": 0.12196515368681396,
+            "roi_sum": 0.1089336391766596,
+            "vertex_share": 0.030255709545188365
+          },
+          "roi_20mm": {
+            "vertex_mean": 0.409126251204155,
+            "roi_sum": 0.40093904417130527,
+            "vertex_share": 0.11360530938902987
+          },
+          "broad_auditory": {
+            "vertex_mean": 0.3035141229537185,
+            "roi_sum": 0.2645480222464368,
+            "vertex_share": 0.0628537966035526
+          },
+          "contralateral": {
+            "vertex_mean": 0.03970084159777197,
+            "roi_sum": 0.06233817248842248,
+            "vertex_share": 0.5000300304809382
+          }
+        },
+        "broad_region_labels": [
+          "transversetemporal",
+          "superiortemporal",
+          "bankssts"
+        ]
+      },
+      "STG": {
+        "per_run": {
+          "run2": {
+            "roi": {
+              "vertex_mean": 0.2476538606237737,
+              "roi_sum": 0.18035106883309188,
+              "vertex_share": 0.0462619558852235,
+              "n_vertices": 237
+            },
+            "roi_10mm": {
+              "vertex_mean": 0.47260461453368113,
+              "roi_sum": 0.3510171687120316,
+              "vertex_share": 0.11438610189342183,
+              "n_vertices": 586
+            },
+            "roi_20mm": {
+              "vertex_mean": 0.773031370523102,
+              "roi_sum": 0.5756704893292902,
+              "vertex_share": 0.27718133905914505,
+              "n_vertices": 1420
+            },
+            "broad_auditory": {
+              "vertex_mean": 0.2905642206118465,
+              "roi_sum": 0.25365503522438176,
+              "vertex_share": 0.0628537966035526,
+              "n_vertices": 322
+            },
+            "contralateral": {
+              "vertex_mean": 0.03680851454647594,
+              "roi_sum": 0.08282792262471936,
+              "vertex_share": 0.5000102952598153,
+              "note": "share of CTF energy in the other hemisphere; ROI-summed: per-hemisphere part of the ROI, averaged"
+            },
+            "wording": "energy fraction of the MNE resolution matrix rows, assuming equal-variance independent sources; depends on source-space density; bilateral ROI"
+          },
+          "run3": {
+            "roi": {
+              "vertex_mean": 0.24784234881708297,
+              "roi_sum": 0.18907853413748935,
+              "vertex_share": 0.0462619558852235,
+              "n_vertices": 237
+            },
+            "roi_10mm": {
+              "vertex_mean": 0.4725792380511332,
+              "roi_sum": 0.3654870578104898,
+              "vertex_share": 0.11438610189342183,
+              "n_vertices": 586
+            },
+            "roi_20mm": {
+              "vertex_mean": 0.7695812658098601,
+              "roi_sum": 0.5866854827853673,
+              "vertex_share": 0.27718133905914505,
+              "n_vertices": 1420
+            },
+            "broad_auditory": {
+              "vertex_mean": 0.2908647515632805,
+              "roi_sum": 0.26314157840089064,
+              "vertex_share": 0.0628537966035526,
+              "n_vertices": 322
+            },
+            "contralateral": {
+              "vertex_mean": 0.04074723670624181,
+              "roi_sum": 0.08758487351309924,
+              "vertex_share": 0.5000102952598153,
+              "note": "share of CTF energy in the other hemisphere; ROI-summed: per-hemisphere part of the ROI, averaged"
+            },
+            "wording": "energy fraction of the MNE resolution matrix rows, assuming equal-variance independent sources; depends on source-space density; bilateral ROI"
+          }
+        },
+        "mean_over_runs": {
+          "roi": {
+            "vertex_mean": 0.24774810472042835,
+            "roi_sum": 0.18471480148529063,
+            "vertex_share": 0.0462619558852235
+          },
+          "roi_10mm": {
+            "vertex_mean": 0.4725919262924072,
+            "roi_sum": 0.3582521132612607,
+            "vertex_share": 0.11438610189342183
+          },
+          "roi_20mm": {
+            "vertex_mean": 0.771306318166481,
+            "roi_sum": 0.5811779860573287,
+            "vertex_share": 0.27718133905914505
+          },
+          "broad_auditory": {
+            "vertex_mean": 0.2907144860875635,
+            "roi_sum": 0.2583983068126362,
+            "vertex_share": 0.0628537966035526
+          },
+          "contralateral": {
+            "vertex_mean": 0.03877787562635887,
+            "roi_sum": 0.0852063980689093,
+            "vertex_share": 0.5000102952598153
+          }
+        },
+        "broad_region_labels": [
+          "transversetemporal",
+          "superiortemporal",
+          "bankssts"
+        ]
+      }
+    },
+    "roi_n_vertices": {
+      "HG": 26,
+      "STG": 237
+    },
+    "n_sources": 5123,
+    "searchlight": {
+      "version": "olc",
+      "windows": [
+        [
+          -200,
+          -150
+        ],
+        [
+          -175,
+          -125
+        ],
+        [
+          -150,
+          -100
+        ],
+        [
+          -125,
+          -75
+        ],
+        [
+          -100,
+          -50
+        ],
+        [
+          -75,
+          -25
+        ],
+        [
+          -50,
+          0
+        ],
+        [
+          -25,
+          25
+        ],
+        [
+          0,
+          50
+        ],
+        [
+          25,
+          75
+        ],
+        [
+          50,
+          100
+        ],
+        [
+          75,
+          125
+        ],
+        [
+          100,
+          150
+        ],
+        [
+          125,
+          175
+        ],
+        [
+          150,
+          200
+        ],
+        [
+          175,
+          225
+        ],
+        [
+          200,
+          250
+        ],
+        [
+          225,
+          275
+        ],
+        [
+          250,
+          300
+        ],
+        [
+          275,
+          325
+        ],
+        [
+          300,
+          350
+        ],
+        [
+          325,
+          375
+        ],
+        [
+          350,
+          400
+        ],
+        [
+          375,
+          425
+        ],
+        [
+          400,
+          450
+        ],
+        [
+          425,
+          475
+        ],
+        [
+          450,
+          500
+        ],
+        [
+          475,
+          525
+        ],
+        [
+          500,
+          550
+        ],
+        [
+          525,
+          575
+        ],
+        [
+          550,
+          600
+        ]
+      ],
+      "radius_mm": 20.0,
+      "n_centres": 5124,
+      "neighbourhood_size": {
+        "min": 25,
+        "median": 45.0,
+        "max": 82
+      }
+    },
+    "source_regression": {
+      "version": "olc",
+      "n_vertices_without_data": 29,
+      "features": {
+        "A1": "A1_features_z (128)",
+        "B1": "B1_onehot (7)"
+      },
+      "folds": "decoding.n_folds word-type-grouped stratified, seed decoding.seed",
+      "label": "univariate counterpart of the C4 searchlight (Fig 6a)",
+      "null": {
+        "dv": "DV-C11 (FIX-11)",
+        "n_perm": 50,
+        "seed": 20261215,
+        "windows": [
+          [
+            50,
+            100
+          ],
+          [
+            75,
+            125
+          ],
+          [
+            100,
+            150
+          ],
+          [
+            125,
+            175
+          ],
+          [
+            150,
+            200
+          ],
+          [
+            175,
+            225
+          ],
+          [
+            200,
+            250
+          ]
+        ],
+        "scheme": "feature rows permuted, word-type-blocked (stats_real.block_permutations, identity dropped); same folds; data not permuted"
+      }
+    },
+    "subject": "E3",
+    "modality": "meg",
+    "timing_s": {
+      "roi_olc_HG_s": 0.7843170166015625,
+      "roi_olc_STG_s": 1.4887759685516357,
+      "roi_unc_HG_s": 0.7764332294464111,
+      "roi_unc_STG_s": 1.4546308517456055,
+      "ctf_s": 0.7330849170684814,
+      "morph_s": 1.89290189743042,
+      "searchlight_s": 394.03322172164917,
+      "searchlight_n_windows": 31,
+      "source_regression_s": 52.84332585334778,
+      "source_regression_null_s": 632.3002622127533
+    },
+    "windows": [
+      [
+        -200,
+        -150
+      ],
+      [
+        -175,
+        -125
+      ],
+      [
+        -150,
+        -100
+      ],
+      [
+        -125,
+        -75
+      ],
+      [
+        -100,
+        -50
+      ],
+      [
+        -75,
+        -25
+      ],
+      [
+        -50,
+        0
+      ],
+      [
+        -25,
+        25
+      ],
+      [
+        0,
+        50
+      ],
+      [
+        25,
+        75
+      ],
+      [
+        50,
+        100
+      ],
+      [
+        75,
+        125
+      ],
+      [
+        100,
+        150
+      ],
+      [
+        125,
+        175
+      ],
+      [
+        150,
+        200
+      ],
+      [
+        175,
+        225
+      ],
+      [
+        200,
+        250
+      ],
+      [
+        225,
+        275
+      ],
+      [
+        250,
+        300
+      ],
+      [
+        275,
+        325
+      ],
+      [
+        300,
+        350
+      ],
+      [
+        325,
+        375
+      ],
+      [
+        350,
+        400
+      ],
+      [
+        375,
+        425
+      ],
+      [
+        400,
+        450
+      ],
+      [
+        425,
+        475
+      ],
+      [
+        450,
+        500
+      ],
+      [
+        475,
+        525
+      ],
+      [
+        500,
+        550
+      ],
+      [
+        525,
+        575
+      ],
+      [
+        550,
+        600
+      ]
+    ]
+  },
+  "provenance": {
+    "script": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/code/run_source.py",
+    "script_md5": "8ceccdfcc54499ba79b52ebc23e22b99",
+    "code_md5": {
+      "baselines.py": "05289576468e535bb294bd46966f128a",
+      "build_models.py": "1a3673bb35ea6ed278f326cbaf15b72c",
+      "c0_d7_ir075.py": "818896fe29aa3f35c345b3beca5dc4c3",
+      "c0_inventory.py": "6e17e01b5738bd7b6f01c17a76fa8b6e",
+      "c8_leakage.py": "421fcc84c547dbd65fc0901bdba69ea3",
+      "common.py": "c6beaa74709794360acfbb9cbee4a1eb",
+      "common_metric.py": "5d5517fad2b00dd94db7e6285f2cbeba",
+      "eeg_iso_diagnostic.py": "bd24eb86650be7534498704308982d3c",
+      "epochs_v3.py": "a97bd0a00c095dd140cc35090e515f43",
+      "example_participant.py": "4abab0cee76f85ac01a00c5689981f3f",
+      "freeze_plan.py": "3102928bb795a7605ea9d39f5d034162",
+      "geometry.py": "9765d0ad5a98b893774be72e2ffed4c3",
+      "group_extras.py": "c4f4cd309558d1dfcd1abafe5bdbbcf1",
+      "group_real.py": "676790b99590f69c70875f6b7b127af0",
+      "model_layer.py": "f6eba7ef44bcda450d6d2bf917d8d4b3",
+      "overlap.py": "694685c050a39a2003592f9bebaacc27",
+      "projection.py": "3c50b3739ad26a0e903a8ee63cf411d5",
+      "qc_source_anatomy.py": "536011a278e70f5b7e9f01b97b85bb45",
+      "rsa_core.py": "e193ed4ad15f2086153ae3098a60cc9d",
+      "run_source.py": "8ceccdfcc54499ba79b52ebc23e22b99",
+      "run_subject.py": "337ee1a40a35a135d7e6609df9a6307d",
+      "sensor_extras.py": "425f2c536b7b550d65f2223d99b10cf7",
+      "smoke_test.py": "d10de7d6e6aecce76ae6ab37bbd292c2",
+      "stats_real.py": "f66d62ff0ae1321855430f4cea7a1f09",
+      "config_real.json": "ad25cbae673449f00eaec46337415577"
+    },
+    "input_md5": {
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/derivatives/E3/modality_meg_source_v1/operators_nominal_output_v1/run2_meg_operators_v1/run2_meg_fwd.fif": "8818f15f999f4323dc2c65966f9f0d36",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/derivatives/E3/modality_meg_source_v1/operators_nominal_output_v1/run2_meg_operators_v1/run2_meg_inv.fif": "30ab6b7879559b5f4ba7248a1a1d4aac",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/derivatives/E3/modality_meg_source_v1/operators_nominal_output_v1/run3_meg_operators_v1/run3_meg_fwd.fif": "73ba71da38f5d5a8ddb9011b30e74ed7",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/derivatives/E3/modality_meg_source_v1/operators_nominal_output_v1/run3_meg_operators_v1/run3_meg_inv.fif": "fdf4c3bc06fd7ce8d699c04925faa50a",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/cache/E3_megsrc_olc.npy": "6e7083d4f6ecceb656d3b07f1edb3dc3",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/cache/E3_megsrc_unc.npy": "8165af75794b4fd01c1b681647b61703",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/models/models_frozen.npz": "eee04df1ca4133af09970ff5f33f54fb",
+      "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/models/pinned/MODELS_FROZEN_plan_v1.json": "3b0a17559bfaa8a08696f86be1504351"
+    },
+    "start_utc": "2026-12-04T17:57:46.614787Z",
+    "end_utc": "2026-12-04T18:15:58.853165Z",
+    "host": "Mac-Studio.local",
+    "n_workers": 1,
+    "python": "3.13.9",
+    "numpy": "2.3.3",
+    "pid": 47572,
+    "meta": {
+      "ctf": {
+        "HG": {
+          "per_run": {
+            "run2": {
+              "vertex_mean": 0.015002077239009811,
+              "vertex_median": 0.01455269086870423,
+              "roi_sum": 0.013128922248068855,
+              "n_roi_vertices": 26
+            },
+            "run3": {
+              "vertex_mean": 0.015015622935132554,
+              "vertex_median": 0.014659401654808928,
+              "roi_sum": 0.012735915164262408,
+              "n_roi_vertices": 26
+            }
+          },
+          "vertex_mean": 0.015008850087071183,
+          "roi_sum": 0.01293241870616563
+        },
+        "STG": {
+          "per_run": {
+            "run2": {
+              "vertex_mean": 0.24765386062377368,
+              "vertex_median": 0.2518993472826463,
+              "roi_sum": 0.18035106883309188,
+              "n_roi_vertices": 237
+            },
+            "run3": {
+              "vertex_mean": 0.24784234881708297,
+              "vertex_median": 0.2538572274507338,
+              "roi_sum": 0.18907853413748937,
+              "n_roi_vertices": 237
+            }
+          },
+          "vertex_mean": 0.24774810472042832,
+          "roi_sum": 0.18471480148529063
+        }
+      },
+      "ctf_profile": {
+        "HG": {
+          "per_run": {
+            "run2": {
+              "roi": {
+                "vertex_mean": 0.015002077239009811,
+                "roi_sum": 0.013128922248068855,
+                "vertex_share": 0.005075151278547726,
+                "n_vertices": 26
+              },
+              "roi_10mm": {
+                "vertex_mean": 0.1221401364146152,
+                "roi_sum": 0.109991196122326,
+                "vertex_share": 0.030255709545188365,
+                "n_vertices": 155
+              },
+              "roi_20mm": {
+                "vertex_mean": 0.4085561504903778,
+                "roi_sum": 0.40092661576571076,
+                "vertex_share": 0.11360530938902987,
+                "n_vertices": 582
+              },
+              "broad_auditory": {
+                "vertex_mean": 0.30366737398400434,
+                "roi_sum": 0.2637649103595958,
+                "vertex_share": 0.0628537966035526,
+                "n_vertices": 322
+              },
+              "contralateral": {
+                "vertex_mean": 0.03915254905559235,
+                "roi_sum": 0.06129750315218346,
+                "vertex_share": 0.5000300304809382,
+                "note": "share of CTF energy in the other hemisphere; ROI-summed: per-hemisphere part of the ROI, averaged"
+              },
+              "wording": "energy fraction of the MNE resolution matrix rows, assuming equal-variance independent sources; depends on source-space density; bilateral ROI"
+            },
+            "run3": {
+              "roi": {
+                "vertex_mean": 0.015015622935132554,
+                "roi_sum": 0.012735915164262408,
+                "vertex_share": 0.005075151278547726,
+                "n_vertices": 26
+              },
+              "roi_10mm": {
+                "vertex_mean": 0.12179017095901273,
+                "roi_sum": 0.1078760822309932,
+                "vertex_share": 0.030255709545188365,
+                "n_vertices": 155
+              },
+              "roi_20mm": {
+                "vertex_mean": 0.4096963519179322,
+                "roi_sum": 0.4009514725768998,
+                "vertex_share": 0.11360530938902987,
+                "n_vertices": 582
+              },
+              "broad_auditory": {
+                "vertex_mean": 0.3033608719234327,
+                "roi_sum": 0.26533113413327786,
+                "vertex_share": 0.0628537966035526,
+                "n_vertices": 322
+              },
+              "contralateral": {
+                "vertex_mean": 0.0402491341399516,
+                "roi_sum": 0.0633788418246615,
+                "vertex_share": 0.5000300304809382,
+                "note": "share of CTF energy in the other hemisphere; ROI-summed: per-hemisphere part of the ROI, averaged"
+              },
+              "wording": "energy fraction of the MNE resolution matrix rows, assuming equal-variance independent sources; depends on source-space density; bilateral ROI"
+            }
+          },
+          "mean_over_runs": {
+            "roi": {
+              "vertex_mean": 0.015008850087071183,
+              "roi_sum": 0.01293241870616563,
+              "vertex_share": 0.005075151278547726
+            },
+            "roi_10mm": {
+              "vertex_mean": 0.12196515368681396,
+              "roi_sum": 0.1089336391766596,
+              "vertex_share": 0.030255709545188365
+            },
+            "roi_20mm": {
+              "vertex_mean": 0.409126251204155,
+              "roi_sum": 0.40093904417130527,
+              "vertex_share": 0.11360530938902987
+            },
+            "broad_auditory": {
+              "vertex_mean": 0.3035141229537185,
+              "roi_sum": 0.2645480222464368,
+              "vertex_share": 0.0628537966035526
+            },
+            "contralateral": {
+              "vertex_mean": 0.03970084159777197,
+              "roi_sum": 0.06233817248842248,
+              "vertex_share": 0.5000300304809382
+            }
+          },
+          "broad_region_labels": [
+            "transversetemporal",
+            "superiortemporal",
+            "bankssts"
+          ]
+        },
+        "STG": {
+          "per_run": {
+            "run2": {
+              "roi": {
+                "vertex_mean": 0.2476538606237737,
+                "roi_sum": 0.18035106883309188,
+                "vertex_share": 0.0462619558852235,
+                "n_vertices": 237
+              },
+              "roi_10mm": {
+                "vertex_mean": 0.47260461453368113,
+                "roi_sum": 0.3510171687120316,
+                "vertex_share": 0.11438610189342183,
+                "n_vertices": 586
+              },
+              "roi_20mm": {
+                "vertex_mean": 0.773031370523102,
+                "roi_sum": 0.5756704893292902,
+                "vertex_share": 0.27718133905914505,
+                "n_vertices": 1420
+              },
+              "broad_auditory": {
+                "vertex_mean": 0.2905642206118465,
+                "roi_sum": 0.25365503522438176,
+                "vertex_share": 0.0628537966035526,
+                "n_vertices": 322
+              },
+              "contralateral": {
+                "vertex_mean": 0.03680851454647594,
+                "roi_sum": 0.08282792262471936,
+                "vertex_share": 0.5000102952598153,
+                "note": "share of CTF energy in the other hemisphere; ROI-summed: per-hemisphere part of the ROI, averaged"
+              },
+              "wording": "energy fraction of the MNE resolution matrix rows, assuming equal-variance independent sources; depends on source-space density; bilateral ROI"
+            },
+            "run3": {
+              "roi": {
+                "vertex_mean": 0.24784234881708297,
+                "roi_sum": 0.18907853413748935,
+                "vertex_share": 0.0462619558852235,
+                "n_vertices": 237
+              },
+              "roi_10mm": {
+                "vertex_mean": 0.4725792380511332,
+                "roi_sum": 0.3654870578104898,
+                "vertex_share": 0.11438610189342183,
+                "n_vertices": 586
+              },
+              "roi_20mm": {
+                "vertex_mean": 0.7695812658098601,
+                "roi_sum": 0.5866854827853673,
+                "vertex_share": 0.27718133905914505,
+                "n_vertices": 1420
+              },
+              "broad_auditory": {
+                "vertex_mean": 0.2908647515632805,
+                "roi_sum": 0.26314157840089064,
+                "vertex_share": 0.0628537966035526,
+                "n_vertices": 322
+              },
+              "contralateral": {
+                "vertex_mean": 0.04074723670624181,
+                "roi_sum": 0.08758487351309924,
+                "vertex_share": 0.5000102952598153,
+                "note": "share of CTF energy in the other hemisphere; ROI-summed: per-hemisphere part of the ROI, averaged"
+              },
+              "wording": "energy fraction of the MNE resolution matrix rows, assuming equal-variance independent sources; depends on source-space density; bilateral ROI"
+            }
+          },
+          "mean_over_runs": {
+            "roi": {
+              "vertex_mean": 0.24774810472042835,
+              "roi_sum": 0.18471480148529063,
+              "vertex_share": 0.0462619558852235
+            },
+            "roi_10mm": {
+              "vertex_mean": 0.4725919262924072,
+              "roi_sum": 0.3582521132612607,
+              "vertex_share": 0.11438610189342183
+            },
+            "roi_20mm": {
+              "vertex_mean": 0.771306318166481,
+              "roi_sum": 0.5811779860573287,
+              "vertex_share": 0.27718133905914505
+            },
+            "broad_auditory": {
+              "vertex_mean": 0.2907144860875635,
+              "roi_sum": 0.2583983068126362,
+              "vertex_share": 0.0628537966035526
+            },
+            "contralateral": {
+              "vertex_mean": 0.03877787562635887,
+              "roi_sum": 0.0852063980689093,
+              "vertex_share": 0.5000102952598153
+            }
+          },
+          "broad_region_labels": [
+            "transversetemporal",
+            "superiortemporal",
+            "bankssts"
+          ]
+        }
+      },
+      "roi_n_vertices": {
+        "HG": 26,
+        "STG": 237
+      },
+      "n_sources": 5123,
+      "searchlight": {
+        "version": "olc",
+        "windows": [
+          [
+            -200,
+            -150
+          ],
+          [
+            -175,
+            -125
+          ],
+          [
+            -150,
+            -100
+          ],
+          [
+            -125,
+            -75
+          ],
+          [
+            -100,
+            -50
+          ],
+          [
+            -75,
+            -25
+          ],
+          [
+            -50,
+            0
+          ],
+          [
+            -25,
+            25
+          ],
+          [
+            0,
+            50
+          ],
+          [
+            25,
+            75
+          ],
+          [
+            50,
+            100
+          ],
+          [
+            75,
+            125
+          ],
+          [
+            100,
+            150
+          ],
+          [
+            125,
+            175
+          ],
+          [
+            150,
+            200
+          ],
+          [
+            175,
+            225
+          ],
+          [
+            200,
+            250
+          ],
+          [
+            225,
+            275
+          ],
+          [
+            250,
+            300
+          ],
+          [
+            275,
+            325
+          ],
+          [
+            300,
+            350
+          ],
+          [
+            325,
+            375
+          ],
+          [
+            350,
+            400
+          ],
+          [
+            375,
+            425
+          ],
+          [
+            400,
+            450
+          ],
+          [
+            425,
+            475
+          ],
+          [
+            450,
+            500
+          ],
+          [
+            475,
+            525
+          ],
+          [
+            500,
+            550
+          ],
+          [
+            525,
+            575
+          ],
+          [
+            550,
+            600
+          ]
+        ],
+        "radius_mm": 20.0,
+        "n_centres": 5124,
+        "neighbourhood_size": {
+          "min": 25,
+          "median": 45.0,
+          "max": 82
+        }
+      },
+      "source_regression": {
+        "version": "olc",
+        "n_vertices_without_data": 29,
+        "features": {
+          "A1": "A1_features_z (128)",
+          "B1": "B1_onehot (7)"
+        },
+        "folds": "decoding.n_folds word-type-grouped stratified, seed decoding.seed",
+        "label": "univariate counterpart of the C4 searchlight (Fig 6a)",
+        "null": {
+          "dv": "DV-C11 (FIX-11)",
+          "n_perm": 50,
+          "seed": 20261215,
+          "windows": [
+            [
+              50,
+              100
+            ],
+            [
+              75,
+              125
+            ],
+            [
+              100,
+              150
+            ],
+            [
+              125,
+              175
+            ],
+            [
+              150,
+              200
+            ],
+            [
+              175,
+              225
+            ],
+            [
+              200,
+              250
+            ]
+          ],
+          "scheme": "feature rows permuted, word-type-blocked (stats_real.block_permutations, identity dropped); same folds; data not permuted"
+        }
+      },
+      "subject": "E3",
+      "modality": "meg",
+      "timing_s": {
+        "roi_olc_HG_s": 0.7843170166015625,
+        "roi_olc_STG_s": 1.4887759685516357,
+        "roi_unc_HG_s": 0.7764332294464111,
+        "roi_unc_STG_s": 1.4546308517456055,
+        "ctf_s": 0.7330849170684814,
+        "morph_s": 1.89290189743042,
+        "searchlight_s": 394.03322172164917,
+        "searchlight_n_windows": 31,
+        "source_regression_s": 52.84332585334778,
+        "source_regression_null_s": 632.3002622127533
+      },
+      "windows": [
+        [
+          -200,
+          -150
+        ],
+        [
+          -175,
+          -125
+        ],
+        [
+          -150,
+          -100
+        ],
+        [
+          -125,
+          -75
+        ],
+        [
+          -100,
+          -50
+        ],
+        [
+          -75,
+          -25
+        ],
+        [
+          -50,
+          0
+        ],
+        [
+          -25,
+          25
+        ],
+        [
+          0,
+          50
+        ],
+        [
+          25,
+          75
+        ],
+        [
+          50,
+          100
+        ],
+        [
+          75,
+          125
+        ],
+        [
+          100,
+          150
+        ],
+        [
+          125,
+          175
+        ],
+        [
+          150,
+          200
+        ],
+        [
+          175,
+          225
+        ],
+        [
+          200,
+          250
+        ],
+        [
+          225,
+          275
+        ],
+        [
+          250,
+          300
+        ],
+        [
+          275,
+          325
+        ],
+        [
+          300,
+          350
+        ],
+        [
+          325,
+          375
+        ],
+        [
+          350,
+          400
+        ],
+        [
+          375,
+          425
+        ],
+        [
+          400,
+          450
+        ],
+        [
+          425,
+          475
+        ],
+        [
+          450,
+          500
+        ],
+        [
+          475,
+          525
+        ],
+        [
+          500,
+          550
+        ],
+        [
+          525,
+          575
+        ],
+        [
+          550,
+          600
+        ]
+      ]
+    }
+  }
+}

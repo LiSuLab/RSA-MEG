@@ -1,0 +1,286 @@
+{
+ "extracted_utc": "2026-12-06T15:41:49Z",
+ "note": "Read-only extraction by the orchestrator. Software version of the story-data pipeline and the overlap-correction regularisation chosen per listener and channel type.",
+ "story_pipeline_software": {
+  "mne_version": "1.10.2",
+  "mne_version_source": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/venv/lib/python3.13/site-packages/mne-1.10.2.dist-info/METADATA",
+  "mne_metadata_md5": "e67cf6bbfe0afc67d262d51bb383c969",
+  "interpreter": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/venv/bin/python",
+  "launcher": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/code/launch.sh",
+  "launcher_md5": "d52c988f45a2a3a99012603195ff4348",
+  "launcher_lines_using_venv_python": [
+   {
+    "line": 16,
+    "text": "CMD=\"nice -n 10 venv/bin/python revision_20261204_v3/real/code/$SCRIPT $*\""
+   },
+   {
+    "line": 18,
+    "text": "/usr/bin/time -l nice -n 10 venv/bin/python \"revision_20261204_v3/real/code/$SCRIPT\" \"$@\" > \"$V/logs/$JOB.log\" 2>&1"
+   }
+  ],
+  "note": "The story-data scripts run through launch.sh with the project venv; that venv holds mne 1.10.2. Group provenance records python 3.13.9 and numpy 2.3.3 (group_sensor.json provenance)."
+ },
+ "overlap_lambda": {
+  "E1": {
+   "source_file": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/cache/E1_epochs_meta.json",
+   "source_md5": "149c3c6eeb1201bcf89cbba766b55266",
+   "by_channel_type": {
+    "eeg": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.023954726368159207
+    },
+    "grad": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.02412258706467662
+    },
+    "mag": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.0241113184079602
+    }
+   }
+  },
+  "E2": {
+   "source_file": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/cache/E2_epochs_meta.json",
+   "source_md5": "ae2e9eec3d087bed0c4111365d5a1605",
+   "by_channel_type": {
+    "eeg": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.0004927487562189055
+    },
+    "grad": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.024122101990049757
+    },
+    "mag": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.024072325870646765
+    }
+   }
+  },
+  "E3": {
+   "source_file": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/cache/E3_epochs_meta.json",
+   "source_md5": "61c2bd764f76a8543037564202f9c079",
+   "by_channel_type": {
+    "eeg": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.004578893034825871
+    },
+    "grad": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.024122288557213933
+    },
+    "mag": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.024122288557213933
+    }
+   }
+  },
+  "E4": {
+   "source_file": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/cache/E4_epochs_meta.json",
+   "source_md5": "dbfd31132b83c88c29ea493546b67480",
+   "by_channel_type": {
+    "eeg": {
+     "alpha": 100.0,
+     "lambda_abs": 28285.074626865673
+    },
+    "grad": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.024122412935323384
+    },
+    "mag": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.024063619402985074
+    }
+   }
+  },
+  "E6": {
+   "source_file": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/cache/E6_epochs_meta.json",
+   "source_md5": "ed1e362fa1834cad9df4b9a65472a4cc",
+   "by_channel_type": {
+    "eeg": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.022047960199004978
+    },
+    "grad": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.024122425373134332
+    },
+    "mag": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.02380458955223881
+    }
+   }
+  },
+  "E7": {
+   "source_file": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/cache/E7_epochs_meta.json",
+   "source_md5": "8e0d51e997359e660021a0850c643b07",
+   "by_channel_type": {
+    "eeg": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.02232427860696518
+    },
+    "grad": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.023770907960199008
+    },
+    "mag": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.022955211442786068
+    }
+   }
+  },
+  "E9": {
+   "source_file": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/cache/E9_epochs_meta.json",
+   "source_md5": "b9ba7c584e15583afe1cbf03955e5a90",
+   "by_channel_type": {
+    "eeg": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.023150099502487562
+    },
+    "grad": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.024122151741293535
+    },
+    "mag": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.02410307213930349
+    }
+   }
+  },
+  "E10": {
+   "source_file": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/cache/E10_epochs_meta.json",
+   "source_md5": "ed8f062e922f82d3f46366a1491c1f84",
+   "by_channel_type": {
+    "eeg": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.021917064676616915
+    },
+    "grad": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.02412226368159204
+    },
+    "mag": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.02407782338308458
+    }
+   }
+  },
+  "E11": {
+   "source_file": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/cache/E11_epochs_meta.json",
+   "source_md5": "4e459522d1a75ebcb2695281e9e7292f",
+   "by_channel_type": {
+    "eeg": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.022967960199004975
+    },
+    "grad": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.024104465174129355
+    },
+    "mag": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.02390332089552239
+    }
+   }
+  },
+  "E13": {
+   "source_file": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/cache/E13_epochs_meta.json",
+   "source_md5": "a9e38429fd0b44039fbf7b29423dcb2e",
+   "by_channel_type": {
+    "eeg": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.023505621890547265
+    },
+    "grad": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.02412235074626866
+    },
+    "mag": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.024041840796019905
+    }
+   }
+  },
+  "E14": {
+   "source_file": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/cache/E14_epochs_meta.json",
+   "source_md5": "4bbc77759d9d1b03dc338067411813a1",
+   "by_channel_type": {
+    "eeg": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.0010125870646766168
+    },
+    "grad": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.024122288557213933
+    },
+    "mag": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.024035945273631842
+    }
+   }
+  },
+  "E15": {
+   "source_file": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/cache/E15_epochs_meta.json",
+   "source_md5": "52034d061cde354eb9dce5d2fa6bec1e",
+   "by_channel_type": {
+    "eeg": {
+     "alpha": 1e-05,
+     "lambda_abs": 8.914179104477612e-05
+    },
+    "grad": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.024122238805970152
+    },
+    "mag": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.024110522388059705
+    }
+   }
+  },
+  "E17": {
+   "source_file": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/cache/E17_epochs_meta.json",
+   "source_md5": "2d2ff7ce5c1e306255646eb8d6493bb6",
+   "by_channel_type": {
+    "eeg": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.0004008333333333334
+    },
+    "grad": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.024122400497512443
+    },
+    "mag": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.023498432835820898
+    }
+   }
+  },
+  "E18": {
+   "source_file": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/cache/E18_epochs_meta.json",
+   "source_md5": "85be5304ac7c646e36ce75cb641c0037",
+   "by_channel_type": {
+    "eeg": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.022549104477611943
+    },
+    "grad": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.024121990049751244
+    },
+    "mag": {
+     "alpha": 1e-05,
+     "lambda_abs": 0.024070783582089555
+    }
+   }
+  }
+ },
+ "overlap_lambda_summary": {
+  "n_listeners": 14,
+  "n_listener_channel_types": 42,
+  "distinct_alpha_values": [
+   1e-05,
+   100.0
+  ],
+  "alpha_definition": "alpha is the grid value; lambda_abs = alpha x mean diag(X^T X) (DESIGN_REAL lambda row; overlap.py choose_lambda)"
+ }
+}
