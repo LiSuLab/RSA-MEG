@@ -1,6 +1,6 @@
 {
  "rsa_meeg_version": "0.3.0",
- "eeg_experiment_a_outcome": "pending",
+ "eeg_experiment_a_outcome": "M2d",
  "columns": [
   "setting",
   "MEG",
@@ -12,7 +12,7 @@
   {
    "setting": "Source-space searchlight RSA",
    "MEG": "correlation RSA (M1)",
-   "EEG": "explicit choice: correlation RSA (M1) or crossnobis with diagonal normalisation (M2d) (EEG default status: pending)",
+   "EEG": "crossnobis with diagonal normalisation (M2d)",
    "python": "rsa_meeg.source.searchlight_rsa(Y, sl, model_rdm, modality=..., method=None)",
    "matlab": "rsa_meeg.source_searchlight(Y, neighbourhoods, model_rdm, 'Modality', ...)"
   },

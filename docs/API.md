@@ -21,7 +21,7 @@ The sensor and ROI functions of the Python interface take 64 conditions, the des
 | Name | Content |
 |---|---|
 | `VERSION` | `"0.3.0"` |
-| `EEG_EXPERIMENT_A_OUTCOME` | `"pending"`, `"M1"`, `"M2d"`, `"undetermined"` or `"tie"` |
+| `EEG_EXPERIMENT_A_OUTCOME` | the EEG source-space default, `"M2d"`; accepted values `"M1"`, `"M2d"`, `"pending"`, `"undetermined"`, `"tie"` |
 | `MEG_SOURCE_SEARCHLIGHT_METHOD`, `SOURCE_SEARCHLIGHT_METHODS`, `SOURCE_COMPANION_MAP`, `SOURCE_CROSSNOBIS_NORMALISATION`, `SENSOR_ROI_DISTANCE`, `SENSOR_ROI_NORMALISATION`, `SENSOR_ROI_ALSO_REPORT`, `EXPERIMENTAL_HELPERS`, `METHOD_NAMES` | the recommended settings |
 | `resolve_source_method(modality, method=None, outcome=None)` | the method a source-space searchlight uses; raises `EEGMethodRequired` or `ValueError` |
 | `eeg_source_default(outcome=None)`, `source_default(modality, outcome=None)` | the default method, or `None` for EEG under `"pending"`, `"undetermined"`, `"tie"` |

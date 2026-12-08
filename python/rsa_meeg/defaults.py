@@ -11,13 +11,14 @@ code:
 Method names (fixed): cross-validated ANOVA map (U1), neighbourhood ANOVA map (U3), encoding model (U2),
 correlation RSA (M1), crossnobis with diagonal normalisation (M2d), crossnobis with full normalisation (M2).
 
-The EEG source-space searchlight method is set by one constant, `EEG_EXPERIMENT_A_OUTCOME`:
+The EEG source-space searchlight method is set by one constant, `EEG_EXPERIMENT_A_OUTCOME`, from the EEG readout
+of Experiment A of the RSA-MEEG benchmark. In 0.3.0 it is "M2d": EEG source-space searchlights use crossnobis with
+diagonal normalisation by default, and correlation RSA stays available with method="M1". Accepted values:
 
-    "pending"              set when the benchmark experiment (Experiment A) is read out
-    "M1" or "M2d"          that method is the EEG default
-    "undetermined", "tie"  EEG searchlights name their method in each call
+    "M1" or "M2d"                     that method is the EEG default
+    "pending", "undetermined", "tie"  EEG searchlights name their method in each call
 
-For every value other than "M1" and "M2d", an EEG source-space searchlight takes an explicit `method` argument
+For "pending", "undetermined" and "tie", an EEG source-space searchlight takes an explicit `method` argument
 ("M1" or "M2d") and raises `EEGMethodRequired` without one.
 """
 from __future__ import annotations
@@ -29,9 +30,9 @@ from typing import Dict, List, Optional
 VERSION = "0.3.0"
 
 # ---------------------------------------------------------------------------------------------------------------
-# The EEG source-space searchlight default: one constant (set from Experiment A of the RSA-MEEG benchmark).
-# Allowed values: "pending", "M1", "M2d", "undetermined", "tie".
-EEG_EXPERIMENT_A_OUTCOME = "pending"
+# The EEG source-space searchlight default: one constant, set from Experiment A of the RSA-MEEG benchmark.
+# Allowed values: "M1", "M2d", "pending", "undetermined", "tie".
+EEG_EXPERIMENT_A_OUTCOME = "M2d"
 # ---------------------------------------------------------------------------------------------------------------
 
 EEG_OUTCOMES = ("pending", "M1", "M2d", "undetermined", "tie")

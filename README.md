@@ -17,7 +17,7 @@ Version 0.3.0 adds three things to the 0.2 toolbox:
 | Analysis | Default |
 |---|---|
 | Source-space searchlight, MEG | correlation RSA (M1), with the neighbourhood ANOVA map (U3) as a model-free companion map |
-| Source-space searchlight, EEG | named by one constant, `EEG_EXPERIMENT_A_OUTCOME`; see [docs/DEFAULTS.md](docs/DEFAULTS.md) |
+| Source-space searchlight, EEG | crossnobis with diagonal normalisation (M2d); correlation RSA (M1) with `method="M1"`; see [docs/DEFAULTS.md](docs/DEFAULTS.md) |
 | Crossnobis inside source-space searchlights | diagonal normalisation (M2d) |
 | Sensor and ROI tests | crossnobis with full normalisation, with the correlation distance reported alongside |
 | MEG+EEG joint readout and fusion | experimental helpers (`rsa_meeg.experimental`) |

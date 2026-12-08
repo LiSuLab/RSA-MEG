@@ -5,7 +5,7 @@ The recommended settings of the accompanying paper are the defaults of this tool
 <!-- BEGIN GENERATED TABLE: python -m rsa_meeg.defaults -->
 | Setting | MEG | EEG | Python | MATLAB |
 |---|---|---|---|---|
-| Source-space searchlight RSA | correlation RSA (M1) | explicit choice: correlation RSA (M1) or crossnobis with diagonal normalisation (M2d) (EEG default status: pending) | rsa_meeg.source.searchlight_rsa(Y, sl, model_rdm, modality=..., method=None) | rsa_meeg.source_searchlight(Y, neighbourhoods, model_rdm, 'Modality', ...) |
+| Source-space searchlight RSA | correlation RSA (M1) | crossnobis with diagonal normalisation (M2d) | rsa_meeg.source.searchlight_rsa(Y, sl, model_rdm, modality=..., method=None) | rsa_meeg.source_searchlight(Y, neighbourhoods, model_rdm, 'Modality', ...) |
 | Model-free companion map | neighbourhood ANOVA map (U3) | neighbourhood ANOVA map (U3) | returned by searchlight_rsa() as 'companion' (companion=True) | returned by rsa_meeg.source_searchlight as out.companion |
 | Crossnobis normalisation in source-space searchlights | diagonal (M2d) | diagonal (M2d) | method='M2d'; method='M2' raises ValueError | 'Method','M2d'; 'Method','M2' raises rsa_meeg:defaults:FullNormalisationInSource |
 | Sensor and ROI tests | crossnobis with full normalisation; correlation distance reported alongside | crossnobis with full normalisation; correlation distance reported alongside | rsa_meeg.sensor.sensor_rdms(X, mask, windows) returns both RDM sets | rsa_meeg.sensor_rdms(X, mask, windows) returns both RDM sets |
@@ -30,7 +30,7 @@ The same names are used in the code, the documentation and the paper.
 Every source-space searchlight returns its RSA map together with the neighbourhood ANOVA map (U3), the model-free companion map, and the cross-validated ANOVA map (U1) it is built from.
 
 - **MEG.** `method=None` gives correlation RSA (M1). Crossnobis with diagonal normalisation is available as `method="M2d"`.
-- **EEG.** The EEG method is set by one constant, `EEG_EXPERIMENT_A_OUTCOME` in Python and `d.eeg_experiment_a_outcome` in MATLAB. Its value comes from the EEG readout of Experiment A of the benchmark in the accompanying paper, under a rule fixed before that readout.
+- **EEG.** `method=None` gives crossnobis with diagonal normalisation (M2d). Correlation RSA is available as `method="M1"`. The EEG default is set by one constant, `EEG_EXPERIMENT_A_OUTCOME` in Python and `d.eeg_experiment_a_outcome` in MATLAB, whose value `"M2d"` comes from the EEG readout of Experiment A of the benchmark in the accompanying paper, under a rule fixed before that readout. The constant accepts these values:
 
 | Value | EEG source-space searchlight with `method=None` |
 |---|---|
@@ -47,8 +47,8 @@ An explicit `method="M1"` or `method="M2d"` is accepted for both modalities unde
 The EEG default is one line in each language:
 
 ```text
-python/rsa_meeg/defaults.py:   EEG_EXPERIMENT_A_OUTCOME = "pending"
-+rsa_meeg/defaults.m:          d.eeg_experiment_a_outcome = 'pending';
+python/rsa_meeg/defaults.py:   EEG_EXPERIMENT_A_OUTCOME = "M2d"
++rsa_meeg/defaults.m:          d.eeg_experiment_a_outcome = 'M2d';
 ```
 
 After changing both lines to the same value, regenerate the generated files and run both test suites:
