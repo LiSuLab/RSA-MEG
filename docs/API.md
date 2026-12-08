@@ -1,67 +1,108 @@
-# API and data contract
+# API reference, RSA-MEEG 0.3
 
-Run `help rsa_meeg.dataset` and the corresponding function help for parameter details. Option names use MATLAB name/value syntax. Times are always seconds; neighborhood radii and canonical positions are millimeters. Input amplitudes keep their supplied units.
+Every function has a docstring (Python) or help text (MATLAB) with the full argument list. This page gives the data conventions and the functions of the 0.3 interface. Recommended settings and method names: [DEFAULTS.md](DEFAULTS.md). Definitions: [METHODS.md](METHODS.md).
 
-## Dataset
+## Data conventions
 
-`ds = rsa_meeg.dataset(data, sample_times_s, condition_ids, ...)`
+| Object | Python | MATLAB |
+|---|---|---|
+| Source single trials `Y` | array (sources, repetitions, conditions); one trial per condition and repetition; at least 2 repetitions and 3 conditions | same layout, `double` |
+| Sensor or ROI epochs `X` | array (64 conditions, repetitions, channels, samples) with a boolean `mask` (64, repetitions), true for a retained epoch | (conditions, repetitions, channels, samples) and a logical `mask` |
+| RDM vector | condition pairs in `scipy.spatial.distance.pdist` order: upper triangle, row-major (`numpy.triu_indices(C, 1)`) | same order |
+| Time windows | list of dicts with sample indices `i0` (inclusive) and `i1` (exclusive), e.g. from `sensor.make_windows` | n x 2 matrix `[first last]`, 1-based, inclusive |
+| Searchlight | `source.make_searchlight(D, radius_mm)` from a sparse source x source distance matrix in mm (self distance stored as a small positive number, e.g. 1e-6) | cell array, one vector of source indices per centre (including the centre) |
 
-`data` is finite, real observation × feature × time for **one subject**. `condition_ids` labels observations; stable unique order becomes `condition_order`. Optional `FoldIds` label independent repetitions/runs, not arbitrary splits of dependent time samples. Every condition must occur in every fold for crossnobis. `FeatureIds` are unique numeric/text identifiers; neighborhood indexing is always local MATLAB indexing. Specify `FeatureTypes` (eeg, mag, grad, source), `FeatureUnits`, `Positions`, `PositionUnit`, `Hemisphere`, `BadFeatures`, `Reference`, and `SubjectId` as appropriate. `Reference` records preprocessing; it does not apply rereferencing. NaNs must be handled before construction; no silent zero filling. Bad features are excluded at analysis time.
+The sensor and ROI functions of the Python interface take 64 conditions, the design of the story data they were written for; the MATLAB `rsa_meeg.sensor_rdms` takes any number of conditions from 3.
 
-Do not concatenate unregistered subjects along features. Compute individual RDMs with consistent condition definitions; aligning/grouping maps also requires a common spatial domain. Mixing EEG/MEG units is rejected within a neighborhood. Unknown default metadata permits array calculations, but does not establish device compatibility or justify physiological interpretation.
+## Python
 
-## Input adapters
+### `rsa_meeg.defaults`
 
-- `io.from_eeglab(EEG, condition_ids, ...)`: loaded, epoched EEGLAB struct, channels × times × epochs. Times converted ms→s. No `.fdt` reading, preprocessing or coordinate-unit assumptions. A single epoch requires `EEG.epoch` metadata; continuous arrays are rejected.
-- `io.from_fieldtrip(ft, condition_ids, ...)`: trial/time cells with identical grids, or numeric `rpt_chan_time`, or `chan_time` average. Supply types/units and positions explicitly. No implicit resampling.
-- `io.from_stc(files, condition_ids, 'Hemisphere', {'lh','rh'}, 'Surfaces', surface_files, ...)`: files are observation × hemisphere. Each hemisphere retains its own vertex set and geometry. Hemisphere is explicit because STC contains no hemisphere field. `Surfaces` is optional, but geometry is needed for coordinate-radius searchlights. Feature IDs become `lh:0`, etc.
-- `io.read_stc` / `io.write_stc`: file IDs stay **zero-based**, local MATLAB indices remain one-based. Data is vertex × time; STC has float32 precision and uniform times. Existing files require `Overwrite=true`; single-sample output requires `TimeStep`.
-- `io.read_surface`: FreeSurfer binary triangular format; returned faces are one-based. `io.read_label`: ASCII labels retain zero-based vertex IDs. Map IDs with `ismember`, never use vertex numbers directly as local array subscripts.
-
-## Simulation (`+sim`)
-
-- `[B, cov_true, rdm_true] = sim.generate_beta_patterns(cluster_spec, n_features, ...)`: recursive hierarchical condition covariance and multivariate pattern generator (adapted from Li Su & Cai Wingfield's `generateBetaPatterns`). Accepts nested cell-tree cluster specifications such as `{0.6, {0.3, 5}, {0.3, 5}, {0.3, 5}, {0.3, 5}}` (or a `[K x K]` symmetric positive-definite covariance matrix). Options include `Parameterization` (`auto`, `spread`, `correlation`), `NormalizeDiagonal` (default `true`), `ExactCovariance` (default `false`), `RDMMetric` (`sqeuclidean`, `correlation`), `Scale`, and `Seed`. Returns `[K x n_features]` patterns `B`, `[K x K]` condition covariance `cov_true`, and labeled `rdm_true` struct directly usable in `mapping.compare` and `mapping.partial_compare`.
-- `[noise_data, info] = sim.cortical_perlin_noise(positions_mm, n_observations, n_times, ...)`: multi-scale cortical geodesic or Euclidean Perlin continuous spatial texture generator (default 30 spatial scales `ScalesMm = linspace(2, 60, 30)` with `1/f` spectral weighting `SpectralSlope = 1.0` and row-normalized Gaussian smoothing kernels) and hybrid sensor-noise simulator mixing cortical background activity with prestimulus sensor covariance Cholesky factor $L_m \mathbf{z}$ (`SensorNoiseCov`, `SensorNoiseChol`, `Leadfield`, `InverseOperator`, `HybridMix`).
-
-## Geometry and RDMs
-
-`geometry.neighborhoods(positions_mm,radius_mm,'Hemisphere',hemi,'Centers',local_indices)` returns cells of local indices. Radius neighborhoods are Euclidean, not cortical geodesic neighborhoods. `geometry.mesh_adjacency(triangles,n_vertices)` accepts one-based local faces. `geometry.spacetime_adjacency(A,n_time)` connects the same spatial vertex across adjacent windows and uses A within each window. A must already encode hemisphere isolation; if windows have gaps, define the desired temporal graph explicitly.
-
-`[P, info] = rdm.shrinkage_precision(residuals_or_data, neighborhoods, ...)` estimates symmetric positive-definite noise precision matrices $\mathbf{P} = \hat{\Sigma}^{-1}$ for `crossnobis` searchlights using `Method` (`ledoit-wolf`, `oas`, `fixed` with `Shrinkage` $\lambda \in [0, 1]$, or `diagonal`). Accepts an `rsa_meeg.dataset` struct or a numeric residual/data array, optional `Neighborhoods`, `Mode` (`spatiotemporal`, `spatial`, `temporal`), `WindowSamples`, `BaselineWindow`, and `SubtractConditionMeans` (default `true`). When `Neighborhoods` is provided, returns a `1 x n_centers` cell array `P` that plugs directly into `rdm.searchlight(ds, hood, 'Metric', 'crossnobis', 'Precision', P)`.
-
-`rdm.searchlight(ds,neighbors,...)` options:
-
-| Option | Meaning |
+| Name | Content |
 |---|---|
-| WindowSamples / StepSamples | Positive integer sample counts; only full windows, inclusive end; width equal to epoch length yields one window |
-| Mode | `spatiotemporal`: concatenate features × samples; `spatial`: average samples; `temporal`: average features |
-| Metric | `correlation`, `sqeuclidean`, `crossnobis` |
-| FeatureTypes | Select one compatible type; no automatic cross-type normalization |
-| CenterIds | External labels corresponding to supplied neighborhoods |
-| Precision | Required for crossnobis; matrix or one matrix per center; dimensionality is AFTER mode transformation |
+| `VERSION` | `"0.3.0"` |
+| `EEG_EXPERIMENT_A_OUTCOME` | `"pending"`, `"M1"`, `"M2d"`, `"undetermined"` or `"tie"` |
+| `MEG_SOURCE_SEARCHLIGHT_METHOD`, `SOURCE_SEARCHLIGHT_METHODS`, `SOURCE_COMPANION_MAP`, `SOURCE_CROSSNOBIS_NORMALISATION`, `SENSOR_ROI_DISTANCE`, `SENSOR_ROI_NORMALISATION`, `SENSOR_ROI_ALSO_REPORT`, `EXPERIMENTAL_HELPERS`, `METHOD_NAMES` | the recommended settings |
+| `resolve_source_method(modality, method=None, outcome=None)` | the method a source-space searchlight uses; raises `EEGMethodRequired` or `ValueError` |
+| `eeg_source_default(outcome=None)`, `source_default(modality, outcome=None)` | the default method, or `None` for EEG under `"pending"`, `"undetermined"`, `"tie"` |
+| `as_table(outcome=None)`, `as_markdown()`, `as_json()` | the table of recommended settings |
+| `write_docs(docs_dir)` | regenerate `docs/defaults_table.json` and the table block of `docs/DEFAULTS.md` |
+| `EEGMethodRequired` | subclass of `ValueError` |
 
-Output `R.values` is pair × center × window. `R.pairs` follows `(1,2),(1,3),…,(K-1,K)`, not arbitrary flattening of a square matrix. `R.condition_ids`, `center_ids`, `windows.start_s/center_s/end_s/indices` preserve semantics. MATLAB drops trailing singleton dimensions; query `size(R.values,3)`. `pair_counts` is pair × 2 observation counts, **not** independent statistical degrees of freedom. `diagnostic` records undefined correlation patterns as NaN.
+Command line: `python -m rsa_meeg.defaults [--json | --write-docs DOCS_DIR]`.
 
-The RDM also records resolved `feature_indices`, `pattern_dimensions`, selected types/units, normalization, fold weighting, reference, sample times and subject ID. Save this metadata with results. `rdm.average({R_subject1,R_subject2,...},'AlignedCenters',true)` aligns condition labels and calculates an equal-subject finite-entry mean with `valid_counts`. All-missing entries remain NaN. Center IDs and explicit windows must match; incompatible metrics, units and analysis metadata fail. Multiple centers require the explicit alignment acknowledgement; the function does not register anatomy. Different normalized pattern dimensions are retained per subject. This is a descriptive FFX RDM mean, not subject-population inference and not an average of p-values.
+### `rsa_meeg.source`
 
-## Models
+| Function | Returns |
+|---|---|
+| `make_searchlight(distances, radius_mm)` | searchlight object (attributes `A`, `A_mean`, `sizes`, `V`, `blocks`) |
+| `searchlight_rsa(Y, sl, model_rdm, *, modality, method=None, companion=True, rdm_centres=())` | dict: `map` (Spearman rho per source), `method`, `method_name`, `U1`, `companion` (U3), `companion_name`, `rdms` (searchlight RDMs at `rdm_centres`), `modality` |
+| `anova_maps(Y)` | dict: `U1` and the classic one-way `F` per source |
+| `neighbourhood_anova_map(U1, sl)` | U3 |
+| `residual_variance(Y)` | per-source residual variance (the M2d normalisation) |
+| `model_rank_vector(model_rdm)` | centred unit-norm average ranks of a model RDM |
 
-`mapping.compare(R,model,'Correlation',...)` returns center × window × model. A labeled struct has `condition_ids` and `values` (pair × model); labels are reordered explicitly. A plain matrix assumes R's exact condition/pair order. Supported similarity: pearson, spearman (average ties), kendall-a (ties contribute zero).
+### `rsa_meeg.sensor`
 
-`mapping.partial_compare(R,target_model,control_models,'Correlation',...)` computes partial Spearman (rank-based) or partial Pearson RDM correspondence between `R` and `target_model` while partialling out one or more covariate RDMs in `control_models` (supplied as a numeric matrix, labeled struct, or cell array of models). Returns `out.values` (`center × window × target_model`), `out.n_controls`, and `out.n_pairs`. Rank-deficient control designs fail explicitly.
+| Function | Returns |
+|---|---|
+| `make_windows(n_samples, width, step, start=0)` | list of windows |
+| `sensor_rdms(X, mask, windows, *, normalisation="full", also_correlation=True)` | dict: `crossnobis` (windows x pairs), `correlation` (windows x pairs), `lw_shrinkage`, `crossnobis_min_fold_pairs`, `normalisation` |
+| `whiten(X, mask)` | (whitened `X`, whitening matrix, Ledoit-Wolf shrinkage) |
+| `compare_models(rdms, models, covariates=(), rank=True)` | dict model name -> partial Spearman correlation per window (`rank=False`: partial Pearson) |
+| `sensor_crossnobis_rho(z, model_rdm)` | dict: `rho`, `lw_shrinkage`; whole-array crossnobis RSA on whitened data (channels, repetitions, conditions), any number of conditions |
 
-`mapping.dynamic(R,model,model_times_s,lags_s,...)` requires pair × model-time × model. Convention: **neural window center = model time + lag**. Only time matches within `Tolerance` are used; unmatched samples stay NaN, with no extrapolation or lag-index substitution. Choose tolerance from known sampling precision, not to search for better fits. Output is center × neural-window × model × lag.
+### `rsa_meeg.inference`
 
-`mapping.glm(R,models,'Standardize',false)` fits an intercept and static model columns. Optional standardization affects predictors in each fit, not the response. Returns beta/intercept, rank, condition number, residual sum of squares and finite pair count. Rank-deficient designs fail. These are descriptive coefficients, **not independent-edge OLS p-values**.
+| Function | Test |
+|---|---|
+| `signflip_test(x)` | one-sided exact sign-flip test of the group mean (exhaustive up to 13 participants) |
+| `cluster_test_windows(X, p_thresh=0.05)` | two-sided sign-flip cluster-mass test over time windows, X (participants, windows) |
+| `cluster_test_graph(X, adjacency, p_thresh=0.05)` | two-sided sign-flip cluster-mass test on a graph or on graph x windows |
+| `signflip_cluster_test(X, adjacency, alpha=0.05)` | one-sided exhaustive sign-flip cluster-mass test on a mesh |
+| `estimation(x, alpha=0.05)` | mean with t-based confidence interval, d_z with noncentral-t interval |
+| `maxstat_threshold(null_maxima, quantile=0.95)` | max-statistic threshold from the group-map maxima of null groups |
+| `score_clusters(group_map, significant, adjacency, truth_mask)` | `(outcome, n_true, n_false)`, outcome in `none`, `only_true`, `true_plus_false`, `only_false` |
+| `peak_error(group_map, dist_geo, dist_eu, patch_vertices)` | peak localisation error (geodesic mm, Euclidean mm, peak index) |
 
-`mapping.dynamic_glm(R,models,model_times_s,lags_s,...)` applies those same fits separately at each matched model-time/lag, retaining an explicit center × window × model × lag beta array. It does not select a best lag, create crossvalidated performance estimates or perform post-selection inference.
+### `rsa_meeg.experimental` (experimental)
 
-`mapping.searchlight(ds,neighbors,static_model,'BatchSize',1,...)` computes local RDMs in center batches and retains only the compact model maps. It accepts the searchlight RDM options above plus `Correlation`. Per-center precision cells and CenterIds are sliced consistently. Batch size changes memory use, not the estimator; the input Dataset is still in memory, and no disk cache is implicitly created.
+`joint_whitened_data(*arrays, axis=0)`, `distance_sum_fusion(raw_rdms, n_features)`, `fusion_rdms(Xw_list, mask, windows)`. Every call emits `ExperimentalWarning`.
 
-## Inference
+### `rsa_meeg.integrity`
 
-`inference.group(values,...)`: finite subjects × tests; tests can be the flattened whole space × time × hemisphere × model × lag family. Subject maps/contrasts must be aligned and have a defensible zero null. Options Method (`max-t`, `cluster-mass`, `tfce`), Tail (`two-sided`, `positive`, `negative`), Adjacency, ClusterThreshold (positive t units), NumPermutations, Seed, Exact, Alpha. Exact enumeration is limited to 16 subjects. Output includes signed t, enhanced magnitude, p_fwer, significance, null maxima, cluster labels and assumptions. Construct block-diagonal adjacency for separate hemispheres/models while placing all blocks in one call for a joint family. Do not infer exact onset/location from cluster significance.
+`verify_v3core(repo_root=None, original_roots=(), package_dir=None)` checks the md5 and sha256 of every module in `rsa_meeg/v3core/` against `MANIFEST_v3core.json`; with `repo_root`, also against the copies in `<repo_root>/reproducibility/v3/`; with `original_roots`, also against the files that were run (folders holding `sim/code/` and `real/code/`). Returns `{"all_identical", "n_files", "files"}`.
 
-`inference.condition_permutation(R,static_model,...)`: condition-label exchangeability FFX, one common relabeling across all centers/windows/models. Exact enumeration up to 7 conditions. It is not a population-of-subjects test. Undefined observed tests are excluded and the actual family size is recorded; a null relabeling that makes a defined test undefined is rejected.
+### Modules carried over from 0.2
 
-`out = inference.bh(p,alpha)` returns `out.reject`, `out.p_adjusted`, `out.threshold` and `out.alpha`. It is BH FDR, distinct from the max-statistic FWER methods. The empty rejection set rejects none. BH assumptions (independence or suitable positive dependence) must be justified for the supplied p-values.
+`rsa_meeg.sim` (`generate_beta_patterns`, `cortical_perlin_noise`), `rsa_meeg.rdm` (`shrinkage_precision`, `compute_rdm`, `build_three_tier_speech_rdms`), `rsa_meeg.mapping` (`compare_rdm`, `partial_compare_rdm`) and `rsa_meeg.stats` (`group_permutation_test`, `bh_fdr`) are unchanged.
+
+## MATLAB
+
+### 0.3 functions (`+rsa_meeg`)
+
+| Function | Content |
+|---|---|
+| `rsa_meeg.version` | `'0.3.0'` |
+| `rsa_meeg.defaults` | struct of recommended settings; `d.eeg_experiment_a_outcome` holds the EEG value |
+| `rsa_meeg.defaults_table(outcome)` | struct array with fields `setting`, `MEG`, `EEG`, `python`, `matlab`; equal to the Python `as_table()` |
+| `rsa_meeg.source_method(modality, method, outcome)` | method of a source-space searchlight; error identifiers `rsa_meeg:defaults:EEGMethodRequired`, `FullNormalisationInSource`, `Method`, `Modality`, `Outcome` |
+| `rsa_meeg.source_searchlight(Y, neighbourhoods, model_rdm, 'Modality', m, 'Method', [], 'Companion', true)` | `out.map`, `out.U1`, `out.companion` (U3), `out.method`, `out.method_name`, `out.companion_name`, `out.modality` |
+| `rsa_meeg.sensor_rdms(X, mask, windows)` | `out.crossnobis`, `out.correlation`, `out.lw_shrinkage`, `out.crossnobis_min_fold_pairs`, `out.normalisation` |
+| `rsa_meeg.experimental_distance_sum_fusion(raw_rdms, n_features)` | experimental; warning `rsa_meeg:experimental` |
+
+### Functions carried over from 0.2
+
+The 0.2 MATLAB functions keep their names and behaviour; `help <function>` gives their options.
+
+| Area | Functions |
+|---|---|
+| Data contract | `rsa_meeg.dataset`, `rsa_meeg.validate_dataset` |
+| Input | `rsa_meeg.io.from_eeglab`, `from_fieldtrip`, `from_stc`, `read_stc`, `write_stc`, `read_surface`, `read_label` |
+| Geometry | `rsa_meeg.geometry.neighborhoods`, `mesh_adjacency`, `spacetime_adjacency` |
+| RDMs | `rsa_meeg.rdm.searchlight`, `shrinkage_precision`, `average`, `windows` |
+| Models | `rsa_meeg.mapping.compare`, `partial_compare`, `correlation`, `dynamic`, `glm`, `dynamic_glm`, `searchlight`, `prepare_model` |
+| Inference | `rsa_meeg.inference.group`, `condition_permutation`, `bh` |
+| Simulation | `rsa_meeg.sim.generate_beta_patterns`, `cortical_perlin_noise` |
+| Plots | `rsa_meeg.plot.rdm`, `rsa_meeg.plot.map` |
+| Aliases | `+rsa` forwards to the functions above (`rsa.sim`, `rsa.rdm`, `rsa.mapping`, `rsa.stats`, ...) |

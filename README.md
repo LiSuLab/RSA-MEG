@@ -1,93 +1,95 @@
-# RSA-MEEG Toolbox for MATLAB and Python (`v0.2.0-v2`)
+# RSA-MEEG toolbox for MATLAB and Python (0.3.0)
 
-Open-source MATLAB (`+rsa_meeg` and `+rsa/+sim, +rdm, +mapping, +stats`) and Python (`python/rsa_meeg`) toolbox accompanying the manuscript:
+RSA-MEEG computes representational similarity analysis (RSA) of MEG and EEG data in source space and at the sensors, with the recommended settings of the accompanying paper as its defaults:
 
-> **Representational similarity analysis of MEG and EEG data**  
-> Jingmin An, Cai Wingfield, Chengxuan Li, Andrew Thwaites, and Li Su (2026).  
+> **Representational similarity analysis of MEG and EEG data**
+> Jingmin An, Cai Wingfield, Chengxuan Li, Andrew Thwaites, and Li Su (2026).
 > Repository: [https://github.com/LiSuLab/RSA-MEG/tree/rsa-meeg](https://github.com/LiSuLab/RSA-MEG/tree/rsa-meeg)
 
-**Version `0.2.0-v2`.** Tested in MATLAB R2026a and Python 3.11+ on Apple Silicon. The MATLAB analysis core and synthetic examples require only base MATLAB; the Python package requires only `numpy` and `scipy` (with `mne` and `matplotlib` for full-cohort BEM/MNE source reconstruction and publication figure rendering).
+Version 0.3.0 adds three things to the 0.2 toolbox:
 
----
+- **The analysis functions of the paper**, included byte for byte in `python/rsa_meeg/v3core/` with an md5 and sha256 manifest, under a thin documented interface (`rsa_meeg.source`, `rsa_meeg.sensor`, `rsa_meeg.inference`).
+- **The recommended settings as defaults**, held as constants in `rsa_meeg.defaults` (Python) and `rsa_meeg.defaults` (MATLAB). The table of recommended settings, [docs/DEFAULTS.md](docs/DEFAULTS.md), is generated from these constants.
+- **MATLAB counterparts** of the default analyses (`rsa_meeg.source_searchlight`, `rsa_meeg.sensor_rdms`), tested against the Python output.
 
-## Quick Start
+## Recommended settings
 
-### 1. MATLAB (`+rsa_meeg` and `+rsa`)
+| Analysis | Default |
+|---|---|
+| Source-space searchlight, MEG | correlation RSA (M1), with the neighbourhood ANOVA map (U3) as a model-free companion map |
+| Source-space searchlight, EEG | named by one constant, `EEG_EXPERIMENT_A_OUTCOME`; see [docs/DEFAULTS.md](docs/DEFAULTS.md) |
+| Crossnobis inside source-space searchlights | diagonal normalisation (M2d) |
+| Sensor and ROI tests | crossnobis with full normalisation, with the correlation distance reported alongside |
+| MEG+EEG joint readout and fusion | experimental helpers (`rsa_meeg.experimental`) |
 
-In MATLAB, change to the repository root and run:
+The full table, with the Python and MATLAB parameter of each setting, is [docs/DEFAULTS.md](docs/DEFAULTS.md). Print it from the code with `python -m rsa_meeg.defaults` (or `--json`), or in MATLAB with `struct2table(rsa_meeg.defaults_table)`.
+
+## Quick start: Python
+
+The package needs `numpy` and `scipy`. From the repository root:
+
+```bash
+pip install -e ./python                                  # or: export PYTHONPATH=$PWD/python
+python -m unittest discover -s python/tests -t python/tests -v
+```
+
+Source-space searchlight RSA of one participant (single-trial source estimates `Y`, shape sources x repetitions x conditions):
+
+```python
+import rsa_meeg
+from rsa_meeg import source
+
+sl = source.make_searchlight(geodesic_distances_mm, radius_mm=20)   # sparse source x source distances
+out = source.searchlight_rsa(Y, sl, model_rdm, modality="meg")      # correlation RSA (M1)
+rho_map, u3_map = out["map"], out["companion"]                      # M1 map and neighbourhood ANOVA map (U3)
+
+out_eeg = source.searchlight_rsa(Y_eeg, sl_eeg, model_rdm, modality="eeg", method="M2d")
+```
+
+Sensor or ROI RDMs over time windows (epochs `X`, shape 64 conditions x repetitions x channels x samples):
+
+```python
+from rsa_meeg import sensor, inference
+
+wins = sensor.make_windows(n_samples=X.shape[3], width=10, step=5)
+rdms = sensor.sensor_rdms(X, mask, wins)            # crossnobis (full normalisation) and correlation distance
+rho = sensor.compare_models(rdms["crossnobis"], {"model": model_rdm}, covariates=[cov_rdm])
+group = inference.signflip_test(per_participant_values)
+```
+
+## Quick start: MATLAB
 
 ```matlab
 setup_rsa_meeg
-out = demo_synthetic('eeg', false);       % also 'mag', 'grad', or 'source'
-res = demo_eeg_meg_spatial_rescue(false); % V2: 64-condition ISF vs. ASF & EEG spatial rescue
-results = run_tests;                      % Executes the full MATLAB unit/integration test suite
+d = rsa_meeg.defaults;                         % recommended settings
+struct2table(rsa_meeg.defaults_table)          % the table of recommended settings
+out = rsa_meeg.source_searchlight(Y, neighbourhoods, model_rdm, 'Modality', 'meg');
+rd = rsa_meeg.sensor_rdms(X, mask, [1 10; 6 15]);
+results = run_tests;                           % full MATLAB test suite
+demo = demo_synthetic('eeg', false);           % 0.2 synthetic example (also 'mag', 'grad', 'source')
 ```
 
-Example workflow with spatiotemporal Ledoit-Wolf shrinkage precision and partial Spearman RDM regression:
+## What is in the repository
 
-```matlab
-% X: observations x features x time (one subject at a time)
-ds = rsa_meeg.dataset(X, times_seconds, condition_ids, ...
-    'FoldIds', fold_ids, 'FeatureIds', channel_labels, ...
-    'FeatureTypes', repmat({'eeg'}, 1, size(X, 2)), ...
-    'FeatureUnits', repmat({'V'}, 1, size(X, 2)), ...
-    'Positions', electrode_xyz, 'PositionUnit', 'mm', ...
-    'Reference', 'average reference');
+| Path | Content |
+|---|---|
+| `python/rsa_meeg/defaults.py` | recommended settings as constants; `as_table()`, `as_markdown()`, `as_json()` |
+| `python/rsa_meeg/source.py` | source-space searchlight RSA (M1, M2d), cross-validated ANOVA map (U1), neighbourhood ANOVA map (U3) |
+| `python/rsa_meeg/sensor.py` | sensor and ROI RDMs (crossnobis with full normalisation, correlation distance), model comparison |
+| `python/rsa_meeg/inference.py` | sign-flip tests, cluster-mass tests, max-statistic thresholds, benchmark scoring |
+| `python/rsa_meeg/experimental.py` | MEG+EEG joint readout and distance-sum fusion (experimental) |
+| `python/rsa_meeg/integrity.py` | md5/sha256 check of the byte-identical analysis modules |
+| `python/rsa_meeg/v3core/` | the analysis functions of the paper, byte-identical, with `MANIFEST_v3core.json` |
+| `python/rsa_meeg/{sim,rdm,mapping,stats}.py` | 0.2 Python modules |
+| `+rsa_meeg/` | MATLAB package: 0.3 defaults and analyses (`defaults`, `defaults_table`, `source_method`, `source_searchlight`, `sensor_rdms`, `experimental_distance_sum_fusion`, `version`) and the 0.2 data contract, searchlights, mapping and inference |
+| `+rsa/` | 0.2 MATLAB forwarding aliases |
+| `docs/` | [DEFAULTS](docs/DEFAULTS.md), [API](docs/API.md), [METHODS](docs/METHODS.md), [VALIDATION](docs/VALIDATION.md), [SCIENTIFIC_SCOPE](docs/SCIENTIFIC_SCOPE.md), [REFERENCES](docs/REFERENCES.md) |
+| `docs/archive_v2/`, `examples/archive_v2/` | 0.2.0-v2 documentation and demo, marked superseded |
+| `reproducibility/v3/` | code, frozen models and result files behind the numbers and figures of the paper (own `SHA256SUMS.txt` and `STAGING_MANIFEST.json`) |
+| `reproducibility/` (other files) | v2 manuscript scripts and result files, marked superseded |
 
-neighbors = rsa_meeg.geometry.neighborhoods(ds.positions_mm, 30);
-P = rsa.rdm.shrinkage_precision(ds, neighbors, ...
-    'Method', 'ledoit-wolf', 'Mode', 'spatiotemporal', 'WindowSamples', 9);
-R = rsa.rdm.searchlight(ds, neighbors, ...
-    'WindowSamples', 9, 'StepSamples', 4, 'Mode', 'spatiotemporal', ...
-    'Metric', 'crossnobis', 'Precision', P, 'CenterIds', ds.feature_ids);
+[`reproducibility/v3/`](reproducibility/v3/README.md) gives the environment, the data source (Kymata Soto Language Dataset, https://doi.org/10.17605/OSF.IO/QDZGH) and how to re-run each pipeline and figure. The root `SHA256SUMS.txt` covers every tracked file outside `reproducibility/v3/`.
 
-fit = rsa.mapping.compare(R, target_model, 'Correlation', 'spearman');
-fit_partial = rsa.mapping.partial_compare(R, target_model, control_models, ...
-    'Correlation', 'spearman');
-```
+## Licence and citation
 
-### 2. Python (`python/rsa_meeg`)
-
-Install the Python package in editable mode and run the unit test suite:
-
-```bash
-pip install -e ./python
-python3 -m unittest discover -s ./python/tests -v
-```
-
-### 3. Reproducing V2 Manuscript Figures & Tables (`reproducibility/`)
-
-All Stage 1–3 experiment scripts (`v2_01` through `v2_10` and `v2_12`) and numerical figure sources for **Figures 1–8**, **Supplementary Figures S1–S10**, **Table 1**, and **Supplementary Tables S1–S6** are provided in [`reproducibility/`](reproducibility/README.md):
-
-```bash
-python3 reproducibility/scripts/v2_07_supervisor_robustness_and_zero_hallucination_audit.py
-python3 reproducibility/scripts/v2_09_render_v5_style_publication_figures.py
-python3 reproducibility/scripts/v2_10_render_v5_style_supplementary_figures.py
-```
-
----
-
-## Reproducibility files (v3)
-
-[`reproducibility/v3/`](reproducibility/v3/) holds the code, frozen models and result files behind the numbers and figures of the v3 manuscript, with its own `SHA256SUMS.txt` (the root `SHA256SUMS.txt` does not cover this folder) and `STAGING_MANIFEST.json`.
-Its [README](reproducibility/v3/README.md) gives the environment, the data source (Kymata Soto Language Dataset, https://doi.org/10.17605/OSF.IO/QDZGH) and how to re-run each pipeline and figure. Licence: LGPL-3.0-only.
-
----
-
-## Architecture Overview
-
-| Module | MATLAB (`+rsa_meeg` / `+rsa`) | Python (`rsa_meeg`) | Core Capabilities |
-|---|---|---|---|
-| **Input & Geometry** | `dataset`, `io.*`, `geometry.*` | `sim`, `rdm` | Epoched EEGLAB/FieldTrip/MNE-STC adapters, FreeSurfer surfaces/labels, Euclidean/mesh/spacetime neighborhoods |
-| **Simulation (`+sim`)** | `sim.generate_beta_patterns`, `sim.cortical_perlin_noise` | `sim.generate_beta_patterns`, `sim.cortical_perlin_noise` | 64-condition (`4x16`) & hierarchical multivariate patterns; 30-scale (`2–60 mm`) cortical geodesic Perlin spatial textures; hybrid prestimulus sensor-covariance noise |
-| **RDMs & Whitening (`+rdm`)** | `rdm.shrinkage_precision`, `rdm.searchlight`, `rdm.average` | `rdm.shrinkage_precision`, `rdm.compute_rdm`, `rdm.build_three_tier_speech_rdms` | Ledoit-Wolf / OAS / fixed shrinkage precision $\mathbf{P} = \hat{\boldsymbol{\Sigma}}^{-1}$; spatial, temporal, and spatiotemporal crossnobis/correlation/sqeuclidean searchlights; three-tier zero-tie continuous speech RDMs |
-| **Model Mapping (`+mapping`)** | `mapping.compare`, `mapping.partial_compare`, `mapping.glm`, `mapping.dynamic_glm` | `mapping.compare_rdm`, `mapping.partial_compare_rdm` | Condition-aligned Spearman/Pearson/Kendall $\tau_a$; analytical QR rank-residualized partial Spearman/Pearson RDM regression; lagged dynamic GLM |
-| **Inference (`+stats` / `+inference`)** | `inference.group`, `inference.condition_permutation`, `inference.bh` | `stats.group_permutation_test`, `stats.bh_fdr` | Subject-level whole-map sign-flip max-$t$, cluster-mass, and TFCE permutation inference; condition-label permutation; Benjamini-Hochberg FDR |
-
-See [API Reference](docs/API.md), [Scientific Methods](docs/METHODS.md), [Validation Record](docs/VALIDATION.md), [Scientific Scope & Operating Guardrails](docs/SCIENTIFIC_SCOPE.md), and [References](docs/REFERENCES.md).
-
----
-
-## License & Citation
-
-Released under **LGPL-3.0-only**; see [COPYING.LESSER](COPYING.LESSER), [COPYING](COPYING), [NOTICE](NOTICE), and [CITATION.cff](CITATION.cff). Cite **An et al. (2026)**, **Nili et al. (2014)** for the RSA toolbox foundations, and **Su et al. (2014)** for spatiotemporal searchlight RSA.
+Released under **LGPL-3.0-only**; see [COPYING.LESSER](COPYING.LESSER), [COPYING](COPYING), [NOTICE](NOTICE) and [CITATION.cff](CITATION.cff). Cite the accompanying paper and the methods listed in [docs/REFERENCES.md](docs/REFERENCES.md).

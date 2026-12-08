@@ -1,17 +1,39 @@
-# Software and Numerical Validation Record (`v0.2.0-v2`)
+# Validation, RSA-MEEG 0.3
 
-## 1. Automated Unit and Integration Suites
-- **MATLAB Suite (`run_tests.m`)**: Tested in MATLAB R2026a (`26.1.0`) on Apple Silicon (`macOS`). All 10 test suites (`test_average`, `test_core`, `test_end_to_end`, `test_inference`, `test_io`, `test_mapping`, `test_review_core`, `test_review_inference`, `test_streaming_dynamic_glm`, and `test_v2_new_features`) pass with zero failures, covering:
-  - Hand-computed `sqeuclidean`, `correlation`, and `crossnobis` searchlight distances;
-  - Analytical Ledoit-Wolf, OAS, fixed-$\lambda$, and diagonal shrinkage precision (`rdm.shrinkage_precision`);
-  - 64-condition (`4x16`) and recursive hierarchical pattern generation (`sim.generate_beta_patterns`) and 30-scale (`2–60 mm`) cortical Perlin spatial texture generation (`sim.cortical_perlin_noise`);
-  - Analytical QR rank-residualized partial Spearman and partial Pearson RDM regression (`mapping.partial_compare`);
-  - Exact ($2^N$) and Monte Carlo subject sign-flip max-$t$, cluster-mass, and TFCE permutation inference (`inference.group`), condition-label permutation (`inference.condition_permutation`), and BH-FDR (`inference.bh`);
-  - Both `+rsa_meeg` and `+rsa` (`+sim`, `+rdm`, `+mapping`, `+stats`) namespace interfaces.
-- **Python Suite (`python/tests/test_rsa_meeg_python.py`)**: Tested in Python 3.11+ with `unittest`, verifying exact covariance reconstruction, 30-scale Perlin noise generation, Ledoit-Wolf shrinkage precision positive-definiteness, unbiased crossnobis expectation under the null, three-tier zero-tie (`0.00%` tie fraction) speech model RDM construction, partial Spearman rank regression, and exact 256-sign-flip permutation inference.
+## Byte identity of the analysis functions
 
-## 2. Manuscript Numerical Audit (`v2_07_supervisor_robustness_and_zero_hallucination_audit.py`)
-- All numerical figure sources (`reproducibility/results/*.json` and `*.csv`) are verified by `reproducibility/scripts/v2_07_supervisor_robustness_and_zero_hallucination_audit.py` for:
-  - Exact condition-pair counts (`2,016` pairs for 64 conditions; `703` pairs for 38 subset conditions);
-  - Zero RDM tie fraction (`0.0000%` ties across Models 1, 2, and 3);
-  - Finite, bounded correlation and localization metrics across all `N = 11` MEG and `N = 8` EEG subjects and all 8 bilateral cortical ROIs.
+`python/rsa_meeg/v3core/MANIFEST_v3core.json` lists each analysis module of the paper with its size, md5 and sha256, its copy in `reproducibility/v3/` and the path of the file that was run. Check all three from the repository root:
+
+```bash
+PYTHONPATH=python python -c "import rsa_meeg; r = rsa_meeg.integrity.verify_v3core(repo_root='.'); print(r['all_identical'], r['n_files'])"
+```
+
+`python/tests/test_v03.py` runs the same check, compares against the run files when the environment variable `RSA_MEEG_V3_ORIGINALS` names the analysis folder, and confirms that a changed or missing file is reported.
+
+## Python tests
+
+```bash
+python -m unittest discover -s python/tests -t python/tests -v
+```
+
+`python/tests/test_v03.py` covers the 0.3 interface:
+
+- **Defaults.** Each EEG value (`pending`, `M1`, `M2d`, `undetermined`, `tie`) gives the documented method or `EEGMethodRequired`; full normalisation and unknown methods are refused in source space; the generated table equals `docs/defaults_table.json` and the block in `docs/DEFAULTS.md`; the MATLAB constants equal the Python constants; the EEG default is one line, and changing that line in a copy of the package switches the EEG default in a fresh interpreter.
+- **Source-space searchlights.** The interface output equals direct calls of the analysis functions bit for bit; U1, U3, M1 and M2d equal explicit loop implementations of their definitions on TEST data without ties; inputs with the wrong shape, too few repetitions or non-finite values are refused.
+- **Sensor and ROI RDMs.** The interface output equals direct calls of the analysis functions; crossnobis and correlation distances equal explicit loops over repetition pairs, with masked epochs; crossnobis on noise alone is centred on zero; `compare_models` equals partial Spearman computed with `scipy`.
+- **Inference and experimental helpers.** The inference functions give the known answers of small TEST cases (sign-flip p-values, max-statistic thresholds, cluster outcomes, peak localisation error, a graph cluster test); distance-sum fusion equals crossnobis on the stacked block-whitened data; every experimental helper emits `ExperimentalWarning`.
+- **Cross-language fixture.** `python/tests/fixtures/v03_cross_language.json` holds the generator parameters of the TEST data and the expected outputs of the interface; the test recomputes them and confirms the stored file is current.
+
+`python/tests/test_rsa_meeg_python.py` covers the 0.2 Python modules.
+
+## MATLAB tests
+
+```matlab
+results = run_tests;
+```
+
+`tests/test_v03_defaults.m` checks the MATLAB defaults, the error identifiers of `rsa_meeg.source_method`, the one-line EEG switch, the equality of `rsa_meeg.defaults_table` with `docs/defaults_table.json`, and the experimental warning. It regenerates the TEST data of the cross-language fixture with the same integer generator and compares `rsa_meeg.source_searchlight` (U1, U3, M1, M2d) and `rsa_meeg.sensor_rdms` (crossnobis, correlation, Ledoit-Wolf shrinkage) with the Python output, within tolerances stated in the test. The other files in `tests/` cover the 0.2 MATLAB functions.
+
+## TEST data
+
+All numbers in the tests and the fixture are synthetic (TEST data from fixed integer generators or seeded random numbers). They check the code; the scientific results are in the paper and in `reproducibility/v3/`.

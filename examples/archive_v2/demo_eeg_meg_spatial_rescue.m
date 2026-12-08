@@ -1,4 +1,6 @@
 function out = demo_eeg_meg_spatial_rescue(make_figures)
+%   SUPERSEDED: archived in RSA-MEEG 0.3.0 as a record of the 0.2.0-v2 release (setup_rsa_meeg puts only
+%   examples/ on the path). README.md lists the current examples.
 %DEMO_EEG_MEG_SPATIAL_RESCUE Self-contained V2 demonstration of:
 %   (1) Canonical 64-condition (4 clusters x 16 items, 2,016 pairs) and
 %       20-condition (4x5) multivariate pattern generation

@@ -1,22 +1,29 @@
-# Scientific Scope and Practical Operating Guardrails (`v0.2.0-v2`)
+# Scientific scope, RSA-MEEG 0.3
 
-This document summarizes the biophysical scope, methodological estimators, and practical operating guardrails established in the V2 manuscript (*Representational similarity analysis of MEG and EEG data*).
+## What the defaults are for
 
-## 1. Multivariate Information Spread Functions (ISF) vs. Univariate Activation Spread Functions (ASF)
-- Linear minimum-norm inverse operators ($\text{MNE}$, $\text{dSPM}$, $\text{sLORETA}$) disperse a focal cortical dipole across neighboring gyri and sulci via the univariate Activation Spread Function (ASF). Furthermore, when experimental conditions share equal mean regional activation energy and differ only in fine-grained multi-vertex population geometry, vertex-wise univariate contrasts (e.g., ANOVA or channel-wise ERPs) are mathematically blind (`F = 1.00`, `r = 0.000`), and testing all channel $\times$ condition-pair combinations suffers catastrophic Bonferroni survival collapse (`0.00%` survival across `129,024` parallel ERP $t$-tests in 64-word EEG).
-- By combining local searchlight neighborhoods with analytical Ledoit-Wolf shrinkage precision whitening (`rdm.shrinkage_precision`) and cross-validated Mahalanobis (`crossnobis`) distances (`rdm.searchlight`), the multivariate Information Spread Function (ISF) projects out zero-lag volume-conducted crosstalk, recovers iso-energetic population codes, and compresses MEG peak localization error by 55% (`41.4 mm` to `18.5 mm`).
+The 0.3 defaults cover two analyses of MEG and EEG recordings of one participant at a time, followed by group inference:
 
-## 2. Scalp EEG Spatial Super-Resolution Rescue & Montage Density
-- Three-layer skull volume conduction acts as a spatial low-pass filter on single-latency scalp EEG patterns (`Mode = 'spatial'`, median cortical localization error `36.1 mm`).
-- Concatenating short micro-temporal trajectories (`Mode = 'spatiotemporal'`) with Ledoit-Wolf shrinkage precision (`rdm.shrinkage_precision`) exploits millisecond phase-lagged temporal vectors across vertices within a searchlight, rescuing median EEG cortical localization error down to `8.6 mm` (`6.96 mm` mean across well-conditioned head models) and retaining `84.2%` (`32-channel`) and `95.1%` (`19-channel`) of 64-channel natural speech decoding fidelity.
+1. **Source-space searchlight RSA** of single-trial source estimates from a linear inverse (for example minimum-norm or dSPM estimates on a cortical mesh). The searchlight map tells where the geometry of the conditions matches a model; the neighbourhood ANOVA map (U3) beside it tells where the conditions differ at all, with no model.
+2. **Sensor and ROI RSA** of epochs over time windows: one sensor type, or the sources of one region of interest, per analysis. The crossnobis RDM with full normalisation is the primary distance and the correlation-distance RDM accompanies it.
 
-## 3. Biophysical Sulcal-Gyral Double Dissociation & Second-Order Convergence
-- Quasi-static Maxwell equations dictate that spherical/BEM MEG sensors are selectively sensitive to **tangential sulcal-wall currents** (such as primary auditory cortex in Heschl's gyrus encoding 24-band cochlear tonotopy), whereas scalp EEG electrodes are sensitive to **radial gyral-crown currents** (such as lateral superior temporal gyrus encoding articulatory manner).
-- Despite orthogonal first-order sensor sensitivities (`r = 0.017` waveform correlation), MEG and EEG converge onto a shared second-order 2,016-word-pair representational geometry (`r = 0.148`, `p = 0.0012`) in associative auditory cortex (BanksSTS).
+Group maps and time courses are tested across participants by sign-flip tests: one-sided tests of a mean, and cluster-mass tests over windows or over the mesh.
 
-## 4. Recommended Operating Guardrails
-Based on systematic sensitivity sweeps across `N = 11` MEG and `N = 8` EEG datasets (`reproducibility/scripts/v2_06_group_inverse_and_preprocessing_benchmark.py`):
-1. **Inverse Regularization**: Use standard $\lambda^2 = 1/9$ ($\text{SNR} = 3$) with depth weighting $p = 0.8$.
-2. **Temporal Low-Pass Filtering**: Preserve at least **40 Hz** bandwidth (`>= 40 Hz` cutoff); aggressive low-pass filtering at `<= 20 Hz` erases consonantal burst transients and collapses Model 3 articulatory-manner decoding by 58%.
-3. **Cortical Spatial Smoothing**: Apply **0 mm FWHM** post-reconstruction cortical smoothing before searchlight RDM calculation; spatial smoothing blurs fine-grained dipole orientation gradients and degrades multivariate ISF specificity.
-4. **Searchlight Radius**: Use a **15–20 mm** cortical neighborhood radius (or **25–35 mm** scalp sensor neighborhood radius) paired with `Mode = 'spatiotemporal'` and `Method = 'ledoit-wolf'` precision whitening.
+## How source-space maps are read
+
+Every linear source estimate is a weighted sum of the true sources, described by the resolution matrix and its point-spread functions (Hauk, Wakeman & Henson 2011; Hauk, Stenroos & Treder 2022). A source-space searchlight therefore reads out condition information from a neighbourhood whose extent is set by the inverse as well as by the searchlight radius. The accompanying paper measures detection and localisation of searchlight maps where the source is known, in simulations on the participants' own head models; `rsa_meeg.inference.score_clusters` and `rsa_meeg.inference.peak_error` are the scoring rules of that benchmark.
+
+## Design requirements
+
+- **Repetitions.** Cross-validated distances and the cross-validated ANOVA map pair different repetitions of each condition. The repetitions are independent recordings of the condition (for example separate runs or playbacks), at least two per condition. The source-space functions take a balanced design, one trial per condition and repetition.
+- **Conditions.** The Python sensor and ROI functions take 64 conditions, the design of the story data in the paper; the source-space functions and the MATLAB `rsa_meeg.sensor_rdms` take any number from 3.
+- **Missing epochs.** Sensor and ROI functions take a retained-epoch mask; each condition pair needs at least one pair of repetitions in which both conditions are present.
+- **Group size.** Sign-flip tests enumerate every sign pattern for up to 13 participants and use random patterns above that.
+
+## MEG and EEG together
+
+The joint readout of MEG and EEG and the distance-sum fusion of their RDMs are experimental helpers in 0.3 (`rsa_meeg.experimental`). Each modality is whitened with its own residual covariance before the two are combined.
+
+## The analysis functions of the paper
+
+`python/rsa_meeg/v3core/` holds the analysis functions that produced the results of the accompanying paper, byte for byte (`MANIFEST_v3core.json`; `rsa_meeg.integrity.verify_v3core`). The 0.3 interface calls them unchanged, so results computed with the interface and the defaults follow the definitions used in the paper.

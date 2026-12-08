@@ -4,7 +4,7 @@ function tests = test_v2_new_features
 %   2. rsa_meeg.sim.cortical_perlin_noise
 %   3. rsa_meeg.rdm.shrinkage_precision
 %   4. rsa_meeg.mapping.partial_compare
-%   5. demo_eeg_meg_spatial_rescue
+%   (The 0.2.0-v2 demo demo_eeg_meg_spatial_rescue is archived in examples/archive_v2 since RSA-MEEG 0.3.0.)
 tests = functiontests(localfunctions);
 end
 
@@ -232,14 +232,6 @@ verifyEqual(testCase, part_sp_direct.values(1, 1, 1), 0.0, 'AbsTol', 1e-12);
 % Rank-deficient control model must raise an error
 verifyError(testCase, @() rsa_meeg.mapping.partial_compare(R, target_vals, [ctrl_rdm, 2 * ctrl_rdm]), ...
     'rsa_meeg:mapping:PartialRank');
-end
-
-function test_demo_eeg_meg_spatial_rescue_execution(testCase)
-out = demo_eeg_meg_spatial_rescue(false);
-verifyGreaterThan(testCase, out.isf_mean_r, 0.5);
-verifyLessThan(testCase, abs(out.asf_mean_r), 0.2);
-verifyGreaterThan(testCase, out.isf_mean_r, out.asf_mean_r);
-verifyGreaterThan(testCase, out.focal_specificity_rescued, out.focal_specificity_unwhitened);
 end
 
 function test_rsa_namespace_alias_and_64condition_v2(testCase)

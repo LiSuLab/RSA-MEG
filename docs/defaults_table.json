@@ -1,0 +1,48 @@
+{
+ "rsa_meeg_version": "0.3.0",
+ "eeg_experiment_a_outcome": "pending",
+ "columns": [
+  "setting",
+  "MEG",
+  "EEG",
+  "python",
+  "matlab"
+ ],
+ "rows": [
+  {
+   "setting": "Source-space searchlight RSA",
+   "MEG": "correlation RSA (M1)",
+   "EEG": "explicit choice: correlation RSA (M1) or crossnobis with diagonal normalisation (M2d) (EEG default status: pending)",
+   "python": "rsa_meeg.source.searchlight_rsa(Y, sl, model_rdm, modality=..., method=None)",
+   "matlab": "rsa_meeg.source_searchlight(Y, neighbourhoods, model_rdm, 'Modality', ...)"
+  },
+  {
+   "setting": "Model-free companion map",
+   "MEG": "neighbourhood ANOVA map (U3)",
+   "EEG": "neighbourhood ANOVA map (U3)",
+   "python": "returned by searchlight_rsa() as 'companion' (companion=True)",
+   "matlab": "returned by rsa_meeg.source_searchlight as out.companion"
+  },
+  {
+   "setting": "Crossnobis normalisation in source-space searchlights",
+   "MEG": "diagonal (M2d)",
+   "EEG": "diagonal (M2d)",
+   "python": "method='M2d'; method='M2' raises ValueError",
+   "matlab": "'Method','M2d'; 'Method','M2' raises rsa_meeg:defaults:FullNormalisationInSource"
+  },
+  {
+   "setting": "Sensor and ROI tests",
+   "MEG": "crossnobis with full normalisation; correlation distance reported alongside",
+   "EEG": "crossnobis with full normalisation; correlation distance reported alongside",
+   "python": "rsa_meeg.sensor.sensor_rdms(X, mask, windows) returns both RDM sets",
+   "matlab": "rsa_meeg.sensor_rdms(X, mask, windows) returns both RDM sets"
+  },
+  {
+   "setting": "MEG+EEG joint readout and fusion",
+   "MEG": "experimental",
+   "EEG": "experimental",
+   "python": "rsa_meeg.experimental (ExperimentalWarning)",
+   "matlab": "rsa_meeg.experimental_distance_sum_fusion (warning rsa_meeg:experimental)"
+  }
+ ]
+}

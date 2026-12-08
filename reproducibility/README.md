@@ -1,3 +1,5 @@
+> **Superseded.** This folder holds the reproducibility files of the v2 manuscript and RSA-MEEG 0.2.0-v2, kept as a record. The files behind the current manuscript are in [v3/](v3/README.md); the current toolbox documentation is the root [README](../README.md).
+
 # V2 Manuscript Reproducibility & Numerical Figure Sources (`0.2.0-v2`)
 
 This directory contains the reproducible experiment scripts and numerical source data corresponding 1-to-1 with the V2 manuscript (*Representational similarity analysis of MEG and EEG data*, `RSA_MEEG_Manuscript_v2.docx` and `RSA_MEEG_Supplementary_v2.docx`).
