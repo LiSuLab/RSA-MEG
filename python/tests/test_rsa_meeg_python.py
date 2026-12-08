@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Unit tests for the Python `rsa_meeg` package (v0.2.0-v2)."""
+"""Unit tests of the Python `rsa_meeg` modules kept from 0.2 (sim, rdm, mapping, stats)."""
 
 import unittest
 import numpy as np
@@ -8,7 +8,7 @@ import rsa_meeg
 
 class TestRSAMEEGPython(unittest.TestCase):
     def test_version_and_64condition_hierarchy(self):
-        self.assertEqual(rsa_meeg.__version__, "0.2.0-v2")
+        self.assertEqual(rsa_meeg.__version__, "0.3.0")
         B, cov_true, rdm_true = rsa_meeg.sim.generate_beta_patterns(
             (0.6, (0.3, 16), (0.3, 16), (0.3, 16), (0.3, 16)),
             n_features=80,
