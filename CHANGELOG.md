@@ -18,6 +18,7 @@
 ### Changed
 - The 0.2.0-v2 `README.md` and `docs/*.md` moved to `docs/archive_v2/`, and `examples/demo_eeg_meg_spatial_rescue.m` to `examples/archive_v2/`, each marked superseded, and the demo test was removed from `tests/test_v2_new_features.m`. `reproducibility/README.md` (v2 scripts) is marked superseded.
 - Version 0.3.0 in `python/pyproject.toml` (now also requiring `scipy`), `rsa_meeg.__version__`, `rsa_meeg.version`, `setup_rsa_meeg`, the MATLAB file headers and `CITATION.cff`.
+- `NOTICE` names release 0.3.0; its pointer to the former `provenance/` files is removed.
 - Root `SHA256SUMS.txt` regenerated for the files of this release (every tracked file outside `reproducibility/v3/`).
 - Tested with Python 3.13.9, numpy 2.3.3, scipy 1.16.2 and MATLAB R2025b.
 
