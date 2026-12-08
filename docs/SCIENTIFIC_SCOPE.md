@@ -18,7 +18,7 @@ Every linear source estimate is a weighted sum of the true sources, described by
 - **Repetitions.** Cross-validated distances and the cross-validated ANOVA map pair different repetitions of each condition. The repetitions are independent recordings of the condition (for example separate runs or playbacks), at least two per condition. The source-space functions take a balanced design, one trial per condition and repetition.
 - **Conditions.** The Python sensor and ROI functions take 64 conditions, the design of the story data in the paper; the source-space functions and the MATLAB `rsa_meeg.sensor_rdms` take any number from 3.
 - **Missing epochs.** Sensor and ROI functions take a retained-epoch mask; each condition pair needs at least one pair of repetitions in which both conditions are present.
-- **Group size.** Sign-flip tests enumerate every sign pattern for up to 13 participants and use random patterns above that.
+- **Group size.** `signflip_test`, `cluster_test_windows` and `cluster_test_graph` enumerate every sign pattern for up to 13 participants and switch to random sign patterns above that. `signflip_cluster_test`, the one-sided exhaustive cluster-mass test of the simulation benchmark, always enumerates every sign pattern and takes up to 13 participants; it raises `ValueError` above that.
 
 ## MEG and EEG together
 

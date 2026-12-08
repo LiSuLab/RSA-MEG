@@ -10,6 +10,9 @@ import numpy as np
 from .v3core.real import stats_real as _sr
 from .v3core.simlib import stats as _ss
 
+# signflip_cluster_test enumerates all 2**N sign patterns; the v3 function takes N <= 13 (max_exact).
+SIGNFLIP_CLUSTER_MAX_N = 13
+
 
 def signflip_test(x):
     """One-sided (greater) sign-flip test of the group mean of x (one value per participant); exhaustive for up to
@@ -34,9 +37,19 @@ def estimation(x, alpha=0.05):
 
 
 def signflip_cluster_test(X, adjacency, alpha=0.05):
-    """One-sided exhaustive sign-flip cluster-mass test on a mesh (simulation benchmark; up to 13 participants).
-    X (n_participants, n_sources). Returns (significant-source mask, cluster p-values, observed max mass)."""
-    return _ss.signflip_cluster_test(np.asarray(X), adjacency, alpha=alpha)
+    """One-sided exhaustive sign-flip cluster-mass test on a mesh (simulation benchmark).
+    X (n_participants, n_sources) with n_participants <= 13: the test enumerates all 2**N sign patterns, and
+    ValueError is raised for more participants (cluster_test_graph switches to random sign patterns above 13).
+    Returns (significant-source mask, cluster p-values, observed max mass)."""
+    X = np.asarray(X)
+    if X.ndim != 2:
+        raise ValueError("X must have shape (n_participants, n_sources)")
+    if X.shape[0] > SIGNFLIP_CLUSTER_MAX_N:
+        raise ValueError(
+            f"signflip_cluster_test is the exhaustive cluster sign-flip test and supports N <= "
+            f"{SIGNFLIP_CLUSTER_MAX_N} participants (got N = {X.shape[0]}); cluster_test_graph (two-sided) "
+            f"switches to random sign patterns above {SIGNFLIP_CLUSTER_MAX_N}")
+    return _ss.signflip_cluster_test(X, adjacency, alpha=alpha)
 
 
 def maxstat_threshold(null_maxima, quantile=0.95):

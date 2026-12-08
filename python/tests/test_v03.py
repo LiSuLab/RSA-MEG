@@ -445,6 +445,20 @@ class TestInference(unittest.TestCase):
         self.assertTrue(sig[3:6].all())
         self.assertGreater(inference.estimation(X[:, 4])["d_z"], 1.0)
 
+    def test_signflip_cluster_test_supports_at_most_13_participants(self):
+        import scipy.sparse as sp
+        n = 12
+        adj = sp.diags([np.ones(n - 1), np.ones(n - 1)], [-1, 1]).tocsr()
+        X = np.random.default_rng(4).standard_normal((14, n))
+        X[:, 3:6] += 3.0
+        with self.assertRaisesRegex(ValueError, r"exhaustive cluster sign-flip test and supports N <= 13"):
+            inference.signflip_cluster_test(X, adj)
+        with self.assertRaises(ValueError):
+            inference.signflip_cluster_test(X[0], adj)
+        sig, pv, mm = inference.signflip_cluster_test(X[:13], adj)     # 13 participants: all 8192 sign patterns
+        self.assertEqual(sig.shape, (n,))
+        self.assertTrue(inference.cluster_test_graph(X, adj)["kind"].startswith("random"))   # the graph test switches
+
 
 class TestExperimental(unittest.TestCase):
     def test_every_helper_warns(self):

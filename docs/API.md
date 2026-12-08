@@ -56,10 +56,10 @@ Command line: `python -m rsa_meeg.defaults [--json | --write-docs DOCS_DIR]`.
 
 | Function | Test |
 |---|---|
-| `signflip_test(x)` | one-sided exact sign-flip test of the group mean (exhaustive up to 13 participants) |
+| `signflip_test(x)` | one-sided sign-flip test of the group mean (every sign pattern up to 13 participants, random sign patterns above) |
 | `cluster_test_windows(X, p_thresh=0.05)` | two-sided sign-flip cluster-mass test over time windows, X (participants, windows) |
 | `cluster_test_graph(X, adjacency, p_thresh=0.05)` | two-sided sign-flip cluster-mass test on a graph or on graph x windows |
-| `signflip_cluster_test(X, adjacency, alpha=0.05)` | one-sided exhaustive sign-flip cluster-mass test on a mesh |
+| `signflip_cluster_test(X, adjacency, alpha=0.05)` | one-sided exhaustive sign-flip cluster-mass test on a mesh; up to 13 participants, `ValueError` above |
 | `estimation(x, alpha=0.05)` | mean with t-based confidence interval, d_z with noncentral-t interval |
 | `maxstat_threshold(null_maxima, quantile=0.95)` | max-statistic threshold from the group-map maxima of null groups |
 | `score_clusters(group_map, significant, adjacency, truth_mask)` | `(outcome, n_true, n_false)`, outcome in `none`, `only_true`, `true_plus_false`, `only_false` |

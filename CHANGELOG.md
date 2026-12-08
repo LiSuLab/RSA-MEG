@@ -9,7 +9,7 @@
   - Crossnobis inside source-space searchlights: diagonal normalisation (M2d); full normalisation is refused there.
   - Sensor and ROI tests: crossnobis with full normalisation, with the correlation distance reported alongside.
 - `python/rsa_meeg/v3core/`: the analysis functions of the paper (`simlib/methods.py`, `simlib/stats.py`, `simlib/geometry.py`, `real/rsa_core.py`, `real/stats_real.py`), byte-identical to the files that were run and to `reproducibility/v3/`, with `MANIFEST_v3core.json` (size, md5, sha256) and `rsa_meeg.integrity.verify_v3core`.
-- Python interface over these functions: `rsa_meeg.source` (searchlight RSA, U1, U3), `rsa_meeg.sensor` (sensor and ROI RDMs, model comparison), `rsa_meeg.inference` (sign-flip and cluster-mass tests, max-statistic thresholds, benchmark scoring).
+- Python interface over these functions: `rsa_meeg.source` (searchlight RSA, U1, U3), `rsa_meeg.sensor` (sensor and ROI RDMs, model comparison), `rsa_meeg.inference` (sign-flip and cluster-mass tests, max-statistic thresholds, benchmark scoring). `inference.signflip_cluster_test`, the exhaustive cluster sign-flip test, takes up to 13 participants and raises `ValueError` above that.
 - `rsa_meeg.experimental`: MEG+EEG joint readout and distance-sum fusion, flagged experimental (`ExperimentalWarning`; MATLAB warning `rsa_meeg:experimental`).
 - MATLAB: `rsa_meeg.version`, `rsa_meeg.defaults`, `rsa_meeg.defaults_table`, `rsa_meeg.source_method`, `rsa_meeg.source_searchlight`, `rsa_meeg.sensor_rdms`, `rsa_meeg.experimental_distance_sum_fusion`.
 - Tests: `python/tests/test_v03.py`, `tests/test_v03_defaults.m`, and the cross-language TEST fixture `python/tests/fixtures/v03_cross_language.json` (generator `python/tests/v03_fixture.py`).
