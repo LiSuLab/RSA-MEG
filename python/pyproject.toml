@@ -4,15 +4,19 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "rsa-meeg"
-version = "0.2.0"
-description = "RSA-MEEG Python and MATLAB Toolbox for M/EEG Representational Similarity Analysis (v0.2.0-v2)"
+version = "0.3.0"
+description = "RSA-MEEG: representational similarity analysis of MEG and EEG data, with the recommended settings as defaults"
 readme = "../README.md"
 license = {text = "LGPL-3.0-only"}
 requires-python = ">=3.9"
 dependencies = [
     "numpy>=1.20",
+    "scipy>=1.7",
 ]
 
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["rsa_meeg*"]
+
+[tool.setuptools.package-data]
+"rsa_meeg.v3core" = ["MANIFEST_v3core.json"]
