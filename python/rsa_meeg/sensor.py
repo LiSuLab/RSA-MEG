@@ -61,6 +61,10 @@ def sensor_rdms(X, mask, windows, *, normalisation: str = _defaults.SENSOR_ROI_N
                 also_correlation: bool = True) -> Dict[str, object]:
     """Time-resolved RDMs of one participant for one sensor type or ROI.
 
+    Takes 64 conditions only: X of shape (64, n_repetitions, n_channels, n_samples), the design of the story data the
+    v3 functions were written for. For other numbers of conditions use the MATLAB rsa_meeg.sensor_rdms, which accepts
+    3 or more.
+
     normalisation: 'full' (default; crossnobis on Ledoit-Wolf whitened data). The correlation distance between
     condition-mean patterns (channels x samples of each window, not whitened) is returned alongside by default.
 

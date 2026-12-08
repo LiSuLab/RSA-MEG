@@ -47,7 +47,7 @@ Command line: `python -m rsa_meeg.defaults [--json | --write-docs DOCS_DIR]`.
 | Function | Returns |
 |---|---|
 | `make_windows(n_samples, width, step, start=0)` | list of windows |
-| `sensor_rdms(X, mask, windows, *, normalisation="full", also_correlation=True)` | dict: `crossnobis` (windows x pairs), `correlation` (windows x pairs), `lw_shrinkage`, `crossnobis_min_fold_pairs`, `normalisation` |
+| `sensor_rdms(X, mask, windows, *, normalisation="full", also_correlation=True)` | dict: `crossnobis` (windows x pairs), `correlation` (windows x pairs), `lw_shrinkage`, `crossnobis_min_fold_pairs`, `normalisation`. Takes 64 conditions only (`X` of shape (64, repetitions, channels, samples)); for other numbers of conditions use the MATLAB `rsa_meeg.sensor_rdms`, which takes 3 or more |
 | `whiten(X, mask)` | (whitened `X`, whitening matrix, Ledoit-Wolf shrinkage) |
 | `compare_models(rdms, models, covariates=(), rank=True)` | dict model name -> partial Spearman correlation per window (`rank=False`: partial Pearson) |
 | `sensor_crossnobis_rho(z, model_rdm)` | dict: `rho`, `lw_shrinkage`; whole-array crossnobis RSA on whitened data (channels, repetitions, conditions), any number of conditions |

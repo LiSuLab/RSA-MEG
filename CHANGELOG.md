@@ -13,7 +13,7 @@
 - `rsa_meeg.experimental`: MEG+EEG joint readout and distance-sum fusion, flagged experimental (`ExperimentalWarning`; MATLAB warning `rsa_meeg:experimental`).
 - MATLAB: `rsa_meeg.version`, `rsa_meeg.defaults`, `rsa_meeg.defaults_table`, `rsa_meeg.source_method`, `rsa_meeg.source_searchlight`, `rsa_meeg.sensor_rdms`, `rsa_meeg.experimental_distance_sum_fusion`.
 - Tests: `python/tests/test_v03.py`, `tests/test_v03_defaults.m`, and the cross-language TEST fixture `python/tests/fixtures/v03_cross_language.json` (generator `python/tests/v03_fixture.py`).
-- Documentation: `docs/DEFAULTS.md`, and new `README.md`, `docs/API.md`, `docs/METHODS.md`, `docs/VALIDATION.md`, `docs/SCIENTIFIC_SCOPE.md`, `docs/REFERENCES.md`.
+- Documentation: `docs/DEFAULTS.md` (with the evidence for each default and design guidance on the searchlight radius and the number of repetitions), and new `README.md`, `docs/API.md`, `docs/METHODS.md`, `docs/VALIDATION.md`, `docs/SCIENTIFIC_SCOPE.md`, `docs/REFERENCES.md`.
 
 ### Changed
 - The 0.2.0-v2 `README.md` and `docs/*.md` moved to `docs/archive_v2/`, and `examples/demo_eeg_meg_spatial_rescue.m` to `examples/archive_v2/`, each marked superseded, and the demo test was removed from `tests/test_v2_new_features.m`. `reproducibility/README.md` (v2 scripts) is marked superseded.

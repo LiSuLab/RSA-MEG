@@ -12,6 +12,14 @@ The recommended settings of the accompanying paper are the defaults of this tool
 | MEG+EEG joint readout and fusion | experimental | experimental | rsa_meeg.experimental (ExperimentalWarning) | rsa_meeg.experimental_distance_sum_fusion (warning rsa_meeg:experimental) |
 <!-- END GENERATED TABLE -->
 
+## Evidence for the defaults
+
+- **MEG source-space searchlight, correlation RSA (M1):** the paper's Q1 benchmark (Fig 2; pooled clean and true counts).
+- **EEG source-space searchlight, crossnobis with diagonal normalisation (M2d):** Experiment A of the paper, under the rule fixed before its readout; decision files under the analysis root: `sim/q2mod/results/predictions.json` (key `eeg_default`, md5 `4472132448c1de0f280638a08daf48ff`) and `sim/q2mod/results/addendum1_eval.json` (key `m1_eeg_default`, md5 `0b6fe1dc0b05d5cb3540145185b5f2c7`).
+- **Neighbourhood ANOVA map (U3) as companion map, MEG and EEG:** the paper's Q1 benchmark (pooled clean true counts).
+- **Diagonal normalisation of crossnobis in source-space searchlights:** the paper, Fig 6.
+- **Sensor and ROI tests, crossnobis with full normalisation and the correlation distance:** the paper, Discussion.
+
 ## Method names
 
 The same names are used in the code, the documentation and the paper.
@@ -58,6 +66,11 @@ PYTHONPATH=python python -m rsa_meeg.defaults --write-docs docs    # docs/defaul
 python -m unittest discover -s python/tests -t python/tests
 matlab -batch "results = run_tests;"
 ```
+
+## Design guidance
+
+- **Searchlight radius.** The radius is set by the user: `radius_mm` of `rsa_meeg.source.make_searchlight` in Python, the neighbourhoods passed to `rsa_meeg.source_searchlight` in MATLAB. Match it to the point spread of the inverse operator that produced the source estimates. The benchmark value used in the paper is 20 mm (the paper, Fig 6).
+- **Repetitions.** More repetitions per condition is the first design lever (the paper, Fig 6).
 
 ## Sensor and ROI tests
 

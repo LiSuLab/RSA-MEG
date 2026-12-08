@@ -17,12 +17,17 @@ Version 0.3.0 adds three things to the 0.2 toolbox:
 | Analysis | Default |
 |---|---|
 | Source-space searchlight, MEG | correlation RSA (M1), with the neighbourhood ANOVA map (U3) as a model-free companion map |
-| Source-space searchlight, EEG | crossnobis with diagonal normalisation (M2d); correlation RSA (M1) with `method="M1"`; see [docs/DEFAULTS.md](docs/DEFAULTS.md) |
+| Source-space searchlight, EEG | crossnobis with diagonal normalisation (M2d), with the neighbourhood ANOVA map (U3) as a model-free companion map; correlation RSA (M1) with `method="M1"`; see [docs/DEFAULTS.md](docs/DEFAULTS.md) |
 | Crossnobis inside source-space searchlights | diagonal normalisation (M2d) |
 | Sensor and ROI tests | crossnobis with full normalisation, with the correlation distance reported alongside |
 | MEG+EEG joint readout and fusion | experimental helpers (`rsa_meeg.experimental`) |
 
-The full table, with the Python and MATLAB parameter of each setting, is [docs/DEFAULTS.md](docs/DEFAULTS.md). Print it from the code with `python -m rsa_meeg.defaults` (or `--json`), or in MATLAB with `struct2table(rsa_meeg.defaults_table)`.
+The full table, with the Python and MATLAB parameter of each setting and the evidence for each default, is [docs/DEFAULTS.md](docs/DEFAULTS.md). Print it from the code with `python -m rsa_meeg.defaults` (or `--json`), or in MATLAB with `struct2table(rsa_meeg.defaults_table)`.
+
+## Design guidance
+
+- **Searchlight radius.** The radius is set by the user (`radius_mm` in Python; the neighbourhoods in MATLAB). Match it to the point spread of the inverse operator that produced the source estimates. The benchmark value used in the paper is 20 mm (the paper, Fig 6).
+- **Repetitions.** More repetitions per condition is the first design lever (the paper, Fig 6).
 
 ## Quick start: Python
 
@@ -39,14 +44,14 @@ Source-space searchlight RSA of one participant (single-trial source estimates `
 import rsa_meeg
 from rsa_meeg import source
 
-sl = source.make_searchlight(geodesic_distances_mm, radius_mm=20)   # sparse source x source distances
+sl = source.make_searchlight(geodesic_distances_mm, radius_mm=20)   # 20 mm: the benchmark value of the paper
 out = source.searchlight_rsa(Y, sl, model_rdm, modality="meg")      # correlation RSA (M1)
 rho_map, u3_map = out["map"], out["companion"]                      # M1 map and neighbourhood ANOVA map (U3)
 
 out_eeg = source.searchlight_rsa(Y_eeg, sl_eeg, model_rdm, modality="eeg", method="M2d")
 ```
 
-Sensor or ROI RDMs over time windows (epochs `X`, shape 64 conditions x repetitions x channels x samples):
+Sensor or ROI RDMs over time windows (epochs `X`, shape 64 conditions x repetitions x channels x samples; the Python `sensor_rdms` takes 64 conditions only, and the MATLAB `rsa_meeg.sensor_rdms` takes 3 or more):
 
 ```python
 from rsa_meeg import sensor, inference
