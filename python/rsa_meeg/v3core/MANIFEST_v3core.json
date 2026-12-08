@@ -1,12 +1,13 @@
 {
- "description": "Byte-identical v3 analysis modules included in rsa_meeg 0.3.0. Each file equals the repository copy under reproducibility/v3/ and the original that produced the v3 results (md5 also listed in reproducibility/v3/STAGING_MANIFEST.json). rsa_meeg.integrity.verify_v3core() re-checks the md5 and sha256.",
+ "description": "Byte-identical v3 analysis modules included in rsa_meeg 0.3.0. Each file equals the repository copy under reproducibility/v3/ and the original that produced the v3 results (md5 also listed in reproducibility/v3/STAGING_MANIFEST.json). rsa_meeg.integrity.verify_v3core() re-checks the md5 and sha256. original_on_analysis_machine is relative to the analysis root.",
+ "analysis_root": "analysis root (revision_20261204_v3)",
  "rsa_meeg_version": "0.3.0",
  "n_files": 5,
  "files": [
   {
    "package_path": "python/rsa_meeg/v3core/simlib/methods.py",
    "repository_copy": "reproducibility/v3/sim/code/simlib/methods.py",
-   "original_on_analysis_machine": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/code/simlib/methods.py",
+   "original_on_analysis_machine": "sim/code/simlib/methods.py",
    "size_bytes": 11193,
    "md5": "85b05b76bf03c0b97fb02904fa756937",
    "sha256": "5849c88418af9e0f27051c10dbc6e694bb7dd5ecf8f6b17d4253776b62bd6990"
@@ -14,7 +15,7 @@
   {
    "package_path": "python/rsa_meeg/v3core/simlib/stats.py",
    "repository_copy": "reproducibility/v3/sim/code/simlib/stats.py",
-   "original_on_analysis_machine": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/code/simlib/stats.py",
+   "original_on_analysis_machine": "sim/code/simlib/stats.py",
    "size_bytes": 3970,
    "md5": "755aae524128a2ed6960d58988b8b87c",
    "sha256": "a215aebdf6ad7fa94c5a00d868f00beb2576828ab5f33df6fe954685a8a7abd0"
@@ -22,7 +23,7 @@
   {
    "package_path": "python/rsa_meeg/v3core/simlib/geometry.py",
    "repository_copy": "reproducibility/v3/sim/code/simlib/geometry.py",
-   "original_on_analysis_machine": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/sim/code/simlib/geometry.py",
+   "original_on_analysis_machine": "sim/code/simlib/geometry.py",
    "size_bytes": 2589,
    "md5": "d6fa1492e4aba8f125c48dcadbadeec4",
    "sha256": "2119bec8aea082ed16a179441869c68e133bc64576f0c45795dbd8f4ac50fda1"
@@ -30,7 +31,7 @@
   {
    "package_path": "python/rsa_meeg/v3core/real/rsa_core.py",
    "repository_copy": "reproducibility/v3/real/code/rsa_core.py",
-   "original_on_analysis_machine": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/code/rsa_core.py",
+   "original_on_analysis_machine": "real/code/rsa_core.py",
    "size_bytes": 12116,
    "md5": "e193ed4ad15f2086153ae3098a60cc9d",
    "sha256": "681cdfcc641babe235ff06198bba31db3b264bf7dbb540c93d011bf8bff521ea"
@@ -38,7 +39,7 @@
   {
    "package_path": "python/rsa_meeg/v3core/real/stats_real.py",
    "repository_copy": "reproducibility/v3/real/code/stats_real.py",
-   "original_on_analysis_machine": "/Users/mickey/Documents/Codex/rsa-soto-2026-10-03/revision_20261204_v3/real/code/stats_real.py",
+   "original_on_analysis_machine": "real/code/stats_real.py",
    "size_bytes": 13657,
    "md5": "f66d62ff0ae1321855430f4cea7a1f09",
    "sha256": "2871b546530afe80457812b530f031c26c49c9fde14a53163168ac6df62e47ae"
