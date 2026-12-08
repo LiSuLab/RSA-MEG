@@ -18,6 +18,7 @@ python -m unittest discover -s python/tests -t python/tests -v
 
 `python/tests/test_v03.py` covers the 0.3 interface:
 
+- **Shipped EEG default.** A test pins the released value `M2d` of the EEG constant, the decision of Experiment A, and checks that an EEG searchlight without `method` uses it.
 - **Defaults.** Each EEG value (`pending`, `M1`, `M2d`, `undetermined`, `tie`) gives the documented method or `EEGMethodRequired`; full normalisation and unknown methods are refused in source space; the generated table equals `docs/defaults_table.json` and the block in `docs/DEFAULTS.md`; the MATLAB constants equal the Python constants; the EEG default is one line, and changing that line in a copy of the package switches the EEG default in a fresh interpreter.
 - **Source-space searchlights.** The interface output equals direct calls of the analysis functions bit for bit; U1, U3, M1 and M2d equal explicit loop implementations of their definitions on TEST data without ties; inputs with the wrong shape, too few repetitions or non-finite values are refused.
 - **Sensor and ROI RDMs.** The interface output equals direct calls of the analysis functions; crossnobis and correlation distances equal explicit loops over repetition pairs, with masked epochs; crossnobis on noise alone is centred on zero; `compare_models` equals partial Spearman computed with `scipy`.
@@ -32,7 +33,7 @@ python -m unittest discover -s python/tests -t python/tests -v
 results = run_tests;
 ```
 
-`tests/test_v03_defaults.m` checks the MATLAB defaults, the error identifiers of `rsa_meeg.source_method`, the one-line EEG switch, the equality of `rsa_meeg.defaults_table` with `docs/defaults_table.json`, and the experimental warning. It regenerates the TEST data of the cross-language fixture with the same integer generator and compares `rsa_meeg.source_searchlight` (U1, U3, M1, M2d) and `rsa_meeg.sensor_rdms` (crossnobis, correlation, Ledoit-Wolf shrinkage) with the Python output, within tolerances stated in the test. The other files in `tests/` cover the 0.2 MATLAB functions.
+`tests/test_v03_defaults.m` checks the MATLAB defaults, the released EEG value `M2d` (an EEG `rsa_meeg.source_searchlight` call without `'Method'` equals the explicit `'Method','M2d'` call), the error identifiers of `rsa_meeg.source_method`, the one-line EEG switch, the equality of `rsa_meeg.defaults_table` with `docs/defaults_table.json`, and the experimental warning. It regenerates the TEST data of the cross-language fixture with the same integer generator and compares `rsa_meeg.source_searchlight` (U1, U3, M1, M2d) and `rsa_meeg.sensor_rdms` (crossnobis, correlation, Ledoit-Wolf shrinkage) with the Python output, within tolerances stated in the test. The other files in `tests/` cover the 0.2 MATLAB functions.
 
 ## TEST data
 

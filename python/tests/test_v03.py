@@ -86,6 +86,14 @@ class TestDefaults(unittest.TestCase):
         self.assertEqual(defaults.METHOD_NAMES["U1"], "cross-validated ANOVA map")
         self.assertEqual(defaults.METHOD_NAMES["U2"], "encoding model")
 
+    def test_shipped_eeg_default_is_m2d(self):
+        self.assertEqual(
+            defaults.EEG_EXPERIMENT_A_OUTCOME, "M2d",
+            "pins the released Experiment A decision (EEG source-space default M2d); decision files "
+            "predictions.json md5 4472132448c1de0f280638a08daf48ff and addendum1_eval.json md5 "
+            "0b6fe1dc0b05d5cb3540145185b5f2c7")
+        self.assertEqual(defaults.resolve_source_method("eeg", None), "M2d")
+
     def test_eeg_outcomes(self):
         self.assertIn(defaults.EEG_EXPERIMENT_A_OUTCOME, defaults.EEG_OUTCOMES)
         for o, want in (("M1", "M1"), ("M2d", "M2d"), ("pending", None), ("undetermined", None), ("tie", None)):

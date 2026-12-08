@@ -177,6 +177,24 @@ end
 verifyError(testCase, @() rsa_meeg.source_searchlight(Y(:, 1, :), nb, model, 'Modality', 'meg'), 'rsa_meeg:source:Data');
 end
 
+function test_shipped_eeg_default_end_to_end(testCase)
+% Pins the released Experiment A decision and runs an EEG source searchlight without 'Method' under it.
+d = rsa_meeg.defaults;
+verifyEqual(testCase, d.eeg_experiment_a_outcome, 'M2d', ['pins the released Experiment A decision ' ...
+    '(EEG source-space default M2d); decision files predictions.json md5 4472132448c1de0f280638a08daf48ff ' ...
+    'and addendum1_eval.json md5 0b6fe1dc0b05d5cb3540145185b5f2c7']);
+[Y, model, nb] = source_data(testCase.TestData.fx);
+a = rsa_meeg.source_searchlight(Y, nb, model, 'Modality', 'eeg');
+b = rsa_meeg.source_searchlight(Y, nb, model, 'Modality', 'eeg', 'Method', 'M2d');
+c = rsa_meeg.source_searchlight(Y, nb, model, 'Modality', 'eeg', 'Method', 'M1');
+verifyEqual(testCase, a.method, 'M2d');
+verifyEqual(testCase, a.map, b.map);
+verifyEqual(testCase, a.companion, b.companion);
+verifyEqual(testCase, a.map, testCase.TestData.fx.source.expected.M2d(:), 'AbsTol', 1e-5);
+verifyEqual(testCase, c.method, 'M1');
+verifyGreaterThan(testCase, max(abs(a.map - c.map)), 1e-3);
+end
+
 function test_sensor_rdms_match_python(testCase)
 [X, mask, wins] = sensor_data(testCase.TestData.fx);
 e = testCase.TestData.fx.sensor.expected;
