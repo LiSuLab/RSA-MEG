@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.3.0 — 2026-12-08
+
+### Added
+- `rsa_meeg.defaults` (Python) and `rsa_meeg.defaults` (MATLAB): the recommended settings of the accompanying paper as the toolbox defaults. The table of recommended settings (`docs/DEFAULTS.md`, `docs/defaults_table.json`, `rsa_meeg.defaults_table` in MATLAB) is generated from these constants.
+  - MEG source-space searchlight: correlation RSA (M1); companion map: neighbourhood ANOVA map (U3).
+  - EEG source-space searchlight: one constant, `EEG_EXPERIMENT_A_OUTCOME` (MATLAB `d.eeg_experiment_a_outcome`), set from Experiment A of the paper's benchmark. For `pending`, `undetermined` and `tie`, EEG searchlights take an explicit `method` (`M1` or `M2d`).
+  - Crossnobis inside source-space searchlights: diagonal normalisation (M2d); full normalisation is refused there.
+  - Sensor and ROI tests: crossnobis with full normalisation, with the correlation distance reported alongside.
+- `python/rsa_meeg/v3core/`: the analysis functions of the paper (`simlib/methods.py`, `simlib/stats.py`, `simlib/geometry.py`, `real/rsa_core.py`, `real/stats_real.py`), byte-identical to the files that were run and to `reproducibility/v3/`, with `MANIFEST_v3core.json` (size, md5, sha256) and `rsa_meeg.integrity.verify_v3core`.
+- Python interface over these functions: `rsa_meeg.source` (searchlight RSA, U1, U3), `rsa_meeg.sensor` (sensor and ROI RDMs, model comparison), `rsa_meeg.inference` (sign-flip and cluster-mass tests, max-statistic thresholds, benchmark scoring).
+- `rsa_meeg.experimental`: MEG+EEG joint readout and distance-sum fusion, flagged experimental (`ExperimentalWarning`; MATLAB warning `rsa_meeg:experimental`).
+- MATLAB: `rsa_meeg.version`, `rsa_meeg.defaults`, `rsa_meeg.defaults_table`, `rsa_meeg.source_method`, `rsa_meeg.source_searchlight`, `rsa_meeg.sensor_rdms`, `rsa_meeg.experimental_distance_sum_fusion`.
+- Tests: `python/tests/test_v03.py`, `tests/test_v03_defaults.m`, and the cross-language TEST fixture `python/tests/fixtures/v03_cross_language.json` (generator `python/tests/v03_fixture.py`).
+- Documentation: `docs/DEFAULTS.md`, and new `README.md`, `docs/API.md`, `docs/METHODS.md`, `docs/VALIDATION.md`, `docs/SCIENTIFIC_SCOPE.md`, `docs/REFERENCES.md`.
+
+### Changed
+- The 0.2.0-v2 `README.md` and `docs/*.md` moved to `docs/archive_v2/`, and `examples/demo_eeg_meg_spatial_rescue.m` to `examples/archive_v2/`, each marked superseded, and the demo test was removed from `tests/test_v2_new_features.m`. `reproducibility/README.md` (v2 scripts) is marked superseded.
+- Version 0.3.0 in `python/pyproject.toml` (now also requiring `scipy`), `rsa_meeg.__version__`, `rsa_meeg.version`, `setup_rsa_meeg`, the MATLAB file headers and `CITATION.cff`.
+- Root `SHA256SUMS.txt` regenerated for the files of this release (every tracked file outside `reproducibility/v3/`).
+- Tested with Python 3.13.9, numpy 2.3.3, scipy 1.16.2 and MATLAB R2025b.
+
 ## reproducibility/v3 — 2026-12-07
 
 ### Added

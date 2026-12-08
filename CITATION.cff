@@ -8,8 +8,8 @@ authors:
   - name: "Chengxuan Li"
   - name: "Andrew Thwaites"
   - name: "Li Su"
-version: "0.2.0-v2"
-date-released: "2026-11-10"
+version: "0.3.0"
+date-released: "2026-12-08"
 repository-code: "https://github.com/LiSuLab/RSA-MEG/tree/rsa-meeg"
 license: LGPL-3.0-only
-abstract: "Open-source MATLAB (+rsa_meeg and +rsa/+sim, +rdm, +mapping, +stats) and Python (rsa_meeg) toolbox for millisecond sensor- and source-space M/EEG representational similarity analysis, 30-scale cortical geodesic Perlin spatial frequency simulation, Ledoit-Wolf shrinkage-whitened crossnobis searchlights, three-tier zero-tie continuous speech RDM parameterization, analytical partial rank regression, and sign-flip cluster permutation inference."
+abstract: "MATLAB and Python toolbox for representational similarity analysis of MEG and EEG data in source space and at the sensors. Version 0.3.0 makes the recommended settings of the accompanying paper the defaults (source-space searchlights: correlation RSA with the neighbourhood ANOVA map as companion, crossnobis with diagonal normalisation; sensor and ROI tests: crossnobis with full normalisation and the correlation distance), includes the analysis functions of the paper byte for byte under a documented interface, and provides sign-flip and cluster-mass group inference."
