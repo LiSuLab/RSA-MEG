@@ -25,7 +25,7 @@
   {
    "id": "analysis_host",
    "variable": "RSA_MEEG_HOST",
-   "replaces": "ssh login of the analysis machine"
+   "replaces": "ssh login or host name of the analysis machine"
   },
   {
    "id": "matlab_binary",
@@ -33,8 +33,8 @@
    "replaces": "absolute path of the MATLAB binary (shell scripts: ${MATLAB:-matlab}; elsewhere: matlab)"
   }
  ],
- "n_files": 326,
- "total_bytes": 14056028,
+ "n_files": 328,
+ "total_bytes": 14075727,
  "files": [
   {
    "path": "experiments/exp_A_B/build_q2cache.py",
@@ -640,9 +640,9 @@
    "path": "figures/python_n14/COPIES.json",
    "origin": "analysis",
    "source": "figures/v4/code_m14/COPIES.json",
-   "source_md5": "21bec4897eea46d3ca19da6898064e82",
-   "md5": "21bec4897eea46d3ca19da6898064e82",
-   "bytes": 23378,
+   "source_md5": "c02cde99d8bf0cb02d815716ded37a32",
+   "md5": "c02cde99d8bf0cb02d815716ded37a32",
+   "bytes": 23388,
    "substitutions": {}
   },
   {
@@ -741,18 +741,18 @@
    "path": "figures/python_n14/figS1_m14.py",
    "origin": "analysis",
    "source": "figures/v4/code_m14/figS1_m14.py",
-   "source_md5": "c9c0fc2266442bf9bd08fe14b65e6109",
-   "md5": "c9c0fc2266442bf9bd08fe14b65e6109",
-   "bytes": 5791,
+   "source_md5": "b2565bac1cd033af5200866a71fdcc14",
+   "md5": "b2565bac1cd033af5200866a71fdcc14",
+   "bytes": 5801,
    "substitutions": {}
   },
   {
    "path": "figures/python_n14/make_m14_copies.py",
    "origin": "analysis",
    "source": "figures/v4/code_m14/make_m14_copies.py",
-   "source_md5": "59be9cf5e2128bac24cd8ce839e1213d",
-   "md5": "59be9cf5e2128bac24cd8ce839e1213d",
-   "bytes": 22288,
+   "source_md5": "681b4eb03a1bc89f266561f1f064d76e",
+   "md5": "681b4eb03a1bc89f266561f1f064d76e",
+   "bytes": 22340,
    "substitutions": {}
   },
   {
@@ -2848,9 +2848,9 @@
    "path": "numbers/code/v4_numbers.py",
    "origin": "numbers",
    "source": "v4/local_integrity/code/v4_numbers.py",
-   "source_md5": "6bba19b67f15c954e33054ba49400e0e",
-   "md5": "57f9c964e9ddbfb66df9d3a5ecfc0113",
-   "bytes": 165034,
+   "source_md5": "5b8b0a40f41e5e00b45cc358d71cf71c",
+   "md5": "3ec776236cc06b64a3ed48d38a2a194f",
+   "bytes": 165882,
    "substitutions": {
     "check_dir": 1
    }
@@ -2859,9 +2859,9 @@
    "path": "numbers/code/v4common.py",
    "origin": "numbers",
    "source": "v4/local_integrity/code/v4common.py",
-   "source_md5": "d302a82ed1d819ee4c69ce0b419b8b30",
-   "md5": "d302a82ed1d819ee4c69ce0b419b8b30",
-   "bytes": 41066,
+   "source_md5": "59dc61355445325c4cbc91357c557db5",
+   "md5": "59dc61355445325c4cbc91357c557db5",
+   "bytes": 41795,
    "substitutions": {}
   },
   {
@@ -2886,9 +2886,9 @@
    "path": "numbers/code/r5_spec_v4.json",
    "origin": "numbers",
    "source": "v4/local_integrity/code/r5_spec_v4.json",
-   "source_md5": "cc0c978a51c40198d20ed2d3683184e4",
-   "md5": "cc0c978a51c40198d20ed2d3683184e4",
-   "bytes": 4213066,
+   "source_md5": "f78160c18697a5b1d148e34cc82fef58",
+   "md5": "f78160c18697a5b1d148e34cc82fef58",
+   "bytes": 4214926,
    "substitutions": {}
   },
   {
@@ -2969,6 +2969,15 @@
    "substitutions": {}
   },
   {
+   "path": "numbers/code/derive_r5/add_r5_keys_batch3.py",
+   "origin": "numbers",
+   "source": "v4/local_integrity/code/derive_r5/add_r5_keys_batch3.py",
+   "source_md5": "deadc14f810fccc4c600708a78e050d6",
+   "md5": "deadc14f810fccc4c600708a78e050d6",
+   "bytes": 4449,
+   "substitutions": {}
+  },
+  {
    "path": "numbers/code/derive_r5/add_r5_keys_cgrp4.py",
    "origin": "numbers",
    "source": "v4/local_integrity/code/derive_r5/add_r5_keys_cgrp4.py",
@@ -3028,9 +3037,9 @@
    "path": "numbers/code/derive_r5/test_rederive_r5.py",
    "origin": "numbers",
    "source": "v4/local_integrity/code/derive_r5/test_rederive_r5.py",
-   "source_md5": "a096c1975f700fc8e51a87dbdede519d",
-   "md5": "a096c1975f700fc8e51a87dbdede519d",
-   "bytes": 4798,
+   "source_md5": "ba559151f038e867bab00100e6038a6e",
+   "md5": "ba559151f038e867bab00100e6038a6e",
+   "bytes": 5809,
    "substitutions": {}
   },
   {
@@ -3066,10 +3075,10 @@
    "path": "numbers/registry.json.gz",
    "origin": "numbers",
    "source": "v4/local_integrity/numbers_registry_v4.json",
-   "source_md5": "7442fc0bbcedd8fdd2d114c254832e19",
-   "uncompressed_md5": "5fb92683371857a80df8e77b77b4c7c9",
-   "md5": "a8800bcd6d02e19ac41abbcc41d55c14",
-   "bytes": 1528765,
+   "source_md5": "43cc45e2e7a452b863b223af14eb7639",
+   "uncompressed_md5": "d0c481914df8a104ee7490773f995dac",
+   "md5": "8f07dd7d48ef1028f920c017e20901d7",
+   "bytes": 1528988,
    "substitutions": {
     "numbers_root": 140,
     "check_dir": 48
@@ -3092,17 +3101,17 @@
    "path": "numbers/key_map.json",
    "origin": "numbers",
    "source": "v4/local_integrity/R5_KEY_MAP.json",
-   "source_md5": "a2b22571fcfb7e07262bff1fceed17e7",
-   "md5": "a2b22571fcfb7e07262bff1fceed17e7",
-   "bytes": 1599122,
+   "source_md5": "55bacad679c14e76482f1061a6cef1d8",
+   "md5": "55bacad679c14e76482f1061a6cef1d8",
+   "bytes": 1599994,
    "substitutions": {}
   },
   {
    "path": "numbers/registry_pin.json",
    "origin": "numbers",
    "source": "v4/local_integrity/registry_pin_v4.json",
-   "source_md5": "0866463ba26c0a0234cc547be357ddd7",
-   "md5": "0866463ba26c0a0234cc547be357ddd7",
+   "source_md5": "38bcf1df262822121e92ec64acd1f52c",
+   "md5": "38bcf1df262822121e92ec64acd1f52c",
    "bytes": 438,
    "substitutions": {}
   },
@@ -3133,6 +3142,17 @@
    "bytes": 15372,
    "substitutions": {
     "numbers_root": 1
+   }
+  },
+  {
+   "path": "figures/final_figures_manifest.json",
+   "origin": "numbers",
+   "source": "v4/results_remote/v4/mirror_m14/figures/v4/MIRROR_FINAL_FIGS_m14.json",
+   "source_md5": "52bb1f9bdd1beb97f8b31c60ff68a0fd",
+   "md5": "8c1945333c0f9ed368595881029f6f2a",
+   "bytes": 9635,
+   "substitutions": {
+    "analysis_host": 1
    }
   }
  ]

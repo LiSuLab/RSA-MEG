@@ -415,11 +415,11 @@
   "figures/v4/code_m14/figS1_m14.py": {
    "source": "figures/code/figS1.py",
    "source_md5": "7193bf2c8dcf30e8bdcea4aa53bb2f4a",
-   "copy_md5": "c9c0fc2266442bf9bd08fe14b65e6109",
+   "copy_md5": "b2565bac1cd033af5200866a71fdcc14",
    "substitutions": [
     {
      "old": "return f\"v2 model {k[len('V2_M'):]}\"",
-     "new": "return {\"1\": \"loudness model\", \"2\": \"centroid model\", \"3\": \"manner model\"}[k[len('V2_M'):]]",
+     "new": "return {\"1\": \"loudness model\", \"2\": \"centroid model\", \"3\": \"manner-prototype model\"}[k[len('V2_M'):]]",
      "count": 1
     },
     {

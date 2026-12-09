@@ -2175,7 +2175,9 @@ CHK_REAL_DIR = M / "checkers_local" / "CHK-REAL"   # local copies of CHK-REAL's 
 # ------------------------------------------------------------------------------------------- layer: R5 (spec data)
 R5_SPEC = Path(__file__).resolve().parent / "r5_spec_v4.json"
 R5_LAYERS = ("real_r5",)
-R5_FIELDS = R4_FIELDS | {"role", "replaces"}
+R5_FIELDS = R4_FIELDS | {"role", "replaces", "p_sided"}
+# 'p_sided' (coordinator 2026-12-09): {"sided": "one" | "two", "source": <where the test's sidedness was read>} for an
+# R5 p value whose file does not state its sidedness next to n_signs; set only on a p value with sided unknown.
 
 
 def layer_R5(b, spec_path=None):
@@ -2241,6 +2243,15 @@ def layer_R5(b, spec_path=None):
                 b.errors.append(f"R5 {s['key']}: {errs}")
                 del b.entries[s["key"]]
                 continue
+        if "p_sided" in s:
+            ps, pt = s["p_sided"], e.get("p_test")
+            if not (isinstance(ps, dict) and ps.get("sided") in ("one", "two") and str(ps.get("source", "")).strip()
+                    and e.get("p_value") and isinstance(pt, dict) and pt.get("sided") is None):
+                b.errors.append(f"R5 {s['key']}: p_sided needs sided one/two and a source, on a p value whose "
+                                f"sidedness is unknown")
+                del b.entries[s["key"]]
+                continue
+            e["p_test"] = dict(pt, sided=ps["sided"], sided_source=ps["source"])
         for f in ("item", "derived_by", "role"):
             if f in s:
                 e[f] = s[f]

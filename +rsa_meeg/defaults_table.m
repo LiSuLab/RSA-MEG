@@ -34,8 +34,9 @@ rows(2).matlab = 'returned by rsa_meeg.source_searchlight as out.companion';
 rows(3).setting = 'Crossnobis normalisation in source-space searchlights';
 rows(3).MEG = sprintf('%s (M2d)', norm);
 rows(3).EEG = sprintf('%s (M2d)', norm);
-rows(3).python = 'method=''M2d''; method=''M2'' raises ValueError';
-rows(3).matlab = '''Method'',''M2d''; ''Method'',''M2'' raises rsa_meeg:defaults:FullNormalisationInSource';
+rows(3).python = 'method=''M2d''; method=''M2e'' gives crossnobis without normalisation; method=''M2'' raises ValueError';
+rows(3).matlab = ['''Method'',''M2d''; ''Method'',''M2e'' gives crossnobis without normalisation; ' ...
+    '''Method'',''M2'' raises rsa_meeg:defaults:FullNormalisationInSource'];
 rows(4).setting = 'Sensor and ROI tests';
 rows(4).MEG = sensor;
 rows(4).EEG = sensor;

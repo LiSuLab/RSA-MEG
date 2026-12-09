@@ -27,8 +27,8 @@
    "setting": "Crossnobis normalisation in source-space searchlights",
    "MEG": "diagonal (M2d)",
    "EEG": "diagonal (M2d)",
-   "python": "method='M2d'; method='M2' raises ValueError",
-   "matlab": "'Method','M2d'; 'Method','M2' raises rsa_meeg:defaults:FullNormalisationInSource"
+   "python": "method='M2d'; method='M2e' gives crossnobis without normalisation; method='M2' raises ValueError",
+   "matlab": "'Method','M2d'; 'Method','M2e' gives crossnobis without normalisation; 'Method','M2' raises rsa_meeg:defaults:FullNormalisationInSource"
   },
   {
    "setting": "Sensor and ROI tests",

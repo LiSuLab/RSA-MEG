@@ -78,6 +78,24 @@ class TestRederiveR5(unittest.TestCase):
             self.assertEqual(len(u), 1)
             self.assertTrue(u[0]["reason"].startswith("unchanged (protocol timeline)"))
 
+    def test_fusion_cluster_p_two_sided_and_renders(self):
+        """coordinator 2026-12-09: the Fig S6 fusion cluster p values carry p_test.sided = two (stats_real
+        .cluster_test_graph, two-sided) with the source recorded, so they render."""
+        li = HERE.parents[1]
+        root = li.parents[1]
+        pin = json.loads((li / "registry_pin_v4.json").read_text())
+        reg = json.loads((root / pin["registry"]).read_text())["entries"]
+        sys.path.insert(0, str(root / "v4" / "manuscript" / "tools"))
+        import resolve_v4 as RV
+        for c in ("partial", "plain"):
+            k = f"real.group_fusion.{c}.clusters.0.p_fwer"
+            with self.subTest(key=k):
+                pt = reg[k]["p_test"]
+                self.assertEqual((pt["sided"], pt["n_signs"]), ("two", 256))
+                self.assertIn("cluster_test_graph", pt["sided_source"])
+                self.assertTrue(RV.resolve(k, ".4f"))
+        self.assertEqual(reg["real.dvc19.extraction_date"]["fmt_hint"], "date")
+
 
 if __name__ == "__main__":
     unittest.main()

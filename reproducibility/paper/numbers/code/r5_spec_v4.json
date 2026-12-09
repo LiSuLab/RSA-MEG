@@ -58529,7 +58529,11 @@
     ],
     "role": "Fig S6 caption facts of the final N = 14 render (frozen figS6.py on the N = 14 group file)"
    },
-   "description": "N = 14 value of results_remote/real/group/group_fusion.json:partial/clusters/0/p_fwer (Exp C fusion, N = 8; the first significant cluster, Fig S6 legend); coordinator 2026-12-09 (R5 re-pin with c_grp4)"
+   "description": "N = 14 value of results_remote/real/group/group_fusion.json:partial/clusters/0/p_fwer (Exp C fusion, N = 8; the first significant cluster, Fig S6 legend); coordinator 2026-12-09 (R5 re-pin with c_grp4)",
+   "p_sided": {
+    "sided": "two",
+    "source": "two-sided: the Fig S6 fusion clusters come from group_extras.fusion_section (group_extras.py md5 c4f4cd309558d1dfcd1abafe5bdbbcf1), which calls stats_real.cluster_test_graph (stats_real.py md5 f66d62ff0ae1321855430f4cea7a1f09, both listed in group_fusion.json provenance.code_md5; docstring 'Two-sided sign-flip cluster-mass test'); group_fusion.json test: 'two-sided exhaustive sign-flip cluster mass on the window x window grid (4-neighbour adjacency)'"
+   }
   },
   {
    "key": "real.group_fusion.plain.clusters.0.n_nodes",
@@ -58587,7 +58591,11 @@
     ],
     "role": "Fig S6 caption facts of the final N = 14 render (frozen figS6.py on the N = 14 group file)"
    },
-   "description": "N = 14 value of results_remote/real/group/group_fusion.json:plain/clusters/0/p_fwer (Exp C fusion, N = 8; the first significant cluster, Fig S6 legend); coordinator 2026-12-09 (R5 re-pin with c_grp4)"
+   "description": "N = 14 value of results_remote/real/group/group_fusion.json:plain/clusters/0/p_fwer (Exp C fusion, N = 8; the first significant cluster, Fig S6 legend); coordinator 2026-12-09 (R5 re-pin with c_grp4)",
+   "p_sided": {
+    "sided": "two",
+    "source": "two-sided: the Fig S6 fusion clusters come from group_extras.fusion_section (group_extras.py md5 c4f4cd309558d1dfcd1abafe5bdbbcf1), which calls stats_real.cluster_test_graph (stats_real.py md5 f66d62ff0ae1321855430f4cea7a1f09, both listed in group_fusion.json provenance.code_md5; docstring 'Two-sided sign-flip cluster-mass test'); group_fusion.json test: 'two-sided exhaustive sign-flip cluster mass on the window x window grid (4-neighbour adjacency)'"
+   }
   },
   {
    "key": "real.dvc19.extraction_date",
@@ -58626,7 +58634,8 @@
     "role": "E7 extraction record (same date)"
    },
    "verified_by": "DV-C19 register facts: v4/results_remote/v4/real_meg14/DV_FACTS_E6E7.md (md5 32d7ec64feae251230f816f53d659910) names this value and its file; the value is read from that file (v4/results_remote/v4/real_meg14/status/WRAP_m14_epochs_E6.json md5 2cc80f50658dc5d8d294ba1ab36b9f2e) and cross-checked (E7 record v4/results_remote/v4/real_meg14/status/WRAP_m14_epochs_E7.json); EXEC-PIPE, E6/E7 MEG extension 2026-12-09",
-   "description": "date the MEG sensor arrays of E6 and E7 were extracted with the frozen extraction rule (DV-C19; start_utc of the extraction run)"
+   "description": "date the MEG sensor arrays of E6 and E7 were extracted with the frozen extraction rule (DV-C19; start_utc of the extraction run)",
+   "hint": "date"
   },
   {
    "key": "real.dvc19.exhaustive_cap_old",
@@ -58753,6 +58762,26 @@
    "key_map_before_md5": "36b0c743aeb2a6f85bbf1fb27f95aea4",
    "start_utc": "2026-12-09T16:20:08Z",
    "end_utc": "2026-12-09T16:20:08Z"
+  },
+  {
+   "script": "v4/local_integrity/code/derive_r5/add_r5_keys_batch3.py",
+   "script_md5": "deadc14f810fccc4c600708a78e050d6",
+   "request": "coordinator 2026-12-09 (R5 amendment 3)",
+   "changed": [
+    "real.group_fusion.partial.clusters.0.p_fwer: p_sided two",
+    "real.group_fusion.plain.clusters.0.p_fwer: p_sided two",
+    "real.dvc19.extraction_date: hint date"
+   ],
+   "checks": {
+    "stats_real.py md5 = group_fusion.json provenance": true,
+    "group_extras.py md5 = group_fusion.json provenance": true,
+    "fusion_section calls cluster_test_graph": true,
+    "cluster_test_graph docstring two-sided": true,
+    "group_fusion.json test two-sided": true
+   },
+   "spec_before_md5": "cc0c978a51c40198d20ed2d3683184e4",
+   "start_utc": "2026-12-09T16:34:08Z",
+   "end_utc": "2026-12-09T16:34:08Z"
   }
  ]
 }

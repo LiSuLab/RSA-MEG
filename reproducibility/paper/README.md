@@ -18,6 +18,7 @@ Every file is the file as run, with local absolute paths replaced by environment
 | `figures/base/` | base figure library and the scripts of Figs S3 and S6 |
 | `figures/matlab/`, `figures/matlab_n14/` | MATLAB/FieldTrip scripts of the brain and sensor maps (Figs 1d, 2e, 3a, 4c, S2, S7–S9); `matlab_n14/` draws Figs 1d and 4c with 14 MEG listeners |
 | `figures/maps/` | composition of the map panels into the figures, with its tests |
+| `figures/final_figures_manifest.json` | md5 of every final figure file, with the md5 of the registry the figures were drawn with |
 | `figures/checks/`, `figures/checks_n14/` | independent checks of the figure values (head positions, topographies, cortex maps, cluster sites) |
 | `checks/simulation/` | independent recomputation of the Exp A and B results |
 | `numbers/` | the number registry (`registry.json.gz`), the index of the earlier section registries it builds on (`base_index.json.gz`), the map from earlier keys to the keys with 14 MEG listeners (`key_map.json`), the registry pin record (`registry_pin.json`) and the code that builds the registry (`code/`) |

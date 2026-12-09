@@ -25,7 +25,7 @@ d = rsa_meeg.defaults;
 verifyEqual(testCase, rsa_meeg.version, '0.3.0');
 verifyEqual(testCase, d.version, '0.3.0');
 verifyEqual(testCase, d.meg_source_searchlight_method, 'M1');
-verifyEqual(testCase, d.source_searchlight_methods, {'M1','M2d'});
+verifyEqual(testCase, d.source_searchlight_methods, {'M1','M2d','M2e'});
 verifyEqual(testCase, d.source_companion_map, struct('meg','U3','eeg','U3'));
 verifyEqual(testCase, d.source_crossnobis_normalisation, 'diagonal');
 verifyEqual(testCase, d.sensor_roi_distance, 'crossnobis');
@@ -57,7 +57,7 @@ for o = {'M1','M2d'}
 end
 for o = {'pending','M1','M2d','undetermined','tie'}
     verifyEqual(testCase, rsa_meeg.source_method('meg', [], o{1}), 'M1');
-    for m = {'M1','M2d'}                              % an explicit method always works
+    for m = {'M1','M2d','M2e'}                        % an explicit method always works
         verifyEqual(testCase, rsa_meeg.source_method('eeg', m{1}, o{1}), m{1});
         verifyEqual(testCase, rsa_meeg.source_method('meg', m{1}, o{1}), m{1});
     end
@@ -65,7 +65,8 @@ end
 for mod = {'meg','eeg'}
     verifyError(testCase, @() rsa_meeg.source_method(mod{1}, 'M2'), 'rsa_meeg:defaults:FullNormalisationInSource');
     verifyError(testCase, @() rsa_meeg.source_method(mod{1}, 'full'), 'rsa_meeg:defaults:FullNormalisationInSource');
-    verifyError(testCase, @() rsa_meeg.source_method(mod{1}, 'M2e'), 'rsa_meeg:defaults:Method');
+    verifyError(testCase, @() rsa_meeg.source_method(mod{1}, 'U1'), 'rsa_meeg:defaults:Method');
+    verifyError(testCase, @() rsa_meeg.source_method(mod{1}, 'crossnobis'), 'rsa_meeg:defaults:Method');
 end
 verifyError(testCase, @() rsa_meeg.source_method('fmri', 'M1'), 'rsa_meeg:defaults:Modality');
 verifyError(testCase, @() rsa_meeg.source_method('eeg', [], 'later'), 'rsa_meeg:defaults:Outcome');
@@ -175,6 +176,25 @@ if ~any(strcmp(rsa_meeg.defaults().eeg_experiment_a_outcome, {'M1','M2d'}))
         'rsa_meeg:defaults:EEGMethodRequired');
 end
 verifyError(testCase, @() rsa_meeg.source_searchlight(Y(:, 1, :), nb, model, 'Modality', 'meg'), 'rsa_meeg:source:Data');
+end
+
+function test_explicit_m2e_source_searchlight(testCase)
+% An explicit 'M2e' (crossnobis without normalisation) runs for MEG and EEG. Check of the M2e path: rescaling every
+% source to unit residual variance makes M2e of the rescaled data equal M2d of the original data.
+[Y, model, nb] = source_data(testCase.TestData.fx);
+[V, R, C] = size(Y);
+for mod = {'meg','eeg'}
+    e = rsa_meeg.source_searchlight(Y, nb, model, 'Modality', mod{1}, 'Method', 'M2e', 'Companion', false);
+    verifyEqual(testCase, e.method, 'M2e');
+    verifyEqual(testCase, e.method_name, 'crossnobis without normalisation');
+    verifyEqual(testCase, size(e.map), [V 1]);
+    verifyTrue(testCase, all(isfinite(e.map)));
+end
+E = Y - mean(Y, 2);
+rvar = sum(sum(E.^2, 2), 3) / (R * C);
+d = rsa_meeg.source_searchlight(Y, nb, model, 'Modality', 'eeg', 'Method', 'M2d', 'Companion', false);
+u = rsa_meeg.source_searchlight(Y ./ sqrt(rvar), nb, model, 'Modality', 'eeg', 'Method', 'M2e', 'Companion', false);
+verifyEqual(testCase, u.map, d.map, 'AbsTol', 1e-9);
 end
 
 function test_shipped_eeg_default_end_to_end(testCase)

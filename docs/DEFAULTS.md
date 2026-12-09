@@ -7,7 +7,7 @@ The recommended settings of the accompanying paper are the defaults of this tool
 |---|---|---|---|---|
 | Source-space searchlight RSA | correlation RSA (M1) | crossnobis with diagonal normalisation (M2d) | rsa_meeg.source.searchlight_rsa(Y, sl, model_rdm, modality=..., method=None) | rsa_meeg.source_searchlight(Y, neighbourhoods, model_rdm, 'Modality', ...) |
 | Model-free companion map | neighbourhood ANOVA map (U3) | neighbourhood ANOVA map (U3) | returned by searchlight_rsa() as 'companion' (companion=True) | returned by rsa_meeg.source_searchlight as out.companion |
-| Crossnobis normalisation in source-space searchlights | diagonal (M2d) | diagonal (M2d) | method='M2d'; method='M2' raises ValueError | 'Method','M2d'; 'Method','M2' raises rsa_meeg:defaults:FullNormalisationInSource |
+| Crossnobis normalisation in source-space searchlights | diagonal (M2d) | diagonal (M2d) | method='M2d'; method='M2e' gives crossnobis without normalisation; method='M2' raises ValueError | 'Method','M2d'; 'Method','M2e' gives crossnobis without normalisation; 'Method','M2' raises rsa_meeg:defaults:FullNormalisationInSource |
 | Sensor and ROI tests | crossnobis with full normalisation; correlation distance reported alongside | crossnobis with full normalisation; correlation distance reported alongside | rsa_meeg.sensor.sensor_rdms(X, mask, windows) returns both RDM sets | rsa_meeg.sensor_rdms(X, mask, windows) returns both RDM sets |
 | MEG+EEG joint readout and fusion | experimental | experimental | rsa_meeg.experimental (ExperimentalWarning) | rsa_meeg.experimental_distance_sum_fusion (warning rsa_meeg:experimental) |
 <!-- END GENERATED TABLE -->
@@ -46,9 +46,9 @@ Every source-space searchlight returns its RSA map together with the neighbourho
 | `"M2d"` | crossnobis with diagonal normalisation (M2d) |
 | `"pending"`, `"undetermined"`, `"tie"` | raises `EEGMethodRequired` (Python) or `rsa_meeg:defaults:EEGMethodRequired` (MATLAB); the call names `method="M1"` or `method="M2d"` |
 
-An explicit `method="M1"` or `method="M2d"` is accepted for both modalities under every value.
+An explicit `method="M1"`, `method="M2d"` or `method="M2e"` (crossnobis without normalisation) is accepted for both modalities under every value.
 
-- **Crossnobis normalisation.** Crossnobis inside source-space searchlights uses diagonal normalisation (M2d). Full normalisation (`method="M2"`) is the sensor and ROI setting, and source-space calls with it raise `ValueError` (Python) or `rsa_meeg:defaults:FullNormalisationInSource` (MATLAB).
+- **Crossnobis normalisation.** Crossnobis inside source-space searchlights uses diagonal normalisation (M2d); crossnobis without normalisation is available as `method="M2e"` (MATLAB `'Method','M2e'`). Full normalisation (`method="M2"`) is the sensor and ROI setting, and source-space calls with it raise `ValueError` (Python) or `rsa_meeg:defaults:FullNormalisationInSource` (MATLAB).
 
 ### Setting the EEG default
 

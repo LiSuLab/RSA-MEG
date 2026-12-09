@@ -1,7 +1,7 @@
 function method = source_method(modality, method, outcome)
 %SOURCE_METHOD Method of a source-space searchlight: the explicit method, else the modality default.
 %   method = rsa_meeg.source_method(modality)            % modality default ('meg' or 'eeg')
-%   method = rsa_meeg.source_method(modality, method)    % explicit 'M1' or 'M2d' ('' or [] = default)
+%   method = rsa_meeg.source_method(modality, method)    % explicit 'M1', 'M2d' or 'M2e' ('' or [] = default)
 %   method = rsa_meeg.source_method(modality, method, outcome)   % default for an Experiment A outcome
 %   Errors: rsa_meeg:defaults:EEGMethodRequired (EEG without a method, outcome other than 'M1'/'M2d'),
 %   rsa_meeg:defaults:FullNormalisationInSource ('M2'), rsa_meeg:defaults:Method, rsa_meeg:defaults:Modality,
@@ -25,7 +25,8 @@ if ~isempty(method)
             'rsa_meeg.sensor_rdms.']);
     end
     if ~any(strcmp(method, d.source_searchlight_methods))
-        error('rsa_meeg:defaults:Method', 'Method must be ''M1'' (correlation RSA) or ''M2d'' (crossnobis with diagonal normalisation).');
+        error('rsa_meeg:defaults:Method', ['Method must be ''M1'' (correlation RSA), ''M2d'' (crossnobis with diagonal ' ...
+            'normalisation) or ''M2e'' (crossnobis without normalisation).']);
     end
     return
 end

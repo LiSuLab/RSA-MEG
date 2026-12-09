@@ -103,7 +103,7 @@ class TestDefaults(unittest.TestCase):
                     defaults.resolve_source_method("eeg", None, outcome=o)
             else:
                 self.assertEqual(defaults.resolve_source_method("eeg", None, outcome=o), want)
-            for m in ("M1", "M2d"):                       # an explicit method always works
+            for m in ("M1", "M2d", "M2e"):                # an explicit method always works
                 self.assertEqual(defaults.resolve_source_method("eeg", m, outcome=o), m)
             self.assertEqual(defaults.resolve_source_method("meg", None, outcome=o), "M1")
         with self.assertRaises(ValueError):
@@ -111,7 +111,7 @@ class TestDefaults(unittest.TestCase):
 
     def test_full_normalisation_and_unknown_methods_refused_in_source_space(self):
         for mod in ("meg", "eeg"):
-            for bad in ("M2", "full", "M2e", "U1", "crossnobis"):
+            for bad in ("M2", "full", "U1", "crossnobis"):
                 with self.assertRaises(ValueError):
                     defaults.resolve_source_method(mod, bad)
         with self.assertRaises(ValueError):
@@ -214,7 +214,7 @@ class TestSource(unittest.TestCase):
                 source.searchlight_rsa(self.Y, self.sl, self.m, modality="eeg")
         else:
             self.assertEqual(source.searchlight_rsa(self.Y, self.sl, self.m, modality="eeg")["method"], want)
-        for meth in ("M1", "M2d"):
+        for meth in ("M1", "M2d", "M2e"):
             self.assertEqual(source.searchlight_rsa(self.Y, self.sl, self.m, modality="eeg", method=meth)["method"],
                              meth)
 
@@ -222,6 +222,18 @@ class TestSource(unittest.TestCase):
         for mod in ("meg", "eeg"):
             with self.assertRaises(ValueError):
                 source.searchlight_rsa(self.Y, self.sl, self.m, modality=mod, method="M2")
+
+    def test_explicit_m2e_runs_the_v3_searchlight(self):
+        E = v3m.univariate(self.Y)[3]
+        diag = v3m.searchlight_rsa_diag(v3m.cv_pair_distances(self.Y), np.einsum("vn,vn->v", E, E) / E.shape[1],
+                                        self.sl, [source.model_rank_vector(self.m)])
+        for mod in ("meg", "eeg"):
+            r = source.searchlight_rsa(self.Y, self.sl, self.m, modality=mod, method="M2e")
+            self.assertEqual((r["method"], r["method_name"]), ("M2e", "crossnobis without normalisation"))
+            self.assertEqual(r["map"].shape, (self.Y.shape[0],))
+            self.assertTrue(np.all(np.isfinite(r["map"])))
+            np.testing.assert_array_equal(r["map"], diag["M2e"][0])
+            self.assertEqual(r["companion_name"], "neighbourhood ANOVA map (U3)")
 
     def test_wrappers_equal_direct_v3_calls(self):
         Y = self.Y

@@ -29,7 +29,7 @@ SUB = {"V2_M1": "loudness\n(mean and change)", "V2_M2": "initial spectral centro
 def title(k):
     """Display names spelled out so they do not collide with the simulation method names (M1, M2)."""
     if k.startswith("V2_M"):
-        return {"1": "loudness model", "2": "centroid model", "3": "manner model"}[k[len('V2_M'):]]
+        return {"1": "loudness model", "2": "centroid model", "3": "manner-prototype model"}[k[len('V2_M'):]]
     if k.startswith("V2_legacy"):
         return "legacy model"
     if k.startswith("EXP_"):

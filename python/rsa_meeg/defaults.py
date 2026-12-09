@@ -43,6 +43,7 @@ METHOD_NAMES: Dict[str, str] = {
     "U3": "neighbourhood ANOVA map",
     "M1": "correlation RSA",
     "M2d": "crossnobis with diagonal normalisation",
+    "M2e": "crossnobis without normalisation",
     "M2": "crossnobis with full normalisation",
 }
 
@@ -50,7 +51,7 @@ MODALITIES = ("meg", "eeg")
 
 # Source-space searchlight RSA: the method per modality (EEG: see eeg_source_default()).
 MEG_SOURCE_SEARCHLIGHT_METHOD = "M1"
-SOURCE_SEARCHLIGHT_METHODS = ("M1", "M2d")          # the methods a source-space searchlight accepts
+SOURCE_SEARCHLIGHT_METHODS = ("M1", "M2d", "M2e")   # the methods a source-space searchlight accepts
 # Model-free companion map computed with every source-space searchlight.
 SOURCE_COMPANION_MAP = {"meg": "U3", "eeg": "U3"}
 # Crossnobis inside source-space searchlights: diagonal normalisation (M2d). Full normalisation is the sensor/ROI setting.
@@ -87,8 +88,9 @@ def source_default(modality: str, outcome: Optional[str] = None) -> Optional[str
 def resolve_source_method(modality: str, method: Optional[str] = None, outcome: Optional[str] = None) -> str:
     """The method a source-space searchlight uses: the explicit `method`, else the modality default.
 
-    Raises EEGMethodRequired for EEG without `method` when the outcome is not 'M1' or 'M2d', and ValueError for full
-    normalisation ("M2") or an unknown method."""
+    An explicit method may be 'M1', 'M2d' or 'M2e' (crossnobis without normalisation). Raises EEGMethodRequired for
+    EEG without `method` when the outcome is not 'M1' or 'M2d', and ValueError for full normalisation ("M2") or an
+    unknown method."""
     m = _modality(modality)
     if method is not None:
         if method == "M2" or method == "full":
@@ -97,7 +99,7 @@ def resolve_source_method(modality: str, method: Optional[str] = None, outcome: 
                              "rsa_meeg.sensor.sensor_rdms().")
         if method not in SOURCE_SEARCHLIGHT_METHODS:
             raise ValueError(f"method must be one of {SOURCE_SEARCHLIGHT_METHODS} "
-                             f"({METHOD_NAMES['M1']}, {METHOD_NAMES['M2d']}), got {method!r}")
+                             f"({METHOD_NAMES['M1']}, {METHOD_NAMES['M2d']}, {METHOD_NAMES['M2e']}), got {method!r}")
         return method
     d = source_default(m, outcome)
     if d is None:
@@ -148,8 +150,9 @@ def as_table(outcome: Optional[str] = None) -> List[Dict[str, str]]:
         {"setting": "Crossnobis normalisation in source-space searchlights",
          "MEG": f"{norm} ({'M2d'})",
          "EEG": f"{norm} ({'M2d'})",
-         "python": "method='M2d'; method='M2' raises ValueError",
-         "matlab": "'Method','M2d'; 'Method','M2' raises rsa_meeg:defaults:FullNormalisationInSource"},
+         "python": "method='M2d'; method='M2e' gives crossnobis without normalisation; method='M2' raises ValueError",
+         "matlab": "'Method','M2d'; 'Method','M2e' gives crossnobis without normalisation; "
+                   "'Method','M2' raises rsa_meeg:defaults:FullNormalisationInSource"},
         {"setting": "Sensor and ROI tests",
          "MEG": sensor_cell,
          "EEG": sensor_cell,

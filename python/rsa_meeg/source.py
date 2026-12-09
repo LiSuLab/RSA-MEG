@@ -3,7 +3,8 @@
 A thin interface over the byte-identical v3 functions in `rsa_meeg.v3core.simlib.methods`:
 
 - correlation RSA (M1): `methods.searchlight_rsa(..., do_m1=True, do_m2=False)`;
-- crossnobis with diagonal normalisation (M2d): `methods.cv_pair_distances` + `methods.searchlight_rsa_diag`;
+- crossnobis with diagonal normalisation (M2d) and without normalisation (M2e): `methods.cv_pair_distances` +
+  `methods.searchlight_rsa_diag`;
 - cross-validated ANOVA map (U1): `methods.univariate`;
 - neighbourhood ANOVA map (U3): the searchlight mean of U1 (`Searchlight.A_mean @ U1`), as in the v3 runs.
 
@@ -82,7 +83,8 @@ def searchlight_rsa(Y, sl, model_rdm, *, modality: str, method: Optional[str] = 
                     rdm_centres: Sequence[int] = ()) -> Dict[str, object]:
     """Searchlight RSA map of one participant in source space, with the 0.3 defaults.
 
-    modality: 'meg' or 'eeg'. method: None (the modality default), 'M1' or 'M2d'. For EEG, method=None uses the
+    modality: 'meg' or 'eeg'. method: None (the modality default), 'M1', 'M2d' or 'M2e' (crossnobis without
+    normalisation). For EEG, method=None uses the
     EEG default when `rsa_meeg.defaults.EEG_EXPERIMENT_A_OUTCOME` is 'M1' or 'M2d' and raises
     `rsa_meeg.defaults.EEGMethodRequired` for the other values. method='M2' (full normalisation) raises ValueError.
 
@@ -106,7 +108,7 @@ def searchlight_rsa(Y, sl, model_rdm, *, modality: str, method: Optional[str] = 
         Dv = _mt.cv_pair_distances(Y)
         rvar = np.einsum("vn,vn->v", E, E) / E.shape[1]       # per-source residual variance, as in v3
         res = _mt.searchlight_rsa_diag(Dv, rvar, sl, [mr], rdm_centres=rdm_centres)
-        rho, rdms = res["M2d"][0], res["rdm_M2d"]
+        rho, rdms = res[m][0], res["rdm_" + m]                # M2d or M2e
     mod = str(modality).lower()
     out = {"modality": mod, "method": m, "method_name": _defaults.METHOD_NAMES[m], "map": np.asarray(rho),
            "U1": U1, "rdms": rdms}

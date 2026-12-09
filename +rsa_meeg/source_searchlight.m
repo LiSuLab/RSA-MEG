@@ -1,7 +1,7 @@
 function out = source_searchlight(Y, neighbourhoods, model_rdm, varargin)
 %SOURCE_SEARCHLIGHT Source-space searchlight RSA with the RSA-MEEG 0.3 defaults.
 %   out = rsa_meeg.source_searchlight(Y, neighbourhoods, model_rdm, 'Modality', 'meg')
-%   out = rsa_meeg.source_searchlight(..., 'Modality', 'eeg', 'Method', 'M1')   % or 'M2d'
+%   out = rsa_meeg.source_searchlight(..., 'Modality', 'eeg', 'Method', 'M1')   % or 'M2d', 'M2e'
 %
 %   Y               single-trial source estimates, n_sources x n_repetitions x n_conditions (one trial per
 %                   condition and repetition; at least 2 repetitions and 3 conditions).
@@ -11,9 +11,10 @@ function out = source_searchlight(Y, neighbourhoods, model_rdm, varargin)
 %
 %   Name-value options:
 %     'Modality'  'meg' or 'eeg' (required).
-%     'Method'    [] (modality default), 'M1' (correlation RSA) or 'M2d' (crossnobis with diagonal
-%                 normalisation). MEG default: 'M1'. EEG: rsa_meeg.defaults().eeg_experiment_a_outcome; when it
-%                 is 'M1' or 'M2d' that method is the default, and for the other values an EEG call without
+%     'Method'    [] (modality default), 'M1' (correlation RSA), 'M2d' (crossnobis with diagonal
+%                 normalisation) or 'M2e' (crossnobis without normalisation). MEG default: 'M1'.
+%                 EEG: rsa_meeg.defaults().eeg_experiment_a_outcome; when it is 'M1' or 'M2d' that method is
+%                 the default, and for the other values an EEG call without
 %                 'Method' raises rsa_meeg:defaults:EEGMethodRequired. 'M2' (full normalisation) raises
 %                 rsa_meeg:defaults:FullNormalisationInSource.
 %     'Companion' true (default): also return the neighbourhood ANOVA map (U3).
@@ -76,7 +77,7 @@ switch method
             G = Pm' * Pm;
             rho(v) = spearman_centred(1 - G(lin), mr);
         end
-    case 'M2d'
+    case {'M2d', 'M2e'}
         Ssum = reshape(sum(Y, 2), V, C);
         dS = Ssum(:, I) - Ssum(:, J);
         acc = dS.^2;
@@ -87,7 +88,11 @@ switch method
         end
         Dv = acc / (R * (R - 1));                  % per-source cross-validated pair distances
         rvar = sum(sum(E.^2, 2), 3) / (R * C);     % per-source residual variance
-        W = Dv ./ max(rvar, 1e-300);
+        if strcmp(method, 'M2d')
+            W = Dv ./ max(rvar, 1e-300);
+        else
+            W = Dv;                                % M2e: no normalisation
+        end
         for v = 1:V
             rho(v) = spearman_centred(sum(W(neighbourhoods{v}, :), 1).', mr);
         end

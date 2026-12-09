@@ -376,7 +376,7 @@ def seeded_code_files():
 # The v4 profiles round once, half up, on the decimal written form of the value (Decimal(repr(v))); percent formats
 # scale with Decimal before rounding. The v3 profiles keep v3's fmt_value (VN.fmt_value) unchanged.
 REAL_KINDS = ("result", "design", "checker")
-STRING_FMTS = ("s", "range")
+STRING_FMTS = ("s", "range", "date")
 # '|word' / '|Word' (lead addendum item 28): a keyed whole number written as an English word, lower case or with a
 # capital ('{{num:expA.design.n_heads|word}}-head' -> 'four-head'), so a number word in a mandated sentence stays
 # registry-sourced. Whole numbers zero to twenty only; any other value is a TokenError.
@@ -439,7 +439,8 @@ def fmt_value_v4(v, fmt):
 
 def fmt_text_v4(v, fmt):
     """Text keys (e.g. a null block 'n0500-n0999'): 's' renders the text as stored; 'range' renders a single
-    ASCII hyphen between two alphanumeric parts as an en dash ('n0500–n0999')."""
+    ASCII hyphen between two alphanumeric parts as an en dash ('n0500–n0999'); 'date' renders an ISO calendar date
+    'YYYY-MM-DD' in the house style 'D Month YYYY' ('2026-12-09' -> '9 December 2026'; coordinator 2026-12-09)."""
     if not isinstance(v, str) or not v:
         raise TokenError(f"format {fmt!r} needs a text value, got {v!r}")
     if fmt == "s":
@@ -449,7 +450,20 @@ def fmt_text_v4(v, fmt):
         if len(parts) != 2 or not all(re.fullmatch(r"[A-Za-z0-9.]+", x) for x in parts):
             raise TokenError(f"format 'range' needs 'A-B', got {v!r}")
         return parts[0] + "–" + parts[1]
-    raise TokenError(f"text keys need format 's' or 'range', got {fmt!r}")
+    if fmt == "date":
+        m = re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})", v)
+        try:
+            d = datetime.date(int(m.group(1)), int(m.group(2)), int(m.group(3))) if m else None
+        except ValueError:
+            d = None
+        if d is None:
+            raise TokenError(f"format 'date' needs an ISO calendar date 'YYYY-MM-DD', got {v!r}")
+        return f"{d.day} {MONTHS_EN[d.month - 1]} {d.year}"
+    raise TokenError(f"text keys need format 's', 'range' or 'date', got {fmt!r}")
+
+
+MONTHS_EN = ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+             "November", "December")
 
 
 # '|list' (lead ruling 2, round 2; code path ready for registry rebuild R3, no list key exists before it): a keyed

@@ -23,7 +23,7 @@ The sensor and ROI functions of the Python interface take 64 conditions, the des
 | `VERSION` | `"0.3.0"` |
 | `EEG_EXPERIMENT_A_OUTCOME` | the EEG source-space default, `"M2d"`; accepted values `"M1"`, `"M2d"`, `"pending"`, `"undetermined"`, `"tie"` |
 | `MEG_SOURCE_SEARCHLIGHT_METHOD`, `SOURCE_SEARCHLIGHT_METHODS`, `SOURCE_COMPANION_MAP`, `SOURCE_CROSSNOBIS_NORMALISATION`, `SENSOR_ROI_DISTANCE`, `SENSOR_ROI_NORMALISATION`, `SENSOR_ROI_ALSO_REPORT`, `EXPERIMENTAL_HELPERS`, `METHOD_NAMES` | the recommended settings |
-| `resolve_source_method(modality, method=None, outcome=None)` | the method a source-space searchlight uses; raises `EEGMethodRequired` or `ValueError` |
+| `resolve_source_method(modality, method=None, outcome=None)` | the method a source-space searchlight uses (explicit `M1`, `M2d` or `M2e`); raises `EEGMethodRequired` or `ValueError` |
 | `eeg_source_default(outcome=None)`, `source_default(modality, outcome=None)` | the default method, or `None` for EEG under `"pending"`, `"undetermined"`, `"tie"` |
 | `as_table(outcome=None)`, `as_markdown()`, `as_json()` | the table of recommended settings |
 | `write_docs(docs_dir)` | regenerate `docs/defaults_table.json` and the table block of `docs/DEFAULTS.md` |

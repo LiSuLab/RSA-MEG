@@ -1,10 +1,10 @@
 {
  "what": "pinned v4 numbers registry: resolve_v4 / render_v4 / export / assembly accept only this md5",
  "registry": "v4/local_integrity/numbers_registry_v4.json",
- "md5": "7442fc0bbcedd8fdd2d114c254832e19",
+ "md5": "43cc45e2e7a452b863b223af14eb7639",
  "n_entries": 107561,
- "pinned_utc": "2026-12-09T16:24:56Z",
+ "pinned_utc": "2026-12-09T16:38:58Z",
  "protected_registry_md5": "8c89ae07eafadb6b79c88ade13ec899a",
  "script": "v4/local_integrity/code/v4_numbers.py",
- "script_md5": "6bba19b67f15c954e33054ba49400e0e"
+ "script_md5": "5b8b0a40f41e5e00b45cc358d71cf71c"
 }

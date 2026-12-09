@@ -5,7 +5,7 @@ originals are not modified. Output: OUT/<name>_m14.py (python) and OUT/COPIES.js
 substitution). The substitutions only (1) replace N-specific literals (12 / 6 listeners) by values read from the data,
 (2) point Exp C at the N = 14 tree, (3) generalise the DV-C18 candidate list to its own rule (listeners with MEG and
 EEG sensor data, read from the config), (4) lay out Fig S10 for any number of listeners in two rows, (5) apply the
-W-SUPP title renames (Fig S12 facet, Fig S1 panel titles). Also: the figure-checker copies (chk_fig1d, chk_fig4c, chk_maxwell -> N = 14 tree, out_m14), the MATLAB input
+W-SUPP title renames (Fig S12 facet, Fig S1 panel titles; manner-prototype, coordinator 2026-12-09). Also: the figure-checker copies (chk_fig1d, chk_fig4c, chk_maxwell -> N = 14 tree, out_m14), the MATLAB input
 exporter copy (export_inputs_m14.py), the Fig S1 copy (title renames; v3 code untouched) and in-place edits of the
 MATLAB clone figures/matlab_v4/code_m14 (paths -> *_m14, registry keys through r5k.m).
 Usage (on the Mac Studio): python3 make_m14_copies.py V   (V = revision_20261204_v3)"""
@@ -210,7 +210,7 @@ PY = [  # (source, destination, substitutions)
         ('(V / "real/code/config_real.json")', '(V / "real_meg14/config_real_meg14.json")', 1),
         ('V / "real/cache" / f"{s}_epochs.npz"', 'V / "real_meg14/cache" / f"{s}_epochs.npz"', 1)]),
     ("figures/code/figS1.py", f"{C14}/figS1_m14.py", [
-        ('return f"v2 model {k[len(\'V2_M\'):]}"', 'return {"1": "loudness model", "2": "centroid model", "3": "manner model"}[k[len(\'V2_M\'):]]', 1),
+        ('return f"v2 model {k[len(\'V2_M\'):]}"', 'return {"1": "loudness model", "2": "centroid model", "3": "manner-prototype model"}[k[len(\'V2_M\'):]]', 1),
         ('return "v2 legacy model"', 'return "legacy model"', 1),
         ("\"(supplementary only)' in the v3 freeze), each shown as the rank of each word pair's \"",
          "\"(supplementary only)' in the frozen model plan), each shown as the rank of each word pair's \"", 1),

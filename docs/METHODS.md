@@ -30,6 +30,8 @@ d_v(i, j) = 1/(R(R-1)) * sum_{r != r'} (Y[v, r, i] - Y[v, r, j]) (Y[v, r', i] - 
 
 is scaled by the source's residual variance `s_v^2 = sum_{r,c} E[v, r, c]^2 / N`, and the searchlight distance is the sum over the neighbourhood, `D(i, j) = sum_{v in neighbourhood} d_v(i, j) / s_v^2`. Because the products pair different repetitions, the expected distance is zero when two conditions have the same expected pattern.
 
+**Crossnobis without normalisation (M2e)**, available as `method="M2e"`, sums the same distances without the scaling, `D(i, j) = sum_{v in neighbourhood} d_v(i, j)`.
+
 **Crossnobis with full normalisation (M2)** whitens the patterns of each neighbourhood with its Ledoit-Wolf shrunk residual covariance before the cross-validated distance (`v3core.simlib.methods.searchlight_rsa`). The 0.3 source-space interface uses diagonal normalisation; full normalisation is the sensor and ROI setting below.
 
 ## Sensor and ROI RSA

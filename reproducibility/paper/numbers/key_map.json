@@ -54028,7 +54028,7 @@
   }
  ],
  "spec": "v4/local_integrity/code/r5_spec_v4.json",
- "spec_md5": "cc0c978a51c40198d20ed2d3683184e4",
+ "spec_md5": "f78160c18697a5b1d148e34cc82fef58",
  "provenance": {
   "script": "v4/local_integrity/code/derive_r5/make_r5_spec.py",
   "script_md5": "9cd52023dda68f942e2d88e10484ce47",
@@ -54107,6 +54107,27 @@
    "start_utc": "2026-12-09T16:20:08Z",
    "end_utc": "2026-12-09T16:20:08Z",
    "spec_after_md5": "cc0c978a51c40198d20ed2d3683184e4"
+  },
+  {
+   "script": "v4/local_integrity/code/derive_r5/add_r5_keys_batch3.py",
+   "script_md5": "deadc14f810fccc4c600708a78e050d6",
+   "request": "coordinator 2026-12-09 (R5 amendment 3)",
+   "changed": [
+    "real.group_fusion.partial.clusters.0.p_fwer: p_sided two",
+    "real.group_fusion.plain.clusters.0.p_fwer: p_sided two",
+    "real.dvc19.extraction_date: hint date"
+   ],
+   "checks": {
+    "stats_real.py md5 = group_fusion.json provenance": true,
+    "group_extras.py md5 = group_fusion.json provenance": true,
+    "fusion_section calls cluster_test_graph": true,
+    "cluster_test_graph docstring two-sided": true,
+    "group_fusion.json test two-sided": true
+   },
+   "spec_before_md5": "cc0c978a51c40198d20ed2d3683184e4",
+   "start_utc": "2026-12-09T16:34:08Z",
+   "end_utc": "2026-12-09T16:34:08Z",
+   "spec_after_md5": "f78160c18697a5b1d148e34cc82fef58"
   }
  ],
  "slot_note": "Table-row keys (tabP_r*, tabD_r*, tabY_*_c*) and time-group keys (c_grp*) pair table slots, not clusters: clusters are numbered by onset in each run, so a slot can hold a different cluster at N = 14 than at N = 12. A row's label is read from the N = 14 derived row (its source json_path), never from the old row."
