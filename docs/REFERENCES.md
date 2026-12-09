@@ -4,7 +4,7 @@ Cite the accompanying paper for the toolbox and its defaults, and the original w
 
 ## Accompanying paper
 
-- An J, Wingfield C, Li C, Thwaites A, Su L (2026). Representational similarity analysis of MEG and EEG data. Manuscript.
+- An J, Wingfield C, Li C, Thwaites A, Su L (2026). Representational similarity analysis for MEG and EEG: a calibrated benchmark, a spoken-story demonstration and recommended settings. Manuscript.
 
 ## Representational similarity analysis
 

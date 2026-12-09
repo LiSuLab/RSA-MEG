@@ -56,12 +56,14 @@ Command line: `python -m rsa_meeg.defaults [--json | --write-docs DOCS_DIR]`.
 
 | Function | Test |
 |---|---|
-| `signflip_test(x)` | one-sided sign-flip test of the group mean (every sign pattern up to 13 participants, random sign patterns above) |
-| `cluster_test_windows(X, p_thresh=0.05)` | two-sided sign-flip cluster-mass test over time windows, X (participants, windows) |
-| `cluster_test_graph(X, adjacency, p_thresh=0.05)` | two-sided sign-flip cluster-mass test on a graph or on graph x windows |
-| `signflip_cluster_test(X, adjacency, alpha=0.05)` | one-sided exhaustive sign-flip cluster-mass test on a mesh; up to 13 participants, `ValueError` above |
+| `signflip_test(x, max_exhaustive=16)` | one-sided sign-flip test of the group mean (every sign pattern up to `max_exhaustive` participants, random sign patterns above) |
+| `cluster_test_windows(X, p_thresh=0.05, max_exhaustive=16)` | two-sided sign-flip cluster-mass test over time windows, X (participants, windows) |
+| `cluster_test_graph(X, adjacency, p_thresh=0.05, max_exhaustive=16)` | two-sided sign-flip cluster-mass test on a graph or on graph x windows |
+| `signflip_cluster_test(X, adjacency, alpha=0.05, max_exhaustive=16)` | one-sided exhaustive sign-flip cluster-mass test on a mesh; up to `max_exhaustive` participants, `ValueError` above |
 | `estimation(x, alpha=0.05)` | mean with t-based confidence interval, d_z with noncentral-t interval |
 | `maxstat_threshold(null_maxima, quantile=0.95)` | max-statistic threshold from the group-map maxima of null groups |
+
+`max_exhaustive` (default `inference.SIGNFLIP_MAX_EXHAUSTIVE` = 16) is the largest group for which the sign-flip tests enumerate every sign pattern, so groups of up to 16 participants get the exact test; the paper's sensor analyses with 14 participants are exact tests. Time, and for the cluster tests memory, grows with the number of sign patterns.
 | `score_clusters(group_map, significant, adjacency, truth_mask)` | `(outcome, n_true, n_false)`, outcome in `none`, `only_true`, `true_plus_false`, `only_false` |
 | `peak_error(group_map, dist_geo, dist_eu, patch_vertices)` | peak localisation error (geodesic mm, Euclidean mm, peak index) |
 
@@ -89,6 +91,7 @@ Command line: `python -m rsa_meeg.defaults [--json | --write-docs DOCS_DIR]`.
 | `rsa_meeg.source_method(modality, method, outcome)` | method of a source-space searchlight; error identifiers `rsa_meeg:defaults:EEGMethodRequired`, `FullNormalisationInSource`, `Method`, `Modality`, `Outcome` |
 | `rsa_meeg.source_searchlight(Y, neighbourhoods, model_rdm, 'Modality', m, 'Method', [], 'Companion', true)` | `out.map`, `out.U1`, `out.companion` (U3), `out.method`, `out.method_name`, `out.companion_name`, `out.modality` |
 | `rsa_meeg.sensor_rdms(X, mask, windows)` | `out.crossnobis`, `out.correlation`, `out.lw_shrinkage`, `out.crossnobis_min_fold_pairs`, `out.normalisation` |
+| `rsa_meeg.signflip_test(x, 'MaxExhaustive', 16)` | exact one-sided sign-flip test of the group mean (every sign pattern; same statistic and rule as the Python `signflip_test`); `out.mean`, `out.p_one_sided`, `out.n_signs`; error `rsa_meeg:inference:TooManyParticipants` above `MaxExhaustive` |
 | `rsa_meeg.experimental_distance_sum_fusion(raw_rdms, n_features)` | experimental; warning `rsa_meeg:experimental` |
 
 ### Functions carried over from 0.2

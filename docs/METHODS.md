@@ -48,7 +48,7 @@ where `q_ab(i, j) = 1` when both conditions are present in both repetitions `a` 
 
 ## Group inference
 
-**Sign-flip test** (`signflip_test`). One-sided test of the group mean of one value per participant. Every sign pattern is enumerated for up to 13 participants (10,000 random patterns, seed 0, above that); `p` is the fraction of patterns whose mean is at least the observed mean, the observed pattern included.
+**Sign-flip test** (`signflip_test`). One-sided test of the group mean of one value per participant. Every sign pattern is enumerated for up to `max_exhaustive` participants (default 16; 10,000 random patterns, seed 0, above that); `p` is the fraction of patterns whose mean is at least the observed mean, the observed pattern included.
 
 **Cluster-mass tests.** `cluster_test_windows` (time windows) and `cluster_test_graph` (sources on a mesh, or sources x windows) are two-sided: clusters are formed at `|t| > t(1 - p_thresh/2, N - 1)` separately for positive and negative values, a cluster's mass is the sum of its `t` values, and the family-wise `p` of a cluster is the fraction of sign patterns whose largest absolute cluster mass reaches it. `signflip_cluster_test` is the one-sided mesh version of the simulation benchmark (clusters at `t > t(1 - alpha, N - 1)`, every sign pattern).
 

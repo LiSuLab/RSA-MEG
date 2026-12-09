@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.3.0 — 2026-12-08
+## 0.3.0 — 2026-12-09
 
 ### Added
 - `rsa_meeg.defaults` (Python) and `rsa_meeg.defaults` (MATLAB): the recommended settings of the accompanying paper as the toolbox defaults. The table of recommended settings (`docs/DEFAULTS.md`, `docs/defaults_table.json`, `rsa_meeg.defaults_table` in MATLAB) is generated from these constants.
@@ -9,10 +9,10 @@
   - Crossnobis inside source-space searchlights: diagonal normalisation (M2d); full normalisation is refused there.
   - Sensor and ROI tests: crossnobis with full normalisation, with the correlation distance reported alongside.
 - `python/rsa_meeg/v3core/`: the analysis functions of the paper (`simlib/methods.py`, `simlib/stats.py`, `simlib/geometry.py`, `real/rsa_core.py`, `real/stats_real.py`), byte-identical to the files that were run and to `reproducibility/v3/`, with `MANIFEST_v3core.json` (size, md5, sha256) and `rsa_meeg.integrity.verify_v3core`.
-- Python interface over these functions: `rsa_meeg.source` (searchlight RSA, U1, U3), `rsa_meeg.sensor` (sensor and ROI RDMs, model comparison), `rsa_meeg.inference` (sign-flip and cluster-mass tests, max-statistic thresholds, benchmark scoring). `inference.signflip_cluster_test`, the exhaustive cluster sign-flip test, takes up to 13 participants and raises `ValueError` above that.
+- Python interface over these functions: `rsa_meeg.source` (searchlight RSA, U1, U3), `rsa_meeg.sensor` (sensor and ROI RDMs, model comparison), `rsa_meeg.inference` (sign-flip and cluster-mass tests, max-statistic thresholds, benchmark scoring). The sign-flip tests take `max_exhaustive` (default 16, `inference.SIGNFLIP_MAX_EXHAUSTIVE`), the largest group for which every sign pattern is enumerated, so the paper's exact test with 14 participants is the default; `inference.signflip_cluster_test`, the exhaustive cluster sign-flip test, raises `ValueError` above `max_exhaustive`. MATLAB: `rsa_meeg.signflip_test` (exact test of the mean, `'MaxExhaustive'`, default 16).
 - `rsa_meeg.experimental`: MEG+EEG joint readout and distance-sum fusion, flagged experimental (`ExperimentalWarning`; MATLAB warning `rsa_meeg:experimental`).
-- MATLAB: `rsa_meeg.version`, `rsa_meeg.defaults`, `rsa_meeg.defaults_table`, `rsa_meeg.source_method`, `rsa_meeg.source_searchlight`, `rsa_meeg.sensor_rdms`, `rsa_meeg.experimental_distance_sum_fusion`.
-- Tests: `python/tests/test_v03.py`, `tests/test_v03_defaults.m`, and the cross-language TEST fixture `python/tests/fixtures/v03_cross_language.json` (generator `python/tests/v03_fixture.py`).
+- MATLAB: `rsa_meeg.version`, `rsa_meeg.defaults`, `rsa_meeg.defaults_table`, `rsa_meeg.source_method`, `rsa_meeg.source_searchlight`, `rsa_meeg.sensor_rdms`, `rsa_meeg.signflip_test`, `rsa_meeg.experimental_distance_sum_fusion`.
+- Tests: `python/tests/test_v03.py`, `tests/test_v03_defaults.m`, the cross-language TEST fixture `python/tests/fixtures/v03_cross_language.json` (generator `python/tests/v03_fixture.py`), and `python/tests/fixtures/paper_n14_h1_signflip.json`, a group result of the paper with 14 participants that both languages' exact sign-flip tests reproduce.
 - Documentation: `docs/DEFAULTS.md` (with the evidence for each default and design guidance on the searchlight radius and the number of repetitions), and new `README.md`, `docs/API.md`, `docs/METHODS.md`, `docs/VALIDATION.md`, `docs/SCIENTIFIC_SCOPE.md`, `docs/REFERENCES.md`.
 
 ### Changed

@@ -216,6 +216,34 @@ verifyError(testCase, @() rsa_meeg.sensor_rdms(X, mask, wins, 'Normalisation', '
 verifyError(testCase, @() rsa_meeg.sensor_rdms(X, mask(:, 1:2), wins), 'rsa_meeg:sensor:Mask');
 end
 
+% ------------------------------------------------------------------------------------------------- inference
+function test_signflip_reproduces_the_paper_n14_result(testCase)
+% Exact sign-flip test at N = 14 (2^14 sign patterns), compared with the paper's group result copied into the
+% fixture python/tests/fixtures/paper_n14_h1_signflip.json (H1, crossnobis, gradiometers).
+fx = jsondecode(fileread(fullfile(testCase.TestData.root, 'python', 'tests', 'fixtures', 'paper_n14_h1_signflip.json')));
+verifyEqual(testCase, fx.n, 14);
+r = rsa_meeg.signflip_test(fx.per_subject);
+verifyEqual(testCase, r.kind, 'exhaustive');
+verifyEqual(testCase, r.n_signs, fx.n_signs);
+verifyEqual(testCase, r.p_one_sided, fx.p_one_sided);
+verifyEqual(testCase, r.mean, fx.mean, 'AbsTol', 1e-15);
+verifyError(testCase, @() rsa_meeg.signflip_test(fx.per_subject, 'MaxExhaustive', 13), ...
+    'rsa_meeg:inference:TooManyParticipants');
+end
+
+function test_signflip_known_answers_and_limits(testCase)
+r = rsa_meeg.signflip_test([0.3 0.1 0.2 0.5 0.4]);
+verifyEqual(testCase, r.p_one_sided, 1 / 32);
+verifyEqual(testCase, r.n_signs, 32);
+r = rsa_meeg.signflip_test(-[0.3 0.1 0.2 0.5 0.4]);
+verifyEqual(testCase, r.p_one_sided, 1);
+r = rsa_meeg.signflip_test(gen_values(16, 7, struct('p', 1000003, 'a', 7919, 'b', 104729, 'c', 1299709, 'd', 12345)));
+verifyEqual(testCase, r.n_signs, 2^16);                                   % default MaxExhaustive = 16
+verifyError(testCase, @() rsa_meeg.signflip_test(ones(17, 1)), 'rsa_meeg:inference:TooManyParticipants');
+verifyError(testCase, @() rsa_meeg.signflip_test([1 NaN]), 'rsa_meeg:inference:Values');
+verifyError(testCase, @() rsa_meeg.signflip_test([1 2], 'MaxExhaustive', 0), 'rsa_meeg:inference:MaxExhaustive');
+end
+
 % ------------------------------------------------------------------------------------------------- TEST data
 function x = gen_values(n, offset, g)
 % Integer cubic congruential generator of python/tests/v03_fixture.py (exact in double precision).

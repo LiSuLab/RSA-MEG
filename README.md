@@ -2,7 +2,7 @@
 
 RSA-MEEG computes representational similarity analysis (RSA) of MEG and EEG data in source space and at the sensors, with the recommended settings of the accompanying paper as its defaults:
 
-> **Representational similarity analysis of MEG and EEG data**
+> **Representational similarity analysis for MEG and EEG: a calibrated benchmark, a spoken-story demonstration and recommended settings**
 > Jingmin An, Cai Wingfield, Chengxuan Li, Andrew Thwaites, and Li Su (2026).
 > Repository: [https://github.com/LiSuLab/RSA-MEG/tree/rsa-meeg](https://github.com/LiSuLab/RSA-MEG/tree/rsa-meeg)
 
@@ -86,7 +86,7 @@ demo = demo_synthetic('eeg', false);           % 0.2 synthetic example (also 'ma
 | `python/rsa_meeg/integrity.py` | md5/sha256 check of the byte-identical analysis modules |
 | `python/rsa_meeg/v3core/` | the analysis functions of the paper, byte-identical, with `MANIFEST_v3core.json` |
 | `python/rsa_meeg/{sim,rdm,mapping,stats}.py` | 0.2 Python modules |
-| `+rsa_meeg/` | MATLAB package: 0.3 defaults and analyses (`defaults`, `defaults_table`, `source_method`, `source_searchlight`, `sensor_rdms`, `experimental_distance_sum_fusion`, `version`) and the 0.2 data contract, searchlights, mapping and inference |
+| `+rsa_meeg/` | MATLAB package: 0.3 defaults and analyses (`defaults`, `defaults_table`, `source_method`, `source_searchlight`, `sensor_rdms`, `signflip_test`, `experimental_distance_sum_fusion`, `version`) and the 0.2 data contract, searchlights, mapping and inference |
 | `+rsa/` | 0.2 MATLAB forwarding aliases |
 | `docs/` | [DEFAULTS](docs/DEFAULTS.md), [API](docs/API.md), [METHODS](docs/METHODS.md), [VALIDATION](docs/VALIDATION.md), [SCIENTIFIC_SCOPE](docs/SCIENTIFIC_SCOPE.md), [REFERENCES](docs/REFERENCES.md) |
 | `docs/archive_v2/`, `examples/archive_v2/` | 0.2.0-v2 documentation and demo, marked superseded |

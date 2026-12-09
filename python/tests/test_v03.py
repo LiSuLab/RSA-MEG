@@ -445,19 +445,46 @@ class TestInference(unittest.TestCase):
         self.assertTrue(sig[3:6].all())
         self.assertGreater(inference.estimation(X[:, 4])["d_z"], 1.0)
 
-    def test_signflip_cluster_test_supports_at_most_13_participants(self):
+    def test_exhaustive_limit_is_a_parameter(self):
         import scipy.sparse as sp
+        self.assertEqual(inference.SIGNFLIP_MAX_EXHAUSTIVE, 16)
         n = 12
         adj = sp.diags([np.ones(n - 1), np.ones(n - 1)], [-1, 1]).tocsr()
-        X = np.random.default_rng(4).standard_normal((14, n))
+        rng = np.random.default_rng(4)
+        X = rng.standard_normal((17, n))
         X[:, 3:6] += 3.0
-        with self.assertRaisesRegex(ValueError, r"exhaustive cluster sign-flip test and supports N <= 13"):
-            inference.signflip_cluster_test(X, adj)
+        with self.assertRaisesRegex(ValueError, r"exhaustive cluster sign-flip test and supports N <= max_exhaustive"):
+            inference.signflip_cluster_test(X, adj)                      # 17 > default 16
+        with self.assertRaisesRegex(ValueError, r"max_exhaustive = 13"):
+            inference.signflip_cluster_test(X[:14], adj, max_exhaustive=13)
         with self.assertRaises(ValueError):
             inference.signflip_cluster_test(X[0], adj)
-        sig, pv, mm = inference.signflip_cluster_test(X[:13], adj)     # 13 participants: all 8192 sign patterns
+        for bad in (0, -1, 2.5, True):
+            with self.assertRaises(ValueError):
+                inference.signflip_test(X[:5, 0], max_exhaustive=bad)
+        sig, pv, mm = inference.signflip_cluster_test(X[:14], adj)      # 14 participants: all 16384 sign patterns
         self.assertEqual(sig.shape, (n,))
-        self.assertTrue(inference.cluster_test_graph(X, adj)["kind"].startswith("random"))   # the graph test switches
+        self.assertTrue(sig[3:6].all())
+        g = inference.cluster_test_graph(X[:14], adj)
+        self.assertEqual((g["kind"], g["n_signs"]), ("exhaustive", 2 ** 14))
+        g = inference.cluster_test_graph(X[:14], adj, max_exhaustive=13)
+        self.assertTrue(g["kind"].startswith("random"))
+        self.assertTrue(inference.cluster_test_graph(X, adj)["kind"].startswith("random"))   # 17 > 16
+        w = inference.cluster_test_windows(X[:14], max_exhaustive=14)
+        self.assertEqual((w["kind"], w["n_signs"]), ("exhaustive", 2 ** 14))
+        self.assertEqual(inference.signflip_test(X[:16, 0])["n_signs"], 2 ** 16)
+        self.assertTrue(inference.signflip_test(X[:, 0])["kind"].startswith("random"))
+
+    def test_signflip_reproduces_the_paper_n14_result(self):
+        fx_n14 = json.loads((HERE / "fixtures" / "paper_n14_h1_signflip.json").read_text())
+        self.assertEqual(fx_n14["n"], 14)
+        r = inference.signflip_test(fx_n14["per_subject"])
+        self.assertEqual(r["kind"], "exhaustive")
+        self.assertEqual(r["n_signs"], fx_n14["n_signs"])
+        self.assertEqual(r["p_one_sided"], fx_n14["p_one_sided"])
+        self.assertAlmostEqual(r["mean"], fx_n14["mean"], delta=1e-15)
+        r13 = inference.signflip_test(fx_n14["per_subject"], max_exhaustive=13)  # the analysis functions' own default
+        self.assertTrue(r13["kind"].startswith("random"))
 
 
 class TestExperimental(unittest.TestCase):
