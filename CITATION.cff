@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Cite this software version and commit, plus the scientific methods used; see docs/REFERENCES.md."
+message: "Cite this release (tag rsa-meeg-0.3.0), the accompanying paper listed under references, and the scientific methods used; see docs/REFERENCES.md."
 type: software
 title: "RSA-MEEG: MATLAB and Python Toolbox for M/EEG Representational Similarity Analysis"
 authors:
@@ -13,3 +13,14 @@ date-released: "2026-12-09"
 repository-code: "https://github.com/LiSuLab/RSA-MEG/tree/rsa-meeg"
 license: LGPL-3.0-only
 abstract: "MATLAB and Python toolbox for representational similarity analysis of MEG and EEG data in source space and at the sensors. Version 0.3.0 makes the recommended settings of the accompanying paper the defaults (source-space searchlights: correlation RSA (M1) for MEG and crossnobis with diagonal normalisation (M2d) for EEG, each with the neighbourhood ANOVA map (U3) as companion map, and crossnobis with diagonal normalisation wherever crossnobis is used inside a source-space searchlight; sensor and ROI tests: crossnobis with full normalisation, with the correlation distance reported alongside; MEG+EEG joint readout and fusion: experimental), includes the analysis functions of the paper byte for byte under a documented interface, and provides sign-flip and cluster-mass group inference."
+references:
+  - type: unpublished
+    title: "Representational similarity analysis for MEG and EEG: a calibrated benchmark, a spoken-story demonstration and recommended settings, implemented as toolbox defaults"
+    authors:
+      - name: "Jingmin An"
+      - name: "Cai Wingfield"
+      - name: "Chengxuan Li"
+      - name: "Andrew Thwaites"
+      - name: "Li Su"
+    year: 2026
+    notes: "Manuscript."

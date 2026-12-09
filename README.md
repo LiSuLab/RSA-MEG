@@ -2,7 +2,7 @@
 
 RSA-MEEG computes representational similarity analysis (RSA) of MEG and EEG data in source space and at the sensors, with the recommended settings of the accompanying paper as its defaults:
 
-> **Representational similarity analysis for MEG and EEG: a calibrated benchmark, a spoken-story demonstration and recommended settings**
+> **Representational similarity analysis for MEG and EEG: a calibrated benchmark, a spoken-story demonstration and recommended settings, implemented as toolbox defaults**
 > Jingmin An, Cai Wingfield, Chengxuan Li, Andrew Thwaites, and Li Su (2026).
 > Repository: [https://github.com/LiSuLab/RSA-MEG/tree/rsa-meeg](https://github.com/LiSuLab/RSA-MEG/tree/rsa-meeg)
 
@@ -98,4 +98,4 @@ demo = demo_synthetic('eeg', false);           % 0.2 synthetic example (also 'ma
 
 ## Licence and citation
 
-Released under **LGPL-3.0-only**; see [COPYING.LESSER](COPYING.LESSER), [COPYING](COPYING), [NOTICE](NOTICE) and [CITATION.cff](CITATION.cff). Cite the accompanying paper and the methods listed in [docs/REFERENCES.md](docs/REFERENCES.md).
+Released under **LGPL-3.0-only**; see [COPYING.LESSER](COPYING.LESSER), [COPYING](COPYING), [NOTICE](NOTICE) and [CITATION.cff](CITATION.cff). Cite the accompanying paper, this release (tag `rsa-meeg-0.3.0` of the repository) and the methods listed in [docs/REFERENCES.md](docs/REFERENCES.md).
