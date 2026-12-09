@@ -90,10 +90,11 @@ demo = demo_synthetic('eeg', false);           % 0.2 synthetic example (also 'ma
 | `+rsa/` | 0.2 MATLAB forwarding aliases |
 | `docs/` | [DEFAULTS](docs/DEFAULTS.md), [API](docs/API.md), [METHODS](docs/METHODS.md), [VALIDATION](docs/VALIDATION.md), [SCIENTIFIC_SCOPE](docs/SCIENTIFIC_SCOPE.md), [REFERENCES](docs/REFERENCES.md) |
 | `docs/archive_v2/`, `examples/archive_v2/` | 0.2.0-v2 documentation and demo, marked superseded |
-| `reproducibility/v3/` | code, frozen models and result files behind the numbers and figures of the paper (own `SHA256SUMS.txt` and `STAGING_MANIFEST.json`) |
+| `reproducibility/paper/` | code behind the paper's numbers, tables and figures: the experiment runners, the story analyses with 14 MEG listeners, the figure code and the number registry, with `MANIFEST.json` |
+| `reproducibility/v3/` | frozen simulation and story pipelines, frozen models and the result files they wrote, on which the paper's code builds (own `SHA256SUMS.txt` and `STAGING_MANIFEST.json`) |
 | `reproducibility/` (other files) | v2 manuscript scripts and result files, marked superseded |
 
-[`reproducibility/v3/`](reproducibility/v3/README.md) gives the environment, the data source (Kymata Soto Language Dataset, https://doi.org/10.17605/OSF.IO/QDZGH) and how to re-run each pipeline and figure. The root `SHA256SUMS.txt` covers every tracked file outside `reproducibility/v3/`.
+[`reproducibility/paper/`](reproducibility/paper/README.md) maps each figure and table of the paper to its script and gives the run order; [`reproducibility/v3/`](reproducibility/v3/README.md) gives the environment, the data source (Kymata Soto Language Dataset, https://doi.org/10.17605/OSF.IO/QDZGH) and how to re-run the frozen pipelines. The root `SHA256SUMS.txt` covers every tracked file outside `reproducibility/v3/`.
 
 ## Licence and citation
 

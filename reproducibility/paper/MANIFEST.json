@@ -1,0 +1,3139 @@
+{
+ "description": "Code behind the numbers and figures of the paper, as run. Each file is the run file with local absolute paths rewritten by the rules below (Python: a string literal starting with the path becomes __import__(\"os\").environ[VARIABLE] (+ the rest); shell: ${VARIABLE:?}; MATLAB: getenv('VARIABLE'); other text: $VARIABLE). source_md5 is the md5 of the file as run, md5 the md5 of the file here; substitutions counts the rewrites per rule (no other change). For the two .json.gz files, source_uncompressed_md5 / uncompressed_md5 are the md5s of the JSON before and after the rewrite.",
+ "origins": {
+  "analysis": "the analysis folder ($RSA_MEEG_ROOT), paths relative to its analysis tree",
+  "numbers": "the folder holding the two local result trees ($RSA_MEEG_NUMBERS_ROOT)",
+  "check": "the checkers' work folder ($RSA_MEEG_CHECK_DIR)"
+ },
+ "analysis_tree": "revision_20261204_v3",
+ "rules": [
+  {
+   "id": "analysis_root",
+   "variable": "RSA_MEEG_ROOT",
+   "replaces": "absolute path of the analysis folder on the analysis machine (the folder holding the analysis tree and venv/)"
+  },
+  {
+   "id": "numbers_root",
+   "variable": "RSA_MEEG_NUMBERS_ROOT",
+   "replaces": "absolute path of the folder holding the two local result trees; in the registry and the base index this prefix and its slash are removed, so the paths are relative to that folder, as the registry's path_base states"
+  },
+  {
+   "id": "check_dir",
+   "variable": "RSA_MEEG_CHECK_DIR",
+   "replaces": "absolute path of the work folder of the independent checkers"
+  },
+  {
+   "id": "analysis_host",
+   "variable": "RSA_MEEG_HOST",
+   "replaces": "ssh login of the analysis machine"
+  },
+  {
+   "id": "matlab_binary",
+   "variable": "MATLAB",
+   "replaces": "absolute path of the MATLAB binary (shell scripts: ${MATLAB:-matlab}; elsewhere: matlab)"
+  }
+ ],
+ "n_files": 326,
+ "total_bytes": 14056028,
+ "files": [
+  {
+   "path": "experiments/exp_A_B/build_q2cache.py",
+   "origin": "analysis",
+   "source": "sim/q2mod/code/build_q2cache.py",
+   "source_md5": "19da880b95eb226212855b51c8b10136",
+   "md5": "19da880b95eb226212855b51c8b10136",
+   "bytes": 28492,
+   "substitutions": {}
+  },
+  {
+   "path": "experiments/exp_A_B/evaluate_q2.py",
+   "origin": "analysis",
+   "source": "sim/q2mod/code/evaluate_q2.py",
+   "source_md5": "0f077fa72c4d4cc057c7a34d3275e174",
+   "md5": "0f077fa72c4d4cc057c7a34d3275e174",
+   "bytes": 27760,
+   "substitutions": {}
+  },
+  {
+   "path": "experiments/exp_A_B/expB.py",
+   "origin": "analysis",
+   "source": "sim/q2mod/code/expB.py",
+   "source_md5": "6f74b3ad817a343c7b2266085f2149c2",
+   "md5": "6f74b3ad817a343c7b2266085f2149c2",
+   "bytes": 24703,
+   "substitutions": {}
+  },
+  {
+   "path": "experiments/exp_A_B/freeze_q2.py",
+   "origin": "analysis",
+   "source": "sim/q2mod/code/freeze_q2.py",
+   "source_md5": "bbdfa9e88cee965adec05f218fa3c2a0",
+   "md5": "37c03acd805ae6d96764de12961125b9",
+   "bytes": 26967,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "experiments/exp_A_B/inspect_ops.py",
+   "origin": "analysis",
+   "source": "sim/q2mod/code/inspect_ops.py",
+   "source_md5": "bcc7c5d11364c9f3ef345a81ea0f0944",
+   "md5": "966e3f607db1f30073f7d95111ea225e",
+   "bytes": 4369,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "experiments/exp_A_B/launch_q2.sh",
+   "origin": "analysis",
+   "source": "sim/q2mod/code/launch_q2.sh",
+   "source_md5": "9b28a869441767d8ad2340585800059b",
+   "md5": "5ab2ef4c2a880f04e4cdb77ba984bf2e",
+   "bytes": 3483,
+   "substitutions": {
+    "analysis_root": 2
+   }
+  },
+  {
+   "path": "experiments/exp_A_B/prefreeze_q2.sh",
+   "origin": "analysis",
+   "source": "sim/q2mod/code/prefreeze_q2.sh",
+   "source_md5": "7e4c6838ba5836c4fa6d7e8e328098ac",
+   "md5": "c847b9e1760ed499af6dfb65ae81d858",
+   "bytes": 1546,
+   "substitutions": {
+    "analysis_root": 2
+   }
+  },
+  {
+   "path": "experiments/exp_A_B/q2common.py",
+   "origin": "analysis",
+   "source": "sim/q2mod/code/q2common.py",
+   "source_md5": "dcf3ea50454e450fd0e9ec345d551548",
+   "md5": "0b03a43665c45981cf25d3c714166036",
+   "bytes": 11078,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "experiments/exp_A_B/q2gen.py",
+   "origin": "analysis",
+   "source": "sim/q2mod/code/q2gen.py",
+   "source_md5": "17d4442532752106cead69452f73665c",
+   "md5": "17d4442532752106cead69452f73665c",
+   "bytes": 3444,
+   "substitutions": {}
+  },
+  {
+   "path": "experiments/exp_A_B/q2stats.py",
+   "origin": "analysis",
+   "source": "sim/q2mod/code/q2stats.py",
+   "source_md5": "3419babe79e8077395aaacddc6591b34",
+   "md5": "3419babe79e8077395aaacddc6591b34",
+   "bytes": 7541,
+   "substitutions": {}
+  },
+  {
+   "path": "experiments/exp_A_B/run_q2.py",
+   "origin": "analysis",
+   "source": "sim/q2mod/code/run_q2.py",
+   "source_md5": "263cee0c2df2df7652725488645131b2",
+   "md5": "263cee0c2df2df7652725488645131b2",
+   "bytes": 25555,
+   "substitutions": {}
+  },
+  {
+   "path": "experiments/exp_A_B/smoke_eval.py",
+   "origin": "analysis",
+   "source": "sim/q2mod/code/smoke_eval.py",
+   "source_md5": "d3c32ba818adbdef89c8f435296749a9",
+   "md5": "d3c32ba818adbdef89c8f435296749a9",
+   "bytes": 6982,
+   "substitutions": {}
+  },
+  {
+   "path": "experiments/exp_A_B/test_q2.py",
+   "origin": "analysis",
+   "source": "sim/q2mod/code/test_q2.py",
+   "source_md5": "6067923b8c509d6b2b6cdfc7a61aa6fd",
+   "md5": "6067923b8c509d6b2b6cdfc7a61aa6fd",
+   "bytes": 24108,
+   "substitutions": {}
+  },
+  {
+   "path": "experiments/exp_A_addendum/make_addendum1.py",
+   "origin": "analysis",
+   "source": "sim/q2mod/code_a1/make_addendum1.py",
+   "source_md5": "da5f8b399d0bc77f2074581f02d209fe",
+   "md5": "da5f8b399d0bc77f2074581f02d209fe",
+   "bytes": 35933,
+   "substitutions": {}
+  },
+  {
+   "path": "experiments/exp_A_addendum/q2_addendum1_eval.py",
+   "origin": "analysis",
+   "source": "sim/q2mod/code_a1/q2_addendum1_eval.py",
+   "source_md5": "970d2fef90f216c191f0d0bd544fa05c",
+   "md5": "970d2fef90f216c191f0d0bd544fa05c",
+   "bytes": 9005,
+   "substitutions": {}
+  },
+  {
+   "path": "experiments/exp_A_addendum/test_addendum1.py",
+   "origin": "analysis",
+   "source": "sim/q2mod/code_a1/test_addendum1.py",
+   "source_md5": "cbc512fab4ad797f72631f4396d97f21",
+   "md5": "cbc512fab4ad797f72631f4396d97f21",
+   "bytes": 17156,
+   "substitutions": {}
+  },
+  {
+   "path": "experiments/q1_reanalysis/q1_reanalysis.py",
+   "origin": "analysis",
+   "source": "sim/q1_v4/code/q1_reanalysis.py",
+   "source_md5": "f6dff8a58200417b601b4d58d8016371",
+   "md5": "f4c4628fe6ddf17e87e1c2a2b13b8673",
+   "bytes": 46443,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "experiments/q1_reanalysis/q1lib.py",
+   "origin": "analysis",
+   "source": "sim/q1_v4/code/q1lib.py",
+   "source_md5": "88b50e61a54bbb5879ec96ea49639a46",
+   "md5": "88b50e61a54bbb5879ec96ea49639a46",
+   "bytes": 7845,
+   "substitutions": {}
+  },
+  {
+   "path": "experiments/q1_reanalysis/run_D.sh",
+   "origin": "analysis",
+   "source": "sim/q1_v4/code/run_D.sh",
+   "source_md5": "77b1a18f6cd41753c337098312cbf4f3",
+   "md5": "7db6f125771784d62c0698a784916820",
+   "bytes": 1022,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "experiments/q1_reanalysis/test_q1lib.py",
+   "origin": "analysis",
+   "source": "sim/q1_v4/code/test_q1lib.py",
+   "source_md5": "93eb2cae42b4bb26c3f0719fe2a9c7c5",
+   "md5": "93eb2cae42b4bb26c3f0719fe2a9c7c5",
+   "bytes": 7080,
+   "substitutions": {}
+  },
+  {
+   "path": "experiments/exp_C_whole_cortex/c16_freeze_channels.py",
+   "origin": "analysis",
+   "source": "real/q2mod/code/c16_freeze_channels.py",
+   "source_md5": "820792219b1856daf1ad1ac06b9cb84d",
+   "md5": "820792219b1856daf1ad1ac06b9cb84d",
+   "bytes": 4152,
+   "substitutions": {}
+  },
+  {
+   "path": "experiments/exp_C_whole_cortex/c16_group.py",
+   "origin": "analysis",
+   "source": "real/q2mod/code/c16_group.py",
+   "source_md5": "0b17c28b23f2382a76ded8f06103e0a2",
+   "md5": "0b17c28b23f2382a76ded8f06103e0a2",
+   "bytes": 7832,
+   "substitutions": {}
+  },
+  {
+   "path": "experiments/exp_C_whole_cortex/c16_subject.py",
+   "origin": "analysis",
+   "source": "real/q2mod/code/c16_subject.py",
+   "source_md5": "5a40ed9512aecbdfafe286470e5c3959",
+   "md5": "5a40ed9512aecbdfafe286470e5c3959",
+   "bytes": 15119,
+   "substitutions": {}
+  },
+  {
+   "path": "experiments/exp_C_whole_cortex/e17_c8.py",
+   "origin": "analysis",
+   "source": "real/q2mod/code/e17_c8.py",
+   "source_md5": "bc80411a925c43bdc2ee8f8906b96e4f",
+   "md5": "bc80411a925c43bdc2ee8f8906b96e4f",
+   "bytes": 9829,
+   "substitutions": {}
+  },
+  {
+   "path": "experiments/exp_C_whole_cortex/e17_core.py",
+   "origin": "analysis",
+   "source": "real/q2mod/code/e17_core.py",
+   "source_md5": "a4e9a94400f84e3d5d254efef1ec9cfb",
+   "md5": "a4e9a94400f84e3d5d254efef1ec9cfb",
+   "bytes": 5995,
+   "substitutions": {}
+  },
+  {
+   "path": "experiments/exp_C_whole_cortex/e17_group.py",
+   "origin": "analysis",
+   "source": "real/q2mod/code/e17_group.py",
+   "source_md5": "27fdab5a356d5e8c81e1f87f52cdc509",
+   "md5": "27fdab5a356d5e8c81e1f87f52cdc509",
+   "bytes": 8132,
+   "substitutions": {}
+  },
+  {
+   "path": "experiments/exp_C_whole_cortex/e17_qc_group_code.py",
+   "origin": "analysis",
+   "source": "real/q2mod/code/e17_qc_group_code.py",
+   "source_md5": "2c92ea221ab87d38e16de84bd0411342",
+   "md5": "2c92ea221ab87d38e16de84bd0411342",
+   "bytes": 4257,
+   "substitutions": {}
+  },
+  {
+   "path": "experiments/exp_C_whole_cortex/e17_subject.py",
+   "origin": "analysis",
+   "source": "real/q2mod/code/e17_subject.py",
+   "source_md5": "9ddd2c42461b367fee21a6e8030a02e1",
+   "md5": "9ddd2c42461b367fee21a6e8030a02e1",
+   "bytes": 6182,
+   "substitutions": {}
+  },
+  {
+   "path": "experiments/exp_C_whole_cortex/fusion_core.py",
+   "origin": "analysis",
+   "source": "real/q2mod/code/fusion_core.py",
+   "source_md5": "ea8d971b3b850856da42ae05e52405ee",
+   "md5": "ea8d971b3b850856da42ae05e52405ee",
+   "bytes": 8910,
+   "substitutions": {}
+  },
+  {
+   "path": "experiments/exp_C_whole_cortex/launch_job.sh",
+   "origin": "analysis",
+   "source": "real/q2mod/code/launch_job.sh",
+   "source_md5": "eb38e22a67723a343ea90b4800a7fd2b",
+   "md5": "05a8c58034ecdca2deb3cd28f8abd751",
+   "bytes": 1755,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "experiments/exp_C_whole_cortex/make_addendum1.py",
+   "origin": "analysis",
+   "source": "real/q2mod/code/make_addendum1.py",
+   "source_md5": "f9574a721f50ab170cc8ab2b4aa65753",
+   "md5": "f9574a721f50ab170cc8ab2b4aa65753",
+   "bytes": 17105,
+   "substitutions": {}
+  },
+  {
+   "path": "experiments/exp_C_whole_cortex/make_appendix.py",
+   "origin": "analysis",
+   "source": "real/q2mod/code/make_appendix.py",
+   "source_md5": "77b4d053ec0bc670ae920b9dc2206b85",
+   "md5": "77b4d053ec0bc670ae920b9dc2206b85",
+   "bytes": 20586,
+   "substitutions": {}
+  },
+  {
+   "path": "experiments/exp_C_whole_cortex/q2common.py",
+   "origin": "analysis",
+   "source": "real/q2mod/code/q2common.py",
+   "source_md5": "85cfd35110b4d930562664266599daef",
+   "md5": "a42973fd095a393f6a628ce70a962fb1",
+   "bytes": 5087,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "experiments/exp_C_whole_cortex/run_c16.sh",
+   "origin": "analysis",
+   "source": "real/q2mod/code/run_c16.sh",
+   "source_md5": "4032b3b878fb8dfa20c53d8c11203f4f",
+   "md5": "21aea75aa2cfe02053ea481637534ae0",
+   "bytes": 3031,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "experiments/exp_C_whole_cortex/run_e17.sh",
+   "origin": "analysis",
+   "source": "real/q2mod/code/run_e17.sh",
+   "source_md5": "27b6945fb4b02902a42a2fe816355d4e",
+   "md5": "ce129b2598d3cf8716b8f08e4600f025",
+   "bytes": 2888,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "experiments/exp_C_whole_cortex/tests/selftest_groups.py",
+   "origin": "analysis",
+   "source": "real/q2mod/code/tests/selftest_groups.py",
+   "source_md5": "dafcf3dca7f81a3dfbf67a84a3957c8d",
+   "md5": "dafcf3dca7f81a3dfbf67a84a3957c8d",
+   "bytes": 7024,
+   "substitutions": {}
+  },
+  {
+   "path": "experiments/exp_C_whole_cortex/tests/test_q2mod.py",
+   "origin": "analysis",
+   "source": "real/q2mod/code/tests/test_q2mod.py",
+   "source_md5": "d042d8e7b03c5270bc74fc1811bab92b",
+   "md5": "d042d8e7b03c5270bc74fc1811bab92b",
+   "bytes": 12949,
+   "substitutions": {}
+  },
+  {
+   "path": "experiments/exp_C_whole_cortex/verify_code.py",
+   "origin": "analysis",
+   "source": "real/q2mod/code/verify_code.py",
+   "source_md5": "74bdaa9c580758ca1a24281a9397e939",
+   "md5": "74bdaa9c580758ca1a24281a9397e939",
+   "bytes": 1944,
+   "substitutions": {}
+  },
+  {
+   "path": "experiments/story_n14/launch_meg14.sh",
+   "origin": "analysis",
+   "source": "real_meg14/code/launch_meg14.sh",
+   "source_md5": "437c38d014d83cf915cc4763934b7685",
+   "md5": "122e94a7527dd6b924091aba2f6382b1",
+   "bytes": 1963,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "experiments/story_n14/make_tree.py",
+   "origin": "analysis",
+   "source": "real_meg14/code/make_tree.py",
+   "source_md5": "5d9219b510ff02b34b6ad86146382703",
+   "md5": "b2b27d839eb6d005f217288d2bd19061",
+   "bytes": 5653,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "experiments/story_n14/meg14_facts.py",
+   "origin": "analysis",
+   "source": "real_meg14/code/meg14_facts.py",
+   "source_md5": "debef998cd66cff202f89334ec05f35e",
+   "md5": "3d172e2f1e60318cb3b7939227cb993f",
+   "bytes": 3724,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "experiments/story_n14/meg14_run.py",
+   "origin": "analysis",
+   "source": "real_meg14/code/meg14_run.py",
+   "source_md5": "6c288357876cee5305cc5fabb9d5a1ba",
+   "md5": "ce5ef3e8a498d8c9df54356d363e82b3",
+   "bytes": 5814,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "experiments/story_n14/qc_meg14.py",
+   "origin": "analysis",
+   "source": "real_meg14/code/qc_meg14.py",
+   "source_md5": "1ecfa2064103f265dbc998f9e40a969c",
+   "md5": "736c283f7b4b6b4203c2e72efd7ef7f2",
+   "bytes": 9712,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "experiments/story_n14/run_meg14.sh",
+   "origin": "analysis",
+   "source": "real_meg14/code/run_meg14.sh",
+   "source_md5": "b6936da8f642a3ea84fb41ab58e223f8",
+   "md5": "d087a72da8f740e49bc7dffb3ad106bf",
+   "bytes": 2110,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "experiments/story_n14/config_real_meg14.json",
+   "origin": "analysis",
+   "source": "real_meg14/config_real_meg14.json",
+   "source_md5": "91463b5ed8420309f3ae97726c1ff72d",
+   "md5": "401bf5a41a0d398ae1800dcbf6a8a500",
+   "bytes": 11293,
+   "substitutions": {
+    "analysis_root": 5
+   }
+  },
+  {
+   "path": "figures/python/example_participant_copy.py",
+   "origin": "analysis",
+   "source": "figures/v4/code/example_participant_copy.py",
+   "source_md5": "35e8f4c918d48ea307596d95b8801070",
+   "md5": "5a6692e1ed2b7e40598e942a0f087867",
+   "bytes": 6612,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/python/fig1.py",
+   "origin": "analysis",
+   "source": "figures/v4/code/fig1.py",
+   "source_md5": "91101c00b1c00ad6dd25cd6ccb3b4550",
+   "md5": "91101c00b1c00ad6dd25cd6ccb3b4550",
+   "bytes": 15633,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/python/fig2.py",
+   "origin": "analysis",
+   "source": "figures/v4/code/fig2.py",
+   "source_md5": "d64605e0417280f4ad78764b1edcf710",
+   "md5": "d64605e0417280f4ad78764b1edcf710",
+   "bytes": 26841,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/python/fig3.py",
+   "origin": "analysis",
+   "source": "figures/v4/code/fig3.py",
+   "source_md5": "c521ae2d95b81b1a17fe2a0aabc949fe",
+   "md5": "c521ae2d95b81b1a17fe2a0aabc949fe",
+   "bytes": 18158,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/python/fig4.py",
+   "origin": "analysis",
+   "source": "figures/v4/code/fig4.py",
+   "source_md5": "db6dcdeabba61880212f0582cc32833c",
+   "md5": "db6dcdeabba61880212f0582cc32833c",
+   "bytes": 18563,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/python/fig5.py",
+   "origin": "analysis",
+   "source": "figures/v4/code/fig5.py",
+   "source_md5": "69632f1a3847c701d91d6e49655b32aa",
+   "md5": "69632f1a3847c701d91d6e49655b32aa",
+   "bytes": 15433,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/python/fig6.py",
+   "origin": "analysis",
+   "source": "figures/v4/code/fig6.py",
+   "source_md5": "887da1ae4c28ea1d8f6bed36c5a8027e",
+   "md5": "887da1ae4c28ea1d8f6bed36c5a8027e",
+   "bytes": 34665,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/python/figA_supp.py",
+   "origin": "analysis",
+   "source": "figures/v4/code/figA_supp.py",
+   "source_md5": "14d5f5c43273d75750348b3522df84a0",
+   "md5": "14d5f5c43273d75750348b3522df84a0",
+   "bytes": 1983,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/python/figS10.py",
+   "origin": "analysis",
+   "source": "figures/v4/code/figS10.py",
+   "source_md5": "cc0eb440809c39036f6e2a4429838939",
+   "md5": "cc0eb440809c39036f6e2a4429838939",
+   "bytes": 5629,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/python/figS11.py",
+   "origin": "analysis",
+   "source": "figures/v4/code/figS11.py",
+   "source_md5": "234547d523a27ad36f807dfae7fedab8",
+   "md5": "234547d523a27ad36f807dfae7fedab8",
+   "bytes": 10006,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/python/figS12.py",
+   "origin": "analysis",
+   "source": "figures/v4/code/figS12.py",
+   "source_md5": "9ee216ccbc7efb2cb9a0401a7f7b6af9",
+   "md5": "9ee216ccbc7efb2cb9a0401a7f7b6af9",
+   "bytes": 5923,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/python/figS4.py",
+   "origin": "analysis",
+   "source": "figures/v4/code/figS4.py",
+   "source_md5": "5898323400d022cb704025ed235a5585",
+   "md5": "5898323400d022cb704025ed235a5585",
+   "bytes": 16751,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/python/prep_fig1.py",
+   "origin": "analysis",
+   "source": "figures/v4/code/prep_fig1.py",
+   "source_md5": "52f56937413112addc83126b15b62b42",
+   "md5": "52f56937413112addc83126b15b62b42",
+   "bytes": 9652,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/python/run.sh",
+   "origin": "analysis",
+   "source": "figures/v4/code/run.sh",
+   "source_md5": "5c12774bde3871ddaf541168fe1caae6",
+   "md5": "d2f5c1ec41a8236952fe048fc22f2471",
+   "bytes": 547,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/python/tableS13_values.py",
+   "origin": "analysis",
+   "source": "figures/v4/code/tableS13_values.py",
+   "source_md5": "48e9b5f3c7965a1012a126dfb5f44be3",
+   "md5": "48e9b5f3c7965a1012a126dfb5f44be3",
+   "bytes": 3181,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/python/v4figlib.py",
+   "origin": "analysis",
+   "source": "figures/v4/code/v4figlib.py",
+   "source_md5": "43143bc356ae80d546119911b8c2f7ca",
+   "md5": "1bec83d3a5d7d5113bcfb9c3aa2d5347",
+   "bytes": 45594,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/python/validate_copy.py",
+   "origin": "analysis",
+   "source": "figures/v4/code/validate_copy.py",
+   "source_md5": "954019ff2d89f4c079d5c26e16f21e63",
+   "md5": "954019ff2d89f4c079d5c26e16f21e63",
+   "bytes": 1246,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/python_n14/COPIES.json",
+   "origin": "analysis",
+   "source": "figures/v4/code_m14/COPIES.json",
+   "source_md5": "21bec4897eea46d3ca19da6898064e82",
+   "md5": "21bec4897eea46d3ca19da6898064e82",
+   "bytes": 23378,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/python_n14/compare_example_m14.py",
+   "origin": "analysis",
+   "source": "figures/v4/code_m14/compare_example_m14.py",
+   "source_md5": "67bc2d0da014532650a8399412478d60",
+   "md5": "67bc2d0da014532650a8399412478d60",
+   "bytes": 1805,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/python_n14/export_inputs_m14.py",
+   "origin": "analysis",
+   "source": "figures/v4/code_m14/export_inputs_m14.py",
+   "source_md5": "64347de92d3b8b5a4882365050c7b76d",
+   "md5": "e38740b5173324e4ab5a7f368b42f7ed",
+   "bytes": 11957,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/python_n14/fig1_m14.py",
+   "origin": "analysis",
+   "source": "figures/v4/code_m14/fig1_m14.py",
+   "source_md5": "c79f57aa3efd4547a910606c72f695bc",
+   "md5": "c79f57aa3efd4547a910606c72f695bc",
+   "bytes": 15830,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/python_n14/fig3_m14.py",
+   "origin": "analysis",
+   "source": "figures/v4/code_m14/fig3_m14.py",
+   "source_md5": "e681b3cb77da83991bb69f81e43b5cf8",
+   "md5": "e681b3cb77da83991bb69f81e43b5cf8",
+   "bytes": 18432,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/python_n14/fig4_m14.py",
+   "origin": "analysis",
+   "source": "figures/v4/code_m14/fig4_m14.py",
+   "source_md5": "57907cf85dbd4a530732517643373ad7",
+   "md5": "57907cf85dbd4a530732517643373ad7",
+   "bytes": 19131,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/python_n14/fig5_m14.py",
+   "origin": "analysis",
+   "source": "figures/v4/code_m14/fig5_m14.py",
+   "source_md5": "6b59c935b5628bb7be4d597b8a2f5f94",
+   "md5": "6b59c935b5628bb7be4d597b8a2f5f94",
+   "bytes": 15895,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/python_n14/fig6_m14.py",
+   "origin": "analysis",
+   "source": "figures/v4/code_m14/fig6_m14.py",
+   "source_md5": "9181c6b1ca61961e0b93f130b495f1ed",
+   "md5": "9181c6b1ca61961e0b93f130b495f1ed",
+   "bytes": 34886,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/python_n14/figS10_m14.py",
+   "origin": "analysis",
+   "source": "figures/v4/code_m14/figS10_m14.py",
+   "source_md5": "9c86210e41a2000b738cf25ce513ac92",
+   "md5": "9c86210e41a2000b738cf25ce513ac92",
+   "bytes": 6661,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/python_n14/figS11_m14.py",
+   "origin": "analysis",
+   "source": "figures/v4/code_m14/figS11_m14.py",
+   "source_md5": "276741ca0ee426c6117d72b422df9d7a",
+   "md5": "276741ca0ee426c6117d72b422df9d7a",
+   "bytes": 10196,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/python_n14/figS12_m14.py",
+   "origin": "analysis",
+   "source": "figures/v4/code_m14/figS12_m14.py",
+   "source_md5": "48cc248eaab62975fe14ce1b30d9f894",
+   "md5": "48cc248eaab62975fe14ce1b30d9f894",
+   "bytes": 6096,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/python_n14/figS1_m14.py",
+   "origin": "analysis",
+   "source": "figures/v4/code_m14/figS1_m14.py",
+   "source_md5": "c9c0fc2266442bf9bd08fe14b65e6109",
+   "md5": "c9c0fc2266442bf9bd08fe14b65e6109",
+   "bytes": 5791,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/python_n14/make_m14_copies.py",
+   "origin": "analysis",
+   "source": "figures/v4/code_m14/make_m14_copies.py",
+   "source_md5": "59be9cf5e2128bac24cd8ce839e1213d",
+   "md5": "59be9cf5e2128bac24cd8ce839e1213d",
+   "bytes": 22288,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/python_n14/prep_fig1_m14.py",
+   "origin": "analysis",
+   "source": "figures/v4/code_m14/prep_fig1_m14.py",
+   "source_md5": "deaeea1afac44e4517392bb158f9ef58",
+   "md5": "deaeea1afac44e4517392bb158f9ef58",
+   "bytes": 9938,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/python_n14/r5map.py",
+   "origin": "analysis",
+   "source": "figures/v4/code_m14/r5map.py",
+   "source_md5": "ce25d5eaac7d77e80d3da228819e9888",
+   "md5": "ce25d5eaac7d77e80d3da228819e9888",
+   "bytes": 5142,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/python_n14/run_m14.py",
+   "origin": "analysis",
+   "source": "figures/v4/code_m14/run_m14.py",
+   "source_md5": "29d6a98dedd0dffa7c32b5fa90b627cd",
+   "md5": "6fbf2f031635348a88158fb5b56bbd5c",
+   "bytes": 4871,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/python_n14/run_m14_chain.sh",
+   "origin": "analysis",
+   "source": "figures/v4/code_m14/run_m14_chain.sh",
+   "source_md5": "6e26fb8e91f2b270e5149b03178b63df",
+   "md5": "8248ebb4cc0c3bd67a1ce49d46f14187",
+   "bytes": 3521,
+   "substitutions": {
+    "matlab_binary": 1,
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/python_n14/setup_m14.sh",
+   "origin": "analysis",
+   "source": "figures/v4/code_m14/setup_m14.sh",
+   "source_md5": "4a2c38ef37c31787bffc057da22dde5c",
+   "md5": "8f11de0ec50f0f240584890acc3b16da",
+   "bytes": 1351,
+   "substitutions": {
+    "analysis_root": 2
+   }
+  },
+  {
+   "path": "figures/maps/mv4_compose.py",
+   "origin": "analysis",
+   "source": "figures/v4/code_maps/mv4_compose.py",
+   "source_md5": "5dddf4e3b092be307a36a83f2a8de73e",
+   "md5": "5dddf4e3b092be307a36a83f2a8de73e",
+   "bytes": 21787,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/maps/pdf_exact.py",
+   "origin": "analysis",
+   "source": "figures/v4/code_maps/pdf_exact.py",
+   "source_md5": "554a4af7eb293f2b56611192ccd6f6b2",
+   "md5": "554a4af7eb293f2b56611192ccd6f6b2",
+   "bytes": 12229,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/maps/test_draw_spec.py",
+   "origin": "analysis",
+   "source": "figures/v4/code_maps/test_draw_spec.py",
+   "source_md5": "7a056fafd95d8eaa8dd789f536ebbf52",
+   "md5": "7a056fafd95d8eaa8dd789f536ebbf52",
+   "bytes": 16452,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/maps/test_draw_spec_pdf.py",
+   "origin": "analysis",
+   "source": "figures/v4/code_maps/test_draw_spec_pdf.py",
+   "source_md5": "42fc40cec3be1822c792f1e56af75611",
+   "md5": "42fc40cec3be1822c792f1e56af75611",
+   "bytes": 20162,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/accept_cortex_v4.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/accept_cortex_v4.py",
+   "source_md5": "6eda99069980af59a6dd7a2de86231c7",
+   "md5": "3e2f8e1e0be4fb462648f2708b781c9e",
+   "bytes": 27619,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/matlab/compare_pkgs_v4.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/compare_pkgs_v4.py",
+   "source_md5": "0579b9b0d6d3149523d9cf06d7d6c4b7",
+   "md5": "0579b9b0d6d3149523d9cf06d7d6c4b7",
+   "bytes": 2291,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/export_inputs.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/export_inputs.py",
+   "source_md5": "8850b563ef6cbc0b4b4d68270994ee10",
+   "md5": "6632c7596fa8e583e24777f8d8ba8123",
+   "bytes": 11745,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/matlab/export_inputs_v4.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/export_inputs_v4.py",
+   "source_md5": "739f9127bc1e3cf914dbe92894b8bbb6",
+   "md5": "55e5702d0081b28e15ac6e94e64740f8",
+   "bytes": 21076,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/matlab/fig1d_proto.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/fig1d_proto.m",
+   "source_md5": "cec13d2ea87a28bc978912fe513c672a",
+   "md5": "cec13d2ea87a28bc978912fe513c672a",
+   "bytes": 10864,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/fig2e_proto.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/fig2e_proto.m",
+   "source_md5": "020bc983f7ea4ea73a9aa196b2ce9f66",
+   "md5": "020bc983f7ea4ea73a9aa196b2ce9f66",
+   "bytes": 13611,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/fig3a_contrast_v4.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/fig3a_contrast_v4.py",
+   "source_md5": "709d5225aaf12469a080bc975c83e4e6",
+   "md5": "e0d6e54d2802dd2d7ae6f6f17527fce3",
+   "bytes": 6303,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/matlab/fig4c_proto.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/fig4c_proto.m",
+   "source_md5": "32b2f1513413944ccdb5a22644543e22",
+   "md5": "32b2f1513413944ccdb5a22644543e22",
+   "bytes": 5196,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/ft_trackusage.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/ft_trackusage.m",
+   "source_md5": "b66e98dfae5295a83666feaabe7bea90",
+   "md5": "b66e98dfae5295a83666feaabe7bea90",
+   "bytes": 469,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/lr14_compare.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/lr14_compare.py",
+   "source_md5": "daf18dba0c35509e766fcba62488b231",
+   "md5": "daf18dba0c35509e766fcba62488b231",
+   "bytes": 2633,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/lr14_edit.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/lr14_edit.py",
+   "source_md5": "de0ad9d934ce544feff319544c3b32d1",
+   "md5": "de0ad9d934ce544feff319544c3b32d1",
+   "bytes": 1306,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_axes_mm.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_axes_mm.m",
+   "source_md5": "ef9733b72340338d0620d6abb1a4b1e7",
+   "md5": "ef9733b72340338d0620d6abb1a4b1e7",
+   "bytes": 463,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_cmap.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_cmap.m",
+   "source_md5": "537bc24ac6ed5407734313d0b1fe682a",
+   "md5": "537bc24ac6ed5407734313d0b1fe682a",
+   "bytes": 600,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_compose.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_compose.py",
+   "source_md5": "5dddf4e3b092be307a36a83f2a8de73e",
+   "md5": "5dddf4e3b092be307a36a83f2a8de73e",
+   "bytes": 21787,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_cortex_tile.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_cortex_tile.m",
+   "source_md5": "94582d817be0308e2a289b39e3491ed9",
+   "md5": "94582d817be0308e2a289b39e3491ed9",
+   "bytes": 6192,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_figure.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_figure.m",
+   "source_md5": "46d886901c9a25a15df942e792cf0988",
+   "md5": "46d886901c9a25a15df942e792cf0988",
+   "bytes": 532,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_floor_sig.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_floor_sig.m",
+   "source_md5": "6b23a4c3d8caf150ad96e6d6536f24ad",
+   "md5": "6b23a4c3d8caf150ad96e6d6536f24ad",
+   "bytes": 288,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_fmt.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_fmt.m",
+   "source_md5": "31a9777f99551774738c975500a5434d",
+   "md5": "31a9777f99551774738c975500a5434d",
+   "bytes": 154,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_fsavg.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_fsavg.m",
+   "source_md5": "fa47c551262080d393b3648476b9cca7",
+   "md5": "fa47c551262080d393b3648476b9cca7",
+   "bytes": 2533,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_grad_pairs.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_grad_pairs.m",
+   "source_md5": "00bec5da7a70f6b70a07978fa137344f",
+   "md5": "00bec5da7a70f6b70a07978fa137344f",
+   "bytes": 730,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_ico_interp.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_ico_interp.m",
+   "source_md5": "4fd288e15398877db0a0cb88ed1a8bb7",
+   "md5": "4fd288e15398877db0a0cb88ed1a8bb7",
+   "bytes": 2426,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_isoline.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_isoline.m",
+   "source_md5": "0dbb8687121aac27f68f5ac11c652ca2",
+   "md5": "0dbb8687121aac27f68f5ac11c652ca2",
+   "bytes": 1883,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_md5.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_md5.m",
+   "source_md5": "446741a4e6a6910d42080337356ec581",
+   "md5": "446741a4e6a6910d42080337356ec581",
+   "bytes": 175,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_paths.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_paths.m",
+   "source_md5": "d1ac4784c0d535b752ce41dc8ca6806a",
+   "md5": "671cc15193680eea76f57f4bba3f17c1",
+   "bytes": 636,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/matlab/mv4_place_rgb.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_place_rgb.m",
+   "source_md5": "37e29e63b210f3f3b33b246fb99b8037",
+   "md5": "37e29e63b210f3f3b33b246fb99b8037",
+   "bytes": 372,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_prov.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_prov.m",
+   "source_md5": "bf6f964f812afe732294baa7c9616c8a",
+   "md5": "bf6f964f812afe732294baa7c9616c8a",
+   "bytes": 737,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_setup.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_setup.m",
+   "source_md5": "39ebacc06c70aa6089186783c7f8481c",
+   "md5": "39ebacc06c70aa6089186783c7f8481c",
+   "bytes": 1219,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_smoke.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_smoke.m",
+   "source_md5": "a35409c977aceef390bc39bdc2bd4650",
+   "md5": "a35409c977aceef390bc39bdc2bd4650",
+   "bytes": 837,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_spec_colorbar.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_spec_colorbar.m",
+   "source_md5": "8710072ca1284889591bd83f2c83bcf9",
+   "md5": "8710072ca1284889591bd83f2c83bcf9",
+   "bytes": 923,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_spec_image.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_spec_image.m",
+   "source_md5": "49bbfdd14f6a79808923a4c98f34060f",
+   "md5": "49bbfdd14f6a79808923a4c98f34060f",
+   "bytes": 904,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_spec_lines.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_spec_lines.m",
+   "source_md5": "be32f77387335d74539cc278b8dee4b4",
+   "md5": "be32f77387335d74539cc278b8dee4b4",
+   "bytes": 563,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_spec_markers.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_spec_markers.m",
+   "source_md5": "995df8d7c5c836ca7cbe3b99eca8099e",
+   "md5": "995df8d7c5c836ca7cbe3b99eca8099e",
+   "bytes": 525,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_spec_new.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_spec_new.m",
+   "source_md5": "1deffa8de400997b89c22c6127faec11",
+   "md5": "1deffa8de400997b89c22c6127faec11",
+   "bytes": 831,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_spec_text.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_spec_text.m",
+   "source_md5": "de77b30106d2d8ce6aed22698a8c4bd7",
+   "md5": "de77b30106d2d8ce6aed22698a8c4bd7",
+   "bytes": 633,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_spec_write.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_spec_write.m",
+   "source_md5": "8d5b5997b0f156a5fe5905a6803f8c16",
+   "md5": "8d5b5997b0f156a5fe5905a6803f8c16",
+   "bytes": 495,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_sphere_fit.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_sphere_fit.m",
+   "source_md5": "45653b2e6eed99b2b9b8438ed8592e5a",
+   "md5": "45653b2e6eed99b2b9b8438ed8592e5a",
+   "bytes": 333,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_style.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_style.m",
+   "source_md5": "f606998392e8af68f4e71da34ecbfd69",
+   "md5": "f606998392e8af68f4e71da34ecbfd69",
+   "bytes": 1261,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_text_mm.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_text_mm.m",
+   "source_md5": "8cc64ceca2279275c59aa5880ad1fcbd",
+   "md5": "8cc64ceca2279275c59aa5880ad1fcbd",
+   "bytes": 703,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_topo_extra.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_topo_extra.m",
+   "source_md5": "cedb4145f668d091b359cbd4251bbaa4",
+   "md5": "cedb4145f668d091b359cbd4251bbaa4",
+   "bytes": 1620,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_topo_layout.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_topo_layout.m",
+   "source_md5": "ffde3973ab2566fcfdddf2718fdee06a",
+   "md5": "ffde3973ab2566fcfdddf2718fdee06a",
+   "bytes": 3409,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_topo_plot.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_topo_plot.m",
+   "source_md5": "a2b7b2d8a44f45e457d7797773614149",
+   "md5": "a2b7b2d8a44f45e457d7797773614149",
+   "bytes": 4913,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_truth_display.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_truth_display.m",
+   "source_md5": "f6a2d022132b92ba46cbac18ebfde09d",
+   "md5": "f6a2d022132b92ba46cbac18ebfde09d",
+   "bytes": 1763,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_utc.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_utc.m",
+   "source_md5": "0c685792822e4e6c1bda6a416c9d3a3c",
+   "md5": "0c685792822e4e6c1bda6a416c9d3a3c",
+   "bytes": 115,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_val2rgb.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_val2rgb.m",
+   "source_md5": "3deeb320ec2a4d41519c918cee23c925",
+   "md5": "3deeb320ec2a4d41519c918cee23c925",
+   "bytes": 680,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_vertex_normals.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_vertex_normals.m",
+   "source_md5": "cb3c567e023403e69598bff7e00e851d",
+   "md5": "cb3c567e023403e69598bff7e00e851d",
+   "bytes": 468,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_view_uvd.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_view_uvd.m",
+   "source_md5": "7c468352cebadb60d1fea66a8fd56284",
+   "md5": "7c468352cebadb60d1fea66a8fd56284",
+   "bytes": 849,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/mv4_visible.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/mv4_visible.m",
+   "source_md5": "8afaa6b3ec3497ccbab43afa188fa568",
+   "md5": "8afaa6b3ec3497ccbab43afa188fa568",
+   "bytes": 2286,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/pdf_exact.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/pdf_exact.py",
+   "source_md5": "554a4af7eb293f2b56611192ccd6f6b2",
+   "md5": "554a4af7eb293f2b56611192ccd6f6b2",
+   "bytes": 12229,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/pdftext.js",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/pdftext.js",
+   "source_md5": "f9079f9455f68aa4f00eea4c8575eaa6",
+   "md5": "f9079f9455f68aa4f00eea4c8575eaa6",
+   "bytes": 463,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/r2minor_check.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/r2minor_check.m",
+   "source_md5": "636191f905352cd5bab1ff84a11d5d3b",
+   "md5": "636191f905352cd5bab1ff84a11d5d3b",
+   "bytes": 3028,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/run_chain_v4.sh",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/run_chain_v4.sh",
+   "source_md5": "3ffcefaeb82c28c5c9cb0aee734d4fb3",
+   "md5": "faf4de8313d1da32a28a0ce236ca568b",
+   "bytes": 630,
+   "substitutions": {
+    "matlab_binary": 1,
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/matlab/run_lr14.sh",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/run_lr14.sh",
+   "source_md5": "0f91b77afc013643d45633986e7caa41",
+   "md5": "9f47d28bed6c463c801e68c5f4d7407b",
+   "bytes": 774,
+   "substitutions": {
+    "analysis_root": 2
+   }
+  },
+  {
+   "path": "figures/matlab/scan_words_v4.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/scan_words_v4.py",
+   "source_md5": "c407021cfd1031d9e0cb3ce216418087",
+   "md5": "c407021cfd1031d9e0cb3ce216418087",
+   "bytes": 3335,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/test_draw_spec.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/test_draw_spec.py",
+   "source_md5": "7a056fafd95d8eaa8dd789f536ebbf52",
+   "md5": "7a056fafd95d8eaa8dd789f536ebbf52",
+   "bytes": 16452,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/test_draw_spec_pdf.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/test_draw_spec_pdf.py",
+   "source_md5": "42fc40cec3be1822c792f1e56af75611",
+   "md5": "42fc40cec3be1822c792f1e56af75611",
+   "bytes": 20162,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/test_interp.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/test_interp.m",
+   "source_md5": "a885f969633c3dc45e93b8d1bb290a64",
+   "md5": "a885f969633c3dc45e93b8d1bb290a64",
+   "bytes": 1343,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/test_pdf_export.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/test_pdf_export.m",
+   "source_md5": "75452d010cc49550cc06b376bf914ea2",
+   "md5": "75452d010cc49550cc06b376bf914ea2",
+   "bytes": 701,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/test_tile_mapping.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/test_tile_mapping.m",
+   "source_md5": "ed9f9b7a2bb0c26ce5cf22266a0bac20",
+   "md5": "ed9f9b7a2bb0c26ce5cf22266a0bac20",
+   "bytes": 2893,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/twotone_contrast_v4.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/twotone_contrast_v4.py",
+   "source_md5": "b367375f4ff2c840a18fcd1caa98c76a",
+   "md5": "82ba62d24b9a515ce4db10263b052d38",
+   "bytes": 7177,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/matlab/v4_cfg.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/v4_cfg.m",
+   "source_md5": "790492c87b8d2a9a9726fb472e2c10e8",
+   "md5": "790492c87b8d2a9a9726fb472e2c10e8",
+   "bytes": 1681,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/v4_cluster_key.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/v4_cluster_key.m",
+   "source_md5": "b5d9144242663d48bd5899e8bf1af3b3",
+   "md5": "b5d9144242663d48bd5899e8bf1af3b3",
+   "bytes": 670,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/v4_cluster_outl.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/v4_cluster_outl.m",
+   "source_md5": "70d6446f24e529c1bbf8850ffea3158b",
+   "md5": "70d6446f24e529c1bbf8850ffea3158b",
+   "bytes": 1025,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/v4_fig1d.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/v4_fig1d.m",
+   "source_md5": "3e82422fb1bca555838c36e97c028b13",
+   "md5": "3e82422fb1bca555838c36e97c028b13",
+   "bytes": 11296,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/v4_fig2e.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/v4_fig2e.m",
+   "source_md5": "f0ee86f6d918c7a8bce9ef512da6fbe4",
+   "md5": "f0ee86f6d918c7a8bce9ef512da6fbe4",
+   "bytes": 12590,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/v4_fig3a.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/v4_fig3a.m",
+   "source_md5": "a42441b01d0231f840e349c284faf082",
+   "md5": "a42441b01d0231f840e349c284faf082",
+   "bytes": 15363,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/v4_fig4c.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/v4_fig4c.m",
+   "source_md5": "d097f31af855baf873fb6d251ff5219a",
+   "md5": "d097f31af855baf873fb6d251ff5219a",
+   "bytes": 8891,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/v4_figS2.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/v4_figS2.m",
+   "source_md5": "453ab243530be9d95a6cad6f9374520e",
+   "md5": "453ab243530be9d95a6cad6f9374520e",
+   "bytes": 4873,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/v4_figS7.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/v4_figS7.m",
+   "source_md5": "3b38447ead16ea43d6d89e05b3b1151b",
+   "md5": "3b38447ead16ea43d6d89e05b3b1151b",
+   "bytes": 9925,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/v4_figS9.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/v4_figS9.m",
+   "source_md5": "ebf334d389afc01efdd0fe892491128c",
+   "md5": "ebf334d389afc01efdd0fe892491128c",
+   "bytes": 15346,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/v4_fmt_ticks.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/v4_fmt_ticks.m",
+   "source_md5": "968dd0f7bdddaafc27f5701618ea859b",
+   "md5": "968dd0f7bdddaafc27f5701618ea859b",
+   "bytes": 176,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/v4_impulse.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/v4_impulse.m",
+   "source_md5": "4d81bd95c70e116d00ca1de8dce28ebb",
+   "md5": "4d81bd95c70e116d00ca1de8dce28ebb",
+   "bytes": 4255,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/v4_pair.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/v4_pair.m",
+   "source_md5": "430b8a99560983b1f29cd4bb4ce15478",
+   "md5": "430b8a99560983b1f29cd4bb4ce15478",
+   "bytes": 591,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/v4_paths.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/v4_paths.m",
+   "source_md5": "54fa2484ffe35c89b6eacce66435e0bf",
+   "md5": "54fa2484ffe35c89b6eacce66435e0bf",
+   "bytes": 305,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/v4_pkg_new.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/v4_pkg_new.m",
+   "source_md5": "c055bec35698cd000eeb48a4c868b5c5",
+   "md5": "c055bec35698cd000eeb48a4c868b5c5",
+   "bytes": 951,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/v4_pkg_write.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/v4_pkg_write.m",
+   "source_md5": "c6c2f04db9890fa93feedcb8abbdbec0",
+   "md5": "c6c2f04db9890fa93feedcb8abbdbec0",
+   "bytes": 2931,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/v4_software_versions.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/v4_software_versions.m",
+   "source_md5": "716199ee10fe6d14d979848d077cab1d",
+   "md5": "716199ee10fe6d14d979848d077cab1d",
+   "bytes": 3644,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/v4_spec_colorbar.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/v4_spec_colorbar.m",
+   "source_md5": "90dfc115579f5153293ca758d1d5191c",
+   "md5": "90dfc115579f5153293ca758d1d5191c",
+   "bytes": 1003,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/v4_spec_image.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/v4_spec_image.m",
+   "source_md5": "deb1f62e401483de7ff36acd7e0829cf",
+   "md5": "deb1f62e401483de7ff36acd7e0829cf",
+   "bytes": 503,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/v4_spec_polygon.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/v4_spec_polygon.m",
+   "source_md5": "e104253c3a704cdff2d0f4aa03a465df",
+   "md5": "e104253c3a704cdff2d0f4aa03a465df",
+   "bytes": 279,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/v4_tile.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/v4_tile.m",
+   "source_md5": "27d899f0f13d931d8b6a3f05870eeb3e",
+   "md5": "27d899f0f13d931d8b6a3f05870eeb3e",
+   "bytes": 2466,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab/xcheck_cortex.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/xcheck_cortex.py",
+   "source_md5": "33aa1faa27aad93d5c2c9ce2716b9439",
+   "md5": "7bfb7594e46712a5e14730f9c93038ab",
+   "bytes": 23936,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/matlab/xcheck_topo_mne.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code/xcheck_topo_mne.py",
+   "source_md5": "88d84c36e92d61028f668fbae370124b",
+   "md5": "4e6d31559422cd3037d5aef2b5621173",
+   "bytes": 34913,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/matlab_n14/accept_cortex_v4.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/accept_cortex_v4.py",
+   "source_md5": "6eda99069980af59a6dd7a2de86231c7",
+   "md5": "3e2f8e1e0be4fb462648f2708b781c9e",
+   "bytes": 27619,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/matlab_n14/compare_pkgs_v4.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/compare_pkgs_v4.py",
+   "source_md5": "0579b9b0d6d3149523d9cf06d7d6c4b7",
+   "md5": "0579b9b0d6d3149523d9cf06d7d6c4b7",
+   "bytes": 2291,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/export_inputs.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/export_inputs.py",
+   "source_md5": "8850b563ef6cbc0b4b4d68270994ee10",
+   "md5": "6632c7596fa8e583e24777f8d8ba8123",
+   "bytes": 11745,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/matlab_n14/export_inputs_v4.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/export_inputs_v4.py",
+   "source_md5": "739f9127bc1e3cf914dbe92894b8bbb6",
+   "md5": "55e5702d0081b28e15ac6e94e64740f8",
+   "bytes": 21076,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/matlab_n14/fig1d_proto.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/fig1d_proto.m",
+   "source_md5": "cec13d2ea87a28bc978912fe513c672a",
+   "md5": "cec13d2ea87a28bc978912fe513c672a",
+   "bytes": 10864,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/fig2e_proto.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/fig2e_proto.m",
+   "source_md5": "020bc983f7ea4ea73a9aa196b2ce9f66",
+   "md5": "020bc983f7ea4ea73a9aa196b2ce9f66",
+   "bytes": 13611,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/fig3a_contrast_v4.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/fig3a_contrast_v4.py",
+   "source_md5": "709d5225aaf12469a080bc975c83e4e6",
+   "md5": "e0d6e54d2802dd2d7ae6f6f17527fce3",
+   "bytes": 6303,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/matlab_n14/fig4c_proto.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/fig4c_proto.m",
+   "source_md5": "32b2f1513413944ccdb5a22644543e22",
+   "md5": "32b2f1513413944ccdb5a22644543e22",
+   "bytes": 5196,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/ft_trackusage.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/ft_trackusage.m",
+   "source_md5": "b66e98dfae5295a83666feaabe7bea90",
+   "md5": "b66e98dfae5295a83666feaabe7bea90",
+   "bytes": 469,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/lr14_compare.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/lr14_compare.py",
+   "source_md5": "daf18dba0c35509e766fcba62488b231",
+   "md5": "daf18dba0c35509e766fcba62488b231",
+   "bytes": 2633,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/lr14_edit.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/lr14_edit.py",
+   "source_md5": "de0ad9d934ce544feff319544c3b32d1",
+   "md5": "de0ad9d934ce544feff319544c3b32d1",
+   "bytes": 1306,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_axes_mm.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_axes_mm.m",
+   "source_md5": "ef9733b72340338d0620d6abb1a4b1e7",
+   "md5": "ef9733b72340338d0620d6abb1a4b1e7",
+   "bytes": 463,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_cmap.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_cmap.m",
+   "source_md5": "537bc24ac6ed5407734313d0b1fe682a",
+   "md5": "537bc24ac6ed5407734313d0b1fe682a",
+   "bytes": 600,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_compose.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_compose.py",
+   "source_md5": "5dddf4e3b092be307a36a83f2a8de73e",
+   "md5": "5dddf4e3b092be307a36a83f2a8de73e",
+   "bytes": 21787,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_cortex_tile.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_cortex_tile.m",
+   "source_md5": "94582d817be0308e2a289b39e3491ed9",
+   "md5": "94582d817be0308e2a289b39e3491ed9",
+   "bytes": 6192,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_figure.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_figure.m",
+   "source_md5": "46d886901c9a25a15df942e792cf0988",
+   "md5": "46d886901c9a25a15df942e792cf0988",
+   "bytes": 532,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_floor_sig.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_floor_sig.m",
+   "source_md5": "6b23a4c3d8caf150ad96e6d6536f24ad",
+   "md5": "6b23a4c3d8caf150ad96e6d6536f24ad",
+   "bytes": 288,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_fmt.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_fmt.m",
+   "source_md5": "31a9777f99551774738c975500a5434d",
+   "md5": "31a9777f99551774738c975500a5434d",
+   "bytes": 154,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_fsavg.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_fsavg.m",
+   "source_md5": "fa47c551262080d393b3648476b9cca7",
+   "md5": "fa47c551262080d393b3648476b9cca7",
+   "bytes": 2533,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_grad_pairs.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_grad_pairs.m",
+   "source_md5": "00bec5da7a70f6b70a07978fa137344f",
+   "md5": "00bec5da7a70f6b70a07978fa137344f",
+   "bytes": 730,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_ico_interp.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_ico_interp.m",
+   "source_md5": "4fd288e15398877db0a0cb88ed1a8bb7",
+   "md5": "4fd288e15398877db0a0cb88ed1a8bb7",
+   "bytes": 2426,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_isoline.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_isoline.m",
+   "source_md5": "0dbb8687121aac27f68f5ac11c652ca2",
+   "md5": "0dbb8687121aac27f68f5ac11c652ca2",
+   "bytes": 1883,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_md5.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_md5.m",
+   "source_md5": "446741a4e6a6910d42080337356ec581",
+   "md5": "446741a4e6a6910d42080337356ec581",
+   "bytes": 175,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_paths.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_paths.m",
+   "source_md5": "d97fa6a0afc3b415e01b545f4a670294",
+   "md5": "889780f54e003acf35b06ae46b6a6352",
+   "bytes": 652,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/matlab_n14/mv4_place_rgb.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_place_rgb.m",
+   "source_md5": "37e29e63b210f3f3b33b246fb99b8037",
+   "md5": "37e29e63b210f3f3b33b246fb99b8037",
+   "bytes": 372,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_prov.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_prov.m",
+   "source_md5": "bf6f964f812afe732294baa7c9616c8a",
+   "md5": "bf6f964f812afe732294baa7c9616c8a",
+   "bytes": 737,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_setup.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_setup.m",
+   "source_md5": "39ebacc06c70aa6089186783c7f8481c",
+   "md5": "39ebacc06c70aa6089186783c7f8481c",
+   "bytes": 1219,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_smoke.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_smoke.m",
+   "source_md5": "a35409c977aceef390bc39bdc2bd4650",
+   "md5": "a35409c977aceef390bc39bdc2bd4650",
+   "bytes": 837,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_spec_colorbar.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_spec_colorbar.m",
+   "source_md5": "8710072ca1284889591bd83f2c83bcf9",
+   "md5": "8710072ca1284889591bd83f2c83bcf9",
+   "bytes": 923,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_spec_image.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_spec_image.m",
+   "source_md5": "49bbfdd14f6a79808923a4c98f34060f",
+   "md5": "49bbfdd14f6a79808923a4c98f34060f",
+   "bytes": 904,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_spec_lines.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_spec_lines.m",
+   "source_md5": "be32f77387335d74539cc278b8dee4b4",
+   "md5": "be32f77387335d74539cc278b8dee4b4",
+   "bytes": 563,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_spec_markers.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_spec_markers.m",
+   "source_md5": "995df8d7c5c836ca7cbe3b99eca8099e",
+   "md5": "995df8d7c5c836ca7cbe3b99eca8099e",
+   "bytes": 525,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_spec_new.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_spec_new.m",
+   "source_md5": "1deffa8de400997b89c22c6127faec11",
+   "md5": "1deffa8de400997b89c22c6127faec11",
+   "bytes": 831,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_spec_text.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_spec_text.m",
+   "source_md5": "de77b30106d2d8ce6aed22698a8c4bd7",
+   "md5": "de77b30106d2d8ce6aed22698a8c4bd7",
+   "bytes": 633,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_spec_write.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_spec_write.m",
+   "source_md5": "8d5b5997b0f156a5fe5905a6803f8c16",
+   "md5": "8d5b5997b0f156a5fe5905a6803f8c16",
+   "bytes": 495,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_sphere_fit.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_sphere_fit.m",
+   "source_md5": "45653b2e6eed99b2b9b8438ed8592e5a",
+   "md5": "45653b2e6eed99b2b9b8438ed8592e5a",
+   "bytes": 333,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_style.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_style.m",
+   "source_md5": "f606998392e8af68f4e71da34ecbfd69",
+   "md5": "f606998392e8af68f4e71da34ecbfd69",
+   "bytes": 1261,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_text_mm.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_text_mm.m",
+   "source_md5": "8cc64ceca2279275c59aa5880ad1fcbd",
+   "md5": "8cc64ceca2279275c59aa5880ad1fcbd",
+   "bytes": 703,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_topo_extra.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_topo_extra.m",
+   "source_md5": "cedb4145f668d091b359cbd4251bbaa4",
+   "md5": "cedb4145f668d091b359cbd4251bbaa4",
+   "bytes": 1620,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_topo_layout.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_topo_layout.m",
+   "source_md5": "ffde3973ab2566fcfdddf2718fdee06a",
+   "md5": "ffde3973ab2566fcfdddf2718fdee06a",
+   "bytes": 3409,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_topo_plot.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_topo_plot.m",
+   "source_md5": "a2b7b2d8a44f45e457d7797773614149",
+   "md5": "a2b7b2d8a44f45e457d7797773614149",
+   "bytes": 4913,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_truth_display.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_truth_display.m",
+   "source_md5": "f6a2d022132b92ba46cbac18ebfde09d",
+   "md5": "f6a2d022132b92ba46cbac18ebfde09d",
+   "bytes": 1763,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_utc.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_utc.m",
+   "source_md5": "0c685792822e4e6c1bda6a416c9d3a3c",
+   "md5": "0c685792822e4e6c1bda6a416c9d3a3c",
+   "bytes": 115,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_val2rgb.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_val2rgb.m",
+   "source_md5": "3deeb320ec2a4d41519c918cee23c925",
+   "md5": "3deeb320ec2a4d41519c918cee23c925",
+   "bytes": 680,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_vertex_normals.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_vertex_normals.m",
+   "source_md5": "cb3c567e023403e69598bff7e00e851d",
+   "md5": "cb3c567e023403e69598bff7e00e851d",
+   "bytes": 468,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_view_uvd.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_view_uvd.m",
+   "source_md5": "7c468352cebadb60d1fea66a8fd56284",
+   "md5": "7c468352cebadb60d1fea66a8fd56284",
+   "bytes": 849,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/mv4_visible.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/mv4_visible.m",
+   "source_md5": "8afaa6b3ec3497ccbab43afa188fa568",
+   "md5": "8afaa6b3ec3497ccbab43afa188fa568",
+   "bytes": 2286,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/pdf_exact.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/pdf_exact.py",
+   "source_md5": "554a4af7eb293f2b56611192ccd6f6b2",
+   "md5": "554a4af7eb293f2b56611192ccd6f6b2",
+   "bytes": 12229,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/pdftext.js",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/pdftext.js",
+   "source_md5": "f9079f9455f68aa4f00eea4c8575eaa6",
+   "md5": "f9079f9455f68aa4f00eea4c8575eaa6",
+   "bytes": 463,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/r2minor_check.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/r2minor_check.m",
+   "source_md5": "636191f905352cd5bab1ff84a11d5d3b",
+   "md5": "636191f905352cd5bab1ff84a11d5d3b",
+   "bytes": 3028,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/r5k.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/r5k.m",
+   "source_md5": "55d11bc57d26b94ad76cc5083637c966",
+   "md5": "55d11bc57d26b94ad76cc5083637c966",
+   "bytes": 994,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/run_chain_v4.sh",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/run_chain_v4.sh",
+   "source_md5": "3ffcefaeb82c28c5c9cb0aee734d4fb3",
+   "md5": "faf4de8313d1da32a28a0ce236ca568b",
+   "bytes": 630,
+   "substitutions": {
+    "matlab_binary": 1,
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/matlab_n14/run_lr14.sh",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/run_lr14.sh",
+   "source_md5": "0f91b77afc013643d45633986e7caa41",
+   "md5": "9f47d28bed6c463c801e68c5f4d7407b",
+   "bytes": 774,
+   "substitutions": {
+    "analysis_root": 2
+   }
+  },
+  {
+   "path": "figures/matlab_n14/scan_words_v4.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/scan_words_v4.py",
+   "source_md5": "c407021cfd1031d9e0cb3ce216418087",
+   "md5": "c407021cfd1031d9e0cb3ce216418087",
+   "bytes": 3335,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/test_draw_spec.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/test_draw_spec.py",
+   "source_md5": "7a056fafd95d8eaa8dd789f536ebbf52",
+   "md5": "7a056fafd95d8eaa8dd789f536ebbf52",
+   "bytes": 16452,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/test_draw_spec_pdf.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/test_draw_spec_pdf.py",
+   "source_md5": "42fc40cec3be1822c792f1e56af75611",
+   "md5": "42fc40cec3be1822c792f1e56af75611",
+   "bytes": 20162,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/test_interp.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/test_interp.m",
+   "source_md5": "a885f969633c3dc45e93b8d1bb290a64",
+   "md5": "a885f969633c3dc45e93b8d1bb290a64",
+   "bytes": 1343,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/test_pdf_export.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/test_pdf_export.m",
+   "source_md5": "75452d010cc49550cc06b376bf914ea2",
+   "md5": "75452d010cc49550cc06b376bf914ea2",
+   "bytes": 701,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/test_tile_mapping.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/test_tile_mapping.m",
+   "source_md5": "ed9f9b7a2bb0c26ce5cf22266a0bac20",
+   "md5": "ed9f9b7a2bb0c26ce5cf22266a0bac20",
+   "bytes": 2893,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/twotone_contrast_v4.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/twotone_contrast_v4.py",
+   "source_md5": "b367375f4ff2c840a18fcd1caa98c76a",
+   "md5": "82ba62d24b9a515ce4db10263b052d38",
+   "bytes": 7177,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/matlab_n14/v4_cfg.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/v4_cfg.m",
+   "source_md5": "790492c87b8d2a9a9726fb472e2c10e8",
+   "md5": "790492c87b8d2a9a9726fb472e2c10e8",
+   "bytes": 1681,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/v4_cluster_key.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/v4_cluster_key.m",
+   "source_md5": "b5d9144242663d48bd5899e8bf1af3b3",
+   "md5": "b5d9144242663d48bd5899e8bf1af3b3",
+   "bytes": 670,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/v4_cluster_outl.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/v4_cluster_outl.m",
+   "source_md5": "70d6446f24e529c1bbf8850ffea3158b",
+   "md5": "70d6446f24e529c1bbf8850ffea3158b",
+   "bytes": 1025,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/v4_fig1d.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/v4_fig1d.m",
+   "source_md5": "53b4e9bce297e80b4c0400dff25d972c",
+   "md5": "53b4e9bce297e80b4c0400dff25d972c",
+   "bytes": 11213,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/v4_fig2e.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/v4_fig2e.m",
+   "source_md5": "f0ee86f6d918c7a8bce9ef512da6fbe4",
+   "md5": "f0ee86f6d918c7a8bce9ef512da6fbe4",
+   "bytes": 12590,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/v4_fig3a.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/v4_fig3a.m",
+   "source_md5": "a42441b01d0231f840e349c284faf082",
+   "md5": "a42441b01d0231f840e349c284faf082",
+   "bytes": 15363,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/v4_fig4c.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/v4_fig4c.m",
+   "source_md5": "f0e3ef89697957b04ff50f5d363c0b80",
+   "md5": "f0e3ef89697957b04ff50f5d363c0b80",
+   "bytes": 9020,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/v4_figS2.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/v4_figS2.m",
+   "source_md5": "453ab243530be9d95a6cad6f9374520e",
+   "md5": "453ab243530be9d95a6cad6f9374520e",
+   "bytes": 4873,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/v4_figS7.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/v4_figS7.m",
+   "source_md5": "3b38447ead16ea43d6d89e05b3b1151b",
+   "md5": "3b38447ead16ea43d6d89e05b3b1151b",
+   "bytes": 9925,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/v4_figS9.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/v4_figS9.m",
+   "source_md5": "ebf334d389afc01efdd0fe892491128c",
+   "md5": "ebf334d389afc01efdd0fe892491128c",
+   "bytes": 15346,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/v4_fmt_ticks.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/v4_fmt_ticks.m",
+   "source_md5": "968dd0f7bdddaafc27f5701618ea859b",
+   "md5": "968dd0f7bdddaafc27f5701618ea859b",
+   "bytes": 176,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/v4_impulse.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/v4_impulse.m",
+   "source_md5": "4d81bd95c70e116d00ca1de8dce28ebb",
+   "md5": "4d81bd95c70e116d00ca1de8dce28ebb",
+   "bytes": 4255,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/v4_pair.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/v4_pair.m",
+   "source_md5": "430b8a99560983b1f29cd4bb4ce15478",
+   "md5": "430b8a99560983b1f29cd4bb4ce15478",
+   "bytes": 591,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/v4_paths.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/v4_paths.m",
+   "source_md5": "1d323052d1f6ae2f8b1a0dda0046f482",
+   "md5": "1d323052d1f6ae2f8b1a0dda0046f482",
+   "bytes": 309,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/v4_pkg_new.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/v4_pkg_new.m",
+   "source_md5": "c055bec35698cd000eeb48a4c868b5c5",
+   "md5": "c055bec35698cd000eeb48a4c868b5c5",
+   "bytes": 951,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/v4_pkg_write.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/v4_pkg_write.m",
+   "source_md5": "c6c2f04db9890fa93feedcb8abbdbec0",
+   "md5": "c6c2f04db9890fa93feedcb8abbdbec0",
+   "bytes": 2931,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/v4_software_versions.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/v4_software_versions.m",
+   "source_md5": "716199ee10fe6d14d979848d077cab1d",
+   "md5": "716199ee10fe6d14d979848d077cab1d",
+   "bytes": 3644,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/v4_spec_colorbar.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/v4_spec_colorbar.m",
+   "source_md5": "90dfc115579f5153293ca758d1d5191c",
+   "md5": "90dfc115579f5153293ca758d1d5191c",
+   "bytes": 1003,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/v4_spec_image.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/v4_spec_image.m",
+   "source_md5": "deb1f62e401483de7ff36acd7e0829cf",
+   "md5": "deb1f62e401483de7ff36acd7e0829cf",
+   "bytes": 503,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/v4_spec_polygon.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/v4_spec_polygon.m",
+   "source_md5": "e104253c3a704cdff2d0f4aa03a465df",
+   "md5": "e104253c3a704cdff2d0f4aa03a465df",
+   "bytes": 279,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/v4_tile.m",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/v4_tile.m",
+   "source_md5": "27d899f0f13d931d8b6a3f05870eeb3e",
+   "md5": "27d899f0f13d931d8b6a3f05870eeb3e",
+   "bytes": 2466,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/matlab_n14/xcheck_cortex.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/xcheck_cortex.py",
+   "source_md5": "33aa1faa27aad93d5c2c9ce2716b9439",
+   "md5": "7bfb7594e46712a5e14730f9c93038ab",
+   "bytes": 23936,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/matlab_n14/xcheck_topo_mne.py",
+   "origin": "analysis",
+   "source": "figures/matlab_v4/code_m14/xcheck_topo_mne.py",
+   "source_md5": "88d84c36e92d61028f668fbae370124b",
+   "md5": "4e6d31559422cd3037d5aef2b5621173",
+   "bytes": 34913,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/checks/chk_cortex.py",
+   "origin": "analysis",
+   "source": "figures/chk_fig/code/chk_cortex.py",
+   "source_md5": "042e356cbec4cf90e494738d6b3d8008",
+   "md5": "cbf9f7ee1622df8dcbdf345ebe840ea8",
+   "bytes": 14831,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/checks/chk_cortex_interp.py",
+   "origin": "analysis",
+   "source": "figures/chk_fig/code/chk_cortex_interp.py",
+   "source_md5": "ea22ebb4aebafe82c695a87a5119a20f",
+   "md5": "ea22ebb4aebafe82c695a87a5119a20f",
+   "bytes": 6208,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/checks/chk_fig1d.py",
+   "origin": "analysis",
+   "source": "figures/chk_fig/code/chk_fig1d.py",
+   "source_md5": "ae4dcebd1905e24f32db0ea40a85fbd5",
+   "md5": "5f870e8d586f7073f525de2c917976b5",
+   "bytes": 9427,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/checks/chk_fig2e.py",
+   "origin": "analysis",
+   "source": "figures/chk_fig/code/chk_fig2e.py",
+   "source_md5": "0e438f06653662cf18536023ed86774b",
+   "md5": "eccdd5025dff6003a577cf3f960775ed",
+   "bytes": 9857,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/checks/chk_fig4c.py",
+   "origin": "analysis",
+   "source": "figures/chk_fig/code/chk_fig4c.py",
+   "source_md5": "a919969b9f87f9d2975460db2364c875",
+   "md5": "ca9faacc414282522fdbb5c5f66a7f66",
+   "bytes": 9199,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/checks/chk_fig4c_midline.py",
+   "origin": "analysis",
+   "source": "figures/chk_fig/code/chk_fig4c_midline.py",
+   "source_md5": "0e9e0c82d88e8e1d8f50f5dbe4318182",
+   "md5": "0e9e0c82d88e8e1d8f50f5dbe4318182",
+   "bytes": 1243,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/checks/chk_ft_archive.py",
+   "origin": "analysis",
+   "source": "figures/chk_fig/code/chk_ft_archive.py",
+   "source_md5": "d92e672e73456d2cbd73ffcb520a57d6",
+   "md5": "0c1b3d02915a441f7571929d286ff37c",
+   "bytes": 3301,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/checks/chk_maxwell.py",
+   "origin": "analysis",
+   "source": "figures/chk_fig/code/chk_maxwell.py",
+   "source_md5": "d50915f03da441f0e7fc9373531ea29b",
+   "md5": "f795c74a3648b2eda514ea179188955d",
+   "bytes": 6864,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/checks/chk_maxwell_origin.py",
+   "origin": "analysis",
+   "source": "figures/chk_fig/code/chk_maxwell_origin.py",
+   "source_md5": "99aa552d3a5434c5f956a6dc9edec880",
+   "md5": "99aa552d3a5434c5f956a6dc9edec880",
+   "bytes": 874,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/checks/chk_outline_ratio.py",
+   "origin": "analysis",
+   "source": "figures/chk_fig/code/chk_outline_ratio.py",
+   "source_md5": "c4d9f5d1cffd589de1bff267dd7d3abc",
+   "md5": "c4d9f5d1cffd589de1bff267dd7d3abc",
+   "bytes": 1789,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/checks/chk_pdf.py",
+   "origin": "analysis",
+   "source": "figures/chk_fig/code/chk_pdf.py",
+   "source_md5": "196a41119ad634db1bd4a4d180a7993d",
+   "md5": "196a41119ad634db1bd4a4d180a7993d",
+   "bytes": 2909,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/checks/chk_pdf_xobj.py",
+   "origin": "analysis",
+   "source": "figures/chk_fig/code/chk_pdf_xobj.py",
+   "source_md5": "a7ce0d40a72949ee118ae2c7262600c1",
+   "md5": "a7ce0d40a72949ee118ae2c7262600c1",
+   "bytes": 2676,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/checks/chk_r2_colorbars.py",
+   "origin": "analysis",
+   "source": "figures/chk_fig/code/chk_r2_colorbars.py",
+   "source_md5": "160233d0f4c5bf59f2112c30ccd397c2",
+   "md5": "160233d0f4c5bf59f2112c30ccd397c2",
+   "bytes": 2716,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/checks/chk_r2_cortex_lines.py",
+   "origin": "analysis",
+   "source": "figures/chk_fig/code/chk_r2_cortex_lines.py",
+   "source_md5": "68d0c54342e1e3a2944641dc2f144944",
+   "md5": "68d0c54342e1e3a2944641dc2f144944",
+   "bytes": 13462,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/checks/chk_r2_eeg_topo.py",
+   "origin": "analysis",
+   "source": "figures/chk_fig/code/chk_r2_eeg_topo.py",
+   "source_md5": "bbd58aba4eaf28674fed785cdafff589",
+   "md5": "bbd58aba4eaf28674fed785cdafff589",
+   "bytes": 2135,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/checks/chk_r2_fig1d.py",
+   "origin": "analysis",
+   "source": "figures/chk_fig/code/chk_r2_fig1d.py",
+   "source_md5": "3a2792874bf0bed99465535ca84d8f71",
+   "md5": "4ea36abaed7845303cff398058308b1e",
+   "bytes": 6699,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/checks/chk_r2_iso_visibility.py",
+   "origin": "analysis",
+   "source": "figures/chk_fig/code/chk_r2_iso_visibility.py",
+   "source_md5": "1e770b3b37f8fde9a357fb5076f4cdd1",
+   "md5": "1e770b3b37f8fde9a357fb5076f4cdd1",
+   "bytes": 7161,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/checks/chk_r2_pdf_embed.py",
+   "origin": "analysis",
+   "source": "figures/chk_fig/code/chk_r2_pdf_embed.py",
+   "source_md5": "c293ed41408af58e8085183d3c5713aa",
+   "md5": "c293ed41408af58e8085183d3c5713aa",
+   "bytes": 6961,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/checks/chk_r2_png_offset.py",
+   "origin": "analysis",
+   "source": "figures/chk_fig/code/chk_r2_png_offset.py",
+   "source_md5": "c20143f866050417d4b0f3f9fb6ab885",
+   "md5": "c20143f866050417d4b0f3f9fb6ab885",
+   "bytes": 7318,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/checks/chk_r2_topo_spec.py",
+   "origin": "analysis",
+   "source": "figures/chk_fig/code/chk_r2_topo_spec.py",
+   "source_md5": "6095b934986421040a15cd8db96e3598",
+   "md5": "6095b934986421040a15cd8db96e3598",
+   "bytes": 5433,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/checks/chk_r2_truth_clean.py",
+   "origin": "analysis",
+   "source": "figures/chk_fig/code/chk_r2_truth_clean.py",
+   "source_md5": "cfe249caa56bf317cbd5c5d15cc462a3",
+   "md5": "cfe249caa56bf317cbd5c5d15cc462a3",
+   "bytes": 3574,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/checks/chk_topo_pixels.py",
+   "origin": "analysis",
+   "source": "figures/chk_fig/code/chk_topo_pixels.py",
+   "source_md5": "b45f28655ce9cc331c0d507bbd92c936",
+   "md5": "b45f28655ce9cc331c0d507bbd92c936",
+   "bytes": 11593,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/checks/chk_truth_topology.py",
+   "origin": "analysis",
+   "source": "figures/chk_fig/code/chk_truth_topology.py",
+   "source_md5": "9a844f38fe1fd1f8bc0ef4fbc1c76142",
+   "md5": "9a844f38fe1fd1f8bc0ef4fbc1c76142",
+   "bytes": 4633,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/checks/chk_v4.py",
+   "origin": "analysis",
+   "source": "figures/chk_fig/code/chk_v4.py",
+   "source_md5": "f7aeea5a4899c93902bbd5bb143505ee",
+   "md5": "7fa7fa9184998fc3b5ccc5c780094020",
+   "bytes": 3993,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/checks_n14/chk_fig1d_m14.py",
+   "origin": "analysis",
+   "source": "figures/chk_fig/code_m14/chk_fig1d_m14.py",
+   "source_md5": "3aa67f0ea7e8f6268e4daf5032a3fc5c",
+   "md5": "735700022e732c7309b44944c49d0622",
+   "bytes": 9641,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/checks_n14/chk_fig4c_m14.py",
+   "origin": "analysis",
+   "source": "figures/chk_fig/code_m14/chk_fig4c_m14.py",
+   "source_md5": "44c744c5817d589175933dab015e9fa2",
+   "md5": "8daa04deb149e36c7d65e307439d4a73",
+   "bytes": 9425,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/checks_n14/chk_maxwell_m14.py",
+   "origin": "analysis",
+   "source": "figures/chk_fig/code_m14/chk_maxwell_m14.py",
+   "source_md5": "277609a451dda2612436f2ec7307213d",
+   "md5": "4bf4953cd20b578ceaa292888efc8026",
+   "bytes": 7068,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/base/figlib.py",
+   "origin": "analysis",
+   "source": "figures/code/figlib.py",
+   "source_md5": "fff5103bb0c9bad2f5ee51f4c9494c40",
+   "md5": "d19bdceeb8238d89f7944f07be2baf37",
+   "bytes": 30520,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "figures/base/figS3.py",
+   "origin": "analysis",
+   "source": "figures/code/figS3.py",
+   "source_md5": "869233b8438adf55a31a46c4c5708679",
+   "md5": "869233b8438adf55a31a46c4c5708679",
+   "bytes": 8004,
+   "substitutions": {}
+  },
+  {
+   "path": "figures/base/figS6.py",
+   "origin": "analysis",
+   "source": "figures/code/figS6.py",
+   "source_md5": "1cd9c2302b6a319dce2456293719945d",
+   "md5": "1cd9c2302b6a319dce2456293719945d",
+   "bytes": 5918,
+   "substitutions": {}
+  },
+  {
+   "path": "checks/simulation/build_a1_section.py",
+   "origin": "check",
+   "source": "chk_sim/scripts/build_a1_section.py",
+   "source_md5": "ef3bd07f7809c16bc9a788a7b09249f6",
+   "md5": "e2af91a191c11e9149fa6eb09765adef",
+   "bytes": 9332,
+   "substitutions": {
+    "check_dir": 1
+   }
+  },
+  {
+   "path": "checks/simulation/build_check_sim_md.py",
+   "origin": "check",
+   "source": "chk_sim/scripts/build_check_sim_md.py",
+   "source_md5": "ca0073dff6ebefb59bdcfa02744eff5f",
+   "md5": "2a4a9f7577cac0986227e17c51d3a5a3",
+   "bytes": 29070,
+   "substitutions": {
+    "analysis_root": 1,
+    "check_dir": 1
+   }
+  },
+  {
+   "path": "checks/simulation/build_check_sim_results_md.py",
+   "origin": "check",
+   "source": "chk_sim/scripts/build_check_sim_results_md.py",
+   "source_md5": "82d0535e3dc2d28a05b994fc1a393c7c",
+   "md5": "40828a2dd6086cfe9f1bcf681dbfe5b7",
+   "bytes": 51146,
+   "substitutions": {
+    "check_dir": 1
+   }
+  },
+  {
+   "path": "checks/simulation/chk_a1_m7_smoke.py",
+   "origin": "check",
+   "source": "chk_sim/scripts/chk_a1_m7_smoke.py",
+   "source_md5": "7be62c158169279ce120847813534f0d",
+   "md5": "cb38970ae90c4cb2bc348a4c4ef6730d",
+   "bytes": 1962,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "checks/simulation/chk_gain_physics.py",
+   "origin": "check",
+   "source": "chk_sim/scripts/chk_gain_physics.py",
+   "source_md5": "24e0456c714ff1da5a9bf7c4a722ef66",
+   "md5": "287885df93062611aa8e861ad7259e09",
+   "bytes": 7752,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "checks/simulation/chk_p5_counterexample.py",
+   "origin": "check",
+   "source": "chk_sim/scripts/chk_p5_counterexample.py",
+   "source_md5": "403313a26962bbeced5222391778ec7f",
+   "md5": "403313a26962bbeced5222391778ec7f",
+   "bytes": 782,
+   "substitutions": {}
+  },
+  {
+   "path": "checks/simulation/chk_p5_derivation.py",
+   "origin": "check",
+   "source": "chk_sim/scripts/chk_p5_derivation.py",
+   "source_md5": "a4c846e2171ad6ca941d160178138344",
+   "md5": "a4c846e2171ad6ca941d160178138344",
+   "bytes": 3103,
+   "substitutions": {}
+  },
+  {
+   "path": "checks/simulation/chk_qc_identity_files.py",
+   "origin": "check",
+   "source": "chk_sim/scripts/chk_qc_identity_files.py",
+   "source_md5": "25d7babb785737738e0a5d77cb343744",
+   "md5": "8d6c014b456abe6ca5af52f77774e5ce",
+   "bytes": 973,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "checks/simulation/chk_res_rescore.py",
+   "origin": "check",
+   "source": "chk_sim/scripts/chk_res_rescore.py",
+   "source_md5": "208eee587749a1ba31726fb799d4dd69",
+   "md5": "db385b550a729c9e644c50aff4ed5dfa",
+   "bytes": 17619,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "checks/simulation/chk_res_sensor.py",
+   "origin": "check",
+   "source": "chk_sim/scripts/chk_res_sensor.py",
+   "source_md5": "a0d6368274f4ab1c488a652e316c4a21",
+   "md5": "a5ae1e096494407531776dda04811717",
+   "bytes": 3735,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "checks/simulation/chk_res_stats.py",
+   "origin": "check",
+   "source": "chk_sim/scripts/chk_res_stats.py",
+   "source_md5": "5d6d48b22bd3558c2c2bd38d1de6c65c",
+   "md5": "5d6d48b22bd3558c2c2bd38d1de6c65c",
+   "bytes": 15681,
+   "substitutions": {}
+  },
+  {
+   "path": "checks/simulation/chk_res_thresholds.py",
+   "origin": "check",
+   "source": "chk_sim/scripts/chk_res_thresholds.py",
+   "source_md5": "89e01776e233af81db176ceb581fa734",
+   "md5": "849a8aa9d4beb6acc4fb6d89f31b45ca",
+   "bytes": 6728,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "checks/simulation/chk_smoke_eval.py",
+   "origin": "check",
+   "source": "chk_sim/scripts/chk_smoke_eval.py",
+   "source_md5": "7bc5e785e28952bf64e42dab16006212",
+   "md5": "47d8539b44c54db4f4b35d12a81700b7",
+   "bytes": 12711,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "checks/simulation/chk_subsets.py",
+   "origin": "check",
+   "source": "chk_sim/scripts/chk_subsets.py",
+   "source_md5": "49b4448b5aecc810698bd005a9635032",
+   "md5": "a3a966ee928c5f7d7673336c6f796c8a",
+   "bytes": 1560,
+   "substitutions": {
+    "analysis_root": 1
+   }
+  },
+  {
+   "path": "checks/simulation/chk_tests_differential.py",
+   "origin": "check",
+   "source": "chk_sim/scripts/chk_tests_differential.py",
+   "source_md5": "0ffbf016e3f8b10788bb8e8d16b53dbe",
+   "md5": "0ffbf016e3f8b10788bb8e8d16b53dbe",
+   "bytes": 9557,
+   "substitutions": {}
+  },
+  {
+   "path": "checks/simulation/md5_expected.json",
+   "origin": "check",
+   "source": "chk_sim/scripts/md5_expected.json",
+   "source_md5": "fa6b634786ad06f05047c2fe89dc7567",
+   "md5": "3a1489f174fb12ce236547f21f4b1c63",
+   "bytes": 3540,
+   "substitutions": {
+    "analysis_root": 34
+   }
+  },
+  {
+   "path": "checks/simulation/md5_paths.txt",
+   "origin": "check",
+   "source": "chk_sim/scripts/md5_paths.txt",
+   "source_md5": "218c96e3ee59230860ee7ab2be451fd5",
+   "md5": "e8e04494cd59f96c4ab704783c8e3d23",
+   "bytes": 2178,
+   "substitutions": {
+    "analysis_root": 34
+   }
+  },
+  {
+   "path": "numbers/code/v4_numbers.py",
+   "origin": "numbers",
+   "source": "v4/local_integrity/code/v4_numbers.py",
+   "source_md5": "6bba19b67f15c954e33054ba49400e0e",
+   "md5": "57f9c964e9ddbfb66df9d3a5ecfc0113",
+   "bytes": 165034,
+   "substitutions": {
+    "check_dir": 1
+   }
+  },
+  {
+   "path": "numbers/code/v4common.py",
+   "origin": "numbers",
+   "source": "v4/local_integrity/code/v4common.py",
+   "source_md5": "d302a82ed1d819ee4c69ce0b419b8b30",
+   "md5": "d302a82ed1d819ee4c69ce0b419b8b30",
+   "bytes": 41066,
+   "substitutions": {}
+  },
+  {
+   "path": "numbers/code/r3_spec_v4.json",
+   "origin": "numbers",
+   "source": "v4/local_integrity/code/r3_spec_v4.json",
+   "source_md5": "eff122b4123e9e787f0ca673301a6e99",
+   "md5": "eff122b4123e9e787f0ca673301a6e99",
+   "bytes": 1456284,
+   "substitutions": {}
+  },
+  {
+   "path": "numbers/code/r4_spec_v4.json",
+   "origin": "numbers",
+   "source": "v4/local_integrity/code/r4_spec_v4.json",
+   "source_md5": "fbed483c0605177556051a85c7feddba",
+   "md5": "fbed483c0605177556051a85c7feddba",
+   "bytes": 126133,
+   "substitutions": {}
+  },
+  {
+   "path": "numbers/code/r5_spec_v4.json",
+   "origin": "numbers",
+   "source": "v4/local_integrity/code/r5_spec_v4.json",
+   "source_md5": "cc0c978a51c40198d20ed2d3683184e4",
+   "md5": "cc0c978a51c40198d20ed2d3683184e4",
+   "bytes": 4213066,
+   "substitutions": {}
+  },
+  {
+   "path": "numbers/code/derive_r3/derive_r3_local.py",
+   "origin": "numbers",
+   "source": "v4/local_integrity/code/derive_r3/derive_r3_local.py",
+   "source_md5": "422c49323a71b933a01ca6ad5af4d1a6",
+   "md5": "422c49323a71b933a01ca6ad5af4d1a6",
+   "bytes": 18418,
+   "substitutions": {}
+  },
+  {
+   "path": "numbers/code/derive_r3/derive_r3_mat_remote.py",
+   "origin": "numbers",
+   "source": "v4/local_integrity/code/derive_r3/derive_r3_mat_remote.py",
+   "source_md5": "0f99749402b2344d6f03f8cf2ea705a3",
+   "md5": "1289d05c5e1d0f094d71f307cd33a2ff",
+   "bytes": 13312,
+   "substitutions": {
+    "analysis_host": 1
+   }
+  },
+  {
+   "path": "numbers/code/derive_r3/make_r3_spec.py",
+   "origin": "numbers",
+   "source": "v4/local_integrity/code/derive_r3/make_r3_spec.py",
+   "source_md5": "cf15d4a37c9e23d97858fa027702a8cb",
+   "md5": "cf15d4a37c9e23d97858fa027702a8cb",
+   "bytes": 41102,
+   "substitutions": {}
+  },
+  {
+   "path": "numbers/code/derive_r3/mirror_r3_manifest.py",
+   "origin": "numbers",
+   "source": "v4/local_integrity/code/derive_r3/mirror_r3_manifest.py",
+   "source_md5": "630d723913f5ac544ff5e0fa4b004af7",
+   "md5": "b79037fdb03222db2c3c93fb7a3370dd",
+   "bytes": 4919,
+   "substitutions": {
+    "analysis_root": 1,
+    "analysis_host": 2
+   }
+  },
+  {
+   "path": "numbers/code/derive_r3/r3_npy.py",
+   "origin": "numbers",
+   "source": "v4/local_integrity/code/derive_r3/r3_npy.py",
+   "source_md5": "6847a8ae4edac2697dc70a0a829697a8",
+   "md5": "6847a8ae4edac2697dc70a0a829697a8",
+   "bytes": 2694,
+   "substitutions": {}
+  },
+  {
+   "path": "numbers/code/derive_r4/derive_r4_local.py",
+   "origin": "numbers",
+   "source": "v4/local_integrity/code/derive_r4/derive_r4_local.py",
+   "source_md5": "45b667a1e084cdef006e5d4a30d4d5f9",
+   "md5": "45b667a1e084cdef006e5d4a30d4d5f9",
+   "bytes": 8225,
+   "substitutions": {}
+  },
+  {
+   "path": "numbers/code/derive_r4/make_r4_spec.py",
+   "origin": "numbers",
+   "source": "v4/local_integrity/code/derive_r4/make_r4_spec.py",
+   "source_md5": "1eeee31257e1f7cad4f664299eb0aba3",
+   "md5": "1eeee31257e1f7cad4f664299eb0aba3",
+   "bytes": 27498,
+   "substitutions": {}
+  },
+  {
+   "path": "numbers/code/derive_r5/add_r5_keys_batch2.py",
+   "origin": "numbers",
+   "source": "v4/local_integrity/code/derive_r5/add_r5_keys_batch2.py",
+   "source_md5": "c4545943b7a9460d4256b6e2bdad4bba",
+   "md5": "c4545943b7a9460d4256b6e2bdad4bba",
+   "bytes": 11761,
+   "substitutions": {}
+  },
+  {
+   "path": "numbers/code/derive_r5/add_r5_keys_cgrp4.py",
+   "origin": "numbers",
+   "source": "v4/local_integrity/code/derive_r5/add_r5_keys_cgrp4.py",
+   "source_md5": "ba2d820b62a4f6cf7ee6e56c4b173e49",
+   "md5": "ba2d820b62a4f6cf7ee6e56c4b173e49",
+   "bytes": 4269,
+   "substitutions": {}
+  },
+  {
+   "path": "numbers/code/derive_r5/chk_r5_stats.py",
+   "origin": "numbers",
+   "source": "v4/local_integrity/code/derive_r5/chk_r5_stats.py",
+   "source_md5": "b69cf81e45a1417e80c52640db8acd0d",
+   "md5": "b69cf81e45a1417e80c52640db8acd0d",
+   "bytes": 6149,
+   "substitutions": {}
+  },
+  {
+   "path": "numbers/code/derive_r5/derive_r5_fig.py",
+   "origin": "numbers",
+   "source": "v4/local_integrity/code/derive_r5/derive_r5_fig.py",
+   "source_md5": "fc66a460e9e02bbb7106c1ad6c0a911d",
+   "md5": "fc66a460e9e02bbb7106c1ad6c0a911d",
+   "bytes": 3150,
+   "substitutions": {}
+  },
+  {
+   "path": "numbers/code/derive_r5/make_r5_spec.py",
+   "origin": "numbers",
+   "source": "v4/local_integrity/code/derive_r5/make_r5_spec.py",
+   "source_md5": "9cd52023dda68f942e2d88e10484ce47",
+   "md5": "9cd52023dda68f942e2d88e10484ce47",
+   "bytes": 30477,
+   "substitutions": {}
+  },
+  {
+   "path": "numbers/code/derive_r5/r5map.py",
+   "origin": "numbers",
+   "source": "v4/local_integrity/code/derive_r5/r5map.py",
+   "source_md5": "ce25d5eaac7d77e80d3da228819e9888",
+   "md5": "ce25d5eaac7d77e80d3da228819e9888",
+   "bytes": 5142,
+   "substitutions": {}
+  },
+  {
+   "path": "numbers/code/derive_r5/rederive_meg14.py",
+   "origin": "numbers",
+   "source": "v4/local_integrity/code/derive_r5/rederive_meg14.py",
+   "source_md5": "dbc56b9748f45a47f9e3d19ccc6aa250",
+   "md5": "ec55286168332cc94430f7793ef17ae0",
+   "bytes": 9080,
+   "substitutions": {
+    "numbers_root": 1
+   }
+  },
+  {
+   "path": "numbers/code/derive_r5/test_rederive_r5.py",
+   "origin": "numbers",
+   "source": "v4/local_integrity/code/derive_r5/test_rederive_r5.py",
+   "source_md5": "a096c1975f700fc8e51a87dbdede519d",
+   "md5": "a096c1975f700fc8e51a87dbdede519d",
+   "bytes": 4798,
+   "substitutions": {}
+  },
+  {
+   "path": "numbers/code/v3_seed/_common.py",
+   "origin": "numbers",
+   "source": "v4/local_integrity/code/v3_seed/_common.py",
+   "source_md5": "5fd32a0deb943ed9e859b51f44c8a135",
+   "md5": "544fe08a558ec946d01127483554ff59",
+   "bytes": 3035,
+   "substitutions": {
+    "numbers_root": 1
+   }
+  },
+  {
+   "path": "numbers/code/v3_seed/v3_numbers.py",
+   "origin": "numbers",
+   "source": "v4/local_integrity/code/v3_seed/v3_numbers.py",
+   "source_md5": "cb6b7b95d7cada074b6cf8efd3e7b375",
+   "md5": "cb6b7b95d7cada074b6cf8efd3e7b375",
+   "bytes": 13087,
+   "substitutions": {}
+  },
+  {
+   "path": "numbers/code/v3_seed/build_registry.py",
+   "origin": "numbers",
+   "source": "v4/local_integrity/code/v3_seed/build_registry.py",
+   "source_md5": "26337b98be0937fce6a1e044823457cc",
+   "md5": "26337b98be0937fce6a1e044823457cc",
+   "bytes": 7611,
+   "substitutions": {}
+  },
+  {
+   "path": "numbers/registry.json.gz",
+   "origin": "numbers",
+   "source": "v4/local_integrity/numbers_registry_v4.json",
+   "source_md5": "7442fc0bbcedd8fdd2d114c254832e19",
+   "uncompressed_md5": "5fb92683371857a80df8e77b77b4c7c9",
+   "md5": "a8800bcd6d02e19ac41abbcc41d55c14",
+   "bytes": 1528765,
+   "substitutions": {
+    "numbers_root": 140,
+    "check_dir": 48
+   }
+  },
+  {
+   "path": "numbers/base_index.json.gz",
+   "origin": "numbers",
+   "source": "v4/local_integrity/v3_base_index.json.gz",
+   "source_md5": "ccffe3eace775ebd9d429c1c9ce40332",
+   "source_uncompressed_md5": "7ecef4070eab2fae1ffdba3afff52229",
+   "uncompressed_md5": "0c2853671b6b67498af4e489009582b2",
+   "md5": "46570519e6a3a0c54c338291329e32a4",
+   "bytes": 2476278,
+   "substitutions": {
+    "numbers_root": 103
+   }
+  },
+  {
+   "path": "numbers/key_map.json",
+   "origin": "numbers",
+   "source": "v4/local_integrity/R5_KEY_MAP.json",
+   "source_md5": "a2b22571fcfb7e07262bff1fceed17e7",
+   "md5": "a2b22571fcfb7e07262bff1fceed17e7",
+   "bytes": 1599122,
+   "substitutions": {}
+  },
+  {
+   "path": "numbers/registry_pin.json",
+   "origin": "numbers",
+   "source": "v4/local_integrity/registry_pin_v4.json",
+   "source_md5": "0866463ba26c0a0234cc547be357ddd7",
+   "md5": "0866463ba26c0a0234cc547be357ddd7",
+   "bytes": 438,
+   "substitutions": {}
+  },
+  {
+   "path": "tables/build_table_s1_m14.py",
+   "origin": "numbers",
+   "source": "v4/manuscript/tools/build_table_s1_m14.py",
+   "source_md5": "d810210fb46778560ceb206fe4a25d9e",
+   "md5": "d810210fb46778560ceb206fe4a25d9e",
+   "bytes": 3325,
+   "substitutions": {}
+  },
+  {
+   "path": "tables/apply_table_s1_m14.py",
+   "origin": "numbers",
+   "source": "v4/manuscript/tools/apply_table_s1_m14.py",
+   "source_md5": "0eef2359fa208ccb38725f20ace24187",
+   "md5": "0eef2359fa208ccb38725f20ace24187",
+   "bytes": 5221,
+   "substitutions": {}
+  },
+  {
+   "path": "tables/build_table_s1.py",
+   "origin": "numbers",
+   "source": "v3/manuscript/methods/build_table_s1.py",
+   "source_md5": "4631430b90d88d3a1c9fec1311a80970",
+   "md5": "b8e8dab405970a2674b864f974ed556d",
+   "bytes": 15372,
+   "substitutions": {
+    "numbers_root": 1
+   }
+  }
+ ]
+}

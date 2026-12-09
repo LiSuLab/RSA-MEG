@@ -1,0 +1,566 @@
+{
+ "what": "N = 14 copies of the figure, checker and MATLAB scripts (E6/E7 MEG extension, EXEC-PIPE 2026-12-09); originals unchanged; every substitution asserted to occur the stated number of times",
+ "copies": {
+  "figures/v4/code_m14/prep_fig1_m14.py": {
+   "source": "figures/v4/code/prep_fig1.py",
+   "source_md5": "52f56937413112addc83126b15b62b42",
+   "copy_md5": "deaeea1afac44e4517392bb158f9ef58",
+   "substitutions": [
+    {
+     "old": "CANDIDATES = [\"E1\", \"E9\", \"E10\", \"E11\", \"E13\", \"E18\"]",
+     "new": "_COH = json.load(open(FL.REAL.parent / \"config_real_meg14.json\"))[\"cohorts\"]  # m14: DV-C18 rule, read from the cohort\nCANDIDATES = [s for s in _COH[\"meg_sensor\"] if s in _COH[\"eeg_sensor\"]]  # m14: listeners with MEG and EEG sensor data",
+     "count": 1
+    },
+    {
+     "old": "\"the leave-one-out group mean (the other 11 listeners); the listener with the largest r among \"",
+     "new": "f\"the leave-one-out group mean (the other {len(subs) - 1} listeners); the listener with the largest r among \"",
+     "count": 1
+    },
+    {
+     "old": "\"the 6 listeners with MEG and EEG sensor data (E1, E9, E10, E11, E13, E18)\",",
+     "new": "f\"the {len(CANDIDATES)} listeners with MEG and EEG sensor data ({', '.join(CANDIDATES)})\",",
+     "count": 1
+    },
+    {
+     "old": "\"r_all_12_for_reference\"",
+     "new": "\"r_all_listeners_for_reference\"",
+     "count": 1
+    },
+    {
+     "old": "    assert curves[\"grad\"][\"argmax_ms\"] == 100.0, curves[\"grad\"][\"argmax_ms\"]\n",
+     "new": "",
+     "count": 1
+    },
+    {
+     "old": "\"assert_grad_argmax_ms_equals_key_chk.fig.fig1d.gfp_peak_ms.mean_of_rms\": 100.0,",
+     "new": "\"grad_argmax_ms\": curves[\"grad\"][\"argmax_ms\"],",
+     "count": 1
+    }
+   ]
+  },
+  "figures/v4/code_m14/fig1_m14.py": {
+   "source": "figures/v4/code/fig1.py",
+   "source_md5": "91101c00b1c00ad6dd25cd6ccb3b4550",
+   "copy_md5": "c79f57aa3efd4547a910606c72f695bc",
+   "substitutions": [
+    {
+     "old": "\"6 dual-system listeners)\")",
+     "new": "f\"{len(dv['candidates'])} dual-system listeners)\")",
+     "count": 1
+    },
+    {
+     "old": "F.key(\"b\", \"100 ms\", pk, \"chk.fig.fig1d.gfp_peak_ms.mean_of_rms\")",
+     "new": "F.key(\"b\", f\"{pk:g} ms\", pk, \"chk.fig.fig1d.gfp_peak_ms.mean_of_rms\")",
+     "count": 1
+    },
+    {
+     "old": "derivation=\"per listener mean of olc__grad__rdm_crossnobis over H1 windows, then mean over the 12 listeners\")",
+     "new": "derivation=f\"per listener mean of olc__grad__rdm_crossnobis over H1 windows, then mean over the {N} listeners\")",
+     "count": 1
+    }
+   ]
+  },
+  "figures/v4/code_m14/fig3_m14.py": {
+   "source": "figures/v4/code/fig3.py",
+   "source_md5": "c521ae2d95b81b1a17fe2a0aabc949fe",
+   "copy_md5": "e681b3cb77da83991bb69f81e43b5cf8",
+   "substitutions": [
+    {
+     "old": "C16 = FL.V / \"real\" / \"q2mod\" / \"results\" / \"c16\" / \"group_c16.json\"",
+     "new": "C16 = FL.V / \"real_meg14\" / \"q2mod\" / \"results\" / \"c16\" / \"group_c16.json\"  # m14: Exp C at N = 8",
+     "count": 1
+    },
+    {
+     "old": "assert len(pl) == len(subs) == 6",
+     "new": "assert len(pl) == len(subs) == len(set(subs))",
+     "count": 1
+    },
+    {
+     "old": "F.key(\"d\", \"N = 6\", len(pl), f\"expC.fusion.{a}.N\")",
+     "new": "F.key(\"d\", f\"N = {len(pl)}\", len(pl), f\"expC.fusion.{a}.N\")",
+     "count": 1
+    },
+    {
+     "old": "ax.text(1.0, 1.0, \"N = 6\", transform=ax.transAxes,",
+     "new": "ax.text(1.0, 1.0, f\"N = {len(subs)}\", transform=ax.transAxes,",
+     "count": 1
+    },
+    {
+     "old": "\"(epochs retained under both rejections), N = 6 listeners with MEG and EEG sensor data; interval = mean +- \"\n            \"t(0.975, 5) SD / sqrt(6); open markers",
+     "new": "f\"(epochs retained under both rejections), N = {len(subs)} listeners with MEG and EEG sensor data; interval = mean +- \"\n            f\"t(0.975, {len(subs) - 1}) SD / sqrt({len(subs)}); open markers",
+     "count": 1
+    },
+    {
+     "old": "N=6, listeners=subs,",
+     "new": "N=len(subs), listeners=subs,",
+     "count": 1
+    }
+   ]
+  },
+  "figures/v4/code_m14/fig4_m14.py": {
+   "source": "figures/v4/code/fig4.py",
+   "source_md5": "db6dcdeabba61880212f0582cc32833c",
+   "copy_md5": "57907cf85dbd4a530732517643373ad7",
+   "substitutions": [
+    {
+     "old": "len(subs) == gs[\"n_meg\"] == 12",
+     "new": "len(subs) == gs[\"n_meg\"]",
+     "count": 1
+    },
+    {
+     "old": "assert A.shape == B.shape == (12, 31)",
+     "new": "assert A.shape == B.shape == (len(subs), 31)",
+     "count": 1
+    },
+    {
+     "old": "\"(2 x 12 x 31) and the H1-mean column\")",
+     "new": "f\"(2 x {len(subs)} x 31) and the H1-mean column\")",
+     "count": 1
+    },
+    {
+     "old": "F.key(\"b\", \"N = 12 (caption)\", gs[\"n_meg\"],",
+     "new": "F.key(\"b\", f\"N = {gs['n_meg']} (caption)\", gs[\"n_meg\"],",
+     "count": 1
+    },
+    {
+     "old": "\"N = 12), HG and STG ROI source RDMs (MEG, N = 9).",
+     "new": "f\"N = {gs['n_meg']}), HG and STG ROI source RDMs (MEG, N = 9).",
+     "count": 1
+    },
+    {
+     "old": "\"overlap-corrected, in each of the 31 windows (columns, time = window centre); rows = the 12 listeners, \"",
+     "new": "f\"overlap-corrected, in each of the 31 windows (columns, time = window centre); rows = the {gs['n_meg']} listeners, \"",
+     "count": 1
+    },
+    {
+     "old": "    assert signs_drawn == {\"positive\"}, signs_drawn\n",
+     "new": "    neg_drawn = [dict(trace=k, **{f: d[f] for f in (\"start_ms\", \"end_ms\", \"p_fwer\")}) for k, v in a_out.items()\n                 for d in v[\"clusters_drawn\"] if d[\"sign\"] == \"negative\"]  # m14: drawn by the same two-sided rule\n",
+     "count": 1
+    },
+    {
+     "old": "\"two-sided sign-flip cluster-mass clusters with FWER p < 0.05 (all drawn clusters are positive).\",",
+     "new": "\"two-sided sign-flip cluster-mass clusters with FWER p < 0.05\" + (\" (all drawn clusters are positive).\" if not neg_drawn\n            else \"; negative clusters are drawn in the bar style of their method (listed in negative_clusters_drawn).\"),",
+     "count": 1
+    },
+    {
+     "old": "cluster_alpha=alpha_cl, cluster_signs_drawn=sorted(signs_drawn), per_trace=a_out,",
+     "new": "cluster_alpha=alpha_cl, cluster_signs_drawn=sorted(signs_drawn), negative_clusters_drawn=neg_drawn, per_trace=a_out,",
+     "count": 1
+    }
+   ]
+  },
+  "figures/v4/code_m14/fig5_m14.py": {
+   "source": "figures/v4/code/fig5.py",
+   "source_md5": "69632f1a3847c701d91d6e49655b32aa",
+   "copy_md5": "6b59c935b5628bb7be4d597b8a2f5f94",
+   "substitutions": [
+    {
+     "old": "assert g[\"n\"] == gs[\"n_meg\"] == 12 and",
+     "new": "assert g[\"n\"] == gs[\"n_meg\"] and",
+     "count": 1
+    },
+    {
+     "old": "assert len(z) == 12\n",
+     "new": "assert len(z) == gs[\"n_meg\"]\n",
+     "count": 1
+    },
+    {
+     "old": "ntxt = F.key(\"a\", \"N = 12\", gs[\"n_meg\"],",
+     "new": "ntxt = F.key(\"a\", f\"N = {gs['n_meg']}\", gs[\"n_meg\"],",
+     "count": 1
+    },
+    {
+     "old": "\"word-type relabelling null (same null for every method), gradiometers, N = 12; rows: cross-validated \"",
+     "new": "f\"word-type relabelling null (same null for every method), gradiometers, N = {gs['n_meg']}; rows: cross-validated \"",
+     "count": 1
+    },
+    {
+     "old": "\"HuBERT-base hidden layer (rows 0-12) per 50-ms window, for gradiometers (N = 12) and the HG and STG ROI \"",
+     "new": "f\"HuBERT-base hidden layer (rows 0-12) per 50-ms window, for gradiometers (N = {gs['n_meg']}) and the HG and STG ROI \"",
+     "count": 1
+    },
+    {
+     "old": "    ax.set_xlim(*LA[\"xlim\"])\n",
+     "new": "    zmax_rows = max(max(g[\"z_per_participant\"][r[0]]) for r in ROWS)  # m14: x range follows the data\n    LA[\"xlim\"] = (LA[\"xlim\"][0], max(LA[\"xlim\"][1], float(5 * np.ceil(zmax_rows / 5) + 3.0)))\n    ax.set_xlim(*LA[\"xlim\"])\n",
+     "count": 1
+    },
+    {
+     "old": "    ax.set_xticks([0, 5, 10, 15, 20])\n",
+     "new": "    ax.set_xticks(list(range(0, int(LA[\"xlim\"][1]), 5 if LA[\"xlim\"][1] <= 23.0 else 10)))  # m14\n",
+     "count": 1
+    }
+   ]
+  },
+  "figures/v4/code_m14/fig6_m14.py": {
+   "source": "figures/v4/code/fig6.py",
+   "source_md5": "887da1ae4c28ea1d8f6bed36c5a8027e",
+   "copy_md5": "9181c6b1ca61961e0b93f130b495f1ed",
+   "substitutions": [
+    {
+     "old": "C0 = FL.REAL / \"C0_inventory.json\"",
+     "new": "C0 = FL.V / \"real\" / \"results\" / \"C0_inventory.json\"  # m14: C0 unchanged (frozen tree)",
+     "count": 1
+    }
+   ]
+  },
+  "figures/v4/code_m14/figS10_m14.py": {
+   "source": "figures/v4/code/figS10.py",
+   "source_md5": "cc0eb440809c39036f6e2a4429838939",
+   "copy_md5": "9c86210e41a2000b738cf25ce513ac92",
+   "substitutions": [
+    {
+     "old": "def main():\n    F = FL.Fig4(STEM, __file__, {\"S10\": \"M\"})",
+     "new": "def main():\n    global H\n    F = FL.Fig4(STEM, __file__, {\"S10\": \"M\"})",
+     "count": 1
+    },
+    {
+     "old": "assert rdms.shape == (12, 2016) and len(subs) == 12 == gs[\"n_meg\"]",
+     "new": "assert rdms.shape == (len(subs), 2016) and len(subs) == gs[\"n_meg\"]",
+     "count": 1
+    },
+    {
+     "old": "    show = sorted(subs, key=num_id)\n",
+     "new": "    show = sorted(subs, key=num_id)\n    # m14: two rows of as many columns as needed; the matrix size shrinks to fit the 180-mm width, vertical gaps\n    # and the colour-bar offset keep their v4 values (12 listeners: unchanged layout)\n    ncol = -(-len(show) // 2)\n    v_gap, cb_gap, bottom = L[\"top\"][1] - L[\"top\"][0] - L[\"size\"], L[\"cb_y\"] - L[\"top\"][1] - L[\"size\"], H - L[\"cb_y\"]\n    size0 = L[\"size\"]  # the v4 matrix size (6 columns), for the key offset below\n    L[\"size\"] = min(L[\"size\"], (W - L[\"left\"] - (ncol - 1) * L[\"gap\"] - 1.0) / ncol)  # lint: layout\n    L[\"top\"] = [L[\"top\"][0], L[\"top\"][0] + L[\"size\"] + v_gap]\n    L[\"cb_y\"] = L[\"top\"][1] + L[\"size\"] + cb_gap\n    H = L[\"cb_y\"] + bottom\n",
+     "count": 1
+    },
+    {
+     "old": "r, j = divmod(k, 6)",
+     "new": "r, j = divmod(k, ncol)",
+     "count": 1
+    },
+    {
+     "old": "    cx = L[\"left\"] + 2 * (L[\"size\"] + L[\"gap\"]) + (2 * L[\"size\"] + L[\"gap\"] - L[\"cb_w\"]) / 2\n",
+     "new": "    cx = L[\"left\"] + (ncol * L[\"size\"] + (ncol - 1) * L[\"gap\"] - L[\"cb_w\"]) / 2  # m14: centred on the grid\n",
+     "count": 1
+    },
+    {
+     "old": "    kx = L[\"left\"] + 4 * (L[\"size\"] + L[\"gap\"])\n",
+     "new": "    key_dx = 4 * (size0 + L[\"gap\"]) - (2 * (size0 + L[\"gap\"]) + (2 * size0 + L[\"gap\"] - L[\"cb_w\"]) / 2 + L[\"cb_w\"])\n    kx = cx + L[\"cb_w\"] + key_dx  # m14: after the colour bar, at the v4 offset\n",
+     "count": 1
+    },
+    {
+     "old": "F.key(\"S10\", \"N = 12 (caption)\", gs[\"n_meg\"],",
+     "new": "F.key(\"S10\", f\"N = {gs['n_meg']} (caption)\", gs[\"n_meg\"],",
+     "count": 1
+    }
+   ]
+  },
+  "figures/v4/code_m14/figS11_m14.py": {
+   "source": "figures/v4/code/figS11.py",
+   "source_md5": "234547d523a27ad36f807dfae7fedab8",
+   "copy_md5": "276741ca0ee426c6117d72b422df9d7a",
+   "substitutions": [
+    {
+     "old": "assert len(t) == nw and e[\"n\"] == gs[\"n_meg\"] == 12, (key, e[\"n\"])",
+     "new": "assert len(t) == nw and e[\"n\"] == gs[\"n_meg\"], (key, e[\"n\"])",
+     "count": 1
+    },
+    {
+     "old": "ntxt = F.key(\"S11\", \"N = 12\", gs[\"n_meg\"],",
+     "new": "ntxt = F.key(\"S11\", f\"N = {gs['n_meg']}\", gs[\"n_meg\"],",
+     "count": 1
+    },
+    {
+     "old": "plotted=\"Group t (N = 12, gradiometers, overlap-corrected) per 50-ms window for each \"",
+     "new": "plotted=f\"Group t (N = {gs['n_meg']}, gradiometers, overlap-corrected) per 50-ms window for each \"",
+     "count": 1
+    }
+   ]
+  },
+  "figures/v4/code_m14/figS12_m14.py": {
+   "source": "figures/v4/code/figS12.py",
+   "source_md5": "9ee216ccbc7efb2cb9a0401a7f7b6af9",
+   "copy_md5": "48cc248eaab62975fe14ce1b30d9f894",
+   "substitutions": [
+    {
+     "old": "TITLE = {\"v3_reference_M2\": \"M2 (v3 reference map)\"}",
+     "new": "TITLE = {\"v3_reference_M2\": \"M2 (pre-specified map)\"}",
+     "count": 1
+    }
+   ]
+  },
+  "figures/v4/code_m14/export_inputs_m14.py": {
+   "source": "figures/matlab_v4/code/export_inputs.py",
+   "source_md5": "8850b563ef6cbc0b4b4d68270994ee10",
+   "copy_md5": "64347de92d3b8b5a4882365050c7b76d",
+   "substitutions": [
+    {
+     "old": "WORK = MV4 / \"work\"",
+     "new": "WORK = MV4 / \"work_m14\"",
+     "count": 1
+    },
+    {
+     "old": "GROUP = V / \"real\" / \"results\" / \"group\"",
+     "new": "GROUP = V / \"real_meg14\" / \"results\" / \"group\"",
+     "count": 1
+    },
+    {
+     "old": "\"times\": V / \"real\" / \"results\" / \"C2C6_example_E9.npz\",",
+     "new": "\"times\": V / \"real_meg14\" / \"results\" / \"C2C6_example_E9.npz\",",
+     "count": 1
+    },
+    {
+     "old": "\"cfg_real\": V / \"real\" / \"code\" / \"config_real.json\",",
+     "new": "\"cfg_real\": V / \"real_meg14\" / \"config_real_meg14.json\",",
+     "count": 1
+    }
+   ]
+  },
+  "figures/chk_fig/code_m14/chk_fig1d_m14.py": {
+   "source": "figures/chk_fig/code/chk_fig1d.py",
+   "source_md5": "ae4dcebd1905e24f32db0ea40a85fbd5",
+   "copy_md5": "3aa67f0ea7e8f6268e4daf5032a3fc5c",
+   "substitutions": [
+    {
+     "old": "OUT = V / \"figures\" / \"chk_fig\" / \"out\"",
+     "new": "OUT = V / \"figures\" / \"chk_fig\" / \"out_m14\"",
+     "count": 1
+    },
+    {
+     "old": "(V / \"real/code/config_real.json\")",
+     "new": "(V / \"real_meg14/config_real_meg14.json\")",
+     "count": 1
+    },
+    {
+     "old": "V / \"real/cache\" / f\"{s}_epochs.npz\"",
+     "new": "V / \"real_meg14/cache\" / f\"{s}_epochs.npz\"",
+     "count": 1
+    },
+    {
+     "old": "V / \"real/results/subjects\" / f\"{s}_sensorextras.npz\"",
+     "new": "V / \"real_meg14/results/subjects\" / f\"{s}_sensorextras.npz\"",
+     "count": 1
+    },
+    {
+     "old": "M / \"work/fig1d_values.mat\"",
+     "new": "M / \"work_m14/fig1d_values.mat\"",
+     "count": 1
+    },
+    {
+     "old": "for key, mine, mine_ch in ((\"grad\", rms_of_ga, stems), (\"mag\", mag, per[\"mag\"][\"ch\"]), (\"eeg\", eeg, per[\"eeg\"][\"ch\"]),\n                               (\"grad_variant_mean_of_listener_rms\", mean_of_rms, stems)):",
+     "new": "for key, mine, mine_ch in ((\"grad\", mean_of_rms, stems), (\"mag\", mag, per[\"mag\"][\"ch\"]), (\"eeg\", eeg, per[\"eeg\"][\"ch\"]),\n                               (\"grad_variant_rms_of_grand_average\", rms_of_ga, stems)):",
+     "count": 1
+    },
+    {
+     "old": "M / \"out/fig1d_proto.json\"",
+     "new": "M / \"out_m14/fig1d_proto.json\"",
+     "count": 1
+    }
+   ]
+  },
+  "figures/chk_fig/code_m14/chk_fig4c_m14.py": {
+   "source": "figures/chk_fig/code/chk_fig4c.py",
+   "source_md5": "a919969b9f87f9d2975460db2364c875",
+   "copy_md5": "44c744c5817d589175933dab015e9fa2",
+   "substitutions": [
+    {
+     "old": "OUT = V / \"figures\" / \"chk_fig\" / \"out\"",
+     "new": "OUT = V / \"figures\" / \"chk_fig\" / \"out_m14\"",
+     "count": 1
+    },
+    {
+     "old": "(V / \"real/code/config_real.json\")",
+     "new": "(V / \"real_meg14/config_real_meg14.json\")",
+     "count": 1
+    },
+    {
+     "old": "V / \"real/results/group/group_sensor_sl.json\"",
+     "new": "V / \"real_meg14/results/group/group_sensor_sl.json\"",
+     "count": 1
+    },
+    {
+     "old": "V / \"real/results/subjects\" / f\"{s}_sensorextras.npz\"",
+     "new": "V / \"real_meg14/results/subjects\" / f\"{s}_sensorextras.npz\"",
+     "count": 1
+    },
+    {
+     "old": "V / \"real/results/group/sensor_searchlight_and_topo.npz\"",
+     "new": "V / \"real_meg14/results/group/sensor_searchlight_and_topo.npz\"",
+     "count": 2
+    },
+    {
+     "old": "M / \"work/fig4c_values.mat\"",
+     "new": "M / \"work_m14/fig4c_values.mat\"",
+     "count": 1
+    },
+    {
+     "old": "M / \"out/fig4c_proto.json\"",
+     "new": "M / \"out_m14/fig4c_proto.json\"",
+     "count": 1
+    }
+   ]
+  },
+  "figures/chk_fig/code_m14/chk_maxwell_m14.py": {
+   "source": "figures/chk_fig/code/chk_maxwell.py",
+   "source_md5": "d50915f03da441f0e7fc9373531ea29b",
+   "copy_md5": "277609a451dda2612436f2ec7307213d",
+   "substitutions": [
+    {
+     "old": "OUT = V / \"figures/chk_fig/out\"",
+     "new": "OUT = V / \"figures/chk_fig/out_m14\"",
+     "count": 1
+    },
+    {
+     "old": "(V / \"real/code/config_real.json\")",
+     "new": "(V / \"real_meg14/config_real_meg14.json\")",
+     "count": 1
+    },
+    {
+     "old": "V / \"real/cache\" / f\"{s}_epochs.npz\"",
+     "new": "V / \"real_meg14/cache\" / f\"{s}_epochs.npz\"",
+     "count": 1
+    }
+   ]
+  },
+  "figures/v4/code_m14/figS1_m14.py": {
+   "source": "figures/code/figS1.py",
+   "source_md5": "7193bf2c8dcf30e8bdcea4aa53bb2f4a",
+   "copy_md5": "c9c0fc2266442bf9bd08fe14b65e6109",
+   "substitutions": [
+    {
+     "old": "return f\"v2 model {k[len('V2_M'):]}\"",
+     "new": "return {\"1\": \"loudness model\", \"2\": \"centroid model\", \"3\": \"manner model\"}[k[len('V2_M'):]]",
+     "count": 1
+    },
+    {
+     "old": "return \"v2 legacy model\"",
+     "new": "return \"legacy model\"",
+     "count": 1
+    },
+    {
+     "old": "\"(supplementary only)' in the v3 freeze), each shown as the rank of each word pair's \"",
+     "new": "\"(supplementary only)' in the frozen model plan), each shown as the rank of each word pair's \"",
+     "count": 1
+    },
+    {
+     "old": "note=\"W-A's earlier S1 also showed a sibilant-onset RDM; in the v3 freeze that RDM (COV_sibilant) is a \"\n                 \"covariate, not an exploratory model, so it is not drawn. Place and voicing are the v3 exploratory \"\n                 \"models added to the four v2 models.\")",
+     "new": "note=\"The sibilant-onset RDM (COV_sibilant) is a covariate in the frozen model plan, not an exploratory \"\n                 \"model, so it is not drawn. Place and voicing are exploratory models added to the four earlier \"\n                 \"models.\")",
+     "count": 1
+    }
+   ]
+  },
+  "figures/matlab_v4/code_m14/mv4_paths.m": {
+   "source": "figures/matlab_v4/code/mv4_paths.m",
+   "source_md5": "d1ac4784c0d535b752ce41dc8ca6806a",
+   "copy_md5": "d97fa6a0afc3b415e01b545f4a670294",
+   "substitutions": [
+    {
+     "old": "P.code  = fullfile(P.mv4, 'code');",
+     "new": "P.code  = fullfile(P.mv4, 'code_m14');",
+     "count": 1
+    },
+    {
+     "old": "P.out   = fullfile(P.mv4, 'out');",
+     "new": "P.out   = fullfile(P.mv4, 'out_m14');",
+     "count": 1
+    },
+    {
+     "old": "P.work  = fullfile(P.mv4, 'work');",
+     "new": "P.work  = fullfile(P.mv4, 'work_m14');",
+     "count": 1
+    },
+    {
+     "old": "P.logs  = fullfile(P.mv4, 'logs');",
+     "new": "P.logs  = fullfile(P.mv4, 'logs_m14');",
+     "count": 1
+    }
+   ]
+  },
+  "figures/matlab_v4/code_m14/v4_paths.m": {
+   "source": "figures/matlab_v4/code/v4_paths.m",
+   "source_md5": "54fa2484ffe35c89b6eacce66435e0bf",
+   "copy_md5": "1d323052d1f6ae2f8b1a0dda0046f482",
+   "substitutions": [
+    {
+     "old": "P.maps = fullfile(P.F, 'maps');",
+     "new": "P.maps = fullfile(P.F, 'maps_m14');",
+     "count": 1
+    }
+   ]
+  },
+  "figures/matlab_v4/code_m14/v4_fig1d.m": {
+   "source": "figures/matlab_v4/code/v4_fig1d.m",
+   "source_md5": "3e82422fb1bca555838c36e97c028b13",
+   "copy_md5": "53b4e9bce297e80b4c0400dff25d972c",
+   "substitutions": [
+    {
+     "old": "r = struct('name', name, 'value', value, 'shown_as', shown_as, 'key', key, 'values_file', values_file, 'field', field);",
+     "new": "r = struct('name', name, 'value', value, 'shown_as', shown_as, 'key', r5k(key), 'values_file', values_file, 'field', field);",
+     "count": 1
+    },
+    {
+     "old": "'N_key', f.nkey,",
+     "new": "'N_key', r5k(f.nkey),",
+     "count": 1
+    },
+    {
+     "old": "f.nkey, 'real/results/group/group_sensor.json', ...",
+     "new": "f.nkey, 'real_meg14/results/group/group_sensor.json', ...",
+     "count": 1
+    },
+    {
+     "old": "'checkers_local/CHK-FIG/chk_fig1d.json'",
+     "new": "'figures/chk_fig/out_m14/chk_fig1d.json'",
+     "count": 2
+    },
+    {
+     "old": "V.N = struct('grad', ng, 'mag', nm, 'eeg', ne, 'keys', struct('grad', 'num:results_remote/real/group/group_sensor.json:n_meg', 'mag', 'num:results_remote/real/group/group_sensor.json:n_meg', 'eeg', 'num:results_remote/real/group/group_sensor.json:n_eeg'));",
+     "new": "V.N = struct('grad', ng, 'mag', nm, 'eeg', ne, 'keys', struct('grad', 'real.group_sensor.n_meg', 'mag', 'real.group_sensor.n_meg', 'eeg', 'real.group_sensor.n_eeg'));",
+     "count": 1
+    },
+    {
+     "old": "(`num:results_remote/real/group/group_sensor.json:n_meg`, `num:results_remote/real/group/group_sensor.json:n_meg`, `num:results_remote/real/group/group_sensor.json:n_eeg`)",
+     "new": "(`real.group_sensor.n_meg`, `real.group_sensor.n_meg`, `real.group_sensor.n_eeg`)",
+     "count": 1
+    },
+    {
+     "old": "'- **Data.** `real/results/group/sensor_searchlight_and_topo.npz` (8658a8b99a1f3eb5594d3a7b5b3ecd61) via `figures/matlab_v4/work/topo_inputs.mat`; run list `work/export_inputs.json`.', ...",
+     "new": "['- **Data.** `real_meg14/results/group/sensor_searchlight_and_topo.npz` (' mv4_md5(fullfile(P.V, 'real_meg14', 'results', 'group', 'sensor_searchlight_and_topo.npz')) ') via `figures/matlab_v4/work_m14/topo_inputs.mat`; run list `work_m14/export_inputs.json`.'], ...",
+     "count": 1
+    }
+   ]
+  },
+  "figures/matlab_v4/code_m14/v4_fig4c.m": {
+   "source": "figures/matlab_v4/code/v4_fig4c.m",
+   "source_md5": "d097f31af855baf873fb6d251ff5219a",
+   "copy_md5": "f0e3ef89697957b04ff50f5d363c0b80",
+   "substitutions": [
+    {
+     "old": "r = struct('name', name, 'value', value, 'shown_as', shown_as, 'key', key, 'values_file', values_file, 'field', field);",
+     "new": "r = struct('name', name, 'value', value, 'shown_as', shown_as, 'key', r5k(key), 'values_file', values_file, 'field', field);",
+     "count": 1
+    },
+    {
+     "old": "srcj = 'real/results/group/group_sensor_sl.json';",
+     "new": "srcj = 'real_meg14/results/group/group_sensor_sl.json';",
+     "count": 1
+    },
+    {
+     "old": "'key', [GSL '/n'], 'also', 'num:results_remote/real/group/group_sensor.json:n_meg');",
+     "new": "'key', r5k([GSL '/n']), 'also', 'real.group_sensor.n_meg');",
+     "count": 1
+    },
+    {
+     "old": "'NEEDS_KEY', 'real/results/group/sensor_searchlight_and_topo.npz',",
+     "new": "'NEEDS_KEY', 'real_meg14/results/group/sensor_searchlight_and_topo.npz',",
+     "count": 1
+    },
+    {
+     "old": "sprintf('- **N.** %d listeners (`%s/n`).', double(T.ssl_n), GSL), ...",
+     "new": "sprintf('- **N.** %d listeners (`%s`).', double(T.ssl_n), r5k([GSL '/n'])), ...",
+     "count": 1
+    },
+    {
+     "old": "'- **Data.** `real/results/group/sensor_searchlight_and_topo.npz` (8658a8b99a1f3eb5594d3a7b5b3ecd61) and `group_sensor_sl.json` (58ae8a59627586eb55e3ade88da6cd36) via `figures/matlab_v4/work/topo_inputs.mat`.', ...",
+     "new": "['- **Data.** `real_meg14/results/group/sensor_searchlight_and_topo.npz` (' mv4_md5(fullfile(P.V, 'real_meg14', 'results', 'group', 'sensor_searchlight_and_topo.npz')) ') and `group_sensor_sl.json` (' mv4_md5(fullfile(P.V, 'real_meg14', 'results', 'group', 'group_sensor_sl.json')) ') via `figures/matlab_v4/work_m14/topo_inputs.mat`.'], ...",
+     "count": 1
+    }
+   ]
+  },
+  "figures/matlab_v4/code_m14/r5k.m": {
+   "source": null,
+   "new_file": true,
+   "copy_md5": "55d11bc57d26b94ad76cc5083637c966"
+  }
+ }
+}

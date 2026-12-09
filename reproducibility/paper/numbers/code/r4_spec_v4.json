@@ -1,0 +1,4773 @@
+{
+ "schema": "v4-r4-spec-1",
+ "description": "Registry batch R4 with R6-m1 (coordinator 2026-12-09): entries and annotations for layer_R4 of v4_numbers.py. Written by make_r4_spec.py; values are read or recomputed by the builder.",
+ "provenance": {
+  "script": "v4/local_integrity/code/derive_r4/make_r4_spec.py",
+  "script_md5": "1eeee31257e1f7cad4f664299eb0aba3",
+  "inputs_md5": {
+   "v4/results_remote/v4/checkers_local/CHK-SIM/chk_res_compare.json": "8529d44bdcd3211d58ce1ceed31fbda0",
+   "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json": "622717775cf04427f214dcbd3f55911d",
+   "v4/results_remote/v4/sim/q2mod/results/summary.json": "d9ed66992d9a20c39ff4266c1320011d",
+   "v4/local_integrity/derived_r4/hubert_segment.json": "7e1b0e733aef28a1b0b407f97c93a62d",
+   "v3/results_remote/sim/thresholds_meg_round1.json": "4ee60d446b4a3ce30c070401ad873093",
+   "v3/results_remote/sim/thresholds_meg.json": "cf7de971a684abeb13ac3d953a334f89",
+   "v3/repo_release/v3/sim/code/sim_config.json": "7b1b72eb40c85c6149c917b68e05850a",
+   "v4/results_remote/v4/checkers_local/CHK-REAL/chkR2b_e17_clusters_all_st.json": "a8723c911ce76347100ab6e83de12950",
+   "v3/results_remote/sim_qc/METHODS_FACTS_HM.json": "a02e2b2c427ba2c27463455b617200fc",
+   "v3/results_remote/sim/B0_inventory.json": "1758f19b991baed57fce957a7a63720e",
+   "v3/results_remote/sim/sensor_detection_meg.json": "f9a9785023e5857c9c069d63f6c2abec",
+   "v3/results_remote/sim/sensor_detection_eeg.json": "664e3b73022562c7bce0c2b72a1fd425",
+   "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json": "410070bb86e12f918f58a5cfba06cfc8",
+   "v4/results_remote/v4/real/q2mod/APPENDIX_DV-C16_C17.json": "2e75a2675a8d211b058d6cc2201287a0",
+   "v4/results_remote/v4/sim/q2mod/results/thresholds.json": "0683c67d9180de7161e968a6b2ae235f",
+   "v3/results_remote/sim/thresholds_eeg.json": "8384565994ed9c74eb52e8b0f5fe609c",
+   "v4/results_remote/v4/checkers_local/CHK-PIPE/eeg_block_confirm.json": "3942e03630360f9f06740a6f6f108aa2",
+   "v4/local_integrity/derived_r4/dk_regions_en.json": "94991ff25ddbb35c4337be1e7bb9ff77",
+   "v4/results_remote/v4/sim/q2mod/APPENDIX_DV-B13_B14.json": "687667ca44e933d9affcffb7cb178202"
+  },
+  "utc": "2026-12-09T09:36:38Z"
+ },
+ "entries": [
+  {
+   "key": "expA.derived.STG15.MEG~U1.pure_pattern.rate_eu10",
+   "layer": "expA_r4",
+   "kind": "result",
+   "op": "sum_ratio",
+   "inputs": [
+    [
+     "v4/results_remote/v4/sim/q2mod/results/summary.json",
+     [
+      "source",
+      "MEG|U1",
+      "per_cell",
+      "STG-15_pure_pattern_A1",
+      "eu10",
+      "n_detected"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/summary.json",
+     [
+      "source",
+      "MEG|U1",
+      "per_cell",
+      "STG-15_pure_pattern_A2",
+      "eu10",
+      "n_detected"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/summary.json",
+     [
+      "source",
+      "MEG|U1",
+      "per_cell",
+      "STG-15_pure_pattern_A4",
+      "eu10",
+      "n_detected"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/summary.json",
+     [
+      "source",
+      "MEG|U1",
+      "per_cell",
+      "STG-15_pure_pattern_A1",
+      "n"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/summary.json",
+     [
+      "source",
+      "MEG|U1",
+      "per_cell",
+      "STG-15_pure_pattern_A2",
+      "n"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/summary.json",
+     [
+      "source",
+      "MEG|U1",
+      "per_cell",
+      "STG-15_pure_pattern_A4",
+      "n"
+     ]
+    ]
+   ],
+   "param": {
+    "n_num": 3
+   },
+   "hint": ".1%",
+   "description": "Exp A within-map eu10 detection rate of the STG-15 pure_pattern cells, MEG U1 map: detected realisations summed over amplitudes A1, A2, A4 / the realisations of the same three cells (summary.json per_cell n) (MAIN_RULING_r4 Q2-02)",
+   "item": "R4 main Q2-02",
+   "verified_by": "expA rule: summary.json / predictions.json / thresholds.json are CHK-SIM recomputed files (lead 2026-12-08, CHECK_SIM.md 0a47dd86), build --A-verified"
+  },
+  {
+   "key": "expA.derived.STG15.EEG~U1.pure_pattern.rate_eu10",
+   "layer": "expA_r4",
+   "kind": "result",
+   "op": "sum_ratio",
+   "inputs": [
+    [
+     "v4/results_remote/v4/sim/q2mod/results/summary.json",
+     [
+      "source",
+      "EEG|U1",
+      "per_cell",
+      "STG-15_pure_pattern_A1",
+      "eu10",
+      "n_detected"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/summary.json",
+     [
+      "source",
+      "EEG|U1",
+      "per_cell",
+      "STG-15_pure_pattern_A2",
+      "eu10",
+      "n_detected"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/summary.json",
+     [
+      "source",
+      "EEG|U1",
+      "per_cell",
+      "STG-15_pure_pattern_A4",
+      "eu10",
+      "n_detected"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/summary.json",
+     [
+      "source",
+      "EEG|U1",
+      "per_cell",
+      "STG-15_pure_pattern_A1",
+      "n"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/summary.json",
+     [
+      "source",
+      "EEG|U1",
+      "per_cell",
+      "STG-15_pure_pattern_A2",
+      "n"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/summary.json",
+     [
+      "source",
+      "EEG|U1",
+      "per_cell",
+      "STG-15_pure_pattern_A4",
+      "n"
+     ]
+    ]
+   ],
+   "param": {
+    "n_num": 3
+   },
+   "hint": ".1%",
+   "description": "Exp A within-map eu10 detection rate of the STG-15 pure_pattern cells, EEG U1 map: detected realisations summed over amplitudes A1, A2, A4 / the realisations of the same three cells (summary.json per_cell n) (MAIN_RULING_r4 Q2-02)",
+   "item": "R4 main Q2-02",
+   "verified_by": "expA rule: summary.json / predictions.json / thresholds.json are CHK-SIM recomputed files (lead 2026-12-08, CHECK_SIM.md 0a47dd86), build --A-verified"
+  },
+  {
+   "key": "expA.derived.STG15.EEG~M1.uniform.rate_eu10",
+   "layer": "expA_r4",
+   "kind": "result",
+   "op": "sum_ratio",
+   "inputs": [
+    [
+     "v4/results_remote/v4/sim/q2mod/results/summary.json",
+     [
+      "source",
+      "EEG|M1",
+      "per_cell",
+      "STG-15_uniform_A1",
+      "eu10",
+      "n_detected"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/summary.json",
+     [
+      "source",
+      "EEG|M1",
+      "per_cell",
+      "STG-15_uniform_A2",
+      "eu10",
+      "n_detected"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/summary.json",
+     [
+      "source",
+      "EEG|M1",
+      "per_cell",
+      "STG-15_uniform_A4",
+      "eu10",
+      "n_detected"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/summary.json",
+     [
+      "source",
+      "EEG|M1",
+      "per_cell",
+      "STG-15_uniform_A1",
+      "n"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/summary.json",
+     [
+      "source",
+      "EEG|M1",
+      "per_cell",
+      "STG-15_uniform_A2",
+      "n"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/summary.json",
+     [
+      "source",
+      "EEG|M1",
+      "per_cell",
+      "STG-15_uniform_A4",
+      "n"
+     ]
+    ]
+   ],
+   "param": {
+    "n_num": 3
+   },
+   "hint": ".1%",
+   "description": "Exp A within-map eu10 detection rate of the STG-15 uniform cells, EEG M1 map: detected realisations summed over amplitudes A1, A2, A4 / the realisations of the same three cells (summary.json per_cell n) (MAIN_RULING_r4 Q2-02)",
+   "item": "R4 main Q2-02",
+   "verified_by": "expA rule: summary.json / predictions.json / thresholds.json are CHK-SIM recomputed files (lead 2026-12-08, CHECK_SIM.md 0a47dd86), build --A-verified; cross-checked against CHK-SIM's recount",
+   "crosscheck": {
+    "op": "sum_ratio",
+    "inputs": [
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "EEG|M1",
+       "per_cell",
+       "STG-15_uniform_A1",
+       "only_true"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "EEG|M1",
+       "per_cell",
+       "STG-15_uniform_A1",
+       "true_plus_false"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "EEG|M1",
+       "per_cell",
+       "STG-15_uniform_A2",
+       "only_true"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "EEG|M1",
+       "per_cell",
+       "STG-15_uniform_A2",
+       "true_plus_false"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "EEG|M1",
+       "per_cell",
+       "STG-15_uniform_A4",
+       "only_true"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "EEG|M1",
+       "per_cell",
+       "STG-15_uniform_A4",
+       "true_plus_false"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "EEG|M1",
+       "per_cell",
+       "STG-15_uniform_A1",
+       "only_true"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "EEG|M1",
+       "per_cell",
+       "STG-15_uniform_A1",
+       "true_plus_false"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "EEG|M1",
+       "per_cell",
+       "STG-15_uniform_A1",
+       "only_false"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "EEG|M1",
+       "per_cell",
+       "STG-15_uniform_A1",
+       "none"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "EEG|M1",
+       "per_cell",
+       "STG-15_uniform_A2",
+       "only_true"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "EEG|M1",
+       "per_cell",
+       "STG-15_uniform_A2",
+       "true_plus_false"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "EEG|M1",
+       "per_cell",
+       "STG-15_uniform_A2",
+       "only_false"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "EEG|M1",
+       "per_cell",
+       "STG-15_uniform_A2",
+       "none"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "EEG|M1",
+       "per_cell",
+       "STG-15_uniform_A4",
+       "only_true"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "EEG|M1",
+       "per_cell",
+       "STG-15_uniform_A4",
+       "true_plus_false"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "EEG|M1",
+       "per_cell",
+       "STG-15_uniform_A4",
+       "only_false"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "EEG|M1",
+       "per_cell",
+       "STG-15_uniform_A4",
+       "none"
+      ]
+     ]
+    ],
+    "param": {
+     "n_num": 6
+    },
+    "role": "CHK-SIM chk_res_fig3c.json recount of the same cells (only_true + true_plus_false per amplitude) over the recount's realisations of the same cells (all four outcomes)"
+   }
+  },
+  {
+   "key": "expA.derived.STG15.MEG~M1.uniform.rate_eu10",
+   "layer": "expA_r4",
+   "kind": "result",
+   "op": "sum_ratio",
+   "inputs": [
+    [
+     "v4/results_remote/v4/sim/q2mod/results/summary.json",
+     [
+      "source",
+      "MEG|M1",
+      "per_cell",
+      "STG-15_uniform_A1",
+      "eu10",
+      "n_detected"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/summary.json",
+     [
+      "source",
+      "MEG|M1",
+      "per_cell",
+      "STG-15_uniform_A2",
+      "eu10",
+      "n_detected"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/summary.json",
+     [
+      "source",
+      "MEG|M1",
+      "per_cell",
+      "STG-15_uniform_A4",
+      "eu10",
+      "n_detected"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/summary.json",
+     [
+      "source",
+      "MEG|M1",
+      "per_cell",
+      "STG-15_uniform_A1",
+      "n"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/summary.json",
+     [
+      "source",
+      "MEG|M1",
+      "per_cell",
+      "STG-15_uniform_A2",
+      "n"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/summary.json",
+     [
+      "source",
+      "MEG|M1",
+      "per_cell",
+      "STG-15_uniform_A4",
+      "n"
+     ]
+    ]
+   ],
+   "param": {
+    "n_num": 3
+   },
+   "hint": ".1%",
+   "description": "Exp A within-map eu10 detection rate of the STG-15 uniform cells, MEG M1 map: detected realisations summed over amplitudes A1, A2, A4 / the realisations of the same three cells (summary.json per_cell n) (MAIN_RULING_r4 Q2-02)",
+   "item": "R4 main Q2-02",
+   "verified_by": "expA rule: summary.json / predictions.json / thresholds.json are CHK-SIM recomputed files (lead 2026-12-08, CHECK_SIM.md 0a47dd86), build --A-verified; cross-checked against CHK-SIM's recount",
+   "crosscheck": {
+    "op": "sum_ratio",
+    "inputs": [
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "MEG|M1",
+       "per_cell",
+       "STG-15_uniform_A1",
+       "only_true"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "MEG|M1",
+       "per_cell",
+       "STG-15_uniform_A1",
+       "true_plus_false"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "MEG|M1",
+       "per_cell",
+       "STG-15_uniform_A2",
+       "only_true"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "MEG|M1",
+       "per_cell",
+       "STG-15_uniform_A2",
+       "true_plus_false"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "MEG|M1",
+       "per_cell",
+       "STG-15_uniform_A4",
+       "only_true"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "MEG|M1",
+       "per_cell",
+       "STG-15_uniform_A4",
+       "true_plus_false"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "MEG|M1",
+       "per_cell",
+       "STG-15_uniform_A1",
+       "only_true"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "MEG|M1",
+       "per_cell",
+       "STG-15_uniform_A1",
+       "true_plus_false"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "MEG|M1",
+       "per_cell",
+       "STG-15_uniform_A1",
+       "only_false"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "MEG|M1",
+       "per_cell",
+       "STG-15_uniform_A1",
+       "none"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "MEG|M1",
+       "per_cell",
+       "STG-15_uniform_A2",
+       "only_true"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "MEG|M1",
+       "per_cell",
+       "STG-15_uniform_A2",
+       "true_plus_false"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "MEG|M1",
+       "per_cell",
+       "STG-15_uniform_A2",
+       "only_false"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "MEG|M1",
+       "per_cell",
+       "STG-15_uniform_A2",
+       "none"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "MEG|M1",
+       "per_cell",
+       "STG-15_uniform_A4",
+       "only_true"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "MEG|M1",
+       "per_cell",
+       "STG-15_uniform_A4",
+       "true_plus_false"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "MEG|M1",
+       "per_cell",
+       "STG-15_uniform_A4",
+       "only_false"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/sim/chk_sim/out/chk_res_fig3c.json",
+      [
+       "groups",
+       "P4_P5_all_cells",
+       "MEG|M1",
+       "per_cell",
+       "STG-15_uniform_A4",
+       "none"
+      ]
+     ]
+    ],
+    "param": {
+     "n_num": 6
+    },
+    "role": "CHK-SIM chk_res_fig3c.json recount of the same cells (only_true + true_plus_false per amplitude) over the recount's realisations of the same cells (all four outcomes)"
+   }
+  },
+  {
+   "key": "expA.fig3c.fwer.excl_JOINT~M2d.min",
+   "layer": "expA_r4",
+   "kind": "result",
+   "op": "min",
+   "inputs": [
+    [
+     "v4/results_remote/v4/sim/q2mod/results/thresholds.json",
+     [
+      "fwer_validation",
+      "MEG|M1",
+      "fwer"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/thresholds.json",
+     [
+      "fwer_validation",
+      "MEG|M2d",
+      "fwer"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/thresholds.json",
+     [
+      "fwer_validation",
+      "EEG|M1",
+      "fwer"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/thresholds.json",
+     [
+      "fwer_validation",
+      "EEG|M2d",
+      "fwer"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/thresholds.json",
+     [
+      "fwer_validation",
+      "JOINT|M1",
+      "fwer"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/thresholds.json",
+     [
+      "fwer_validation",
+      "MEG2|M1",
+      "fwer"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/thresholds.json",
+     [
+      "fwer_validation",
+      "MEG2|M2d",
+      "fwer"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/thresholds.json",
+     [
+      "fwer_validation",
+      "EEG2|M1",
+      "fwer"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/thresholds.json",
+     [
+      "fwer_validation",
+      "EEG2|M2d",
+      "fwer"
+     ]
+    ]
+   ],
+   "hint": ".1%",
+   "description": "min of the realised family-wise error of the Fig 3c maps (MEG, EEG, JOINT, MEG2, EEG2 x M1, M2d) except JOINT M2d (its own sentence): thresholds.json fwer_validation",
+   "item": "R4 main Fig 3c legend",
+   "verified_by": "expA rule: summary.json / predictions.json / thresholds.json are CHK-SIM recomputed files (lead 2026-12-08, CHECK_SIM.md 0a47dd86), build --A-verified; cross-checked against CHK-SIM's recomputed FWER of the same nine maps",
+   "crosscheck": {
+    "op": "min",
+    "inputs": [
+     [
+      "v4/results_remote/v4/checkers_local/CHK-SIM/chk_res_compare.json",
+      [
+       "rows",
+       3,
+       "recomputed",
+       3
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-SIM/chk_res_compare.json",
+      [
+       "rows",
+       4,
+       "recomputed",
+       3
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-SIM/chk_res_compare.json",
+      [
+       "rows",
+       8,
+       "recomputed",
+       3
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-SIM/chk_res_compare.json",
+      [
+       "rows",
+       9,
+       "recomputed",
+       3
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-SIM/chk_res_compare.json",
+      [
+       "rows",
+       13,
+       "recomputed",
+       3
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-SIM/chk_res_compare.json",
+      [
+       "rows",
+       18,
+       "recomputed",
+       3
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-SIM/chk_res_compare.json",
+      [
+       "rows",
+       19,
+       "recomputed",
+       3
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-SIM/chk_res_compare.json",
+      [
+       "rows",
+       23,
+       "recomputed",
+       3
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-SIM/chk_res_compare.json",
+      [
+       "rows",
+       24,
+       "recomputed",
+       3
+      ]
+     ]
+    ],
+    "role": "CHK-SIM chk_res_compare.json rows (recomputed FWER per map)"
+   }
+  },
+  {
+   "key": "expA.fig3c.fwer.excl_JOINT~M2d.max",
+   "layer": "expA_r4",
+   "kind": "result",
+   "op": "max",
+   "inputs": [
+    [
+     "v4/results_remote/v4/sim/q2mod/results/thresholds.json",
+     [
+      "fwer_validation",
+      "MEG|M1",
+      "fwer"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/thresholds.json",
+     [
+      "fwer_validation",
+      "MEG|M2d",
+      "fwer"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/thresholds.json",
+     [
+      "fwer_validation",
+      "EEG|M1",
+      "fwer"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/thresholds.json",
+     [
+      "fwer_validation",
+      "EEG|M2d",
+      "fwer"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/thresholds.json",
+     [
+      "fwer_validation",
+      "JOINT|M1",
+      "fwer"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/thresholds.json",
+     [
+      "fwer_validation",
+      "MEG2|M1",
+      "fwer"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/thresholds.json",
+     [
+      "fwer_validation",
+      "MEG2|M2d",
+      "fwer"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/thresholds.json",
+     [
+      "fwer_validation",
+      "EEG2|M1",
+      "fwer"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/thresholds.json",
+     [
+      "fwer_validation",
+      "EEG2|M2d",
+      "fwer"
+     ]
+    ]
+   ],
+   "hint": ".1%",
+   "description": "max of the realised family-wise error of the Fig 3c maps (MEG, EEG, JOINT, MEG2, EEG2 x M1, M2d) except JOINT M2d (its own sentence): thresholds.json fwer_validation",
+   "item": "R4 main Fig 3c legend",
+   "verified_by": "expA rule: summary.json / predictions.json / thresholds.json are CHK-SIM recomputed files (lead 2026-12-08, CHECK_SIM.md 0a47dd86), build --A-verified; cross-checked against CHK-SIM's recomputed FWER of the same nine maps",
+   "crosscheck": {
+    "op": "max",
+    "inputs": [
+     [
+      "v4/results_remote/v4/checkers_local/CHK-SIM/chk_res_compare.json",
+      [
+       "rows",
+       3,
+       "recomputed",
+       3
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-SIM/chk_res_compare.json",
+      [
+       "rows",
+       4,
+       "recomputed",
+       3
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-SIM/chk_res_compare.json",
+      [
+       "rows",
+       8,
+       "recomputed",
+       3
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-SIM/chk_res_compare.json",
+      [
+       "rows",
+       9,
+       "recomputed",
+       3
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-SIM/chk_res_compare.json",
+      [
+       "rows",
+       13,
+       "recomputed",
+       3
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-SIM/chk_res_compare.json",
+      [
+       "rows",
+       18,
+       "recomputed",
+       3
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-SIM/chk_res_compare.json",
+      [
+       "rows",
+       19,
+       "recomputed",
+       3
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-SIM/chk_res_compare.json",
+      [
+       "rows",
+       23,
+       "recomputed",
+       3
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-SIM/chk_res_compare.json",
+      [
+       "rows",
+       24,
+       "recomputed",
+       3
+      ]
+     ]
+    ],
+    "role": "CHK-SIM chk_res_compare.json rows (recomputed FWER per map)"
+   }
+  },
+  {
+   "key": "v3ref.models.hubert.segment_post_onset_s",
+   "layer": "v3ref_r4",
+   "kind": "design",
+   "op": "regex",
+   "inputs": [
+    [
+     "v3/results_remote/real/models/d8/C_hubert_features.json",
+     [
+      "segment"
+     ]
+    ]
+   ],
+   "param": {
+    "pattern": "onset\\+(\\d+) s",
+    "group": 1,
+    "type": "int"
+   },
+   "hint": "d",
+   "description": "HuBERT input extent past each onset (s): the frozen v3 feature record's segment text 'onset-8 s .. onset+4 s'",
+   "item": "R4 main R8-03",
+   "verified_by": "v3 frozen record (read-only); cross-checked against the extraction code line (derived_r4/hubert_segment.json, code md5 = the record's script_md5)",
+   "crosscheck": {
+    "file": "v4/local_integrity/derived_r4/hubert_segment.json",
+    "json_path": [
+     "values",
+     "post_onset_s"
+    ],
+    "role": "the v3 extraction code d8_extract_hubert.py, segment-end line (derive_r4_local.py)"
+   }
+  },
+  {
+   "key": "q1v4.fwer.meg.MNE.U1.20.round1_block",
+   "layer": "q1v4_r4",
+   "kind": "design",
+   "op": "file_block",
+   "inputs": [
+    [
+     "v3/results_remote/sim/thresholds_meg_round1.json",
+     [
+      "validation_files"
+     ]
+    ]
+   ],
+   "param": {
+    "pattern": "^n(\\d+)\\.npz$",
+    "part": "text",
+    "width": 4
+   },
+   "hint": "range",
+   "description": "Q1 MEG MNE U1 (20 mm): round-1 validation block (the round-1 threshold file's validation_files)",
+   "item": "R4 Methods METH-07; S7",
+   "verified_by": "the round-1 threshold file's own file list (v3, read-only), op file_block as for the q1v4.fwer.*.block keys; cross-checked against the G3 report's block name for the same round-1 validation",
+   "crosscheck": {
+    "op": "regex",
+    "inputs": [
+     [
+      "v3/results_remote/sim_qc/REPORT_SIM_G3.json",
+      [
+       "null_fwer_primary",
+       "meg_U1_round2",
+       "final_thr_exceed_on_n0500_0999"
+      ]
+     ]
+    ],
+    "param": {
+     "pattern": "n(\\d{4})_(\\d{4})$",
+     "type": "template",
+     "template": "n{0}-n{1}",
+     "on": "key"
+    },
+    "role": "v3 G3 report (REPORT_SIM_G3.json): the round-1 validation block named in its key"
+   }
+  },
+  {
+   "key": "q1v4.fwer.meg.MNE.U1.20.round2_calibration_block1",
+   "layer": "q1v4_r4",
+   "kind": "design",
+   "op": "file_run",
+   "inputs": [
+    [
+     "v3/results_remote/sim/thresholds_meg.json",
+     [
+      "calibration_files_round2"
+     ]
+    ]
+   ],
+   "param": {
+    "pattern": "^n(\\d+)\\.npz$",
+    "run": 0,
+    "part": "text",
+    "width": 4
+   },
+   "hint": "range",
+   "description": "Q1 MEG MNE U1 (20 mm), recalibrated in round 2: calibration block 1 of 2 (thresholds_meg.json calibration_files_round2, split into its runs of consecutive null files)",
+   "item": "R4 Methods; SM4-01; S7-03",
+   "verified_by": "the threshold file's own round-2 calibration list (v3, read-only), op file_run; cross-checked against the round-2 rule text of the same file",
+   "crosscheck": {
+    "op": "regex",
+    "inputs": [
+     [
+      "v3/results_remote/sim/thresholds_meg.json",
+      [
+       "round2_rule"
+      ]
+     ]
+    ],
+    "param": {
+     "pattern": "calibration = (n\\d{4})-(n\\d{4}) \\+ (n\\d{4})-(n\\d{4})\\)",
+     "type": "template",
+     "template": "{0}-{1}"
+    },
+    "role": "thresholds_meg.json round2_rule text"
+   }
+  },
+  {
+   "key": "q1v4.fwer.meg.MNE.U1.20.round2_calibration_block2",
+   "layer": "q1v4_r4",
+   "kind": "design",
+   "op": "file_run",
+   "inputs": [
+    [
+     "v3/results_remote/sim/thresholds_meg.json",
+     [
+      "calibration_files_round2"
+     ]
+    ]
+   ],
+   "param": {
+    "pattern": "^n(\\d+)\\.npz$",
+    "run": 1,
+    "part": "text",
+    "width": 4
+   },
+   "hint": "range",
+   "description": "Q1 MEG MNE U1 (20 mm), recalibrated in round 2: calibration block 2 of 2 (thresholds_meg.json calibration_files_round2, split into its runs of consecutive null files)",
+   "item": "R4 Methods; SM4-01; S7-03",
+   "verified_by": "the threshold file's own round-2 calibration list (v3, read-only), op file_run; cross-checked against the round-2 rule text of the same file",
+   "crosscheck": {
+    "op": "regex",
+    "inputs": [
+     [
+      "v3/results_remote/sim/thresholds_meg.json",
+      [
+       "round2_rule"
+      ]
+     ]
+    ],
+    "param": {
+     "pattern": "calibration = (n\\d{4})-(n\\d{4}) \\+ (n\\d{4})-(n\\d{4})\\)",
+     "type": "template",
+     "template": "{2}-{3}"
+    },
+    "role": "thresholds_meg.json round2_rule text"
+   }
+  },
+  {
+   "key": "expA.design.nulls.round1.validation_block",
+   "layer": "expA_r4",
+   "kind": "design",
+   "op": "regex",
+   "inputs": [
+    [
+     "v4/results_remote/v4/sim/q2mod/APPENDIX_DV-B13_B14.json",
+     [
+      "inference_A",
+      "nulls",
+      "round1"
+     ]
+    ]
+   ],
+   "param": {
+    "pattern": "validation (n\\d{4}-n\\d{4})",
+    "group": 1,
+    "type": "text"
+   },
+   "hint": "range",
+   "description": "Exp A round-1 validation null block (frozen appendix inference_A.nulls.round1)",
+   "item": "R4 Methods METH-09 (JOINT|M2d round 1, Table S12 chance rates)",
+   "verified_by": "frozen appendix APPENDIX_DV-B13_B14.json, same source and pattern as the expA.fwer.*.block keys; cross-checked against the Exp A run's own validation_files (thresholds.json)",
+   "crosscheck": {
+    "op": "file_block",
+    "inputs": [
+     [
+      "v4/results_remote/v4/sim/q2mod/results/thresholds.json",
+      [
+       "validation_files"
+      ]
+     ]
+    ],
+    "param": {
+     "pattern": "^n(\\d+)\\.npz$",
+     "part": "text",
+     "width": 4
+    },
+    "role": "Exp A thresholds.json validation_files"
+   }
+  },
+  {
+   "key": "v3ref.sim.sites.STG.ap_band_halfwidth_mm",
+   "layer": "v3ref_r4",
+   "kind": "design",
+   "file": "v3/repo_release/v3/sim/code/sim_config.json",
+   "json_path": [
+    "sites",
+    "STG",
+    "ap_band_mm"
+   ],
+   "hint": ".0f",
+   "description": "STG site band: half-width (mm) about the label's anterior-posterior midpoint (v3 sim_config.json sites.STG.ap_band_mm; build_cache.py keeps |y - y_mid| <= ap_band_mm)",
+   "item": "R4 Methods METH-02",
+   "verified_by": "v3 simulation config (read-only); the half-width reading is the v3 code line build_cache.py 'np.abs(gen_xyz[cand, 1] - ymid) <= sc[\"ap_band_mm\"]' (asserted by make_r4_spec)"
+  },
+  {
+   "key": "expE.c4.M1.A1.spatiotemporal.cluster0.t_last_window_stop_ms",
+   "layer": "expE_r4",
+   "kind": "result",
+   "file": "v4/results_remote/v4/checkers_local/CHK-REAL/chkR2b_e17_clusters_all_st.json",
+   "json_path": [
+    "tests",
+    "M1/A1/spatiotemporal",
+    "top",
+    0,
+    "windows_ms",
+    1
+   ],
+   "hint": "d",
+   "description": "Table S3: end (ms) of the last window of the smallest-p spatiotemporal cluster (M1/A1/spatiotemporal); the span runs from cluster0.t_first_window_start_ms to this value",
+   "item": "R4 span ruling (SPAN_RULING.md r2 b8bdc707)",
+   "verified_by": "CHK-REAL chkR2b recomputation (md5-checked local copy), build --E-verified; same path as the misnamed t_last_window_start_ms key (deny-list)"
+  },
+  {
+   "key": "expE.c4.M1.B1.spatiotemporal.cluster0.t_last_window_stop_ms",
+   "layer": "expE_r4",
+   "kind": "result",
+   "file": "v4/results_remote/v4/checkers_local/CHK-REAL/chkR2b_e17_clusters_all_st.json",
+   "json_path": [
+    "tests",
+    "M1/B1/spatiotemporal",
+    "top",
+    0,
+    "windows_ms",
+    1
+   ],
+   "hint": "d",
+   "description": "Table S3: end (ms) of the last window of the smallest-p spatiotemporal cluster (M1/B1/spatiotemporal); the span runs from cluster0.t_first_window_start_ms to this value",
+   "item": "R4 span ruling (SPAN_RULING.md r2 b8bdc707)",
+   "verified_by": "CHK-REAL chkR2b recomputation (md5-checked local copy), build --E-verified; same path as the misnamed t_last_window_start_ms key (deny-list)"
+  },
+  {
+   "key": "expE.c4.M1.A1_minus_B1.spatiotemporal.cluster0.t_last_window_stop_ms",
+   "layer": "expE_r4",
+   "kind": "result",
+   "file": "v4/results_remote/v4/checkers_local/CHK-REAL/chkR2b_e17_clusters_all_st.json",
+   "json_path": [
+    "tests",
+    "M1/A1_minus_B1/spatiotemporal",
+    "top",
+    0,
+    "windows_ms",
+    1
+   ],
+   "hint": "d",
+   "description": "Table S3: end (ms) of the last window of the smallest-p spatiotemporal cluster (M1/A1_minus_B1/spatiotemporal); the span runs from cluster0.t_first_window_start_ms to this value",
+   "item": "R4 span ruling (SPAN_RULING.md r2 b8bdc707)",
+   "verified_by": "CHK-REAL chkR2b recomputation (md5-checked local copy), build --E-verified; same path as the misnamed t_last_window_start_ms key (deny-list)"
+  },
+  {
+   "key": "expE.c4.M2d.A1.spatiotemporal.cluster0.t_last_window_stop_ms",
+   "layer": "expE_r4",
+   "kind": "result",
+   "file": "v4/results_remote/v4/checkers_local/CHK-REAL/chkR2b_e17_clusters_all_st.json",
+   "json_path": [
+    "tests",
+    "M2d/A1/spatiotemporal",
+    "top",
+    0,
+    "windows_ms",
+    1
+   ],
+   "hint": "d",
+   "description": "Table S3: end (ms) of the last window of the smallest-p spatiotemporal cluster (M2d/A1/spatiotemporal); the span runs from cluster0.t_first_window_start_ms to this value",
+   "item": "R4 span ruling (SPAN_RULING.md r2 b8bdc707)",
+   "verified_by": "CHK-REAL chkR2b recomputation (md5-checked local copy), build --E-verified; same path as the misnamed t_last_window_start_ms key (deny-list)"
+  },
+  {
+   "key": "expE.c4.M2d.B1.spatiotemporal.cluster0.t_last_window_stop_ms",
+   "layer": "expE_r4",
+   "kind": "result",
+   "file": "v4/results_remote/v4/checkers_local/CHK-REAL/chkR2b_e17_clusters_all_st.json",
+   "json_path": [
+    "tests",
+    "M2d/B1/spatiotemporal",
+    "top",
+    0,
+    "windows_ms",
+    1
+   ],
+   "hint": "d",
+   "description": "Table S3: end (ms) of the last window of the smallest-p spatiotemporal cluster (M2d/B1/spatiotemporal); the span runs from cluster0.t_first_window_start_ms to this value",
+   "item": "R4 span ruling (SPAN_RULING.md r2 b8bdc707)",
+   "verified_by": "CHK-REAL chkR2b recomputation (md5-checked local copy), build --E-verified; same path as the misnamed t_last_window_start_ms key (deny-list)"
+  },
+  {
+   "key": "expE.c4.M2d.A1_minus_B1.spatiotemporal.cluster0.t_last_window_stop_ms",
+   "layer": "expE_r4",
+   "kind": "result",
+   "file": "v4/results_remote/v4/checkers_local/CHK-REAL/chkR2b_e17_clusters_all_st.json",
+   "json_path": [
+    "tests",
+    "M2d/A1_minus_B1/spatiotemporal",
+    "top",
+    0,
+    "windows_ms",
+    1
+   ],
+   "hint": "d",
+   "description": "Table S3: end (ms) of the last window of the smallest-p spatiotemporal cluster (M2d/A1_minus_B1/spatiotemporal); the span runs from cluster0.t_first_window_start_ms to this value",
+   "item": "R4 span ruling (SPAN_RULING.md r2 b8bdc707)",
+   "verified_by": "CHK-REAL chkR2b recomputation (md5-checked local copy), build --E-verified; same path as the misnamed t_last_window_start_ms key (deny-list)"
+  },
+  {
+   "key": "expE.c4.M2e.A1.spatiotemporal.cluster0.t_last_window_stop_ms",
+   "layer": "expE_r4",
+   "kind": "result",
+   "file": "v4/results_remote/v4/checkers_local/CHK-REAL/chkR2b_e17_clusters_all_st.json",
+   "json_path": [
+    "tests",
+    "M2e/A1/spatiotemporal",
+    "top",
+    0,
+    "windows_ms",
+    1
+   ],
+   "hint": "d",
+   "description": "Table S3: end (ms) of the last window of the smallest-p spatiotemporal cluster (M2e/A1/spatiotemporal); the span runs from cluster0.t_first_window_start_ms to this value",
+   "item": "R4 span ruling (SPAN_RULING.md r2 b8bdc707)",
+   "verified_by": "CHK-REAL chkR2b recomputation (md5-checked local copy), build --E-verified; same path as the misnamed t_last_window_start_ms key (deny-list)"
+  },
+  {
+   "key": "expE.c4.M2e.B1.spatiotemporal.cluster0.t_last_window_stop_ms",
+   "layer": "expE_r4",
+   "kind": "result",
+   "file": "v4/results_remote/v4/checkers_local/CHK-REAL/chkR2b_e17_clusters_all_st.json",
+   "json_path": [
+    "tests",
+    "M2e/B1/spatiotemporal",
+    "top",
+    0,
+    "windows_ms",
+    1
+   ],
+   "hint": "d",
+   "description": "Table S3: end (ms) of the last window of the smallest-p spatiotemporal cluster (M2e/B1/spatiotemporal); the span runs from cluster0.t_first_window_start_ms to this value",
+   "item": "R4 span ruling (SPAN_RULING.md r2 b8bdc707)",
+   "verified_by": "CHK-REAL chkR2b recomputation (md5-checked local copy), build --E-verified; same path as the misnamed t_last_window_start_ms key (deny-list)"
+  },
+  {
+   "key": "expE.c4.M2e.A1_minus_B1.spatiotemporal.cluster0.t_last_window_stop_ms",
+   "layer": "expE_r4",
+   "kind": "result",
+   "file": "v4/results_remote/v4/checkers_local/CHK-REAL/chkR2b_e17_clusters_all_st.json",
+   "json_path": [
+    "tests",
+    "M2e/A1_minus_B1/spatiotemporal",
+    "top",
+    0,
+    "windows_ms",
+    1
+   ],
+   "hint": "d",
+   "description": "Table S3: end (ms) of the last window of the smallest-p spatiotemporal cluster (M2e/A1_minus_B1/spatiotemporal); the span runs from cluster0.t_first_window_start_ms to this value",
+   "item": "R4 span ruling (SPAN_RULING.md r2 b8bdc707)",
+   "verified_by": "CHK-REAL chkR2b recomputation (md5-checked local copy), build --E-verified; same path as the misnamed t_last_window_start_ms key (deny-list)"
+  },
+  {
+   "key": "v3ref.hm.meg.noise_cov_rank.min",
+   "layer": "v3ref_r4",
+   "kind": "result",
+   "op": "min",
+   "inputs": [
+    [
+     "v3/results_remote/sim_qc/METHODS_FACTS_HM.json",
+     [
+      "per_head",
+      "E1_meg",
+      "rank"
+     ]
+    ],
+    [
+     "v3/results_remote/sim_qc/METHODS_FACTS_HM.json",
+     [
+      "per_head",
+      "E10_meg",
+      "rank"
+     ]
+    ],
+    [
+     "v3/results_remote/sim_qc/METHODS_FACTS_HM.json",
+     [
+      "per_head",
+      "E14_meg",
+      "rank"
+     ]
+    ],
+    [
+     "v3/results_remote/sim_qc/METHODS_FACTS_HM.json",
+     [
+      "per_head",
+      "E15_meg",
+      "rank"
+     ]
+    ],
+    [
+     "v3/results_remote/sim_qc/METHODS_FACTS_HM.json",
+     [
+      "per_head",
+      "E17_meg",
+      "rank"
+     ]
+    ],
+    [
+     "v3/results_remote/sim_qc/METHODS_FACTS_HM.json",
+     [
+      "per_head",
+      "E18_meg",
+      "rank"
+     ]
+    ],
+    [
+     "v3/results_remote/sim_qc/METHODS_FACTS_HM.json",
+     [
+      "per_head",
+      "E2_meg",
+      "rank"
+     ]
+    ],
+    [
+     "v3/results_remote/sim_qc/METHODS_FACTS_HM.json",
+     [
+      "per_head",
+      "E3_meg",
+      "rank"
+     ]
+    ],
+    [
+     "v3/results_remote/sim_qc/METHODS_FACTS_HM.json",
+     [
+      "per_head",
+      "E4_meg",
+      "rank"
+     ]
+    ],
+    [
+     "v3/results_remote/sim_qc/METHODS_FACTS_HM.json",
+     [
+      "per_head",
+      "E5_meg",
+      "rank"
+     ]
+    ],
+    [
+     "v3/results_remote/sim_qc/METHODS_FACTS_HM.json",
+     [
+      "per_head",
+      "E9_meg",
+      "rank"
+     ]
+    ]
+   ],
+   "hint": "d",
+   "description": "min over the 11 MEG head models of the noise-covariance rank (METHODS_FACTS_HM per_head *_meg); equals the number of internal SSS components each recording kept (B0_inventory maxfilter sss_nfree)",
+   "item": "R4 SM1-01",
+   "verified_by": "cross-checked against the SSS components retained per recording (B0_inventory.json, the same heads; per-head equality asserted by make_r4_spec)",
+   "crosscheck": {
+    "op": "min",
+    "inputs": [
+     [
+      "v3/results_remote/sim/B0_inventory.json",
+      [
+       "subjects",
+       "E1",
+       "meg",
+       "maxfilter",
+       0,
+       "sss_nfree"
+      ]
+     ],
+     [
+      "v3/results_remote/sim/B0_inventory.json",
+      [
+       "subjects",
+       "E10",
+       "meg",
+       "maxfilter",
+       0,
+       "sss_nfree"
+      ]
+     ],
+     [
+      "v3/results_remote/sim/B0_inventory.json",
+      [
+       "subjects",
+       "E14",
+       "meg",
+       "maxfilter",
+       0,
+       "sss_nfree"
+      ]
+     ],
+     [
+      "v3/results_remote/sim/B0_inventory.json",
+      [
+       "subjects",
+       "E15",
+       "meg",
+       "maxfilter",
+       0,
+       "sss_nfree"
+      ]
+     ],
+     [
+      "v3/results_remote/sim/B0_inventory.json",
+      [
+       "subjects",
+       "E17",
+       "meg",
+       "maxfilter",
+       0,
+       "sss_nfree"
+      ]
+     ],
+     [
+      "v3/results_remote/sim/B0_inventory.json",
+      [
+       "subjects",
+       "E18",
+       "meg",
+       "maxfilter",
+       0,
+       "sss_nfree"
+      ]
+     ],
+     [
+      "v3/results_remote/sim/B0_inventory.json",
+      [
+       "subjects",
+       "E2",
+       "meg",
+       "maxfilter",
+       0,
+       "sss_nfree"
+      ]
+     ],
+     [
+      "v3/results_remote/sim/B0_inventory.json",
+      [
+       "subjects",
+       "E3",
+       "meg",
+       "maxfilter",
+       0,
+       "sss_nfree"
+      ]
+     ],
+     [
+      "v3/results_remote/sim/B0_inventory.json",
+      [
+       "subjects",
+       "E4",
+       "meg",
+       "maxfilter",
+       0,
+       "sss_nfree"
+      ]
+     ],
+     [
+      "v3/results_remote/sim/B0_inventory.json",
+      [
+       "subjects",
+       "E5",
+       "meg",
+       "maxfilter",
+       0,
+       "sss_nfree"
+      ]
+     ],
+     [
+      "v3/results_remote/sim/B0_inventory.json",
+      [
+       "subjects",
+       "E9",
+       "meg",
+       "maxfilter",
+       0,
+       "sss_nfree"
+      ]
+     ]
+    ],
+    "role": "B0_inventory.json maxfilter sss_nfree of the same heads"
+   }
+  },
+  {
+   "key": "v3ref.hm.meg.noise_cov_rank.max",
+   "layer": "v3ref_r4",
+   "kind": "result",
+   "op": "max",
+   "inputs": [
+    [
+     "v3/results_remote/sim_qc/METHODS_FACTS_HM.json",
+     [
+      "per_head",
+      "E1_meg",
+      "rank"
+     ]
+    ],
+    [
+     "v3/results_remote/sim_qc/METHODS_FACTS_HM.json",
+     [
+      "per_head",
+      "E10_meg",
+      "rank"
+     ]
+    ],
+    [
+     "v3/results_remote/sim_qc/METHODS_FACTS_HM.json",
+     [
+      "per_head",
+      "E14_meg",
+      "rank"
+     ]
+    ],
+    [
+     "v3/results_remote/sim_qc/METHODS_FACTS_HM.json",
+     [
+      "per_head",
+      "E15_meg",
+      "rank"
+     ]
+    ],
+    [
+     "v3/results_remote/sim_qc/METHODS_FACTS_HM.json",
+     [
+      "per_head",
+      "E17_meg",
+      "rank"
+     ]
+    ],
+    [
+     "v3/results_remote/sim_qc/METHODS_FACTS_HM.json",
+     [
+      "per_head",
+      "E18_meg",
+      "rank"
+     ]
+    ],
+    [
+     "v3/results_remote/sim_qc/METHODS_FACTS_HM.json",
+     [
+      "per_head",
+      "E2_meg",
+      "rank"
+     ]
+    ],
+    [
+     "v3/results_remote/sim_qc/METHODS_FACTS_HM.json",
+     [
+      "per_head",
+      "E3_meg",
+      "rank"
+     ]
+    ],
+    [
+     "v3/results_remote/sim_qc/METHODS_FACTS_HM.json",
+     [
+      "per_head",
+      "E4_meg",
+      "rank"
+     ]
+    ],
+    [
+     "v3/results_remote/sim_qc/METHODS_FACTS_HM.json",
+     [
+      "per_head",
+      "E5_meg",
+      "rank"
+     ]
+    ],
+    [
+     "v3/results_remote/sim_qc/METHODS_FACTS_HM.json",
+     [
+      "per_head",
+      "E9_meg",
+      "rank"
+     ]
+    ]
+   ],
+   "hint": "d",
+   "description": "max over the 11 MEG head models of the noise-covariance rank (METHODS_FACTS_HM per_head *_meg); equals the number of internal SSS components each recording kept (B0_inventory maxfilter sss_nfree)",
+   "item": "R4 SM1-01",
+   "verified_by": "cross-checked against the SSS components retained per recording (B0_inventory.json, the same heads; per-head equality asserted by make_r4_spec)",
+   "crosscheck": {
+    "op": "max",
+    "inputs": [
+     [
+      "v3/results_remote/sim/B0_inventory.json",
+      [
+       "subjects",
+       "E1",
+       "meg",
+       "maxfilter",
+       0,
+       "sss_nfree"
+      ]
+     ],
+     [
+      "v3/results_remote/sim/B0_inventory.json",
+      [
+       "subjects",
+       "E10",
+       "meg",
+       "maxfilter",
+       0,
+       "sss_nfree"
+      ]
+     ],
+     [
+      "v3/results_remote/sim/B0_inventory.json",
+      [
+       "subjects",
+       "E14",
+       "meg",
+       "maxfilter",
+       0,
+       "sss_nfree"
+      ]
+     ],
+     [
+      "v3/results_remote/sim/B0_inventory.json",
+      [
+       "subjects",
+       "E15",
+       "meg",
+       "maxfilter",
+       0,
+       "sss_nfree"
+      ]
+     ],
+     [
+      "v3/results_remote/sim/B0_inventory.json",
+      [
+       "subjects",
+       "E17",
+       "meg",
+       "maxfilter",
+       0,
+       "sss_nfree"
+      ]
+     ],
+     [
+      "v3/results_remote/sim/B0_inventory.json",
+      [
+       "subjects",
+       "E18",
+       "meg",
+       "maxfilter",
+       0,
+       "sss_nfree"
+      ]
+     ],
+     [
+      "v3/results_remote/sim/B0_inventory.json",
+      [
+       "subjects",
+       "E2",
+       "meg",
+       "maxfilter",
+       0,
+       "sss_nfree"
+      ]
+     ],
+     [
+      "v3/results_remote/sim/B0_inventory.json",
+      [
+       "subjects",
+       "E3",
+       "meg",
+       "maxfilter",
+       0,
+       "sss_nfree"
+      ]
+     ],
+     [
+      "v3/results_remote/sim/B0_inventory.json",
+      [
+       "subjects",
+       "E4",
+       "meg",
+       "maxfilter",
+       0,
+       "sss_nfree"
+      ]
+     ],
+     [
+      "v3/results_remote/sim/B0_inventory.json",
+      [
+       "subjects",
+       "E5",
+       "meg",
+       "maxfilter",
+       0,
+       "sss_nfree"
+      ]
+     ],
+     [
+      "v3/results_remote/sim/B0_inventory.json",
+      [
+       "subjects",
+       "E9",
+       "meg",
+       "maxfilter",
+       0,
+       "sss_nfree"
+      ]
+     ]
+    ],
+    "role": "B0_inventory.json maxfilter sss_nfree of the same heads"
+   }
+  },
+  {
+   "key": "v3ref.sensor.meg.U1ch_max.ci_lo",
+   "layer": "v3ref_r4",
+   "kind": "result",
+   "file": "v3/results_remote/sim/sensor_detection_meg.json",
+   "json_path": [
+    "validation",
+    "sensor|U1ch_max",
+    "ci95_clopper_pearson",
+    0
+   ],
+   "hint": ".1%",
+   "description": "Q1 sensor-level realised FWER, MEG sensor|U1ch_max: lo end of the 95% Clopper-Pearson interval (v3 sensor_detection file)",
+   "item": "R4 SM4-06",
+   "verified_by": "v3 result file (read-only); cross-checked by the stdlib Clopper-Pearson recomputation from the same record's n_exceed and n_validation (rel. tol 1e-9)",
+   "crosscheck": {
+    "op": "clopper_pearson",
+    "inputs": [
+     [
+      "v3/results_remote/sim/sensor_detection_meg.json",
+      [
+       "validation",
+       "sensor|U1ch_max",
+       "n_exceed"
+      ]
+     ],
+     [
+      "v3/results_remote/sim/sensor_detection_meg.json",
+      [
+       "validation",
+       "sensor|U1ch_max",
+       "n_validation"
+      ]
+     ]
+    ],
+    "param": {
+     "bound": "lo"
+    },
+    "role": "stdlib Clopper-Pearson from the record's counts",
+    "rel_tol": 1e-09
+   },
+   "v3_original": "num:results_remote/sim/sensor_detection_meg.json:validation/sensor|U1ch_max/ci95_clopper_pearson/0"
+  },
+  {
+   "key": "v3ref.sensor.meg.U1ch_max.ci_hi",
+   "layer": "v3ref_r4",
+   "kind": "result",
+   "file": "v3/results_remote/sim/sensor_detection_meg.json",
+   "json_path": [
+    "validation",
+    "sensor|U1ch_max",
+    "ci95_clopper_pearson",
+    1
+   ],
+   "hint": ".1%",
+   "description": "Q1 sensor-level realised FWER, MEG sensor|U1ch_max: hi end of the 95% Clopper-Pearson interval (v3 sensor_detection file)",
+   "item": "R4 SM4-06",
+   "verified_by": "v3 result file (read-only); cross-checked by the stdlib Clopper-Pearson recomputation from the same record's n_exceed and n_validation (rel. tol 1e-9)",
+   "crosscheck": {
+    "op": "clopper_pearson",
+    "inputs": [
+     [
+      "v3/results_remote/sim/sensor_detection_meg.json",
+      [
+       "validation",
+       "sensor|U1ch_max",
+       "n_exceed"
+      ]
+     ],
+     [
+      "v3/results_remote/sim/sensor_detection_meg.json",
+      [
+       "validation",
+       "sensor|U1ch_max",
+       "n_validation"
+      ]
+     ]
+    ],
+    "param": {
+     "bound": "hi"
+    },
+    "role": "stdlib Clopper-Pearson from the record's counts",
+    "rel_tol": 1e-09
+   },
+   "v3_original": "num:results_remote/sim/sensor_detection_meg.json:validation/sensor|U1ch_max/ci95_clopper_pearson/1"
+  },
+  {
+   "key": "v3ref.sensor.eeg.U1ch_max.ci_lo",
+   "layer": "v3ref_r4",
+   "kind": "result",
+   "file": "v3/results_remote/sim/sensor_detection_eeg.json",
+   "json_path": [
+    "validation",
+    "sensor|U1ch_max",
+    "ci95_clopper_pearson",
+    0
+   ],
+   "hint": ".1%",
+   "description": "Q1 sensor-level realised FWER, EEG sensor|U1ch_max: lo end of the 95% Clopper-Pearson interval (v3 sensor_detection file)",
+   "item": "R4 SM4-06",
+   "verified_by": "v3 result file (read-only); cross-checked by the stdlib Clopper-Pearson recomputation from the same record's n_exceed and n_validation (rel. tol 1e-9)",
+   "crosscheck": {
+    "op": "clopper_pearson",
+    "inputs": [
+     [
+      "v3/results_remote/sim/sensor_detection_eeg.json",
+      [
+       "validation",
+       "sensor|U1ch_max",
+       "n_exceed"
+      ]
+     ],
+     [
+      "v3/results_remote/sim/sensor_detection_eeg.json",
+      [
+       "validation",
+       "sensor|U1ch_max",
+       "n_validation"
+      ]
+     ]
+    ],
+    "param": {
+     "bound": "lo"
+    },
+    "role": "stdlib Clopper-Pearson from the record's counts",
+    "rel_tol": 1e-09
+   },
+   "v3_original": "num:results_remote/sim/sensor_detection_eeg.json:validation/sensor|U1ch_max/ci95_clopper_pearson/0"
+  },
+  {
+   "key": "v3ref.sensor.eeg.U1ch_max.ci_hi",
+   "layer": "v3ref_r4",
+   "kind": "result",
+   "file": "v3/results_remote/sim/sensor_detection_eeg.json",
+   "json_path": [
+    "validation",
+    "sensor|U1ch_max",
+    "ci95_clopper_pearson",
+    1
+   ],
+   "hint": ".1%",
+   "description": "Q1 sensor-level realised FWER, EEG sensor|U1ch_max: hi end of the 95% Clopper-Pearson interval (v3 sensor_detection file)",
+   "item": "R4 SM4-06",
+   "verified_by": "v3 result file (read-only); cross-checked by the stdlib Clopper-Pearson recomputation from the same record's n_exceed and n_validation (rel. tol 1e-9)",
+   "crosscheck": {
+    "op": "clopper_pearson",
+    "inputs": [
+     [
+      "v3/results_remote/sim/sensor_detection_eeg.json",
+      [
+       "validation",
+       "sensor|U1ch_max",
+       "n_exceed"
+      ]
+     ],
+     [
+      "v3/results_remote/sim/sensor_detection_eeg.json",
+      [
+       "validation",
+       "sensor|U1ch_max",
+       "n_validation"
+      ]
+     ]
+    ],
+    "param": {
+     "bound": "hi"
+    },
+    "role": "stdlib Clopper-Pearson from the record's counts",
+    "rel_tol": 1e-09
+   },
+   "v3_original": "num:results_remote/sim/sensor_detection_eeg.json:validation/sensor|U1ch_max/ci95_clopper_pearson/1"
+  },
+  {
+   "key": "v3ref.sensor.eeg.CN_true_group.ci_lo",
+   "layer": "v3ref_r4",
+   "kind": "result",
+   "file": "v3/results_remote/sim/sensor_detection_eeg.json",
+   "json_path": [
+    "validation",
+    "sensor|CN_true_group",
+    "ci95_clopper_pearson",
+    0
+   ],
+   "hint": ".1%",
+   "description": "Q1 sensor-level realised FWER, EEG sensor|CN_true_group: lo end of the 95% Clopper-Pearson interval (v3 sensor_detection file)",
+   "item": "R4 SM4-06",
+   "verified_by": "v3 result file (read-only); cross-checked by the stdlib Clopper-Pearson recomputation from the same record's n_exceed and n_validation (rel. tol 1e-9)",
+   "crosscheck": {
+    "op": "clopper_pearson",
+    "inputs": [
+     [
+      "v3/results_remote/sim/sensor_detection_eeg.json",
+      [
+       "validation",
+       "sensor|CN_true_group",
+       "n_exceed"
+      ]
+     ],
+     [
+      "v3/results_remote/sim/sensor_detection_eeg.json",
+      [
+       "validation",
+       "sensor|CN_true_group",
+       "n_validation"
+      ]
+     ]
+    ],
+    "param": {
+     "bound": "lo"
+    },
+    "role": "stdlib Clopper-Pearson from the record's counts",
+    "rel_tol": 1e-09
+   },
+   "v3_original": "num:results_remote/sim/sensor_detection_eeg.json:validation/sensor|CN_true_group/ci95_clopper_pearson/0"
+  },
+  {
+   "key": "v3ref.sensor.eeg.CN_true_group.ci_hi",
+   "layer": "v3ref_r4",
+   "kind": "result",
+   "file": "v3/results_remote/sim/sensor_detection_eeg.json",
+   "json_path": [
+    "validation",
+    "sensor|CN_true_group",
+    "ci95_clopper_pearson",
+    1
+   ],
+   "hint": ".1%",
+   "description": "Q1 sensor-level realised FWER, EEG sensor|CN_true_group: hi end of the 95% Clopper-Pearson interval (v3 sensor_detection file)",
+   "item": "R4 SM4-06",
+   "verified_by": "v3 result file (read-only); cross-checked by the stdlib Clopper-Pearson recomputation from the same record's n_exceed and n_validation (rel. tol 1e-9)",
+   "crosscheck": {
+    "op": "clopper_pearson",
+    "inputs": [
+     [
+      "v3/results_remote/sim/sensor_detection_eeg.json",
+      [
+       "validation",
+       "sensor|CN_true_group",
+       "n_exceed"
+      ]
+     ],
+     [
+      "v3/results_remote/sim/sensor_detection_eeg.json",
+      [
+       "validation",
+       "sensor|CN_true_group",
+       "n_validation"
+      ]
+     ]
+    ],
+    "param": {
+     "bound": "hi"
+    },
+    "role": "stdlib Clopper-Pearson from the record's counts",
+    "rel_tol": 1e-09
+   },
+   "v3_original": "num:results_remote/sim/sensor_detection_eeg.json:validation/sensor|CN_true_group/ci95_clopper_pearson/1"
+  },
+  {
+   "key": "expC.group.seeds.fusion",
+   "layer": "expC_r4",
+   "kind": "design",
+   "file": "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+   "json_path": [
+    "seeds",
+    "fusion"
+   ],
+   "hint": "d",
+   "description": "Exp C percentile-bootstrap seed of the fusion group analysis (group_c16.json seeds)",
+   "item": "R4 SM18-01",
+   "verified_by": "build --C-verified; cross-checked against the frozen appendix APPENDIX_DV-C16_C17.json experiment_C.group.seeds",
+   "crosscheck": {
+    "file": "v4/results_remote/v4/real/q2mod/APPENDIX_DV-C16_C17.json",
+    "json_path": [
+     "experiment_C",
+     "group",
+     "seeds",
+     "fusion"
+    ],
+    "role": "frozen appendix seed"
+   }
+  },
+  {
+   "key": "expC.group.seeds.eeg",
+   "layer": "expC_r4",
+   "kind": "design",
+   "file": "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+   "json_path": [
+    "seeds",
+    "eeg"
+   ],
+   "hint": "d",
+   "description": "Exp C percentile-bootstrap seed of the eeg group analysis (group_c16.json seeds)",
+   "item": "R4 SM18-01",
+   "verified_by": "build --C-verified; cross-checked against the frozen appendix APPENDIX_DV-C16_C17.json experiment_C.group.seeds",
+   "crosscheck": {
+    "file": "v4/results_remote/v4/real/q2mod/APPENDIX_DV-C16_C17.json",
+    "json_path": [
+     "experiment_C",
+     "group",
+     "seeds",
+     "eeg"
+    ],
+    "role": "frozen appendix seed"
+   }
+  },
+  {
+   "key": "chk.sim.joint_m2d.final_thr.block2.n",
+   "layer": "chk_r4",
+   "kind": "checker",
+   "file": "v4/results_remote/v4/sim/q2mod/results/thresholds.json",
+   "json_path": [
+    "n_validation"
+   ],
+   "hint": "d",
+   "description": "JOINT|M2d under the final threshold: size of block 2 (n0500-n0999, the Exp A round-1 validation block)",
+   "item": "R4 S5-04",
+   "verified_by": "Exp A run record (thresholds.json n_validation; the block is its validation_files, asserted)"
+  },
+  {
+   "key": "chk.sim.joint_m2d.final_thr.block2.fwer",
+   "layer": "chk_r4",
+   "kind": "checker",
+   "op": "div",
+   "inputs": [
+    [
+     "v4/results_remote/v4/checkers_local/CHK-SIM/chk_res_compare.json",
+     [
+      "joint_m2d_blocks",
+      1
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/thresholds.json",
+     [
+      "n_validation"
+     ]
+    ]
+   ],
+   "hint": ".1%",
+   "description": "JOINT|M2d under the final threshold: exceedance rate on block 2 (n0500-n0999), CHK-SIM count / block size",
+   "item": "R4 S5-04",
+   "verified_by": "CHK-SIM count (chk_res_compare.json joint_m2d_blocks) over the Exp A block size"
+  },
+  {
+   "key": "chk.sim.joint_m2d.final_thr.block2.ci_lo",
+   "layer": "chk_r4",
+   "kind": "checker",
+   "op": "clopper_pearson",
+   "inputs": [
+    [
+     "v4/results_remote/v4/checkers_local/CHK-SIM/chk_res_compare.json",
+     [
+      "joint_m2d_blocks",
+      1
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/thresholds.json",
+     [
+      "n_validation"
+     ]
+    ]
+   ],
+   "param": {
+    "bound": "lo"
+   },
+   "hint": ".1%",
+   "description": "JOINT|M2d under the final threshold on block 2 (n0500-n0999): lo end of the 95% Clopper-Pearson interval",
+   "item": "R4 S5-04",
+   "verified_by": "op clopper_pearson: exact interval, equal to the scipy intervals stored in the v3 / v4 threshold and sensor files within 1e-9 (test_v4_numbers TestR4Ops); counts from CHK-SIM chk_res_compare.json and thresholds.json"
+  },
+  {
+   "key": "chk.sim.joint_m2d.final_thr.block2.ci_hi",
+   "layer": "chk_r4",
+   "kind": "checker",
+   "op": "clopper_pearson",
+   "inputs": [
+    [
+     "v4/results_remote/v4/checkers_local/CHK-SIM/chk_res_compare.json",
+     [
+      "joint_m2d_blocks",
+      1
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/thresholds.json",
+     [
+      "n_validation"
+     ]
+    ]
+   ],
+   "param": {
+    "bound": "hi"
+   },
+   "hint": ".1%",
+   "description": "JOINT|M2d under the final threshold on block 2 (n0500-n0999): hi end of the 95% Clopper-Pearson interval",
+   "item": "R4 S5-04",
+   "verified_by": "op clopper_pearson: exact interval, equal to the scipy intervals stored in the v3 / v4 threshold and sensor files within 1e-9 (test_v4_numbers TestR4Ops); counts from CHK-SIM chk_res_compare.json and thresholds.json"
+  },
+  {
+   "key": "chk.sim.joint_m2d.final_thr.noncalibration_1000.ci_lo",
+   "layer": "chk_r4",
+   "kind": "checker",
+   "op": "clopper_pearson",
+   "inputs": [
+    [
+     "v4/results_remote/v4/checkers_local/CHK-SIM/chk_res_compare.json",
+     [
+      "joint_m2d_blocks",
+      1
+     ]
+    ],
+    [
+     "v4/results_remote/v4/checkers_local/CHK-SIM/chk_res_compare.json",
+     [
+      "joint_m2d_blocks",
+      3
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/thresholds.json",
+     [
+      "n_validation"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/thresholds.json",
+     [
+      "n_validation_round2"
+     ]
+    ]
+   ],
+   "param": {
+    "bound": "lo",
+    "n_num": 2
+   },
+   "hint": ".1%",
+   "description": "JOINT|M2d under the final threshold on both validation blocks (n0500-n0999 and n1500-n1999): lo end of the 95% Clopper-Pearson interval of the pooled count",
+   "item": "R4 S5-04",
+   "verified_by": "op clopper_pearson: exact interval, equal to the scipy intervals stored in the v3 / v4 threshold and sensor files within 1e-9 (test_v4_numbers TestR4Ops); counts from CHK-SIM chk_res_compare.json (blocks 2 and 4) and thresholds.json (n_validation + n_validation_round2)"
+  },
+  {
+   "key": "chk.sim.joint_m2d.final_thr.noncalibration_1000.ci_hi",
+   "layer": "chk_r4",
+   "kind": "checker",
+   "op": "clopper_pearson",
+   "inputs": [
+    [
+     "v4/results_remote/v4/checkers_local/CHK-SIM/chk_res_compare.json",
+     [
+      "joint_m2d_blocks",
+      1
+     ]
+    ],
+    [
+     "v4/results_remote/v4/checkers_local/CHK-SIM/chk_res_compare.json",
+     [
+      "joint_m2d_blocks",
+      3
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/thresholds.json",
+     [
+      "n_validation"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/sim/q2mod/results/thresholds.json",
+     [
+      "n_validation_round2"
+     ]
+    ]
+   ],
+   "param": {
+    "bound": "hi",
+    "n_num": 2
+   },
+   "hint": ".1%",
+   "description": "JOINT|M2d under the final threshold on both validation blocks (n0500-n0999 and n1500-n1999): hi end of the 95% Clopper-Pearson interval of the pooled count",
+   "item": "R4 S5-04",
+   "verified_by": "op clopper_pearson: exact interval, equal to the scipy intervals stored in the v3 / v4 threshold and sensor files within 1e-9 (test_v4_numbers TestR4Ops); counts from CHK-SIM chk_res_compare.json (blocks 2 and 4) and thresholds.json (n_validation + n_validation_round2)"
+  },
+  {
+   "key": "expC.fusion.G.signflip_k",
+   "layer": "expC_r4",
+   "kind": "result",
+   "op": "mul_int",
+   "inputs": [
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "fusion",
+      "arms",
+      "G",
+      "signflip_p_one_sided"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "fusion",
+      "arms",
+      "G",
+      "n_signs"
+     ]
+    ]
+   ],
+   "hint": "d",
+   "description": "Exp C fusion G: exact sign-flip count k of the descriptive p = k / n_signs (p x n_signs)",
+   "item": "R4 S6-02",
+   "verified_by": "op mul_int (whole-number check) on the recorded p and n_signs, build --C-verified; cross-checked against CHK-REAL's independent recomputation (chkR1_c16_recompute.json)",
+   "crosscheck": {
+    "op": "mul_int",
+    "inputs": [
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "fusion",
+       "arms",
+       "G",
+       "signflip_p"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "fusion",
+       "arms",
+       "G",
+       "n_signs"
+      ]
+     ]
+    ],
+    "role": "CHK-REAL chkR1_c16_recompute.json signflip_p x n_signs"
+   }
+  },
+  {
+   "key": "expC.fusion.E.signflip_k",
+   "layer": "expC_r4",
+   "kind": "result",
+   "op": "mul_int",
+   "inputs": [
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "fusion",
+      "arms",
+      "E",
+      "signflip_p_one_sided"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "fusion",
+      "arms",
+      "E",
+      "n_signs"
+     ]
+    ]
+   ],
+   "hint": "d",
+   "description": "Exp C fusion E: exact sign-flip count k of the descriptive p = k / n_signs (p x n_signs)",
+   "item": "R4 S6-02",
+   "verified_by": "op mul_int (whole-number check) on the recorded p and n_signs, build --C-verified; cross-checked against CHK-REAL's independent recomputation (chkR1_c16_recompute.json)",
+   "crosscheck": {
+    "op": "mul_int",
+    "inputs": [
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "fusion",
+       "arms",
+       "E",
+       "signflip_p"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "fusion",
+       "arms",
+       "E",
+       "n_signs"
+      ]
+     ]
+    ],
+    "role": "CHK-REAL chkR1_c16_recompute.json signflip_p x n_signs"
+   }
+  },
+  {
+   "key": "expC.fusion.GE.signflip_k",
+   "layer": "expC_r4",
+   "kind": "result",
+   "op": "mul_int",
+   "inputs": [
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "fusion",
+      "arms",
+      "GE",
+      "signflip_p_one_sided"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "fusion",
+      "arms",
+      "GE",
+      "n_signs"
+     ]
+    ]
+   ],
+   "hint": "d",
+   "description": "Exp C fusion GE: exact sign-flip count k of the descriptive p = k / n_signs (p x n_signs)",
+   "item": "R4 S6-02",
+   "verified_by": "op mul_int (whole-number check) on the recorded p and n_signs, build --C-verified; cross-checked against CHK-REAL's independent recomputation (chkR1_c16_recompute.json)",
+   "crosscheck": {
+    "op": "mul_int",
+    "inputs": [
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "fusion",
+       "arms",
+       "GE",
+       "signflip_p"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "fusion",
+       "arms",
+       "GE",
+       "n_signs"
+      ]
+     ]
+    ],
+    "role": "CHK-REAL chkR1_c16_recompute.json signflip_p x n_signs"
+   }
+  },
+  {
+   "key": "expC.fusion.M.signflip_k",
+   "layer": "expC_r4",
+   "kind": "result",
+   "op": "mul_int",
+   "inputs": [
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "fusion",
+      "arms",
+      "M",
+      "signflip_p_one_sided"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "fusion",
+      "arms",
+      "M",
+      "n_signs"
+     ]
+    ]
+   ],
+   "hint": "d",
+   "description": "Exp C fusion M: exact sign-flip count k of the descriptive p = k / n_signs (p x n_signs)",
+   "item": "R4 S6-02",
+   "verified_by": "op mul_int (whole-number check) on the recorded p and n_signs, build --C-verified; cross-checked against CHK-REAL's independent recomputation (chkR1_c16_recompute.json)",
+   "crosscheck": {
+    "op": "mul_int",
+    "inputs": [
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "fusion",
+       "arms",
+       "M",
+       "signflip_p"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "fusion",
+       "arms",
+       "M",
+       "n_signs"
+      ]
+     ]
+    ],
+    "role": "CHK-REAL chkR1_c16_recompute.json signflip_p x n_signs"
+   }
+  },
+  {
+   "key": "expC.fusion.ME.signflip_k",
+   "layer": "expC_r4",
+   "kind": "result",
+   "op": "mul_int",
+   "inputs": [
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "fusion",
+      "arms",
+      "ME",
+      "signflip_p_one_sided"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "fusion",
+      "arms",
+      "ME",
+      "n_signs"
+     ]
+    ]
+   ],
+   "hint": "d",
+   "description": "Exp C fusion ME: exact sign-flip count k of the descriptive p = k / n_signs (p x n_signs)",
+   "item": "R4 S6-02",
+   "verified_by": "op mul_int (whole-number check) on the recorded p and n_signs, build --C-verified; cross-checked against CHK-REAL's independent recomputation (chkR1_c16_recompute.json)",
+   "crosscheck": {
+    "op": "mul_int",
+    "inputs": [
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "fusion",
+       "arms",
+       "ME",
+       "signflip_p"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "fusion",
+       "arms",
+       "ME",
+       "n_signs"
+      ]
+     ]
+    ],
+    "role": "CHK-REAL chkR1_c16_recompute.json signflip_p x n_signs"
+   }
+  },
+  {
+   "key": "expC.fusion.G_own.signflip_k",
+   "layer": "expC_r4",
+   "kind": "result",
+   "op": "mul_int",
+   "inputs": [
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "fusion",
+      "arms",
+      "G_own",
+      "signflip_p_one_sided"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "fusion",
+      "arms",
+      "G_own",
+      "n_signs"
+     ]
+    ]
+   ],
+   "hint": "d",
+   "description": "Exp C fusion G_own: exact sign-flip count k of the descriptive p = k / n_signs (p x n_signs)",
+   "item": "R4 S6-02",
+   "verified_by": "op mul_int (whole-number check) on the recorded p and n_signs, build --C-verified; cross-checked against CHK-REAL's independent recomputation (chkR1_c16_recompute.json)",
+   "crosscheck": {
+    "op": "mul_int",
+    "inputs": [
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "fusion",
+       "arms",
+       "G_own",
+       "signflip_p"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "fusion",
+       "arms",
+       "G_own",
+       "n_signs"
+      ]
+     ]
+    ],
+    "role": "CHK-REAL chkR1_c16_recompute.json signflip_p x n_signs"
+   }
+  },
+  {
+   "key": "expC.fusion.E_own.signflip_k",
+   "layer": "expC_r4",
+   "kind": "result",
+   "op": "mul_int",
+   "inputs": [
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "fusion",
+      "arms",
+      "E_own",
+      "signflip_p_one_sided"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "fusion",
+      "arms",
+      "E_own",
+      "n_signs"
+     ]
+    ]
+   ],
+   "hint": "d",
+   "description": "Exp C fusion E_own: exact sign-flip count k of the descriptive p = k / n_signs (p x n_signs)",
+   "item": "R4 S6-02",
+   "verified_by": "op mul_int (whole-number check) on the recorded p and n_signs, build --C-verified; cross-checked against CHK-REAL's independent recomputation (chkR1_c16_recompute.json)",
+   "crosscheck": {
+    "op": "mul_int",
+    "inputs": [
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "fusion",
+       "arms",
+       "E_own",
+       "signflip_p"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "fusion",
+       "arms",
+       "E_own",
+       "n_signs"
+      ]
+     ]
+    ],
+    "role": "CHK-REAL chkR1_c16_recompute.json signflip_p x n_signs"
+   }
+  },
+  {
+   "key": "expC.fusion.GE_own.signflip_k",
+   "layer": "expC_r4",
+   "kind": "result",
+   "op": "mul_int",
+   "inputs": [
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "fusion",
+      "arms",
+      "GE_own",
+      "signflip_p_one_sided"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "fusion",
+      "arms",
+      "GE_own",
+      "n_signs"
+     ]
+    ]
+   ],
+   "hint": "d",
+   "description": "Exp C fusion GE_own: exact sign-flip count k of the descriptive p = k / n_signs (p x n_signs)",
+   "item": "R4 S6-02",
+   "verified_by": "op mul_int (whole-number check) on the recorded p and n_signs, build --C-verified; cross-checked against CHK-REAL's independent recomputation (chkR1_c16_recompute.json)",
+   "crosscheck": {
+    "op": "mul_int",
+    "inputs": [
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "fusion",
+       "arms",
+       "GE_own",
+       "signflip_p"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "fusion",
+       "arms",
+       "GE_own",
+       "n_signs"
+      ]
+     ]
+    ],
+    "role": "CHK-REAL chkR1_c16_recompute.json signflip_p x n_signs"
+   }
+  },
+  {
+   "key": "expC.fusion.GE_minus_G.signflip_k",
+   "layer": "expC_r4",
+   "kind": "result",
+   "op": "mul_int",
+   "inputs": [
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "fusion",
+      "differences",
+      "GE-G",
+      "signflip_p_two_sided"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "fusion",
+      "differences",
+      "GE-G",
+      "n_signs"
+     ]
+    ]
+   ],
+   "hint": "d",
+   "description": "Exp C fusion GE-G: exact sign-flip count k of the descriptive p = k / n_signs (p x n_signs)",
+   "item": "R4 S6-02",
+   "verified_by": "op mul_int (whole-number check) on the recorded p and n_signs, build --C-verified; cross-checked against CHK-REAL's independent recomputation (chkR1_c16_recompute.json)",
+   "crosscheck": {
+    "op": "mul_int",
+    "inputs": [
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "fusion",
+       "differences",
+       "GE-G",
+       "signflip_p"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "fusion",
+       "differences",
+       "GE-G",
+       "n_signs"
+      ]
+     ]
+    ],
+    "role": "CHK-REAL chkR1_c16_recompute.json signflip_p x n_signs"
+   }
+  },
+  {
+   "key": "expC.fusion.GE_minus_E.signflip_k",
+   "layer": "expC_r4",
+   "kind": "result",
+   "op": "mul_int",
+   "inputs": [
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "fusion",
+      "differences",
+      "GE-E",
+      "signflip_p_two_sided"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "fusion",
+      "differences",
+      "GE-E",
+      "n_signs"
+     ]
+    ]
+   ],
+   "hint": "d",
+   "description": "Exp C fusion GE-E: exact sign-flip count k of the descriptive p = k / n_signs (p x n_signs)",
+   "item": "R4 S6-02",
+   "verified_by": "op mul_int (whole-number check) on the recorded p and n_signs, build --C-verified; cross-checked against CHK-REAL's independent recomputation (chkR1_c16_recompute.json)",
+   "crosscheck": {
+    "op": "mul_int",
+    "inputs": [
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "fusion",
+       "differences",
+       "GE-E",
+       "signflip_p"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "fusion",
+       "differences",
+       "GE-E",
+       "n_signs"
+      ]
+     ]
+    ],
+    "role": "CHK-REAL chkR1_c16_recompute.json signflip_p x n_signs"
+   }
+  },
+  {
+   "key": "expC.fusion.ME_minus_M.signflip_k",
+   "layer": "expC_r4",
+   "kind": "result",
+   "op": "mul_int",
+   "inputs": [
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "fusion",
+      "differences",
+      "ME-M",
+      "signflip_p_two_sided"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "fusion",
+      "differences",
+      "ME-M",
+      "n_signs"
+     ]
+    ]
+   ],
+   "hint": "d",
+   "description": "Exp C fusion ME-M: exact sign-flip count k of the descriptive p = k / n_signs (p x n_signs)",
+   "item": "R4 S6-02",
+   "verified_by": "op mul_int (whole-number check) on the recorded p and n_signs, build --C-verified; cross-checked against CHK-REAL's independent recomputation (chkR1_c16_recompute.json)",
+   "crosscheck": {
+    "op": "mul_int",
+    "inputs": [
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "fusion",
+       "differences",
+       "ME-M",
+       "signflip_p"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "fusion",
+       "differences",
+       "ME-M",
+       "n_signs"
+      ]
+     ]
+    ],
+    "role": "CHK-REAL chkR1_c16_recompute.json signflip_p x n_signs"
+   }
+  },
+  {
+   "key": "expC.fusion.ME_minus_GE.signflip_k",
+   "layer": "expC_r4",
+   "kind": "result",
+   "op": "mul_int",
+   "inputs": [
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "fusion",
+      "differences",
+      "ME-GE",
+      "signflip_p_two_sided"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "fusion",
+      "differences",
+      "ME-GE",
+      "n_signs"
+     ]
+    ]
+   ],
+   "hint": "d",
+   "description": "Exp C fusion ME-GE: exact sign-flip count k of the descriptive p = k / n_signs (p x n_signs)",
+   "item": "R4 S6-02",
+   "verified_by": "op mul_int (whole-number check) on the recorded p and n_signs, build --C-verified; cross-checked against CHK-REAL's independent recomputation (chkR1_c16_recompute.json)",
+   "crosscheck": {
+    "op": "mul_int",
+    "inputs": [
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "fusion",
+       "differences",
+       "ME-GE",
+       "signflip_p"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "fusion",
+       "differences",
+       "ME-GE",
+       "n_signs"
+      ]
+     ]
+    ],
+    "role": "CHK-REAL chkR1_c16_recompute.json signflip_p x n_signs"
+   }
+  },
+  {
+   "key": "expC.fusion.M_minus_G.signflip_k",
+   "layer": "expC_r4",
+   "kind": "result",
+   "op": "mul_int",
+   "inputs": [
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "fusion",
+      "differences",
+      "M-G",
+      "signflip_p_two_sided"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "fusion",
+      "differences",
+      "M-G",
+      "n_signs"
+     ]
+    ]
+   ],
+   "hint": "d",
+   "description": "Exp C fusion M-G: exact sign-flip count k of the descriptive p = k / n_signs (p x n_signs)",
+   "item": "R4 S6-02",
+   "verified_by": "op mul_int (whole-number check) on the recorded p and n_signs, build --C-verified; cross-checked against CHK-REAL's independent recomputation (chkR1_c16_recompute.json)",
+   "crosscheck": {
+    "op": "mul_int",
+    "inputs": [
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "fusion",
+       "differences",
+       "M-G",
+       "signflip_p"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "fusion",
+       "differences",
+       "M-G",
+       "n_signs"
+      ]
+     ]
+    ],
+    "role": "CHK-REAL chkR1_c16_recompute.json signflip_p x n_signs"
+   }
+  },
+  {
+   "key": "expC.eeg_subsets.E_own.signflip_k",
+   "layer": "expC_r4",
+   "kind": "result",
+   "op": "mul_int",
+   "inputs": [
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "eeg_subsets",
+      "arms",
+      "E_own",
+      "signflip_p_one_sided"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "eeg_subsets",
+      "arms",
+      "E_own",
+      "n_signs"
+     ]
+    ]
+   ],
+   "hint": "d",
+   "description": "Exp C eeg_subsets E_own: exact sign-flip count k of the descriptive p = k / n_signs (p x n_signs)",
+   "item": "R4 S6-02",
+   "verified_by": "op mul_int (whole-number check) on the recorded p and n_signs, build --C-verified; cross-checked against CHK-REAL's independent recomputation (chkR1_c16_recompute.json)",
+   "crosscheck": {
+    "op": "mul_int",
+    "inputs": [
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "eeg_subsets",
+       "arms",
+       "E_own",
+       "signflip_p"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "eeg_subsets",
+       "arms",
+       "E_own",
+       "n_signs"
+      ]
+     ]
+    ],
+    "role": "CHK-REAL chkR1_c16_recompute.json signflip_p x n_signs"
+   }
+  },
+  {
+   "key": "expC.eeg_subsets.S32.signflip_k",
+   "layer": "expC_r4",
+   "kind": "result",
+   "op": "mul_int",
+   "inputs": [
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "eeg_subsets",
+      "arms",
+      "S32",
+      "signflip_p_one_sided"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "eeg_subsets",
+      "arms",
+      "S32",
+      "n_signs"
+     ]
+    ]
+   ],
+   "hint": "d",
+   "description": "Exp C eeg_subsets S32: exact sign-flip count k of the descriptive p = k / n_signs (p x n_signs)",
+   "item": "R4 S6-02",
+   "verified_by": "op mul_int (whole-number check) on the recorded p and n_signs, build --C-verified; cross-checked against CHK-REAL's independent recomputation (chkR1_c16_recompute.json)",
+   "crosscheck": {
+    "op": "mul_int",
+    "inputs": [
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "eeg_subsets",
+       "arms",
+       "S32",
+       "signflip_p"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "eeg_subsets",
+       "arms",
+       "S32",
+       "n_signs"
+      ]
+     ]
+    ],
+    "role": "CHK-REAL chkR1_c16_recompute.json signflip_p x n_signs"
+   }
+  },
+  {
+   "key": "expC.eeg_subsets.S16.signflip_k",
+   "layer": "expC_r4",
+   "kind": "result",
+   "op": "mul_int",
+   "inputs": [
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "eeg_subsets",
+      "arms",
+      "S16",
+      "signflip_p_one_sided"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "eeg_subsets",
+      "arms",
+      "S16",
+      "n_signs"
+     ]
+    ]
+   ],
+   "hint": "d",
+   "description": "Exp C eeg_subsets S16: exact sign-flip count k of the descriptive p = k / n_signs (p x n_signs)",
+   "item": "R4 S6-02",
+   "verified_by": "op mul_int (whole-number check) on the recorded p and n_signs, build --C-verified; cross-checked against CHK-REAL's independent recomputation (chkR1_c16_recompute.json)",
+   "crosscheck": {
+    "op": "mul_int",
+    "inputs": [
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "eeg_subsets",
+       "arms",
+       "S16",
+       "signflip_p"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "eeg_subsets",
+       "arms",
+       "S16",
+       "n_signs"
+      ]
+     ]
+    ],
+    "role": "CHK-REAL chkR1_c16_recompute.json signflip_p x n_signs"
+   }
+  },
+  {
+   "key": "expC.eeg_subsets.S32_minus_E_own.signflip_k",
+   "layer": "expC_r4",
+   "kind": "result",
+   "op": "mul_int",
+   "inputs": [
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "eeg_subsets",
+      "differences",
+      "S32-E_own",
+      "signflip_p_two_sided"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "eeg_subsets",
+      "differences",
+      "S32-E_own",
+      "n_signs"
+     ]
+    ]
+   ],
+   "hint": "d",
+   "description": "Exp C eeg_subsets S32-E_own: exact sign-flip count k of the descriptive p = k / n_signs (p x n_signs)",
+   "item": "R4 S6-02",
+   "verified_by": "op mul_int (whole-number check) on the recorded p and n_signs, build --C-verified; cross-checked against CHK-REAL's independent recomputation (chkR1_c16_recompute.json)",
+   "crosscheck": {
+    "op": "mul_int",
+    "inputs": [
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "eeg_subsets",
+       "differences",
+       "S32-E_own",
+       "signflip_p"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "eeg_subsets",
+       "differences",
+       "S32-E_own",
+       "n_signs"
+      ]
+     ]
+    ],
+    "role": "CHK-REAL chkR1_c16_recompute.json signflip_p x n_signs"
+   }
+  },
+  {
+   "key": "expC.eeg_subsets.S16_minus_E_own.signflip_k",
+   "layer": "expC_r4",
+   "kind": "result",
+   "op": "mul_int",
+   "inputs": [
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "eeg_subsets",
+      "differences",
+      "S16-E_own",
+      "signflip_p_two_sided"
+     ]
+    ],
+    [
+     "v4/results_remote/v4/real/q2mod/results/c16/group_c16.json",
+     [
+      "eeg_subsets",
+      "differences",
+      "S16-E_own",
+      "n_signs"
+     ]
+    ]
+   ],
+   "hint": "d",
+   "description": "Exp C eeg_subsets S16-E_own: exact sign-flip count k of the descriptive p = k / n_signs (p x n_signs)",
+   "item": "R4 S6-02",
+   "verified_by": "op mul_int (whole-number check) on the recorded p and n_signs, build --C-verified; cross-checked against CHK-REAL's independent recomputation (chkR1_c16_recompute.json)",
+   "crosscheck": {
+    "op": "mul_int",
+    "inputs": [
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "eeg_subsets",
+       "differences",
+       "S16-E_own",
+       "signflip_p"
+      ]
+     ],
+     [
+      "v4/results_remote/v4/checkers_local/CHK-REAL/chkR1_c16_recompute.json",
+      [
+       "group",
+       "eeg_subsets",
+       "differences",
+       "S16-E_own",
+       "n_signs"
+      ]
+     ]
+    ],
+    "role": "CHK-REAL chkR1_c16_recompute.json signflip_p x n_signs"
+   }
+  },
+  {
+   "key": "q1v4.fwer.meg.MNE.U1rep2.20.block",
+   "layer": "q1v4_r4",
+   "kind": "design",
+   "op": "file_block",
+   "inputs": [
+    [
+     "v3/results_remote/sim/thresholds_meg.json",
+     [
+      "validation_files"
+     ]
+    ]
+   ],
+   "param": {
+    "pattern": "^n(\\d+)\\.npz$",
+    "part": "text",
+    "width": 4
+   },
+   "hint": "range",
+   "description": "Q1 MEG MNE U1rep2 (20 mm, round 1): final validation null block (thresholds_meg.json validation_files)",
+   "item": "R4 S7-02",
+   "verified_by": "the threshold file's own file list (v3, read-only), op file_block as for the existing q1v4.fwer.*.block keys (round 1 asserted); cross-checked as the M1rep2 block keys",
+   "crosscheck": {
+    "op": "regex",
+    "inputs": [
+     [
+      "v3/results_remote/sim_qc/REPORT_SIM_G3.json",
+      [
+       "null_fwer_primary",
+       "meg_dSPM_U1_threshold_round1_fwer_n0500_0999"
+      ]
+     ]
+    ],
+    "param": {
+     "pattern": "n(\\d{4})_(\\d{4})$",
+     "type": "template",
+     "template": "n{0}-n{1}",
+     "on": "key"
+    },
+    "role": "v3 G3 report: the MEG round-1 validation block"
+   }
+  },
+  {
+   "key": "q1v4.fwer.meg.MNE.M2rep2.20.block",
+   "layer": "q1v4_r4",
+   "kind": "design",
+   "op": "file_block",
+   "inputs": [
+    [
+     "v3/results_remote/sim/thresholds_meg.json",
+     [
+      "validation_files"
+     ]
+    ]
+   ],
+   "param": {
+    "pattern": "^n(\\d+)\\.npz$",
+    "part": "text",
+    "width": 4
+   },
+   "hint": "range",
+   "description": "Q1 MEG MNE M2rep2 (20 mm, round 1): final validation null block (thresholds_meg.json validation_files)",
+   "item": "R4 S7-02",
+   "verified_by": "the threshold file's own file list (v3, read-only), op file_block as for the existing q1v4.fwer.*.block keys (round 1 asserted); cross-checked as the M1rep2 block keys",
+   "crosscheck": {
+    "op": "regex",
+    "inputs": [
+     [
+      "v3/results_remote/sim_qc/REPORT_SIM_G3.json",
+      [
+       "null_fwer_primary",
+       "meg_dSPM_U1_threshold_round1_fwer_n0500_0999"
+      ]
+     ]
+    ],
+    "param": {
+     "pattern": "n(\\d{4})_(\\d{4})$",
+     "type": "template",
+     "template": "n{0}-n{1}",
+     "on": "key"
+    },
+    "role": "v3 G3 report: the MEG round-1 validation block"
+   }
+  },
+  {
+   "key": "q1v4.fwer.meg.MNE.U2mis.20.block",
+   "layer": "q1v4_r4",
+   "kind": "design",
+   "op": "file_block",
+   "inputs": [
+    [
+     "v3/results_remote/sim/thresholds_meg.json",
+     [
+      "validation_files"
+     ]
+    ]
+   ],
+   "param": {
+    "pattern": "^n(\\d+)\\.npz$",
+    "part": "text",
+    "width": 4
+   },
+   "hint": "range",
+   "description": "Q1 MEG MNE U2mis (20 mm, round 1): final validation null block (thresholds_meg.json validation_files)",
+   "item": "R4 S7-02",
+   "verified_by": "the threshold file's own file list (v3, read-only), op file_block as for the existing q1v4.fwer.*.block keys (round 1 asserted); cross-checked as the M1rep2 block keys",
+   "crosscheck": {
+    "op": "regex",
+    "inputs": [
+     [
+      "v3/results_remote/sim_qc/REPORT_SIM_G3.json",
+      [
+       "null_fwer_primary",
+       "meg_dSPM_U1_threshold_round1_fwer_n0500_0999"
+      ]
+     ]
+    ],
+    "param": {
+     "pattern": "n(\\d{4})_(\\d{4})$",
+     "type": "template",
+     "template": "n{0}-n{1}",
+     "on": "key"
+    },
+    "role": "v3 G3 report: the MEG round-1 validation block"
+   }
+  },
+  {
+   "key": "q1v4.fwer.meg.MNE.M1mis.20.block",
+   "layer": "q1v4_r4",
+   "kind": "design",
+   "op": "file_block",
+   "inputs": [
+    [
+     "v3/results_remote/sim/thresholds_meg.json",
+     [
+      "validation_files"
+     ]
+    ]
+   ],
+   "param": {
+    "pattern": "^n(\\d+)\\.npz$",
+    "part": "text",
+    "width": 4
+   },
+   "hint": "range",
+   "description": "Q1 MEG MNE M1mis (20 mm, round 1): final validation null block (thresholds_meg.json validation_files)",
+   "item": "R4 S7-02",
+   "verified_by": "the threshold file's own file list (v3, read-only), op file_block as for the existing q1v4.fwer.*.block keys (round 1 asserted); cross-checked as the M1rep2 block keys",
+   "crosscheck": {
+    "op": "regex",
+    "inputs": [
+     [
+      "v3/results_remote/sim_qc/REPORT_SIM_G3.json",
+      [
+       "null_fwer_primary",
+       "meg_dSPM_U1_threshold_round1_fwer_n0500_0999"
+      ]
+     ]
+    ],
+    "param": {
+     "pattern": "n(\\d{4})_(\\d{4})$",
+     "type": "template",
+     "template": "n{0}-n{1}",
+     "on": "key"
+    },
+    "role": "v3 G3 report: the MEG round-1 validation block"
+   }
+  },
+  {
+   "key": "q1v4.fwer.meg.MNE.M2mis.20.block",
+   "layer": "q1v4_r4",
+   "kind": "design",
+   "op": "file_block",
+   "inputs": [
+    [
+     "v3/results_remote/sim/thresholds_meg.json",
+     [
+      "validation_files"
+     ]
+    ]
+   ],
+   "param": {
+    "pattern": "^n(\\d+)\\.npz$",
+    "part": "text",
+    "width": 4
+   },
+   "hint": "range",
+   "description": "Q1 MEG MNE M2mis (20 mm, round 1): final validation null block (thresholds_meg.json validation_files)",
+   "item": "R4 S7-02",
+   "verified_by": "the threshold file's own file list (v3, read-only), op file_block as for the existing q1v4.fwer.*.block keys (round 1 asserted); cross-checked as the M1rep2 block keys",
+   "crosscheck": {
+    "op": "regex",
+    "inputs": [
+     [
+      "v3/results_remote/sim_qc/REPORT_SIM_G3.json",
+      [
+       "null_fwer_primary",
+       "meg_dSPM_U1_threshold_round1_fwer_n0500_0999"
+      ]
+     ]
+    ],
+    "param": {
+     "pattern": "n(\\d{4})_(\\d{4})$",
+     "type": "template",
+     "template": "n{0}-n{1}",
+     "on": "key"
+    },
+    "role": "v3 G3 report: the MEG round-1 validation block"
+   }
+  },
+  {
+   "key": "q1v4.fwer.meg.MNE.M2dmis.20.block",
+   "layer": "q1v4_r4",
+   "kind": "design",
+   "op": "file_block",
+   "inputs": [
+    [
+     "v3/results_remote/sim/thresholds_meg.json",
+     [
+      "validation_files"
+     ]
+    ]
+   ],
+   "param": {
+    "pattern": "^n(\\d+)\\.npz$",
+    "part": "text",
+    "width": 4
+   },
+   "hint": "range",
+   "description": "Q1 MEG MNE M2dmis (20 mm, round 1): final validation null block (thresholds_meg.json validation_files)",
+   "item": "R4 S7-02",
+   "verified_by": "the threshold file's own file list (v3, read-only), op file_block as for the existing q1v4.fwer.*.block keys (round 1 asserted); cross-checked as the M1rep2 block keys",
+   "crosscheck": {
+    "op": "regex",
+    "inputs": [
+     [
+      "v3/results_remote/sim_qc/REPORT_SIM_G3.json",
+      [
+       "null_fwer_primary",
+       "meg_dSPM_U1_threshold_round1_fwer_n0500_0999"
+      ]
+     ]
+    ],
+    "param": {
+     "pattern": "n(\\d{4})_(\\d{4})$",
+     "type": "template",
+     "template": "n{0}-n{1}",
+     "on": "key"
+    },
+    "role": "v3 G3 report: the MEG round-1 validation block"
+   }
+  },
+  {
+   "key": "q1v4.fwer.meg.MNE.M2emis.20.block",
+   "layer": "q1v4_r4",
+   "kind": "design",
+   "op": "file_block",
+   "inputs": [
+    [
+     "v3/results_remote/sim/thresholds_meg.json",
+     [
+      "validation_files"
+     ]
+    ]
+   ],
+   "param": {
+    "pattern": "^n(\\d+)\\.npz$",
+    "part": "text",
+    "width": 4
+   },
+   "hint": "range",
+   "description": "Q1 MEG MNE M2emis (20 mm, round 1): final validation null block (thresholds_meg.json validation_files)",
+   "item": "R4 S7-02",
+   "verified_by": "the threshold file's own file list (v3, read-only), op file_block as for the existing q1v4.fwer.*.block keys (round 1 asserted); cross-checked as the M1rep2 block keys",
+   "crosscheck": {
+    "op": "regex",
+    "inputs": [
+     [
+      "v3/results_remote/sim_qc/REPORT_SIM_G3.json",
+      [
+       "null_fwer_primary",
+       "meg_dSPM_U1_threshold_round1_fwer_n0500_0999"
+      ]
+     ]
+    ],
+    "param": {
+     "pattern": "n(\\d{4})_(\\d{4})$",
+     "type": "template",
+     "template": "n{0}-n{1}",
+     "on": "key"
+    },
+    "role": "v3 G3 report: the MEG round-1 validation block"
+   }
+  },
+  {
+   "key": "q1v4.fwer.meg.dSPM.U1rep2.20.block",
+   "layer": "q1v4_r4",
+   "kind": "design",
+   "op": "file_block",
+   "inputs": [
+    [
+     "v3/results_remote/sim/thresholds_meg.json",
+     [
+      "validation_files"
+     ]
+    ]
+   ],
+   "param": {
+    "pattern": "^n(\\d+)\\.npz$",
+    "part": "text",
+    "width": 4
+   },
+   "hint": "range",
+   "description": "Q1 MEG dSPM U1rep2 (20 mm, round 1): final validation null block (thresholds_meg.json validation_files)",
+   "item": "R4 S7-02",
+   "verified_by": "the threshold file's own file list (v3, read-only), op file_block as for the existing q1v4.fwer.*.block keys (round 1 asserted); cross-checked as the M1rep2 block keys",
+   "crosscheck": {
+    "op": "regex",
+    "inputs": [
+     [
+      "v3/results_remote/sim_qc/REPORT_SIM_G3.json",
+      [
+       "null_fwer_primary",
+       "meg_dSPM_U1_threshold_round1_fwer_n0500_0999"
+      ]
+     ]
+    ],
+    "param": {
+     "pattern": "n(\\d{4})_(\\d{4})$",
+     "type": "template",
+     "template": "n{0}-n{1}",
+     "on": "key"
+    },
+    "role": "v3 G3 report: the MEG round-1 validation block"
+   }
+  },
+  {
+   "key": "q1v4.fwer.meg.dSPM.M1rep2.20.block",
+   "layer": "q1v4_r4",
+   "kind": "design",
+   "op": "file_block",
+   "inputs": [
+    [
+     "v3/results_remote/sim/thresholds_meg.json",
+     [
+      "validation_files"
+     ]
+    ]
+   ],
+   "param": {
+    "pattern": "^n(\\d+)\\.npz$",
+    "part": "text",
+    "width": 4
+   },
+   "hint": "range",
+   "description": "Q1 MEG dSPM M1rep2 (20 mm, round 1): final validation null block (thresholds_meg.json validation_files)",
+   "item": "R4 S7-02",
+   "verified_by": "the threshold file's own file list (v3, read-only), op file_block as for the existing q1v4.fwer.*.block keys (round 1 asserted); cross-checked as the M1rep2 block keys",
+   "crosscheck": {
+    "op": "regex",
+    "inputs": [
+     [
+      "v3/results_remote/sim_qc/REPORT_SIM_G3.json",
+      [
+       "null_fwer_primary",
+       "meg_dSPM_U1_threshold_round1_fwer_n0500_0999"
+      ]
+     ]
+    ],
+    "param": {
+     "pattern": "n(\\d{4})_(\\d{4})$",
+     "type": "template",
+     "template": "n{0}-n{1}",
+     "on": "key"
+    },
+    "role": "v3 G3 report: the MEG round-1 validation block"
+   }
+  },
+  {
+   "key": "q1v4.fwer.eeg.MNE.U1rep2.20.block",
+   "layer": "q1v4_r4",
+   "kind": "design",
+   "op": "file_block",
+   "inputs": [
+    [
+     "v3/results_remote/sim/thresholds_eeg.json",
+     [
+      "validation_files"
+     ]
+    ]
+   ],
+   "param": {
+    "pattern": "^n(\\d+)\\.npz$",
+    "part": "text",
+    "width": 4
+   },
+   "hint": "range",
+   "description": "Q1 EEG MNE U1rep2 (20 mm, round 1): final validation null block (thresholds_eeg.json validation_files)",
+   "item": "R4 S7-02",
+   "verified_by": "the threshold file's own file list (v3, read-only), op file_block as for the existing q1v4.fwer.*.block keys (round 1 asserted); cross-checked as the M1rep2 block keys",
+   "crosscheck": {
+    "file": "v4/results_remote/v4/checkers_local/CHK-PIPE/eeg_block_confirm.json",
+    "json_path": [
+     "block"
+    ],
+    "role": "CHK-PIPE eeg_block_confirm.json (EEG validation block, shared by every EEG map)"
+   }
+  },
+  {
+   "key": "q1v4.fwer.eeg.MNE.M2rep2.20.block",
+   "layer": "q1v4_r4",
+   "kind": "design",
+   "op": "file_block",
+   "inputs": [
+    [
+     "v3/results_remote/sim/thresholds_eeg.json",
+     [
+      "validation_files"
+     ]
+    ]
+   ],
+   "param": {
+    "pattern": "^n(\\d+)\\.npz$",
+    "part": "text",
+    "width": 4
+   },
+   "hint": "range",
+   "description": "Q1 EEG MNE M2rep2 (20 mm, round 1): final validation null block (thresholds_eeg.json validation_files)",
+   "item": "R4 S7-02",
+   "verified_by": "the threshold file's own file list (v3, read-only), op file_block as for the existing q1v4.fwer.*.block keys (round 1 asserted); cross-checked as the M1rep2 block keys",
+   "crosscheck": {
+    "file": "v4/results_remote/v4/checkers_local/CHK-PIPE/eeg_block_confirm.json",
+    "json_path": [
+     "block"
+    ],
+    "role": "CHK-PIPE eeg_block_confirm.json (EEG validation block, shared by every EEG map)"
+   }
+  },
+  {
+   "key": "q1v4.fwer.eeg.MNE.U2mis.20.block",
+   "layer": "q1v4_r4",
+   "kind": "design",
+   "op": "file_block",
+   "inputs": [
+    [
+     "v3/results_remote/sim/thresholds_eeg.json",
+     [
+      "validation_files"
+     ]
+    ]
+   ],
+   "param": {
+    "pattern": "^n(\\d+)\\.npz$",
+    "part": "text",
+    "width": 4
+   },
+   "hint": "range",
+   "description": "Q1 EEG MNE U2mis (20 mm, round 1): final validation null block (thresholds_eeg.json validation_files)",
+   "item": "R4 S7-02",
+   "verified_by": "the threshold file's own file list (v3, read-only), op file_block as for the existing q1v4.fwer.*.block keys (round 1 asserted); cross-checked as the M1rep2 block keys",
+   "crosscheck": {
+    "file": "v4/results_remote/v4/checkers_local/CHK-PIPE/eeg_block_confirm.json",
+    "json_path": [
+     "block"
+    ],
+    "role": "CHK-PIPE eeg_block_confirm.json (EEG validation block, shared by every EEG map)"
+   }
+  },
+  {
+   "key": "q1v4.fwer.eeg.MNE.M1mis.20.block",
+   "layer": "q1v4_r4",
+   "kind": "design",
+   "op": "file_block",
+   "inputs": [
+    [
+     "v3/results_remote/sim/thresholds_eeg.json",
+     [
+      "validation_files"
+     ]
+    ]
+   ],
+   "param": {
+    "pattern": "^n(\\d+)\\.npz$",
+    "part": "text",
+    "width": 4
+   },
+   "hint": "range",
+   "description": "Q1 EEG MNE M1mis (20 mm, round 1): final validation null block (thresholds_eeg.json validation_files)",
+   "item": "R4 S7-02",
+   "verified_by": "the threshold file's own file list (v3, read-only), op file_block as for the existing q1v4.fwer.*.block keys (round 1 asserted); cross-checked as the M1rep2 block keys",
+   "crosscheck": {
+    "file": "v4/results_remote/v4/checkers_local/CHK-PIPE/eeg_block_confirm.json",
+    "json_path": [
+     "block"
+    ],
+    "role": "CHK-PIPE eeg_block_confirm.json (EEG validation block, shared by every EEG map)"
+   }
+  },
+  {
+   "key": "q1v4.fwer.eeg.MNE.M2mis.20.block",
+   "layer": "q1v4_r4",
+   "kind": "design",
+   "op": "file_block",
+   "inputs": [
+    [
+     "v3/results_remote/sim/thresholds_eeg.json",
+     [
+      "validation_files"
+     ]
+    ]
+   ],
+   "param": {
+    "pattern": "^n(\\d+)\\.npz$",
+    "part": "text",
+    "width": 4
+   },
+   "hint": "range",
+   "description": "Q1 EEG MNE M2mis (20 mm, round 1): final validation null block (thresholds_eeg.json validation_files)",
+   "item": "R4 S7-02",
+   "verified_by": "the threshold file's own file list (v3, read-only), op file_block as for the existing q1v4.fwer.*.block keys (round 1 asserted); cross-checked as the M1rep2 block keys",
+   "crosscheck": {
+    "file": "v4/results_remote/v4/checkers_local/CHK-PIPE/eeg_block_confirm.json",
+    "json_path": [
+     "block"
+    ],
+    "role": "CHK-PIPE eeg_block_confirm.json (EEG validation block, shared by every EEG map)"
+   }
+  },
+  {
+   "key": "q1v4.fwer.eeg.MNE.M2dmis.20.block",
+   "layer": "q1v4_r4",
+   "kind": "design",
+   "op": "file_block",
+   "inputs": [
+    [
+     "v3/results_remote/sim/thresholds_eeg.json",
+     [
+      "validation_files"
+     ]
+    ]
+   ],
+   "param": {
+    "pattern": "^n(\\d+)\\.npz$",
+    "part": "text",
+    "width": 4
+   },
+   "hint": "range",
+   "description": "Q1 EEG MNE M2dmis (20 mm, round 1): final validation null block (thresholds_eeg.json validation_files)",
+   "item": "R4 S7-02",
+   "verified_by": "the threshold file's own file list (v3, read-only), op file_block as for the existing q1v4.fwer.*.block keys (round 1 asserted); cross-checked as the M1rep2 block keys",
+   "crosscheck": {
+    "file": "v4/results_remote/v4/checkers_local/CHK-PIPE/eeg_block_confirm.json",
+    "json_path": [
+     "block"
+    ],
+    "role": "CHK-PIPE eeg_block_confirm.json (EEG validation block, shared by every EEG map)"
+   }
+  },
+  {
+   "key": "q1v4.fwer.eeg.MNE.M2emis.20.block",
+   "layer": "q1v4_r4",
+   "kind": "design",
+   "op": "file_block",
+   "inputs": [
+    [
+     "v3/results_remote/sim/thresholds_eeg.json",
+     [
+      "validation_files"
+     ]
+    ]
+   ],
+   "param": {
+    "pattern": "^n(\\d+)\\.npz$",
+    "part": "text",
+    "width": 4
+   },
+   "hint": "range",
+   "description": "Q1 EEG MNE M2emis (20 mm, round 1): final validation null block (thresholds_eeg.json validation_files)",
+   "item": "R4 S7-02",
+   "verified_by": "the threshold file's own file list (v3, read-only), op file_block as for the existing q1v4.fwer.*.block keys (round 1 asserted); cross-checked as the M1rep2 block keys",
+   "crosscheck": {
+    "file": "v4/results_remote/v4/checkers_local/CHK-PIPE/eeg_block_confirm.json",
+    "json_path": [
+     "block"
+    ],
+    "role": "CHK-PIPE eeg_block_confirm.json (EEG validation block, shared by every EEG map)"
+   }
+  },
+  {
+   "key": "q1v4.fwer.eeg.dSPM.U1rep2.20.block",
+   "layer": "q1v4_r4",
+   "kind": "design",
+   "op": "file_block",
+   "inputs": [
+    [
+     "v3/results_remote/sim/thresholds_eeg.json",
+     [
+      "validation_files"
+     ]
+    ]
+   ],
+   "param": {
+    "pattern": "^n(\\d+)\\.npz$",
+    "part": "text",
+    "width": 4
+   },
+   "hint": "range",
+   "description": "Q1 EEG dSPM U1rep2 (20 mm, round 1): final validation null block (thresholds_eeg.json validation_files)",
+   "item": "R4 S7-02",
+   "verified_by": "the threshold file's own file list (v3, read-only), op file_block as for the existing q1v4.fwer.*.block keys (round 1 asserted); cross-checked as the M1rep2 block keys",
+   "crosscheck": {
+    "file": "v4/results_remote/v4/checkers_local/CHK-PIPE/eeg_block_confirm.json",
+    "json_path": [
+     "block"
+    ],
+    "role": "CHK-PIPE eeg_block_confirm.json (EEG validation block, shared by every EEG map)"
+   }
+  },
+  {
+   "key": "q1v4.fwer.eeg.dSPM.M1rep2.20.block",
+   "layer": "q1v4_r4",
+   "kind": "design",
+   "op": "file_block",
+   "inputs": [
+    [
+     "v3/results_remote/sim/thresholds_eeg.json",
+     [
+      "validation_files"
+     ]
+    ]
+   ],
+   "param": {
+    "pattern": "^n(\\d+)\\.npz$",
+    "part": "text",
+    "width": 4
+   },
+   "hint": "range",
+   "description": "Q1 EEG dSPM M1rep2 (20 mm, round 1): final validation null block (thresholds_eeg.json validation_files)",
+   "item": "R4 S7-02",
+   "verified_by": "the threshold file's own file list (v3, read-only), op file_block as for the existing q1v4.fwer.*.block keys (round 1 asserted); cross-checked as the M1rep2 block keys",
+   "crosscheck": {
+    "file": "v4/results_remote/v4/checkers_local/CHK-PIPE/eeg_block_confirm.json",
+    "json_path": [
+     "block"
+    ],
+    "role": "CHK-PIPE eeg_block_confirm.json (EEG validation block, shared by every EEG map)"
+   }
+  },
+  {
+   "key": "v3ref.g3.meg_U1_round2.final_thr_noncalibration.block1.ci_lo",
+   "layer": "v3ref_r4",
+   "kind": "result",
+   "op": "clopper_pearson",
+   "inputs": [
+    [
+     "v3/results_remote/sim_qc/REPORT_SIM_G3.json",
+     [
+      "null_fwer_primary",
+      "meg_U1_round2",
+      "block_exceed_final_thr",
+      "n0500-0999"
+     ]
+    ],
+    [
+     "v3/results_remote/sim/thresholds_meg.json",
+     [
+      "n_validation"
+     ]
+    ]
+   ],
+   "param": {
+    "bound": "lo"
+   },
+   "hint": ".1%",
+   "description": "v3 G3: MEG MNE U1 under the final threshold on block n0500-n0999: lo end of the 95% Clopper-Pearson interval (count from REPORT_SIM_G3.json; block size = thresholds_meg.json n_validation, the same block)",
+   "item": "R4 S7-04",
+   "verified_by": "op clopper_pearson: exact interval, equal to the scipy intervals stored in the v3 / v4 threshold and sensor files within 1e-9 (test_v4_numbers TestR4Ops); cross-checked from the report's second record of the same count and the round-1 block size",
+   "crosscheck": {
+    "op": "clopper_pearson",
+    "inputs": [
+     [
+      "v3/results_remote/sim_qc/REPORT_SIM_G3.json",
+      [
+       "null_fwer_primary",
+       "meg_U1_round2",
+       "final_thr_exceed_on_n0500_0999"
+      ]
+     ],
+     [
+      "v3/results_remote/sim/thresholds_meg_round1.json",
+      [
+       "n_validation"
+      ]
+     ]
+    ],
+    "param": {
+     "bound": "lo"
+    },
+    "role": "REPORT_SIM_G3.json final_thr_exceed_on_n0500_0999 over thresholds_meg_round1.json n_validation",
+    "rel_tol": 1e-12
+   }
+  },
+  {
+   "key": "v3ref.g3.meg_U1_round2.final_thr_noncalibration.block1.ci_hi",
+   "layer": "v3ref_r4",
+   "kind": "result",
+   "op": "clopper_pearson",
+   "inputs": [
+    [
+     "v3/results_remote/sim_qc/REPORT_SIM_G3.json",
+     [
+      "null_fwer_primary",
+      "meg_U1_round2",
+      "block_exceed_final_thr",
+      "n0500-0999"
+     ]
+    ],
+    [
+     "v3/results_remote/sim/thresholds_meg.json",
+     [
+      "n_validation"
+     ]
+    ]
+   ],
+   "param": {
+    "bound": "hi"
+   },
+   "hint": ".1%",
+   "description": "v3 G3: MEG MNE U1 under the final threshold on block n0500-n0999: hi end of the 95% Clopper-Pearson interval (count from REPORT_SIM_G3.json; block size = thresholds_meg.json n_validation, the same block)",
+   "item": "R4 S7-04",
+   "verified_by": "op clopper_pearson: exact interval, equal to the scipy intervals stored in the v3 / v4 threshold and sensor files within 1e-9 (test_v4_numbers TestR4Ops); cross-checked from the report's second record of the same count and the round-1 block size",
+   "crosscheck": {
+    "op": "clopper_pearson",
+    "inputs": [
+     [
+      "v3/results_remote/sim_qc/REPORT_SIM_G3.json",
+      [
+       "null_fwer_primary",
+       "meg_U1_round2",
+       "final_thr_exceed_on_n0500_0999"
+      ]
+     ],
+     [
+      "v3/results_remote/sim/thresholds_meg_round1.json",
+      [
+       "n_validation"
+      ]
+     ]
+    ],
+    "param": {
+     "bound": "hi"
+    },
+    "role": "REPORT_SIM_G3.json final_thr_exceed_on_n0500_0999 over thresholds_meg_round1.json n_validation",
+    "rel_tol": 1e-12
+   }
+  },
+  {
+   "key": "expE.c4.M1.A1.window.cluster0.peak_region",
+   "layer": "expE_r4",
+   "kind": "result",
+   "op": "label_lookup",
+   "inputs": [
+    [
+     "v4/results_remote/v4/checkers_local/CHK-REAL/chkR2b_e17_clusters_all_st.json",
+     [
+      "tests",
+      "M1/A1/window_[50, 250]",
+      "top",
+      0,
+      "peak",
+      "label"
+     ]
+    ],
+    [
+     "v4/local_integrity/derived_r4/dk_regions_en.json",
+     [
+      "table"
+     ]
+    ]
+   ],
+   "hint": "s",
+   "description": "Table S3: the peak vertex's Desikan-Killiany region and hemisphere in words (M1/A1/window_[50, 250]; the label of cluster0.peak_label through derived_r4/dk_regions_en.json)",
+   "item": "R4 S3",
+   "verified_by": "label from CHK-REAL chkR2b (md5-checked local copy), build --E-verified; words from the English Desikan-Killiany table (twin of explainer DK_REGIONS, same 34 regions); English names reviewed by CHK-PIPE r7 (CHECK_PIPE_r7.md)",
+   "derived_by": "v4/local_integrity/code/derive_r4/derive_r4_local.py"
+  },
+  {
+   "key": "expE.c4.M1.A1.spatiotemporal.cluster0.peak_region",
+   "layer": "expE_r4",
+   "kind": "result",
+   "op": "label_lookup",
+   "inputs": [
+    [
+     "v4/results_remote/v4/checkers_local/CHK-REAL/chkR2b_e17_clusters_all_st.json",
+     [
+      "tests",
+      "M1/A1/spatiotemporal",
+      "top",
+      0,
+      "peak",
+      "label"
+     ]
+    ],
+    [
+     "v4/local_integrity/derived_r4/dk_regions_en.json",
+     [
+      "table"
+     ]
+    ]
+   ],
+   "hint": "s",
+   "description": "Table S3: the peak vertex's Desikan-Killiany region and hemisphere in words (M1/A1/spatiotemporal; the label of cluster0.peak_label through derived_r4/dk_regions_en.json)",
+   "item": "R4 S3",
+   "verified_by": "label from CHK-REAL chkR2b (md5-checked local copy), build --E-verified; words from the English Desikan-Killiany table (twin of explainer DK_REGIONS, same 34 regions); English names reviewed by CHK-PIPE r7 (CHECK_PIPE_r7.md)",
+   "derived_by": "v4/local_integrity/code/derive_r4/derive_r4_local.py"
+  },
+  {
+   "key": "expE.c4.M1.B1.window.cluster0.peak_region",
+   "layer": "expE_r4",
+   "kind": "result",
+   "op": "label_lookup",
+   "inputs": [
+    [
+     "v4/results_remote/v4/checkers_local/CHK-REAL/chkR2b_e17_clusters_all_st.json",
+     [
+      "tests",
+      "M1/B1/window_[50, 250]",
+      "top",
+      0,
+      "peak",
+      "label"
+     ]
+    ],
+    [
+     "v4/local_integrity/derived_r4/dk_regions_en.json",
+     [
+      "table"
+     ]
+    ]
+   ],
+   "hint": "s",
+   "description": "Table S3: the peak vertex's Desikan-Killiany region and hemisphere in words (M1/B1/window_[50, 250]; the label of cluster0.peak_label through derived_r4/dk_regions_en.json)",
+   "item": "R4 S3",
+   "verified_by": "label from CHK-REAL chkR2b (md5-checked local copy), build --E-verified; words from the English Desikan-Killiany table (twin of explainer DK_REGIONS, same 34 regions); English names reviewed by CHK-PIPE r7 (CHECK_PIPE_r7.md)",
+   "derived_by": "v4/local_integrity/code/derive_r4/derive_r4_local.py"
+  },
+  {
+   "key": "expE.c4.M1.B1.spatiotemporal.cluster0.peak_region",
+   "layer": "expE_r4",
+   "kind": "result",
+   "op": "label_lookup",
+   "inputs": [
+    [
+     "v4/results_remote/v4/checkers_local/CHK-REAL/chkR2b_e17_clusters_all_st.json",
+     [
+      "tests",
+      "M1/B1/spatiotemporal",
+      "top",
+      0,
+      "peak",
+      "label"
+     ]
+    ],
+    [
+     "v4/local_integrity/derived_r4/dk_regions_en.json",
+     [
+      "table"
+     ]
+    ]
+   ],
+   "hint": "s",
+   "description": "Table S3: the peak vertex's Desikan-Killiany region and hemisphere in words (M1/B1/spatiotemporal; the label of cluster0.peak_label through derived_r4/dk_regions_en.json)",
+   "item": "R4 S3",
+   "verified_by": "label from CHK-REAL chkR2b (md5-checked local copy), build --E-verified; words from the English Desikan-Killiany table (twin of explainer DK_REGIONS, same 34 regions); English names reviewed by CHK-PIPE r7 (CHECK_PIPE_r7.md)",
+   "derived_by": "v4/local_integrity/code/derive_r4/derive_r4_local.py"
+  },
+  {
+   "key": "expE.c4.M1.A1_minus_B1.window.cluster0.peak_region",
+   "layer": "expE_r4",
+   "kind": "result",
+   "op": "label_lookup",
+   "inputs": [
+    [
+     "v4/results_remote/v4/checkers_local/CHK-REAL/chkR2b_e17_clusters_all_st.json",
+     [
+      "tests",
+      "M1/A1_minus_B1/window_[50, 250]",
+      "top",
+      0,
+      "peak",
+      "label"
+     ]
+    ],
+    [
+     "v4/local_integrity/derived_r4/dk_regions_en.json",
+     [
+      "table"
+     ]
+    ]
+   ],
+   "hint": "s",
+   "description": "Table S3: the peak vertex's Desikan-Killiany region and hemisphere in words (M1/A1_minus_B1/window_[50, 250]; the label of cluster0.peak_label through derived_r4/dk_regions_en.json)",
+   "item": "R4 S3",
+   "verified_by": "label from CHK-REAL chkR2b (md5-checked local copy), build --E-verified; words from the English Desikan-Killiany table (twin of explainer DK_REGIONS, same 34 regions); English names reviewed by CHK-PIPE r7 (CHECK_PIPE_r7.md)",
+   "derived_by": "v4/local_integrity/code/derive_r4/derive_r4_local.py"
+  },
+  {
+   "key": "expE.c4.M1.A1_minus_B1.spatiotemporal.cluster0.peak_region",
+   "layer": "expE_r4",
+   "kind": "result",
+   "op": "label_lookup",
+   "inputs": [
+    [
+     "v4/results_remote/v4/checkers_local/CHK-REAL/chkR2b_e17_clusters_all_st.json",
+     [
+      "tests",
+      "M1/A1_minus_B1/spatiotemporal",
+      "top",
+      0,
+      "peak",
+      "label"
+     ]
+    ],
+    [
+     "v4/local_integrity/derived_r4/dk_regions_en.json",
+     [
+      "table"
+     ]
+    ]
+   ],
+   "hint": "s",
+   "description": "Table S3: the peak vertex's Desikan-Killiany region and hemisphere in words (M1/A1_minus_B1/spatiotemporal; the label of cluster0.peak_label through derived_r4/dk_regions_en.json)",
+   "item": "R4 S3",
+   "verified_by": "label from CHK-REAL chkR2b (md5-checked local copy), build --E-verified; words from the English Desikan-Killiany table (twin of explainer DK_REGIONS, same 34 regions); English names reviewed by CHK-PIPE r7 (CHECK_PIPE_r7.md)",
+   "derived_by": "v4/local_integrity/code/derive_r4/derive_r4_local.py"
+  },
+  {
+   "key": "expE.c4.M2d.A1.window.cluster0.peak_region",
+   "layer": "expE_r4",
+   "kind": "result",
+   "op": "label_lookup",
+   "inputs": [
+    [
+     "v4/results_remote/v4/checkers_local/CHK-REAL/chkR2b_e17_clusters_all_st.json",
+     [
+      "tests",
+      "M2d/A1/window_[50, 250]",
+      "top",
+      0,
+      "peak",
+      "label"
+     ]
+    ],
+    [
+     "v4/local_integrity/derived_r4/dk_regions_en.json",
+     [
+      "table"
+     ]
+    ]
+   ],
+   "hint": "s",
+   "description": "Table S3: the peak vertex's Desikan-Killiany region and hemisphere in words (M2d/A1/window_[50, 250]; the label of cluster0.peak_label through derived_r4/dk_regions_en.json)",
+   "item": "R4 S3",
+   "verified_by": "label from CHK-REAL chkR2b (md5-checked local copy), build --E-verified; words from the English Desikan-Killiany table (twin of explainer DK_REGIONS, same 34 regions); English names reviewed by CHK-PIPE r7 (CHECK_PIPE_r7.md)",
+   "derived_by": "v4/local_integrity/code/derive_r4/derive_r4_local.py"
+  },
+  {
+   "key": "expE.c4.M2d.A1.spatiotemporal.cluster0.peak_region",
+   "layer": "expE_r4",
+   "kind": "result",
+   "op": "label_lookup",
+   "inputs": [
+    [
+     "v4/results_remote/v4/checkers_local/CHK-REAL/chkR2b_e17_clusters_all_st.json",
+     [
+      "tests",
+      "M2d/A1/spatiotemporal",
+      "top",
+      0,
+      "peak",
+      "label"
+     ]
+    ],
+    [
+     "v4/local_integrity/derived_r4/dk_regions_en.json",
+     [
+      "table"
+     ]
+    ]
+   ],
+   "hint": "s",
+   "description": "Table S3: the peak vertex's Desikan-Killiany region and hemisphere in words (M2d/A1/spatiotemporal; the label of cluster0.peak_label through derived_r4/dk_regions_en.json)",
+   "item": "R4 S3",
+   "verified_by": "label from CHK-REAL chkR2b (md5-checked local copy), build --E-verified; words from the English Desikan-Killiany table (twin of explainer DK_REGIONS, same 34 regions); English names reviewed by CHK-PIPE r7 (CHECK_PIPE_r7.md)",
+   "derived_by": "v4/local_integrity/code/derive_r4/derive_r4_local.py"
+  },
+  {
+   "key": "expE.c4.M2d.B1.window.cluster0.peak_region",
+   "layer": "expE_r4",
+   "kind": "result",
+   "op": "label_lookup",
+   "inputs": [
+    [
+     "v4/results_remote/v4/checkers_local/CHK-REAL/chkR2b_e17_clusters_all_st.json",
+     [
+      "tests",
+      "M2d/B1/window_[50, 250]",
+      "top",
+      0,
+      "peak",
+      "label"
+     ]
+    ],
+    [
+     "v4/local_integrity/derived_r4/dk_regions_en.json",
+     [
+      "table"
+     ]
+    ]
+   ],
+   "hint": "s",
+   "description": "Table S3: the peak vertex's Desikan-Killiany region and hemisphere in words (M2d/B1/window_[50, 250]; the label of cluster0.peak_label through derived_r4/dk_regions_en.json)",
+   "item": "R4 S3",
+   "verified_by": "label from CHK-REAL chkR2b (md5-checked local copy), build --E-verified; words from the English Desikan-Killiany table (twin of explainer DK_REGIONS, same 34 regions); English names reviewed by CHK-PIPE r7 (CHECK_PIPE_r7.md)",
+   "derived_by": "v4/local_integrity/code/derive_r4/derive_r4_local.py"
+  },
+  {
+   "key": "expE.c4.M2d.B1.spatiotemporal.cluster0.peak_region",
+   "layer": "expE_r4",
+   "kind": "result",
+   "op": "label_lookup",
+   "inputs": [
+    [
+     "v4/results_remote/v4/checkers_local/CHK-REAL/chkR2b_e17_clusters_all_st.json",
+     [
+      "tests",
+      "M2d/B1/spatiotemporal",
+      "top",
+      0,
+      "peak",
+      "label"
+     ]
+    ],
+    [
+     "v4/local_integrity/derived_r4/dk_regions_en.json",
+     [
+      "table"
+     ]
+    ]
+   ],
+   "hint": "s",
+   "description": "Table S3: the peak vertex's Desikan-Killiany region and hemisphere in words (M2d/B1/spatiotemporal; the label of cluster0.peak_label through derived_r4/dk_regions_en.json)",
+   "item": "R4 S3",
+   "verified_by": "label from CHK-REAL chkR2b (md5-checked local copy), build --E-verified; words from the English Desikan-Killiany table (twin of explainer DK_REGIONS, same 34 regions); English names reviewed by CHK-PIPE r7 (CHECK_PIPE_r7.md)",
+   "derived_by": "v4/local_integrity/code/derive_r4/derive_r4_local.py"
+  },
+  {
+   "key": "expE.c4.M2d.A1_minus_B1.window.cluster0.peak_region",
+   "layer": "expE_r4",
+   "kind": "result",
+   "op": "label_lookup",
+   "inputs": [
+    [
+     "v4/results_remote/v4/checkers_local/CHK-REAL/chkR2b_e17_clusters_all_st.json",
+     [
+      "tests",
+      "M2d/A1_minus_B1/window_[50, 250]",
+      "top",
+      0,
+      "peak",
+      "label"
+     ]
+    ],
+    [
+     "v4/local_integrity/derived_r4/dk_regions_en.json",
+     [
+      "table"
+     ]
+    ]
+   ],
+   "hint": "s",
+   "description": "Table S3: the peak vertex's Desikan-Killiany region and hemisphere in words (M2d/A1_minus_B1/window_[50, 250]; the label of cluster0.peak_label through derived_r4/dk_regions_en.json)",
+   "item": "R4 S3",
+   "verified_by": "label from CHK-REAL chkR2b (md5-checked local copy), build --E-verified; words from the English Desikan-Killiany table (twin of explainer DK_REGIONS, same 34 regions); English names reviewed by CHK-PIPE r7 (CHECK_PIPE_r7.md)",
+   "derived_by": "v4/local_integrity/code/derive_r4/derive_r4_local.py"
+  },
+  {
+   "key": "expE.c4.M2d.A1_minus_B1.spatiotemporal.cluster0.peak_region",
+   "layer": "expE_r4",
+   "kind": "result",
+   "op": "label_lookup",
+   "inputs": [
+    [
+     "v4/results_remote/v4/checkers_local/CHK-REAL/chkR2b_e17_clusters_all_st.json",
+     [
+      "tests",
+      "M2d/A1_minus_B1/spatiotemporal",
+      "top",
+      0,
+      "peak",
+      "label"
+     ]
+    ],
+    [
+     "v4/local_integrity/derived_r4/dk_regions_en.json",
+     [
+      "table"
+     ]
+    ]
+   ],
+   "hint": "s",
+   "description": "Table S3: the peak vertex's Desikan-Killiany region and hemisphere in words (M2d/A1_minus_B1/spatiotemporal; the label of cluster0.peak_label through derived_r4/dk_regions_en.json)",
+   "item": "R4 S3",
+   "verified_by": "label from CHK-REAL chkR2b (md5-checked local copy), build --E-verified; words from the English Desikan-Killiany table (twin of explainer DK_REGIONS, same 34 regions); English names reviewed by CHK-PIPE r7 (CHECK_PIPE_r7.md)",
+   "derived_by": "v4/local_integrity/code/derive_r4/derive_r4_local.py"
+  },
+  {
+   "key": "expE.c4.M2e.A1.window.cluster0.peak_region",
+   "layer": "expE_r4",
+   "kind": "result",
+   "op": "label_lookup",
+   "inputs": [
+    [
+     "v4/results_remote/v4/checkers_local/CHK-REAL/chkR2b_e17_clusters_all_st.json",
+     [
+      "tests",
+      "M2e/A1/window_[50, 250]",
+      "top",
+      0,
+      "peak",
+      "label"
+     ]
+    ],
+    [
+     "v4/local_integrity/derived_r4/dk_regions_en.json",
+     [
+      "table"
+     ]
+    ]
+   ],
+   "hint": "s",
+   "description": "Table S3: the peak vertex's Desikan-Killiany region and hemisphere in words (M2e/A1/window_[50, 250]; the label of cluster0.peak_label through derived_r4/dk_regions_en.json)",
+   "item": "R4 S3",
+   "verified_by": "label from CHK-REAL chkR2b (md5-checked local copy), build --E-verified; words from the English Desikan-Killiany table (twin of explainer DK_REGIONS, same 34 regions); English names reviewed by CHK-PIPE r7 (CHECK_PIPE_r7.md)",
+   "derived_by": "v4/local_integrity/code/derive_r4/derive_r4_local.py"
+  },
+  {
+   "key": "expE.c4.M2e.A1.spatiotemporal.cluster0.peak_region",
+   "layer": "expE_r4",
+   "kind": "result",
+   "op": "label_lookup",
+   "inputs": [
+    [
+     "v4/results_remote/v4/checkers_local/CHK-REAL/chkR2b_e17_clusters_all_st.json",
+     [
+      "tests",
+      "M2e/A1/spatiotemporal",
+      "top",
+      0,
+      "peak",
+      "label"
+     ]
+    ],
+    [
+     "v4/local_integrity/derived_r4/dk_regions_en.json",
+     [
+      "table"
+     ]
+    ]
+   ],
+   "hint": "s",
+   "description": "Table S3: the peak vertex's Desikan-Killiany region and hemisphere in words (M2e/A1/spatiotemporal; the label of cluster0.peak_label through derived_r4/dk_regions_en.json)",
+   "item": "R4 S3",
+   "verified_by": "label from CHK-REAL chkR2b (md5-checked local copy), build --E-verified; words from the English Desikan-Killiany table (twin of explainer DK_REGIONS, same 34 regions); English names reviewed by CHK-PIPE r7 (CHECK_PIPE_r7.md)",
+   "derived_by": "v4/local_integrity/code/derive_r4/derive_r4_local.py"
+  },
+  {
+   "key": "expE.c4.M2e.B1.window.cluster0.peak_region",
+   "layer": "expE_r4",
+   "kind": "result",
+   "op": "label_lookup",
+   "inputs": [
+    [
+     "v4/results_remote/v4/checkers_local/CHK-REAL/chkR2b_e17_clusters_all_st.json",
+     [
+      "tests",
+      "M2e/B1/window_[50, 250]",
+      "top",
+      0,
+      "peak",
+      "label"
+     ]
+    ],
+    [
+     "v4/local_integrity/derived_r4/dk_regions_en.json",
+     [
+      "table"
+     ]
+    ]
+   ],
+   "hint": "s",
+   "description": "Table S3: the peak vertex's Desikan-Killiany region and hemisphere in words (M2e/B1/window_[50, 250]; the label of cluster0.peak_label through derived_r4/dk_regions_en.json)",
+   "item": "R4 S3",
+   "verified_by": "label from CHK-REAL chkR2b (md5-checked local copy), build --E-verified; words from the English Desikan-Killiany table (twin of explainer DK_REGIONS, same 34 regions); English names reviewed by CHK-PIPE r7 (CHECK_PIPE_r7.md)",
+   "derived_by": "v4/local_integrity/code/derive_r4/derive_r4_local.py"
+  },
+  {
+   "key": "expE.c4.M2e.B1.spatiotemporal.cluster0.peak_region",
+   "layer": "expE_r4",
+   "kind": "result",
+   "op": "label_lookup",
+   "inputs": [
+    [
+     "v4/results_remote/v4/checkers_local/CHK-REAL/chkR2b_e17_clusters_all_st.json",
+     [
+      "tests",
+      "M2e/B1/spatiotemporal",
+      "top",
+      0,
+      "peak",
+      "label"
+     ]
+    ],
+    [
+     "v4/local_integrity/derived_r4/dk_regions_en.json",
+     [
+      "table"
+     ]
+    ]
+   ],
+   "hint": "s",
+   "description": "Table S3: the peak vertex's Desikan-Killiany region and hemisphere in words (M2e/B1/spatiotemporal; the label of cluster0.peak_label through derived_r4/dk_regions_en.json)",
+   "item": "R4 S3",
+   "verified_by": "label from CHK-REAL chkR2b (md5-checked local copy), build --E-verified; words from the English Desikan-Killiany table (twin of explainer DK_REGIONS, same 34 regions); English names reviewed by CHK-PIPE r7 (CHECK_PIPE_r7.md)",
+   "derived_by": "v4/local_integrity/code/derive_r4/derive_r4_local.py"
+  },
+  {
+   "key": "expE.c4.M2e.A1_minus_B1.window.cluster0.peak_region",
+   "layer": "expE_r4",
+   "kind": "result",
+   "op": "label_lookup",
+   "inputs": [
+    [
+     "v4/results_remote/v4/checkers_local/CHK-REAL/chkR2b_e17_clusters_all_st.json",
+     [
+      "tests",
+      "M2e/A1_minus_B1/window_[50, 250]",
+      "top",
+      0,
+      "peak",
+      "label"
+     ]
+    ],
+    [
+     "v4/local_integrity/derived_r4/dk_regions_en.json",
+     [
+      "table"
+     ]
+    ]
+   ],
+   "hint": "s",
+   "description": "Table S3: the peak vertex's Desikan-Killiany region and hemisphere in words (M2e/A1_minus_B1/window_[50, 250]; the label of cluster0.peak_label through derived_r4/dk_regions_en.json)",
+   "item": "R4 S3",
+   "verified_by": "label from CHK-REAL chkR2b (md5-checked local copy), build --E-verified; words from the English Desikan-Killiany table (twin of explainer DK_REGIONS, same 34 regions); English names reviewed by CHK-PIPE r7 (CHECK_PIPE_r7.md)",
+   "derived_by": "v4/local_integrity/code/derive_r4/derive_r4_local.py"
+  },
+  {
+   "key": "expE.c4.M2e.A1_minus_B1.spatiotemporal.cluster0.peak_region",
+   "layer": "expE_r4",
+   "kind": "result",
+   "op": "label_lookup",
+   "inputs": [
+    [
+     "v4/results_remote/v4/checkers_local/CHK-REAL/chkR2b_e17_clusters_all_st.json",
+     [
+      "tests",
+      "M2e/A1_minus_B1/spatiotemporal",
+      "top",
+      0,
+      "peak",
+      "label"
+     ]
+    ],
+    [
+     "v4/local_integrity/derived_r4/dk_regions_en.json",
+     [
+      "table"
+     ]
+    ]
+   ],
+   "hint": "s",
+   "description": "Table S3: the peak vertex's Desikan-Killiany region and hemisphere in words (M2e/A1_minus_B1/spatiotemporal; the label of cluster0.peak_label through derived_r4/dk_regions_en.json)",
+   "item": "R4 S3",
+   "verified_by": "label from CHK-REAL chkR2b (md5-checked local copy), build --E-verified; words from the English Desikan-Killiany table (twin of explainer DK_REGIONS, same 34 regions); English names reviewed by CHK-PIPE r7 (CHECK_PIPE_r7.md)",
+   "derived_by": "v4/local_integrity/code/derive_r4/derive_r4_local.py"
+  },
+  {
+   "key": "q1v4.design.criteria.eu20.true_le_mm",
+   "layer": "q1v4_r4",
+   "kind": "design",
+   "op": "regex",
+   "inputs": [
+    [
+     "v4/results_remote/v4/sim/q1_v4/APPENDIX_DV-B15.json",
+     [
+      "definitions",
+      "eu20_strongest_peak"
+     ]
+    ]
+   ],
+   "param": {
+    "pattern": "ple_eu <= (\\d+)(?:\\.0+)? mm",
+    "group": 1,
+    "type": "int"
+   },
+   "hint": "d",
+   "description": "Q1 strongest-peak criterion eu20: true when the strongest peak lies at most this many mm (Euclidean) from the patch (APPENDIX_DV-B15.json definitions.eu20_strongest_peak)",
+   "item": "R4 Table S11 (CHECK_SUPP_TEXT_r1 B8)",
+   "verified_by": "frozen Q1 appendix (read-only), op regex on its definition text; cross-checked against the Exp A appendix's eu20 criterion (same radius)",
+   "crosscheck": {
+    "file": "v4/results_remote/v4/sim/q2mod/APPENDIX_DV-B13_B14.json",
+    "json_path": [
+     "scoring_A",
+     "criteria",
+     "eu20",
+     "true_le"
+    ],
+    "role": "Exp A appendix eu20 true_le (mm)"
+   }
+  }
+ ],
+ "annotations": [
+  {
+   "key": "expA.perhead.direction.P3.EEG_lt_MEG.heads",
+   "verified_by": "CHK-PIPE r6 recompute (CHECK_PIPE_r6.md 71ba5dd4)",
+   "item": "R6-m1"
+  },
+  {
+   "key": "expA.perhead.direction.P3.EEG_gt_MEG.heads",
+   "verified_by": "CHK-PIPE r6 recompute (CHECK_PIPE_r6.md 71ba5dd4)",
+   "item": "R6-m1"
+  },
+  {
+   "key": "expA.perhead.direction.P5.JOINT_gt_both.heads",
+   "verified_by": "CHK-PIPE r6 recompute (CHECK_PIPE_r6.md 71ba5dd4)",
+   "item": "R6-m1"
+  },
+  {
+   "key": "expA.perhead.direction.P5.not_JOINT_gt_both.heads",
+   "verified_by": "CHK-PIPE r6 recompute (CHECK_PIPE_r6.md 71ba5dd4)",
+   "item": "R6-m1"
+  }
+ ]
+}

@@ -1,4 +1,4 @@
-> **Superseded.** This folder holds the reproducibility files of the v2 manuscript and RSA-MEEG 0.2.0-v2, kept as a record. The files behind the current manuscript are in [v3/](v3/README.md); the current toolbox documentation is the root [README](../README.md).
+> **Superseded.** This folder holds the reproducibility files of the v2 manuscript and RSA-MEEG 0.2.0-v2, kept as a record. The code behind the current paper is in [paper/](paper/README.md), which builds on the frozen simulation and story pipelines in [v3/](v3/README.md); the current toolbox documentation is the root [README](../README.md).
 
 # V2 Manuscript Reproducibility & Numerical Figure Sources (`0.2.0-v2`)
 
